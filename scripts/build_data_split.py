@@ -26,8 +26,9 @@ KST = timezone(timedelta(hours=9))
 # 공개 저장소에 남기면 안 되는 문자열 치환 (내부 워크스페이스 경로·협업자 이름)
 SANITIZE_PATTERNS = [
     (re.compile(r"/workspace/[^\s',)]*"), ""),
-    (re.compile(r"[가-힣]{2,4}\s*님\s*비서 조사"), "외부 데이터 검수"),
-    (re.compile(r"[가-힣]{2,4}\s*님\s*비서 수신"), "외부 데이터 수신"),
+    # 협업자 실명이 들어간 출처 표기 → 중립 표기 (이름을 코드에 남기지 않도록 일반 패턴으로 처리)
+    (re.compile(r"[가-힣]{2,4}\s*님\s*비서\s*조사"), "외부 데이터 검수"),
+    (re.compile(r"[가-힣]{2,4}\s*님\s*비서\s*수신"), "외부 데이터 수신"),
     (re.compile(r"[가-힣]{2,4}\s*님\s*비서"), "외부 데이터 검수"),
     (re.compile(r"/workspace/"), ""),
 ]
