@@ -490,6 +490,8 @@ KIND_RULES = [
     ("fee_change", re.compile(r"(?:그린피|요금|가격)[^.]{0,14}?(?:변경|조정|인상|인하)")),
 ]
 EXCLUDE_NOTICE = re.compile(r"테니스|수영|스키|콘도|회원\s*모집|채용|입찰|분양|쿠폰|이벤트|특가|대회|모집|행사|축제")
+# 휴장·중단 알림이 아니라 "휴장 없이 정상 운영"을 밝힌 요약 — 달력에는 참고로만 올린다
+NO_CLOSURE_TITLE = re.compile(r"연중무휴|정상\s*(?:운영|예약|이에요)|휴장\s*(?:일|공지)?[은는이가]?\s*(?:아직\s*)?없|휴장하지")
 
 FULL_RANGE = re.compile(
     r"(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*일?\s*[~\-–]\s*"
@@ -592,12 +594,15 @@ def collect_alerts(courses: list[dict]) -> dict:
                 frm, to = dates_from_title(period)
             title = (alert.get("summary") or "").strip()
             text = f"{title} {alert.get('detail') or ''}"
-            if re.search(r"휴장|휴무|중단|영업\s*종료|폐업", text):
+            has_close = re.search(r"휴장|휴무|중단|영업\s*종료|폐업", text)
+            if frm and has_close:
+                kind = "closure"                      # 날짜가 있는 휴장·중단 알림
+            elif NO_CLOSURE_TITLE.search(title):
+                kind = "note"                         # "휴장 없이 정상 운영" — 일정이 아니라 참고
+            elif has_close and re.search(r"휴장|휴무|중단|영업\s*종료|폐업", title):
                 kind = "closure"
             else:
                 kind = classify_notice(title) or "notice"
-            if re.search(r"정상\s*운영|휴장\s*(?:없|공지\s*없)|휴장하지", title) and not frm:
-                kind = "note"  # "동계 휴장 없이 정상 운영" — 일정이 아니라 참고
             items.append({
                 **base, "kind": kind, "source": "alert", "title": clip(title, 90),
                 "from": frm, "to": to, "reopen": reopen,
