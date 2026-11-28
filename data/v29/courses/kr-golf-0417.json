@@ -252,7 +252,7 @@
   "weekend": 270000,
   "weekday_text": "200,000~220,000원 (월~목 200,000원, 금 220,000원)",
   "weekend_text": "260,000~270,000원 (토 270,000원, 일 260,000원)",
-  "basis": "1인·18홀 비회원 기준(2026-11-01 공식 요금표). 요금은 변동 가능",
+  "basis": "1인·18홀 비회원 기준(2026-11-01 공식 요금표). 요금은 변동 가능해요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -289,36 +289,36 @@
   }
  },
  "cancel": {
-  "cancel_policy": "주중 7일 전 17:00, 주말 10일 전 17:00까지 취소 시 위약 미적용(이후 벌점·정지 규정 별도)",
+  "cancel_policy": "주중 7일 전 17:00, 주말 10일 전 17:00까지 취소 시 위약 적용되지 않아요(이후 벌점·정지 규정 별도)",
   "open_cycle": null,
   "notes": null,
   "evidence": [],
   "weather_evidence": [],
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 10,
-     "time": "17:00"
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 10,
+     "to_days": 10,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말 10일 전 17:00까지 취소 시 위약 적용되지 않아요"
     }
-   },
-   "penalty": [],
+   ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "주중 7일 전 17:00",
-    "주말 10일 전 17:00까지 취소 시 위약 미적용"
-   ],
-   "penalty_text": []
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말 10일 전 17:00까지 취소 시 위약 적용되지 않아요"
+   ]
   }
  },
  "ops": {
   "nocaddie": {
-   "value": "정회원 라이선스 소지자에 한해 가능(일일 제한 팀수, 예약실 유선 신청)",
+   "value": "정회원 라이선스 소지자에 한해 가능해요(일일 제한 팀수, 예약실 유선 신청)",
    "evidence": []
   },
   "two_player": {
@@ -362,7 +362,7 @@
    "evidence": []
   },
   "sauna": {
-   "value": "운영",
+   "value": "운영해요",
    "evidence": []
   },
   "dress": {
@@ -443,7 +443,7 @@
    "value_from": "final_pass_2026-11-27(greenfeeguide)"
   },
   "proshop": {
-   "value": "운영",
+   "value": "운영해요",
    "evidence": [
     "프로샵: 프로샵 (프리미엄 골프용품·의류)"
    ],
@@ -455,7 +455,7 @@
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "가능해요",
   "full_set": 80000,
   "fee_text": "골프채(풀세트) 80,000원·18홀",
   "brand": null,
@@ -512,7 +512,7 @@
    "items": [],
    "tags": {}
   },
-  "recent_notice_text": "2025-26 시즌은 동계 휴장 없이 운영",
+  "recent_notice_text": "2025-26 시즌은 동계 휴장 없이 운영해요",
   "course_notes": "2007년 5월 개장. 동해 바다와 금강송 숲을 낀 코스. 리조트(라카이 샌드파인)와 연계",
   "review": null,
   "fee_change": null,
@@ -554,7 +554,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T09:55:47+09:00"
+  "collected_at": "2026-11-29T06:00:00+09:00"
  },
  "collection": {
   "official_site": "ok",

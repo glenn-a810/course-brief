@@ -346,7 +346,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "평일·주말 모두 5일 전 17:00까지 취소 시 위약 없음\n• 평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지, 당일 노쇼 위약금 30만원, 예약자 미내장 3개월 예약정지\n• 주말: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지, 당일 노쇼 위약금 30만원, 예약자 미내장 3개월 예약정지",
+   "value": "평일·주말 모두 5일 전 17:00까지 취소하면 위약이 없어요\n• 평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지, 당일 노쇼 위약금 30만원, 예약자 미내장 3개월 예약정지\n• 주말: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지, 당일 노쇼 위약금 30만원, 예약자 미내장 3개월 예약정지예요",
    "source": "예약 플랫폼(공개 정책·요금표)",
    "url": "https://www.golftopia.com/booking/main/introduce/introducePolicy.jsp",
    "checked_at": "2026-11-27"
@@ -358,16 +358,7 @@
   ],
   "weather_evidence": [],
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
+   "free": {},
    "penalty": [
     {
      "day": null,
@@ -413,16 +404,23 @@
      "suspend_months": 1,
      "suspend_days": null,
      "text": "주말: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일·주말 모두 5일 전 17:00까지 취소하면 위약이 없어요"
     }
    ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "평일·주말 모두 5일 전 17:00까지 취소 시 위약 없음"
-   ],
+   "confidence": "low",
+   "basis_text": [],
    "penalty_text": [
-    "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지",
+    "평일·주말 모두 5일 전 17:00까지 취소하면 위약이 없어요",
     "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지",
     "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
    ]
@@ -445,7 +443,7 @@
    "evidence": [
     "2인 플레이: 불가"
    ],
-   "value": "2인 — 불가",
+   "value": "2인 — 어려워요",
    "third_party": {
     "two": "불가",
     "three": "가능",
@@ -460,7 +458,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "three_player": {
-   "value": "3인 — 가능",
+   "value": "3인 — 가능해요",
    "evidence": [
     "3인 플레이: 가능"
    ],
@@ -526,7 +524,7 @@
    "evidence": [
     "사우나 있음 · 드라이빙 레인지 · 프로샵"
    ],
-   "value": "운영",
+   "value": "운영해요",
    "source_url": "https://www.hypine.co.kr/golf/golfInfo.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -619,7 +617,7 @@
    "evidence": [
     "프로샵"
    ],
-   "value": "운영",
+   "value": "운영해요",
    "source_url": "https://www.hanyangcc.com/",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -740,7 +738,7 @@
   "review": null,
   "fee_change": null,
   "collected_at": "2026-11-27T21:20:00+09:00",
-  "recent_notice_text": "• 클럽하우스 재건축 준공·사용승인 완료\n• 12월 예약 안내, 2027년 신규 연단체 신청 접수\n• 동남아 4개국 친선대회·푸켓 골프투어 참가자 모집 마감",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 클럽하우스 재건축 준공·사용승인 완료\n• 12월 예약 안내, 2027년 신규 연단체 신청 접수하고 있어요\n• 동남아 4개국 친선대회·푸켓 골프투어 참가자 모집 마감",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [

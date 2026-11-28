@@ -270,7 +270,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "평일·주말 모두 5일 전 16:00까지 취소 시 위약 없음\n• 평일: 4일 전 1개월 정지 및 동반라운드 불가, 3일 전·2일 전 2개월 정지 및 동반라운드 불가, 1일 전·당일 미내장 3개월 정지 및 동반라운드 불가\n• 주말: 4일 전 1개월 정지 및 동반라운드 불가, 3일 전·2일 전 2개월 정지 및 동반라운드 불가, 1일 전·당일 미내장 3개월 정지 및 동반라운드 불가",
+   "value": "평일·주말 모두 5일 전 16:00까지 취소하면 위약이 없어요\n• 평일: 4일 전 1개월 정지 및 동반라운드 불가, 3일 전·2일 전 2개월 정지 및 동반라운드 불가, 1일 전·당일 미내장 3개월 정지 및 동반라운드 불가\n• 주말: 4일 전 1개월 정지 및 동반라운드 불가, 3일 전·2일 전 2개월 정지 및 동반라운드 불가, 1일 전·당일 미내장 3개월 정지 및 동반라운드 불가예요",
    "source": "예약 플랫폼(공개 정책·요금표)",
    "url": "https://www.golftopia.com/booking/main/introduce/introducePolicy.jsp",
    "checked_at": "2026-11-27"
@@ -282,16 +282,7 @@
   ],
   "weather_evidence": [],
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "16:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "16:00"
-    }
-   },
+   "free": {},
    "penalty": [
     {
      "day": null,
@@ -328,18 +319,25 @@
      "suspend_months": 1,
      "suspend_days": null,
      "text": "주말: 4일 전 1개월 정지 및 동반라운드 불가"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일·주말 모두 5일 전 16:00까지 취소하면 위약이 없어요"
     }
    ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "평일·주말 모두 5일 전 16:00까지 취소 시 위약 없음"
-   ],
+   "confidence": "low",
+   "basis_text": [],
    "penalty_text": [
+    "평일·주말 모두 5일 전 16:00까지 취소하면 위약이 없어요",
     "평일: 4일 전 1개월 정지 및 동반라운드 불가",
-    "3일 전·2일 전 2개월 정지 및 동반라운드 불가",
-    "1일 전·당일 미내장 3개월 정지 및 동반라운드 불가"
+    "3일 전·2일 전 2개월 정지 및 동반라운드 불가"
    ]
   }
  },
@@ -504,7 +502,7 @@
    "evidence": [
     "드라이빙 레인지 · 프로샵"
    ],
-   "value": "운영",
+   "value": "운영해요",
    "source_url": "https://www.nscc.co.kr/",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -593,8 +591,8 @@
    "url": "https://teepickgolf.com/course/%EB%82%A8%EC%84%9C%EC%9A%B8"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
-  "recent_notice_text": "• 선결제 상품은 악천후로 라운드 불가 시 100% 환불(홀 정산은 정상가 기준)\n• 예약 카드 변경은 취소 후 재예약(티타임 소진 가능)\n• 예약자 미내장·예약 양도 시 예약·이용정지\n• 4인 결제상품은 인원 변경 시 환불 불가",
+  "collected_at": "2026-11-29T05:20:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 선결제 상품은 악천후로 라운드 불가 시 100% 환불(홀 정산은 정상가 기준)\n• 예약 카드 변경은 취소 후 재예약(티타임 소진 가능)\n• 예약자 미내장·예약 양도 시 예약·이용정지\n• 4인 결제상품은 인원 변경 시 환불 어려워요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -617,6 +615,21 @@
     "source": "카카오골프예약 골프장에서 알립니다(교차검증 2026-11-27)",
     "url": "https://www.kakao.golf/golf/103",
     "checked_at": "2026-11-27"
+   },
+   {
+    "source": "그린피가이드 코스 페이지",
+    "url": "https://greenfeeguide.co.kr/course/gc-0037/",
+    "checked_at": "2026-11-29"
+   },
+   {
+    "source": "티픽골프장 코스·스코어카드",
+    "url": "https://teepickgolf.com/",
+    "checked_at": "2026-11-29"
+   },
+   {
+    "source": "카카오골프예약 골프장에서 알립니다",
+    "url": "https://www.kakao.golf/golf/103",
+    "checked_at": "2026-11-29"
    }
   ]
  },

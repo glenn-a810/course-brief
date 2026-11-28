@@ -1064,15 +1064,20 @@ function sourceTag(source: FeeSlot["source"]): string {
 /**
  * 인원별 플레이 가능 여부 — 데이터 원문을 보수적으로만 읽는다.
  * "불가(3인 이상 가능)"처럼 앞이 불가인 문장은 불가로 두고, 원문을 그대로 병기한다.
+ * 해요체로 정리된 "어려워요"도 같은 뜻으로 읽는다(기존 "불가" 표기와 섞여 있다).
  */
 function playerInfoOf(raw: unknown, tagYes = false): PlayerInfo {
   const text = cleanNote(textOf(raw));
   if (!text) {
     return tagYes ? { state: "yes", text: "확인된 조건 태그: 2인 플레이" } : { state: "unknown", text: "" };
   }
-  if (/^(불가|불허|금지)/.test(text) || /^원칙적으로\s*불가/.test(text)) return { state: "no", text };
-  if (/가능|허용|운영|문의|협의|조인/.test(text)) {
-    return { state: text.replace(/\s/g, "") === "가능" ? "yes" : "conditional", text };
+  // 먼저 나온 상태어로 판단한다 — "2인 — 어려워요"·"불가(3인 이상 가능)" 모두 불가,
+  // "주중 가능(주말 불가)"는 가능. 해요체 "어려워요"도 불가와 같은 뜻으로 읽는다.
+  const neg = text.search(/불가|불허|금지|어려|안\s*돼|안\s*되|불가능|미운영|운영하지\s*않|이용할 수 없/);
+  const pos = text.search(/가능|허용|운영|문의|협의|조인/);
+  if (neg >= 0 && (pos < 0 || neg <= pos)) return { state: "no", text };
+  if (pos >= 0) {
+    return { state: /^가능(?:해요|\.)?$/.test(text.replace(/\s/g, "")) ? "yes" : "conditional", text };
   }
   return { state: "unknown", text };
 }
@@ -1613,7 +1618,7 @@ function periodText(period: AlertPeriod | string | null | undefined): string {
 function toneOf(value: string, invert = false): { tone: "ok" | "warn" | "danger" | "info"; label: string } {
   // 휴장일처럼 '없음'이 좋은 뜻인 항목은 뒤집어 읽는다
   if (invert && /없음|연중무휴|무휴/.test(value)) return { tone: "ok", label: "연중 운영" };
-  if (/불가|불허|미운영|금지|없음/.test(value)) return { tone: "danger", label: "불가" };
+  if (/불가|불허|미운영|금지|없음|어려|어렵/.test(value)) return { tone: "danger", label: "불가" };
   if (/조건|문의|별도|유료|일부|한정|추가|필요|주의/.test(value)) return { tone: "warn", label: "조건부" };
   if (/가능|운영|있음|허용|제공/.test(value)) return { tone: "ok", label: "가능" };
   return { tone: "info", label: "안내" };

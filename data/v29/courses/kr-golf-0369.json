@@ -115,7 +115,7 @@
   "holes_received": 18,
   "course_names": "DUKE 9홀 + VISTA 9홀, 최장 7,262yd",
   "membership_type": "대중제",
-  "night_light": "야간 라운드 운영(2026년 10월에도 운영)",
+  "night_light": "야간 라운드로 운영해요(2026년 10월에도 운영해요)",
   "blocks": [],
   "grass": {
    "tee": null,
@@ -169,7 +169,7 @@
   }
  },
  "cancel": {
-  "cancel_policy": "• 주중: 예약일(당일 제외) 3일 전 17시까지 취소 시 위약 없음\n• 주말: 4일 전 17시까지 취소 시 위약 없음\n• 단체예약: 7일 전 17시까지 취소·변경 시 위약 없음",
+  "cancel_policy": "• 주중: 예약일(당일 제외) 3일 전 17시까지 취소하면 위약이 없어요\n• 주말: 4일 전 17시까지 취소하면 위약이 없어요\n• 단체예약: 7일 전 17시까지 취소·변경하면 위약이 없어요",
   "open_cycle": "평일/주말·공휴일: 2주 전 매주 월요일 9시 오픈(월~일분), 인터넷·모바일·전화, 선착순 실시간 배정",
   "notes": null,
   "evidence": [
@@ -178,25 +178,45 @@
   ],
   "weather_evidence": [],
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주중: 예약일 3일 전 17시까지 취소하면 위약이 없어요"
     },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말: 4일 전 17시까지 취소하면 위약이 없어요"
+    },
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "단체예약: 7일 전 17시까지 취소·변경하면 위약이 없어요"
     }
-   },
-   "penalty": [],
+   ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "주중: 예약일 3일 전 17시까지 취소 시 위약 없음",
-    "주말: 4일 전 17시까지 취소 시 위약 없음"
-   ],
-   "penalty_text": []
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주중: 예약일 3일 전 17시까지 취소하면 위약이 없어요",
+    "주말: 4일 전 17시까지 취소하면 위약이 없어요",
+    "단체예약: 7일 전 17시까지 취소·변경하면 위약이 없어요"
+   ]
   },
   "parsed_open": {
    "rules": [
@@ -230,11 +250,11 @@
    "evidence": []
   },
   "two_player": {
-   "value": "가능",
+   "value": "가능해요",
    "evidence": []
   },
   "three_player": {
-   "value": "가능",
+   "value": "가능해요",
    "evidence": []
   },
   "five_player": {
@@ -246,7 +266,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "캐디만 운전 가능",
+   "value": "캐디만 운전할 수 있어요",
    "evidence": [
     "캐디만 운전 가능"
    ],
@@ -264,7 +284,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "운영 — 일부 홀 매트 티박스",
+   "value": "운영해요 — 일부 홀이 매트 티박스예요",
    "evidence": [
     "몇몇 홀들에서 티박스의 매트만 아니었다면 점수를 더 주었을 것이다"
    ],
@@ -281,7 +301,7 @@
    ]
   },
   "locker": {
-   "value": "락커룸·사우나 운영",
+   "value": "락커룸과 사우나를 운영해요",
    "evidence": [
     "락커룸/사우나"
    ],
@@ -292,7 +312,7 @@
    "checked_at": "2026-11-27"
   },
   "sauna": {
-   "value": "운영 · 락커룸/사우나",
+   "value": "운영해요 · 락커룸과 사우나도 있어요",
    "evidence": [
     "사우나: 사우나 있음락커룸/사우나"
    ],
@@ -354,7 +374,7 @@
    ]
   },
   "night": {
-   "value": "운영(2026년 10월에도 운영)",
+   "value": "운영해요(2026년 10월에도 운영해요)",
    "evidence": []
   },
   "closed_days": {
@@ -368,7 +388,7 @@
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "가능해요",
   "full_set": 50000,
   "fee_text": "골프채(풀세트) 50,000원·18홀",
   "brand": null,
@@ -426,7 +446,7 @@
    "tags": {}
   },
   "recent_notice_text": null,
-  "course_notes": "2018년 6월 개장한 산악지형 18홀. IP 지점 페어웨이 폭 60m 이상, 그린 800㎡ 이상으로 넓고 연못 12개와 계류 폭포가 있음. 지역주민 할인",
+  "course_notes": "2018년 6월에 개장한 산악지형 18홀이에요. IP 지점은 페어웨이 폭 60m 이상, 그린 800㎡ 이상으로 넓고 연못 12개와 계류 폭포가 있어요. 지역주민 할인도 있어요",
   "review": null,
   "fee_change": null,
   "alert": null,

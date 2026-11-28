@@ -92,6 +92,18 @@ PRODUCT_NOTICE = re.compile(
 # 수집 잡음(게시판 머리글만 긁힌 항목)
 JUNK_NOTICE = re.compile(r"^(관리자|작성자|등록일|제목\b)")
 
+# 운영·시설 타일 값의 첫 상태어 — "불가"와 해요체 "어려워요"를 같은 뜻으로 읽는다
+NEG_WORD = re.compile(r"불가|불허|금지|어려|안\s*돼|안\s*되|불가능|이용할수없|이용할\s*수\s*없")
+POS_WORD = re.compile(r"가능|허용|운영|문의|협의|조인")
+# 야간 라운드 배지 — 문장 앞에서 시즌 종료·미운영을 밝힌 값에는 달지 않는다
+NIGHT_OFF = re.compile(r"미운영|운영하지\s*않|운영\s*종료|마감|까지만\s*운영|에만\s*운영")
+
+
+def night_off(text: str) -> bool:
+    """값 앞부분에서 야간 미운영을 밝혔는가(문장 중간의 '5팀 미만이면 운영하지 않아요'는 제외)."""
+    m = NIGHT_OFF.search(text)
+    return bool(m and m.start() <= 20)
+
 
 def notice_date(item: dict) -> str | None:
     d = item.get("date")
@@ -194,15 +206,32 @@ def summary_fields(course: dict) -> dict:
             return v.strip()
         return None
 
+    def negative(v: str) -> bool:
+        """가능 태그를 달 수 없는 값 — 첫 상태어로 판단한다.
+
+        "불가"와 해요체 "어려워요"를 같이 읽고, "주중 가능(주말 불가)"처럼
+        한 문장에 둘 다 있으면 먼저 나온 쪽을 따른다(예전에는 '불가'가 들어 있으면 무조건 배제했다).
+        """
+        i_neg = NEG_WORD.search(v)
+        i_pos = POS_WORD.search(v)
+        if i_neg and (not i_pos or i_neg.start() <= i_pos.start()):
+            return True
+        return False
+
     codes: list[str] = []
     nocaddie = value("nocaddie", ops)
-    if nocaddie and "불가" not in nocaddie:
+    if nocaddie and not negative(nocaddie):
         codes.append("n")            # 노캐디
     two = value("two_player", ops)
-    if two and "불가" not in two:
+    if two and not negative(two):
         codes.append("2")            # 2인 플레이
     night = co.get("night_light")
-    if night is True or (isinstance(night, str) and night.strip()) or value("night", fac):
+    night_text = value("night", fac)
+    if isinstance(night, str) and night_off(night):
+        night = None
+    if night_text and night_off(night_text):
+        night_text = None
+    if night is True or (isinstance(night, str) and night.strip()) or night_text:
         codes.append("y")            # 야간 라운드
     if value("locker_sauna", fac) or value("sauna", ops):
         codes.append("s")            # 사우나

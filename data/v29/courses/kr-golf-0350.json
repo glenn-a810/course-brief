@@ -136,7 +136,7 @@
   "weekend": 189000,
   "weekday_text": "169,000원 (비회원 18홀, 월~금)",
   "weekend_text": "189,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원(2026-10-06 공식 요금표). 내장인원 미달 시 예약인원 요금 적용",
+  "basis": "1인·18홀 비회원 기준이에요(2026-10-06 공식 요금표). 내장 인원이 모자라도 예약 인원 요금을 적용해요",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -167,36 +167,46 @@
   }
  },
  "cancel": {
-  "cancel_policy": "주중 3일 전·주말 4일 전 18:00까지 취소 시 위약 없음, 이후 위약 규정 적용(공식 이용안내)",
+  "cancel_policy": "주중 3일 전·주말 4일 전 18:00까지 취소하면 위약이 없고, 이후에는 위약 규정을 적용해요",
   "open_cycle": "공식 홈페이지 실시간 예약(코스·시간별 가격 안내)",
-  "notes": "코스 내 그늘집 미운영 — 레스토랑 이용 시 음료 구매 필수, 음식·음료 배달 불가. 락카는 후불 결제",
+  "notes": "코스 안 그늘집은 운영하지 않아요 — 레스토랑을 이용할 때 음료를 사야 하고 음식·음료 배달은 안 돼요. 락카는 후불로 결제해요",
   "evidence": [],
   "weather_evidence": [],
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "18:00"
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주중 3일 전·주말 4일 전 18:00까지 취소하면 위약이 없고"
     },
-    "weekend": {
-     "days_before": 4,
-     "time": "18:00"
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주중 3일 전·주말 4일 전 18:00까지 취소하면 위약이 없고"
     }
-   },
-   "penalty": [],
+   ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "주중 3일 전·주말 4일 전 18:00까지 취소 시 위약 없음",
-    "주중 3일 전·주말 4일 전 18:00까지 취소 시 위약 없음"
-   ],
-   "penalty_text": []
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주중 3일 전·주말 4일 전 18:00까지 취소하면 위약이 없고",
+    "주중 3일 전·주말 4일 전 18:00까지 취소하면 위약이 없고"
+   ]
   }
  },
  "ops": {
   "nocaddie": {
-   "value": "일부 — 11월 주중 등 지정 기간 노캐디 셀프라운드 운영",
+   "value": "일부예요 — 11월 주중 등 지정 기간에 노캐디 셀프라운드로 운영해요",
    "evidence": [
     "11월 주중에는 캐디 없이 도는 노캐디 셀프라운드도 있습니다"
    ],
@@ -207,7 +217,7 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "value": "불가 — 1팀 3인 이상만 플레이 가능",
+   "value": "어려워요 — 1팀 3인 이상만 플레이할 수 있어요",
    "evidence": [
     "이용 조건 | 대중제 · 1팀 3인 이상 플레이"
    ],
@@ -218,7 +228,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "1팀 3인 이상 플레이 가능",
+   "value": "1팀 3인 이상이면 플레이할 수 있어요",
    "evidence": [
     "https://www.clubd.com/geochang/guide/useGuide.do"
    ]
@@ -254,7 +264,7 @@
    ]
   },
   "locker": {
-   "value": "운영(후불 결제)",
+   "value": "운영해요(후불 결제)",
    "evidence": []
   },
   "sauna": {
@@ -262,7 +272,7 @@
    "evidence": []
   },
   "dress": {
-   "value": "청바지·칼라 없는 상의·노출이 심한 복장·트레이닝복·슬리퍼는 클럽 입장 불가",
+   "value": "청바지·칼라 없는 상의·노출이 심한 복장·트레이닝복·슬리퍼로는 클럽에 입장할 수 없어요",
    "evidence": [
     "https://www.clubd.com/geochang/guide/useGuide.do"
    ]
@@ -288,11 +298,11 @@
    "evidence": []
   },
   "snack_bar": {
-   "value": "그늘집 미운영(공식 안내)",
+   "value": "그늘집은 운영하지 않아요",
    "evidence": []
   },
   "locker_sauna": {
-   "value": "운영(후불 결제)",
+   "value": "운영해요(후불 결제)",
    "evidence": []
   },
   "lodging": {
@@ -376,7 +386,7 @@
    "tags": {}
   },
   "recent_notice_text": null,
-  "course_notes": "27홀 전체 약 9,588m, 블라인드 홀 없음. 산악 지형이나 홀별 고저차는 크지 않다는 소개, 페어웨이가 좁아지는 구간과 굴곡진 그린",
+  "course_notes": "27홀 전체가 약 9,588m이고 블라인드 홀이 없어요. 산악 지형이지만 홀별 고저차는 크지 않다고 소개해요. 페어웨이가 좁아지는 구간과 굴곡진 그린이 있어요",
   "review": null,
   "fee_change": null,
   "alert": null,
