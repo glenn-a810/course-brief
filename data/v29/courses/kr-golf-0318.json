@@ -200,7 +200,7 @@
   "holes_received": 18,
   "course_names": null,
   "membership_type": "회원제",
-  "night_light": "야간 라운드 미운영(3부 티타임·조명 없음, 2026-06 후기)",
+  "night_light": "야간 라운드는 운영하지 않아요(3부 티타임·조명이 없어요, 2026-06 후기)",
   "blocks": [],
   "grass": {
    "tee": {
@@ -322,7 +322,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 주말·공휴일: 이용일 4일 전까지 위약금 없음\n• 이후 3~2일 전 10% · 1일 전 20% · 당일 30%\n• 평일: 3일 전까지 위약 없음",
+   "value": "• 주말·공휴일: 이용일 4일 전까지 위약금이 없어요\n• 이후 3~2일 전 10%· 1일 전 20%· 당일 30%예요\n• 평일: 3일 전까지 위약이 없어요",
    "source": "공식 홈페이지",
    "url": "https://sunsan.golfzoncounty.com/info/how_to_resv",
    "checked_at": "2026-11-27"
@@ -337,14 +337,7 @@
   "weather_evidence": [],
   "browser_official": null,
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
+   "free": {},
    "penalty": [
     {
      "day": null,
@@ -353,7 +346,7 @@
      "pct": 20.0,
      "suspend_months": null,
      "suspend_days": null,
-     "text": "이후 3~2일 전 10% · 1일 전 20% · 당일 30%"
+     "text": "이후 3~2일 전 10%· 1일 전 20%· 당일 30%예요"
     },
     {
      "day": null,
@@ -362,19 +355,35 @@
      "pct": 10.0,
      "suspend_months": null,
      "suspend_days": null,
-     "text": "이후 3~2일 전 10% · 1일 전 20% · 당일 30%"
+     "text": "이후 3~2일 전 10%· 1일 전 20%· 당일 30%예요"
+    },
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일: 3일 전까지 위약이 없어요"
+    },
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말·공휴일: 이용일 4일 전까지 위약금이 없어요"
     }
    ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일: 이용일 4일 전까지 위약금 없음",
-    "평일: 3일 전까지 위약 없음"
-   ],
+   "confidence": "low",
+   "basis_text": [],
    "penalty_text": [
-    "이후 3~2일 전 10% · 1일 전 20% · 당일 30%",
-    "이후 3~2일 전 10% · 1일 전 20% · 당일 30%"
+    "주말·공휴일: 이용일 4일 전까지 위약금이 없어요",
+    "이후 3~2일 전 10%· 1일 전 20%· 당일 30%예요",
+    "이후 3~2일 전 10%· 1일 전 20%· 당일 30%예요"
    ]
   },
   "parsed_open": {

@@ -226,11 +226,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "위약 없이 취소: 평일 3일 전 · 주말 4일 전까지(이용약관 기준)",
+   "value": "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지(이용약관 기준)",
    "source": "그린피가이드(공식 인용)",
    "url": "https://greenfeeguide.co.kr/course/gc-0356/"
   },
-  "open_cycle": "주말은 1주 전 화요일 10:00부터, 주중은 2주 전 화요일 10:00부터 예약 접수(1팀 4인 원칙, 이용일 1일 전까지)",
+  "open_cycle": "주말은 1주 전 화요일 10:00부터, 주중은 2주 전 화요일 10:00부터 예약을 접수해요(1팀 4인 원칙이고, 이용일 1일 전까지)",
   "notes": null,
   "evidence": [],
   "weather_evidence": [],
@@ -251,8 +251,8 @@
    "scope": "unknown",
    "confidence": "medium",
    "basis_text": [
-    "위약 없이 취소: 평일 3일 전 · 주말 4일 전까지",
-    "위약 없이 취소: 평일 3일 전 · 주말 4일 전까지"
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지",
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지"
    ],
    "penalty_text": []
   },
@@ -285,7 +285,7 @@
    "scope": "unknown",
    "ambiguous": true,
    "confidence": "low",
-   "text": "주말은 1주 전 화요일 10:00부터, 주중은 2주 전 화요일 10:00부터 예약 접수(1팀 4인 원칙, 이용일 1일 전까지)"
+   "text": "주말은 1주 전 화요일 10:00부터, 주중은 2주 전 화요일 10:00부터 예약을 접수해요(1팀 4인 원칙이고, 이용일 1일 전까지)"
   }
  },
  "ops": {
@@ -338,13 +338,20 @@
    "value": null
   },
   "checkin": {
-   "evidence": [],
-   "value": null,
+   "evidence": [
+    "노캐디 셀프 라운딩에 관한 안내를 위하여 40분 전 도착 하여 카트안전교육 및 서약서 를 작성"
+   ],
+   "value": "노캐디 팀은 40분 전에 도착해 카트 안전교육·서약서를 작성해요",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0356/"
-   }
+   },
+   "source_url": "https://www.kakao.golf/golf/261",
+   "source_type": "public_booking(kakao_golf)",
+   "confidence": "medium",
+   "checked_at": "2026-11-29",
+   "value_from": "daily_2026-11-29(kakao_golf)"
   },
   "locker": {
    "evidence": [],
@@ -536,7 +543,7 @@
   },
   "fee_change": null,
   "collected_at": "2026-11-27T22:00:00+09:00",
-  "recent_notice_text": "• 2027년 연부킹 단체팀 신청 접수\n• 3부 야간라운드·노캐디 운영(게시판 상단 고정)\n• 그린 통기 작업 안내",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 연부킹 단체팀 신청 접수하고 있어요\n• 3부 야간라운드·노캐디 운영(게시판 상단 고정)\n• 그린 통기 작업 안내가 있어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -565,7 +572,7 @@
   "basic": 0.89,
   "course": 0.2,
   "fee": 1.0,
-  "ops": 0.07,
+  "ops": 0.14,
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0

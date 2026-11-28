@@ -426,11 +426,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "정회원은 4일 전, 비회원(사이버회원·배우자 포함)은 7일 전까지 취소·이동·변경 시 위약 없음(17시 이후는 익일 처리)",
+   "value": "정회원은 4일 전, 비회원(사이버회원·배우자 포함)은 7일 전까지 취소·이동·변경하면 위약이 없어요(17시 이후는 익일 처리예요)",
    "source": "공식 홈페이지",
    "url": "https://www.ansungcc.co.kr/Guide/PenaltyRule.aspx"
   },
-  "open_cycle": "4주 전 월요일 오전 9시~16시 선착순 접수",
+  "open_cycle": "4주 전 월요일 오전 9시~16시에 선착순으로 접수해요",
   "notes": null,
   "evidence": [
    "클럽소개 클럽안내 주요연락처 연혁 오시는 길 안성CC 사계 인터넷예약 예약안내 인터넷예약 예약확인취소 코스소개 코스소개 코스공략도 코스갤러리 스코어카드 시설안내 락커 및 파우더룸 호반식당 프로샵 스타트하우스 그늘집 이용안내 이용안내 이용요금안내 위약규정 로컬룰 고객센터 공지사항 명예의전당 고객의말씀 조인게시판 포토갤러리 분실물센터 자주묻는질문 코스소개 코스공략도 코스갤러리 스코어카드 Home 코스소개 코스소개 코스안내 시간은 변하고 안성 컨트리클럽도 영원한 클래식으로 변하다… 안성 컨트리클럽은 기술력이 매우 뛰어난 골퍼들에게는 더 ",
@@ -441,23 +441,25 @@
   ],
   "weather_evidence": [],
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "비회원 은 7일 전까지 취소·이동·변경하면 위약이 없어요"
     }
-   },
-   "penalty": [],
+   ],
    "basis": "unknown",
    "scope": "non_member",
-   "confidence": "medium",
-   "basis_text": [
-    "정회원은 4일 전",
-    "비회원 은 7일 전까지 취소·이동·변경 시 위약 없음"
-   ],
-   "penalty_text": []
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "비회원 은 7일 전까지 취소·이동·변경하면 위약이 없어요"
+   ]
   },
   "parsed_open": {
    "rules": [
@@ -479,7 +481,7 @@
    "scope": "unknown",
    "ambiguous": false,
    "confidence": "high",
-   "text": "4주 전 월요일 오전 9시~16시 선착순 접수"
+   "text": "4주 전 월요일 오전 9시~16시에 선착순으로 접수해요"
   }
  },
  "ops": {
@@ -567,7 +569,7 @@
     "클럽소개 클럽안내 주요연락처 연혁 오시는 길 안성CC 사계 인터넷예약 예약안내 인터넷예약 예약확인취소 코스소개 코스소개 코스공략도 코스갤러리 스코어카드 시설안내 락커 및 파우더룸 호반식당 프로샵 스타트하우스 그늘집 이용안내 이용안내 이용요금안내 위약규정 로컬룰 고객센터 공지사항 명예의전당 고객의말씀 조인게시판 포토갤러리 분실물센터 자주묻는질문 예약안내 인터넷예약 예약확인취소 Home 인터넷예약 예약안내 예약안내 전반적인 운영에 대하여 당 클럽 운영목표를 첫째 공정한 예약관리, 둘째 아늑한 코-스 조성, 셋째 접객예절의 확립으로 정하",
     "락카 이용"
    ],
-   "value": "운영",
+   "value": "운영해요",
    "value_previous": null,
    "source_url": "https://www.ansungcc.co.kr/Guide/Guide.aspx",
    "confidence": "medium",
@@ -579,7 +581,7 @@
    "evidence": [
     "사우나 있음 · 전기차 충전 가능 · 프로샵"
    ],
-   "value": "운영",
+   "value": "운영해요",
    "source_url": "https://www.ansungcc.co.kr/Facilities/Sauna.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -684,7 +686,7 @@
    "evidence": [
     "사우나 있음 · 전기차 충전 가능 · 프로샵"
    ],
-   "value": "운영",
+   "value": "운영해요",
    "source_url": "https://www.ansungcc.co.kr/Facilities/Sauna.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -940,7 +942,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:52+09:00",
+  "collected_at": "2026-11-29T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -952,6 +954,11 @@
     "source": "티픽골프장 코스·스코어카드",
     "url": "https://teepickgolf.com/",
     "checked_at": "2026-11-27"
+   },
+   {
+    "source": "티픽골프장 코스·스코어카드",
+    "url": "https://teepickgolf.com/",
+    "checked_at": "2026-11-29"
    }
   ]
  },

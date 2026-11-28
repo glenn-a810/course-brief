@@ -426,12 +426,12 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 정상 취소: 10~7일 전\n• 예약정지: 6일 1개월·5일 2개월·4일 3개월·3일 4개월·2일 5개월·1일 6개월\n• 위약금: 3일·2일 10%, 1일 20%, 당일·노쇼 30%",
+   "value": "• 정상 취소: 10~7일 전\n• 예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월\n• 위약금은 3일·2일 전 10%, 1일 전 20%, 당일·노쇼 30%예요",
    "source": "공식 홈페이지",
    "url": "https://www.verthillcc.co.kr/guide/reserInfo.asp",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "4주 전 월요일 오전 10:00부터 예약 오픈(주중·주말 시간대별)",
+  "open_cycle": "4주 전 월요일 오전 10:00부터 예약을 열어요(주중·주말 시간대별)",
   "notes": null,
   "evidence": [],
   "weather_evidence": [],
@@ -444,14 +444,91 @@
      "days_before": 10
     }
    },
-   "penalty": [],
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 6,
+     "suspend_days": null,
+     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+    },
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": null,
+     "suspend_months": 5,
+     "suspend_days": null,
+     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "위약금은 3일·2일 전 10%"
+    },
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 4,
+     "suspend_days": null,
+     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+    },
+    {
+     "day": null,
+     "from_days": 6,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+    }
+   ],
    "basis": "unknown",
    "scope": "unknown",
    "confidence": "medium",
    "basis_text": [
     "정상 취소: 10~7일 전"
    ],
-   "penalty_text": []
+   "penalty_text": [
+    "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월",
+    "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월",
+    "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
+   ]
   },
   "parsed_open": {
    "rules": [
@@ -473,7 +550,7 @@
    "scope": "unknown",
    "ambiguous": false,
    "confidence": "high",
-   "text": "4주 전 월요일 오전 10:00부터 예약 오픈(주중·주말 시간대별)"
+   "text": "4주 전 월요일 오전 10:00부터 예약을 열어요(주중·주말 시간대별)"
   }
  },
  "ops": {
@@ -486,8 +563,15 @@
    "value": null
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인 내장 시 추가요금이 있어요(현장 문의)",
+   "evidence": [
+    "모든 티타임은 4인 필수이며, 3인 내장 시 추가요금 발생됩니다. (현장문의)"
+   ],
+   "source_url": "https://www.kakao.golf/golf/672",
+   "source_type": "public_booking(kakao_golf)",
+   "confidence": "medium",
+   "checked_at": "2026-11-29",
+   "value_from": "daily_2026-11-29(kakao_golf)"
   },
   "five_player": {
    "value": null,
@@ -665,7 +749,7 @@
   "review": null,
   "fee_change": null,
   "collected_at": "2026-11-27T22:00:00+09:00",
-  "recent_notice_text": "5인 플레이 VIP카트 예약 진행, 아트 골프 카트 운영",
+  "recent_notice_text": "5인 플레이 VIP카트 예약을 진행하고, 아트 골프 카트를 운영해요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -701,7 +785,7 @@
   "basic": 0.89,
   "course": 0.6,
   "fee": 0.0,
-  "ops": 0.0,
+  "ops": 0.07,
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25

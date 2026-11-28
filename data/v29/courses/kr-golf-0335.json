@@ -295,7 +295,7 @@
    "CHALLENGER"
   ],
   "membership_type": "대중제",
-  "night_light": "야간 라운드 운영(공식 홈페이지 안내)",
+  "night_light": "야간 라운드로 운영해요",
   "blocks": [],
   "grass": {
    "tee": null,
@@ -513,7 +513,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "주중 3일 전·주말·공휴일 4일 전까지 위약 없음, 이후 2일 전(주말 3~2일 전) 10%·1일 전 20%·당일 30% 위약",
+   "value": "주중 3일 전·주말·공휴일 4일 전까지는 위약이 없고, 이후에는 2일 전(주말 3~2일 전) 10%·1일 전 20%·당일 30% 위약이에요",
    "source": "공식 홈페이지",
    "url": "https://www.clublonge.com/Club/uiseong/Information",
    "checked_at": "2026-11-27"
@@ -528,14 +528,7 @@
   "weather_evidence": [],
   "browser_official": null,
   "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
+   "free": {},
    "penalty": [
     {
      "day": "weekend",
@@ -544,7 +537,7 @@
      "pct": 20.0,
      "suspend_months": null,
      "suspend_days": null,
-     "text": "이후 2일 전 주말 10%·1일 전 20%·당일 30% 위약"
+     "text": "이후에는 2일 전 주말 10%·1일 전 20%·당일 30% 위약이에요"
     },
     {
      "day": "weekend",
@@ -553,19 +546,35 @@
      "pct": 10.0,
      "suspend_months": null,
      "suspend_days": null,
-     "text": "이후 2일 전 주말 10%·1일 전 20%·당일 30% 위약"
+     "text": "이후에는 2일 전 주말 10%·1일 전 20%·당일 30% 위약이에요"
+    },
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주중 3일 전·주말·공휴일 4일 전까지는 위약이 없고"
+    },
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주중 3일 전·주말·공휴일 4일 전까지는 위약이 없고"
     }
    ],
    "basis": "unknown",
    "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중 3일 전·주말·공휴일 4일 전까지 위약 없음",
-    "주중 3일 전·주말·공휴일 4일 전까지 위약 없음"
-   ],
+   "confidence": "low",
+   "basis_text": [],
    "penalty_text": [
-    "이후 2일 전 주말 10%·1일 전 20%·당일 30% 위약",
-    "이후 2일 전 주말 10%·1일 전 20%·당일 30% 위약"
+    "주중 3일 전·주말·공휴일 4일 전까지는 위약이 없고",
+    "주중 3일 전·주말·공휴일 4일 전까지는 위약이 없고",
+    "이후에는 2일 전 주말 10%·1일 전 20%·당일 30% 위약이에요"
    ]
   }
  },
@@ -656,7 +665,7 @@
    "evidence": [
     "청바지, 슬리퍼 등은 클럽 입장이 불가합니다. 카라 없는 상의, 노출이 심한 복장 제한 트레이닝복 차림 입장 불가"
    ],
-   "value": "청바지·슬리퍼 입장 불가, 카라 없는 상의·과다 노출 복장 제한, 트레이닝복 입장 불가",
+   "value": "청바지·슬리퍼로는 입장할 수 없고, 카라 없는 상의·과다 노출 복장은 제한하며 트레이닝복도 입장할 수 없어요",
    "source_url": "https://www.clublonge.com/Club/uiseong/Information",
    "source_type": "official_site",
    "confidence": "medium",
@@ -689,7 +698,7 @@
     "식음(F&B) 서비스(레스토랑·연회 등 식음료 이용 안내 및 예약) 다.",
     "코스 내 그늘집 미운영으로 레스토랑 이용 시 음료 구매"
    ],
-   "value": "코스 내 그늘집 미운영, 클럽하우스 레스토랑 운영(음료 구매)",
+   "value": "코스 내 그늘집 미운영, 클럽하우스 레스토랑을 운영해요(음료 구매)",
    "source_url": "https://www.clublonge.com/Club/uiseong/Information",
    "source_type": "official_site",
    "confidence": "medium",
@@ -724,7 +733,7 @@
     "POINT 야간 라운딩의 상식을 바꾸다 볼이 사라지는 문제, 남양주CC는 해결했습니다 야간 라운딩 시 공중에서 볼이 일시적으로 사라지는 현상은 골퍼들에게 큰 스트레스였습니다.",
     "야간 운영: 야간 라운드 운영(공식 홈페이지 안내)"
    ],
-   "value": "운영(공식 홈페이지 안내)",
+   "value": "운영해요",
    "source_url": "https://greenfeeguide.co.kr/course/gc-0358/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -735,7 +744,7 @@
     "정기 휴장일: 정기 휴장일 없음"
    ],
    "third_party": "정기 휴장일 없음카트리무진",
-   "value": "없음",
+   "value": "없어요",
    "source_url": "https://greenfeeguide.co.kr/course/gc-0358/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
