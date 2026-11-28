@@ -30,6 +30,9 @@ EXPLICIT: dict[tuple[str, str], str] = {
     ("kr-golf-0478", "briefing.alert.detail"):
         "공식 공지사항과 예약 앱 공지로 임시휴장(2026-11-30~12-06)과 동계휴장(2026-12-07부터)이 안내돼 있어요. "
         "재개장 일정은 아직 확인하지 못했어요.",
+    # 휴장 알림과 같은 공지를 한 번 더 요약하던 문장 — 알림과 중복이라 비운다
+    ("kr-golf-0478", "briefing.recent_notice_text"): None,
+    ("kr-golf-0466", "briefing.recent_notice_text"): None,
     ("kr-golf-0056", "fee.caddie.text"): "공식 요금표에 없어요(공개 정보 사이트 기준 140,000원)",
     ("kr-golf-0365", "fee.cart.text"): "5인승 전자유도식 카트를 써요. 요금은 공식 자료에 없어요",
     ("kr-golf-0377", "fee.caddie.text"): "공개 자료 기준 130,000원/팀이에요(공식 요금표에는 없어요)",
