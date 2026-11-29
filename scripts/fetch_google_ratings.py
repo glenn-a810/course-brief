@@ -206,6 +206,10 @@ def pick(course: dict, places: list[dict]) -> dict | None:
         hint = bool(GOLF_HINT.search(pname))
         count = int(p.get("rating_count") or 0)
         bonus = min(count, 3000) / 3000 * 0.06
+        # 마스터 좌표와 사실상 같은 지점의 항목은 같은 시설로 본다 —
+        # 이름만 비슷한 원거리 중복 등록(우리골프클럽 2.5·2건, 2.6km)보다 우선한다.
+        if dist <= 0.15:
+            bonus += 0.7
         if nsim >= 0.55:
             # 이름이 맞는다 — 단, 느슨한 유사도(0.9 미만)는 골프시설 표지를 요구한다
             if nsim < 0.9 and not hint:
