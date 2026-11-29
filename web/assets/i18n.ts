@@ -658,6 +658,7 @@ const DICT: Record<string, Tuple> = {
   "plan.wind": ["최대 풍속", "Max wind", "最大風速"],
   "plan.sun": ["일출·일몰", "Sunrise / sunset", "日の出・日の入り"],
   "plan.wxOut": ["선택한 날짜는 예보 범위(16일) 밖이에요. 가까워지면 다시 확인해 주세요.", "The chosen date is outside the 16-day forecast. Check again closer to the day.", "選択した日付は予報範囲（16日）外です。近づいたら再度ご確認ください。"],
+  "plan.wxOutOfRange": ["선택한 날짜는 예보 범위(16일) 밖이라 {date} 날씨를 보여드려요. 취소 마감·예약 오픈은 선택한 날짜로 계산했어요.", "Your date is beyond the 16-day forecast, so this shows {date} weather. Cancellation and booking dates are still calculated for the date you picked.", "選択した日付は予報範囲（16日）外のため、{date}の天気を表示しています。キャンセル期限・予約開始は選択した日付で計算しています。"],
   "plan.storm": ["이 구장 악천후 정산 규정", "This course's bad-weather policy", "このゴルフ場の悪天候精算規定"],
   "plan.stormNote": ["공개 규정 발췌예요. 실제 정산은 골프장에 확인해 주세요.", "Excerpt from the published policy; confirm the actual settlement with the course.", "公開規定の抜粋です。実際の精算はゴルフ場にご確認ください。"],
   "plan.forecastRef": ["참고 예보", "Reference forecast", "参考予報"],

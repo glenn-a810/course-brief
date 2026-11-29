@@ -154,33 +154,127 @@ const DUO_BACK: Partial<Record<IconName, string>> = {
 /* ---------------- 날씨 (WMO 코드) ---------------- */
 
 /**
- * 날씨 아이콘 7종 — 토스 날씨 카드처럼 "소프트 채움 + 선" 두 겹으로 그린다.
+ * 날씨 아이콘 7종 — 단색 라인이 아니라 색을 가진 면 아이콘(멀티컬러).
+ * 해=앰버, 구름=소프트 그레이(아래쪽 음영으로 입체감), 비=블루, 눈=아이스블루, 번개=앰버.
+ * 색은 고정 팔레트다(테마 토큰을 쓰지 않는다) — 라이트·다크 양쪽 배경에서 같은 색이
+ * 또렷하게 보이도록 명도 폭을 좁게 잡았고, 그라데이션 id 는 인스턴스마다 새로 만든다.
+ *
  * 코드 → 종류 매핑은 `weather.ts`(`wxKind`)가 갖고, 이 파일은 모양만 안다.
- * 채움과 선을 같은 패스로 그려 2-톤 경계가 어긋나지 않는다.
  */
 export type WxKind = "clear" | "partly" | "cloudy" | "fog" | "rain" | "snow" | "thunder";
 
-const WX_CLOUD = "M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z";
+let wxSeq = 0;
 
-function wxCloud(transform?: string): string {
-  const body = `<path d="${WX_CLOUD}" fill="currentColor" stroke="none" opacity=".17"/><path d="${WX_CLOUD}"/>`;
-  return transform ? `<g transform="${transform}">${body}</g>` : body;
+function grad(id: string, stops: Array<[string, string]>, area: [string, string, string, string] = ["0", "0", "0", "1"]): string {
+  const [x1, y1, x2, y2] = area;
+  return `<linearGradient id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" gradientUnits="userSpaceOnUse">${stops
+    .map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`)
+    .join("")}</linearGradient>`;
 }
 
-const WX_PATHS: Record<WxKind, string> = {
-  clear: '<circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none" opacity=".2"/><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/>',
-  partly: '<circle cx="8.4" cy="7.6" r="2.7" fill="currentColor" stroke="none" opacity=".2"/><circle cx="8.4" cy="7.6" r="2.7"/><path d="M8.4 2.9v1.6M3.7 7.6h1.6M5.1 4.3l1.1 1.1M11.7 4.3L10.6 5.4"/>' + wxCloud("translate(3.2,4.2) scale(0.78)"),
-  cloudy: wxCloud("translate(0,0.6) scale(0.96)"),
-  fog: wxCloud("translate(0,-2.8) scale(0.92)") + '<path d="M3.6 17.4h12.8M6.6 20.6h13.2"/>',
-  rain: wxCloud("translate(0,-3) scale(0.92)") + '<path d="M8.6 16.6l-.9 3.1M12.5 16.6l-.9 3.1M16.4 16.6l-.9 3.1"/>',
-  snow: wxCloud("translate(0,-3) scale(0.92)") + '<path d="M8.4 17.2h.01M12.2 16.2h.01M16 17.2h.01M8.4 20.4h.01M12.2 19.4h.01M16 20.4h.01"/>',
-  thunder: wxCloud("translate(0,-3.4) scale(0.92)") + '<path d="M13.2 15.2l-2.6 4.2h3.3L11.2 21.6"/>',
-};
+/** 구름 실루엣 — 겹친 원 + 둥근 사각형(같은 채움이라 이음매가 없다). y 10.2~24.8 */
+const CLOUD_BODY =
+  '<circle cx="12.6" cy="19.4" r="5.4"/><circle cx="19.6" cy="16.6" r="6.4"/><circle cx="25" cy="20.4" r="4.6"/><rect x="9.2" y="19.4" width="18" height="5.4" rx="2.7"/>';
 
-/** 날씨 아이콘. 색은 `tone-*` 클래스(없으면 글자색)가 정한다. 장식이라 숨김 처리한다. */
-export function wxIcon(kind: WxKind, extraClass = ""): string {
+/** 회색 그라데이션을 세로로 길게 잡아 두 겹 구름이 같은 빛을 받게 한다 */
+function cloudGrad(id: string): string {
+  return grad(`${id}-cloud`, [["0", "#f8fafc"], ["0.55", "#dbe3ec"], ["1", "#cbd5e1"]], ["16", "9", "16", "27"]);
+}
+
+/** 구름 한 덩이 — 아래 1.6px 밝기 차이의 그림자 레이어가 붙어 입체로 읽힌다 */
+function cloud(id: string, transform = ""): string {
+  const shade = `<g fill="#94a3b8" opacity=".5" transform="translate(0,1.6)">${CLOUD_BODY}</g>`;
+  const body = `<g fill="url(#${id}-cloud)">${CLOUD_BODY}</g>`;
+  const gloss = `<ellipse cx="19.4" cy="12.9" rx="3.2" ry="1" fill="#ffffff" opacity=".32"/>`;
+  return `<g transform="${transform}">${shade}${body}${gloss}</g>`;
+}
+
+/** 8방향 햇살 — 반지름 r1~r2 */
+function rays(cx: number, cy: number, r1: number, r2: number, width = 2.2, color = "#f59e0b"): string {
+  const pts = [0, 45, 90, 135, 180, 225, 270, 315].map((deg) => {
+    const a = (deg * Math.PI) / 180;
+    const x1 = (cx + Math.cos(a) * r1).toFixed(2);
+    const y1 = (cy + Math.sin(a) * r1).toFixed(2);
+    const x2 = (cx + Math.cos(a) * r2).toFixed(2);
+    const y2 = (cy + Math.sin(a) * r2).toFixed(2);
+    return `M${x1} ${y1}L${x2} ${y2}`;
+  });
+  return `<g stroke="${color}" stroke-width="${width}" stroke-linecap="round" opacity=".92"><path d="${pts.join("")}"/></g>`;
+}
+
+/** 눈송이 한 개 — 세 선이 60° 로 교차한다 */
+function flake(id: string, cx: number, cy: number, r: number): string {
+  const dx = r * 0.866;
+  const dy = r * 0.5;
+  const n = (v: number): string => v.toFixed(2);
+  return `<g stroke="url(#${id}-snow)" stroke-width="1.5" stroke-linecap="round"><path d="M${n(cx)} ${n(cy - r)}V${n(cy + r)}"/><path d="M${n(cx - dx)} ${n(cy - dy)}L${n(cx + dx)} ${n(cy + dy)}"/><path d="M${n(cx - dx)} ${n(cy + dy)}L${n(cx + dx)} ${n(cy - dy)}"/></g>`;
+}
+
+/** 날씨 아이콘 하나를 그린다. 색은 SVG 안에 들어 있어 CSS 색과 무관하다. */
+function wxSvg(extraClass: string, defs: string, body: string): string {
   const cls = extraClass ? `ic wx-ic ${extraClass}` : "ic wx-ic";
-  return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${WX_PATHS[kind]}</svg>`;
+  return `<svg class="${cls}" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><defs>${defs}</defs>${body}</svg>`;
+}
+
+export function wxIcon(kind: WxKind, extraClass = ""): string {
+  const id = `wx${++wxSeq}`;
+  const sunGrad = `<radialGradient id="${id}-sun" gradientUnits="userSpaceOnUse" cx="13" cy="12.4" r="10"><stop offset="0" stop-color="#fef3c7"/><stop offset=".58" stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></radialGradient>`;
+  switch (kind) {
+    case "clear":
+      return wxSvg(
+        extraClass,
+        sunGrad,
+        `<g stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" opacity=".9"><path d="M16 2.6v3M16 26.4v3M2.6 16h3M26.4 16h3M6.6 6.6l2.1 2.1M23.3 23.3l2.1 2.1M25.4 6.6l-2.1 2.1M8.7 23.3l-2.1 2.1"/></g>
+         <circle cx="16" cy="16" r="7.4" fill="url(#${id}-sun)"/>
+         <path d="M16 8.6a7.4 7.4 0 0 0 0 14.8 8.8 8.8 0 0 1 0-14.8z" fill="#f59e0b" opacity=".14"/>`,
+      );
+    case "partly":
+      return wxSvg(
+        extraClass,
+        sunGrad + cloudGrad(id),
+        `${rays(10.8, 10.2, 6.9, 8.9, 2, "#f59e0b")}
+         <circle cx="10.8" cy="10.2" r="5.6" fill="url(#${id}-sun)"/>
+         ${cloud(id, "translate(1,3.4) scale(1.02)")}`,
+      );
+    case "cloudy":
+      return wxSvg(
+        extraClass,
+        cloudGrad(id),
+        `<g opacity=".92">${cloud(id, "translate(-2.8,-2.6) scale(.84)")}</g>${cloud(id, "translate(2.2,2.6) scale(.92)")}`,
+      );
+    case "fog":
+      return wxSvg(
+        extraClass,
+        cloudGrad(id),
+        `${cloud(id, "translate(0.4,-4.8) scale(.97)")}
+         <g stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round">
+           <path d="M5.2 22.8h21.6"/><path d="M8.8 26.6h15.4" opacity=".62"/>
+         </g>`,
+      );
+    case "rain":
+      return wxSvg(
+        extraClass,
+        cloudGrad(id) + grad(`${id}-rain`, [["0", "#60a5fa"], ["1", "#3182f6"]], ["16", "19", "16", "28"]),
+        `${cloud(id, "translate(1.2,-3.8) scale(.9)")}
+         <g stroke="url(#${id}-rain)" stroke-width="2.6" stroke-linecap="round">
+           <path d="M11.4 20.4l-1.4 5.6M17.2 20.4l-1.4 5.6M23 20.4l-1.4 5.6"/>
+         </g>`,
+      );
+    case "snow":
+      return wxSvg(
+        extraClass,
+        grad(`${id}-snow`, [["0", "#bae6fd"], ["1", "#38bdf8"]]) + cloudGrad(id),
+        `${cloud(id, "translate(1.2,-4) scale(.9)")}
+         ${flake(id, 9.6, 23.6, 3.1)}${flake(id, 16.4, 21.6, 3.5)}${flake(id, 23.4, 23.6, 3)}`,
+      );
+    case "thunder":
+      return wxSvg(
+        extraClass,
+        cloudGrad(id) + grad(`${id}-bolt`, [["0", "#fcd34d"], ["1", "#f59e0b"]], ["11", "16", "22", "30"]),
+        `${cloud(id, "translate(1.2,-3.8) scale(.9)")}
+         <path d="M19.4 18.2h-9.2l5.2 6h-3.8l7 9-2-6.9 4.4-.4z" fill="url(#${id}-bolt)" stroke="#f59e0b" stroke-width=".7" stroke-linejoin="round"/>`,
+      );
+  }
 }
 
 /** 선 아이콘. 크기는 CSS(`.ic` 클래스)가 정한다. */
