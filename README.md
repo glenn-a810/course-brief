@@ -135,7 +135,19 @@ functions/api/search.ts  Cloudflare Pages Function (ES 프록시, PagesFunction<
 ```bash
 npm run data:build   # data/v29/* 재생성 (Python 3)
 npm run data:rules   # 취소·예약 오픈 문장 파싱 → parsed_cancel·parsed_open, alerts.json·booking_rules.json
+npm run data:slope   # 코스 스펙의 KGA 슬로프를 index.json 에 경량 반영
 npm run data:check   # 12키·개수·금지 문자열·인덱스 300KB 검증
+```
+
+일일 패치는 `scripts/apply_daily_patch.py` 로 병합합니다. 패치로 기록이 바뀐 구장의
+`meta.normalized_at`(상세의 `데이터 기준`·`수집 {날짜}`)을 그 회차 날짜로 함께 올리고,
+`meta.daily_patch_YYYY_MM_DD` 에 무엇을 반영했는지 남깁니다 — 바뀌지 않은 구장의 날짜는
+건드리지 않습니다(전체 일괄 스탬프는 "오늘 검수했다"는 거짓 표시가 됩니다).
+
+```bash
+python3 scripts/apply_daily_patch.py --date 2026-11-30 --patch patch.json --note "동계 휴장·12월 요금 갱신"    # 미리보기
+python3 scripts/apply_daily_patch.py --date 2026-11-30 --patch patch.json --note "…" --apply                     # 반영
+npm run data:build && npm run data:rules && npm run data:slope                                                   # v29 재생성
 ```
 
 ### 3단계 산출물 (M2·M6·M7·M8)
