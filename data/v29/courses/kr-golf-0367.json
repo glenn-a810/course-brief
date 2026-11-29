@@ -165,11 +165,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 161000,
-   "weekend_min": null,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 65800,
+   "weekend_min": 70500,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k295",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -491,5 +494,287 @@
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Diamond Country Club",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Yangsan-si Sangbung-myeon Gonglwol-ro 305-391",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Yangsan-si"
+    },
+    "nearest_ic": {
+     "name": "Yangsan IC"
+    }
+   },
+   "course": {
+    "course_names": "NORTH 9 holes + SOUTH 9 holes, par 72, 6,492 m from the back tees (back, regular and ladies tees)",
+    "membership_type": "Public",
+    "night_light": "Open for twilight/night rounds (LED lighting, review of April 2022)",
+    "grass": {
+     "green": {
+      "value": "Bentgrass"
+     }
+    },
+    "kga": {
+     "name": "Diamond",
+     "nine_hole_courses": [
+      "North",
+      "South"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 199,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 259,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "cart": {
+     "text": "KRW 90,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 140,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Normal cancellation: by 17:00 three days before on weekdays and four days before at weekends\n• Thereafter: 10%, 20% or 30% of the team fee, or a 1–3 month or permanent booking suspension\n• Strong-wind cancellation and refunds apply from 14 m per second (10-minute average)",
+    "open_cycle": "• Round 1: book from 09:00 28 days before to 21:00 the day before play\n• Rounds 2 and 3: from 09:00 28 days before to 14:00 on the day (same-day booking only for rounds 2 and 3)",
+    "notes": "There is no regular closing day. Local resident discounts are also available. A no-show on the day after a duplicate booking means no round that day until the penalty is paid",
+    "parsed_cancel": {
+     "basis_text": [
+      "Normal cancellation: by 17:00 three days before on weekdays and four days before at weekends",
+      "Normal cancellation: by 17:00 three days before on weekdays and four days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "28 days before"
+      }
+     ],
+     "text": "• Round 1: book from 09:00 28 days before to 21:00 the day before play\n• Rounds 2 and 3: from 09:00 28 days before to 14:00 on the day (same-day booking only for rounds 2 and 3)"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No caddie at certain times and on certain courses (designated self-play times)"
+    },
+    "three_player": {
+     "value": "With three players entering, the regular green fee for the current month applies"
+    },
+    "five_player": {
+     "value": "Available"
+    },
+    "cart_type": {
+     "value": "VIP limousine cart"
+    },
+    "checkin": {
+     "value": "Kiosk self check-in and payment"
+    },
+    "sauna": {
+     "value": "Available · sauna with an Artesian water channel also on site"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "locker_sauna": {
+     "value": "Available"
+    },
+    "night": {
+     "value": "Night rounds available"
+    },
+    "closed_days": {
+     "value": "None"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December second-half tee-off times and fees (2026.12.19–2026.12.31)"
+      },
+      {
+       "title": "December first-half tee-off times and fees (2026.12.01–2026.12.20)"
+      }
+     ]
+    },
+    "recent_notice_text": "December tee-off times and fees for the first and second half of the month (first half 12/1–12/20, second half 12/19–12/31)",
+    "course_notes": "All 18 holes run north–south, so there is no backlight during the round. In summer the breeze comes from the Yangsancheon river and in winter Neunggyeolsan blocks the cold wind"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ダイヤモンドカントリークラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Yangsan-si Sangbung-myeon Gonglwol-ro 305-391",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "梁山市"
+    },
+    "nearest_ic": {
+     "name": "梁山IC（Yangsan）"
+    }
+   },
+   "course": {
+    "course_names": "NORTH 9ホール＋SOUTH 9ホール、パー72、バックティ6,492m（バック・レギュラー・レディースの3種）",
+    "membership_type": "パブリック",
+    "night_light": "ナイト3部を実施（LED照明、2022年4月のレビュー）",
+    "grass": {
+     "green": {
+      "value": "ベントグラス"
+     }
+    },
+    "kga": {
+     "name": "ダイヤモンド",
+     "nine_hole_courses": [
+      "北",
+      "南"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "199,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "259,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "cart": {
+     "text": "90,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "140,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 通常キャンセル：平日3日前・週末4日前17:00まで\n• 以降の違約：組利用料金の10%・20%・30%または1〜3か月・永久予約停止\n• 強風によるキャンセル・返金は秒速14m（10分平均）から適用",
+    "open_cycle": "• 1部：28日前09時〜プレー日前日21時に予約\n• 2・3部：28日前09時〜当日14時（当日予約は2・3部のみ可能）",
+    "notes": "定期休場日はありません。地域住民割引もあります。重複予約で当日ノーショーすると違約金を納めるまで当日のラウンドができません",
+    "parsed_cancel": {
+     "basis_text": [
+      "通常キャンセル：平日3日前・週末4日前17:00まで",
+      "通常キャンセル：平日3日前・週末4日前17:00まで"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "28日前"
+      }
+     ],
+     "text": "• 1部：28日前09時〜プレー日前日21時に予約\n• 2・3部：28日前09時〜当日14時（当日予約は2・3部のみ可能）"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "一部の時間・コースのみキャディなし（指定セルフプレー時間）"
+    },
+    "three_player": {
+     "value": "3名入場の場合は当月の正規グリーンフィーを適用"
+    },
+    "five_player": {
+     "value": "可能"
+    },
+    "cart_type": {
+     "value": "VIPリムジンカート"
+    },
+    "checkin": {
+     "value": "キオスクでのセルフチェックイン・精算"
+    },
+    "sauna": {
+     "value": "あり・アーテジアン水路を楽しむサウナもあり"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "locker_sauna": {
+     "value": "あり"
+    },
+    "night": {
+     "value": "ナイトラウンドを実施"
+    },
+    "closed_days": {
+     "value": "なし"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月後半のティーオフ時間と料金案内（2026.12.19〜2026.12.31）"
+      },
+      {
+       "title": "12月前半のティーオフ時間と料金案内（2026.12.01〜2026.12.20）"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のティーオフ時間と料金を前半・後半に分けて案内します（前半12/1〜12/20、後半12/19〜12/31）",
+    "course_notes": "18ホールすべてが南北方向のため、ラウンド中の逆光がありません。夏は梁山川側からの風、冬は能傑山が冷たい風を遮る地形です"
+   }
+  }
  }
 }

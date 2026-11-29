@@ -134,11 +134,12 @@
   "market": {
    "weekday_min": 140000,
    "weekend_min": 190000,
-   "part1": null,
-   "part2": null,
+   "part1": "5만 ~ 35만",
+   "part2": "7만 ~ 32만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B8%B0%ED%9D%A5",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -503,5 +504,199 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Giheung Country Club",
+    "address": "244, Pulmugol-ro 106beon-gil, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Dongtan IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Winter play times are posted\n• Non-member green fees are discounted 11/28–30 and 12/1–6\n• A notice for 2027 weekday annual group teams is also posted",
+    "notices": {
+     "items": [
+      {
+       "title": "Winter play times"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "fee_text": "30,000 won for 18 holes",
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "open_cycle": "• Weekends, holidays and Members' Day open at 09:00 on the Monday eight weeks ahead\n• Weekdays open on the 1st and 16th of each month at 09:00, half a month at a time, with a second round of bookings on the 5th and 20th"
+   },
+   "ops": {
+    "two_player": {
+     "value": "Two-player play is not allowed."
+    },
+    "three_player": {
+     "value": "Three-player play is also possible."
+    },
+    "five_player": {
+     "value": "Five-player play is not allowed."
+    },
+    "cart_type": {
+     "value": "Five-seat electric carts are available."
+    },
+    "bagdrop": {
+     "value": "Unload golf bags at the clubhouse entrance."
+    },
+    "mat": {
+     "value": "Par-3 holes use mat tee boxes."
+    },
+    "pace": {
+     "value": "Excessive slow play or gambling bets bring a two-month booking suspension and a ban on accompanying rounds."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "A restaurant is operated."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "キフンカントリークラブ",
+    "address": "244, Pulmugol-ro 106beon-gil, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "トンタンIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "冬季の競技時間を案内します。\n• 非会員グリーンフィを割引します — 11/28〜30、12/1〜6\n• 2027年の平日年間団体チームの案内も掲載しました",
+    "notices": {
+     "items": [
+      {
+       "title": "冬期 競技時間案内"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "fee_text": "18ホール基準で30,000ウォン",
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "open_cycle": "• 週末・祝日と会員の日は8週間前の月曜午前9時にオープンします\n• 平日は毎月1日と16日の午前9時に翌月の半月分ずつオープンし、5日・20日に2次予約を受け付けます"
+   },
+   "ops": {
+    "two_player": {
+     "value": "2名プレーはできません。"
+    },
+    "three_player": {
+     "value": "3名プレーも可能です。"
+    },
+    "five_player": {
+     "value": "5名プレーはできません。"
+    },
+    "cart_type": {
+     "value": "5人乗り電動カートを運営しています。"
+    },
+    "bagdrop": {
+     "value": "クラブハウスの入口でゴルフバッグを降ろします。"
+    },
+    "mat": {
+     "value": "パー3ホールはマットティーボックスで運営しています。"
+    },
+    "pace": {
+     "value": "極端な遅延や賭博的な賭けがあると2か月の予約停止と同伴ラウンド禁止の措置があります。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "食堂を運営しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   }
+  }
  }
 }

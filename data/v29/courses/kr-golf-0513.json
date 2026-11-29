@@ -342,9 +342,12 @@
   "market": {
    "weekday_min": 66000,
    "weekend_min": 101000,
+   "part1": null,
+   "part2": null,
    "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "url": "https://teepickgolf.com/course/%EC%88%98%EC%84%9C",
+   "note": "오늘은 새로 올라온 티가 없어 최근에 관측된 최저가를 그대로 뒀어요. 공시가가 아니라 실제 판매가 기준이에요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -695,5 +698,169 @@
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Suseo Golf & Resort",
+    "type": "Public course",
+    "address": "871, Suseo-ri, Gunwi-eup, Gunwi-gun, Daegu Metropolitan City",
+    "addresses": [
+     "871, Suseo-ri, Gunwi-eup, Gunwi-gun, Daegu Metropolitan City"
+    ],
+    "region": {
+     "sido_name": "Daegu Metropolitan City",
+     "sigungu_name": "Gunwi-gun",
+     "sido_short": "Daegu"
+    }
+   },
+   "course": {
+    "membership_type": "Public course"
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "market": {
+     "source": "Observed transactions on public booking channels (Teepick)"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Online reservation opens at 09:00 Monday 4 weeks in advance"
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not available (3 or more people per team)"
+    },
+    "mat": {
+     "value": "No tee box mat (grass tee shot for all 18 holes)"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee off, board the cart 15 minutes before"
+    },
+    "dress": {
+     "value": "Not available to enter jeans, collarless tops, revealing clothes, tracksuits, and slippers."
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "Self-parking, entrance bag drop, restaurant (store not in operation)"
+    },
+    "closed_days": {
+     "value": "Not available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "Busan branch 24-hour unmanned pickup and return (Yangjeong-dong, Busanjin-gu), ‘Near Busan, Gyeongju, Gimhae’ indicated on the website. In addition, Gyeongnam and Gyeongbuk provide courier/quick delivery.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery to all regions, separate consultation).",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "December 1 night 2 days year-end event (free room)\n• Recruitment of joint organizations in 2027\n• Recruitment of Ambassador Professionals (PR Ambassadors)"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "水西ゴルフ＆リゾート",
+    "type": "大衆制（パブリック）",
+    "address": "大邱広域市郡衛郡郡威邑871",
+    "addresses": [
+     "大邱広域市郡衛郡郡威邑871"
+    ],
+    "region": {
+     "sido_name": "大邱広域市",
+     "sigungu_name": "軍威郡",
+     "sido_short": "大邱"
+    }
+   },
+   "course": {
+    "membership_type": "大衆制（パブリック）"
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "market": {
+     "source": "公開予約チャネルの実取引観測（ティーピック）"
+    }
+   },
+   "cancel": {
+    "open_cycle": "インターネット予約4週間前月曜日09:00オープン"
+   },
+   "ops": {
+    "two_player": {
+     "value": "難しいです（1チーム3人以上）"
+    },
+    "mat": {
+     "value": "ティーボックスマットはありません（18ホール前の打席草ティーショット）"
+    },
+    "checkin": {
+     "value": "ティオフ40分前到着、15分前カート搭乗"
+    },
+    "dress": {
+     "value": "ジーンズ・カラーのない衣装・露出服装・トレーニング服・スリッパ入場が難しいです"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "セルフパーキング・玄関バックドロップ・レストラン（売店未運営）"
+    },
+    "closed_days": {
+     "value": "なし"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "釜山店24時間無人ピックアップ・返却（釜山鎮区楊井洞）、ホームページに「釜山・慶州・金海付近」表記。その他慶南・慶北は宅配便/クイック。",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "同一（全地域配送・別途相談）",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12月1泊2日 送年イベント（客室無料）\n•2027年の団体募集\n•エンバサダープロ（広報大使）募集"
+   }
+  }
  }
 }

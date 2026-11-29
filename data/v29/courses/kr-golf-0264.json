@@ -172,11 +172,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 150000,
-   "weekend_min": 160000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": null,
+   "weekend_min": 110000,
+   "part1": "5만 ~ 22만",
+   "part2": "4만 ~ 21만",
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EC%8B%9C%EA%B7%B8%EB%84%88%EC%8A%A4cc",
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -474,5 +477,161 @@
   "facility": 0.0,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Cygnus CC",
+    "address": "57-44, Jungbanggok-gil, Angseong-myeon, Chungju-si, Chungcheongbuk-do",
+    "nearest_ic": {
+     "name": "Gamgok IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Chungbuk"
+    }
+   },
+   "course": {
+    "course_names": "27 holes",
+    "kga": {
+     "nine_hole_courses": [
+      "Cotton",
+      "Silk",
+      "Rami"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "180,000 won (weekday)",
+    "weekend_text": "240,000 won (weekend and holidays)",
+    "basis": "Standing rate sheet (Pricing & Rates), per player, 18 holes. The bad-weather per-hole settlement table covers the 10–18 hole range.",
+    "cart": {
+     "text": "100,000 won (VIP cart 180,000 won) / public booking information lists 90,000 won"
+    },
+    "caddie": {
+     "text": "150,000 won (designated caddy 180,000 won)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "course_notes": "A 27-hole course in Angseong-myeon, Chungju. Its former name was Namgang CC. VIP carts and designated caddies are charged separately."
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "No store or quick-service information. Only a \"same-day delivery nationwide\" note and freight courier service.",
+       "operating_status": "Operating normally",
+       "coverage": "Conditional",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery nationwide; consultation separately).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Normal cancellation is available up to four days before at weekends and holidays and three days before on weekdays; after that, 10% of the regular rate applies three to two days before at weekends and two days before on weekdays."
+    },
+    "open_cycle": "Weekdays open at 09:00 on the same weekday four weeks ahead; for weekends, Friday, Saturday and Sunday open together at 09:00 on the Friday four weeks ahead. Holidays follow weekdays.",
+    "notes": "Groups of two or more teams should contact the reservations desk."
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No-caddy self-rounds can be chosen."
+    },
+    "cart_type": {
+     "value": "Standard and VIP carts are available."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "シグナスCC",
+    "address": "57-44, Jungbanggok-gil, Angseong-myeon, Chungju-si, Chungcheongbuk-do",
+    "nearest_ic": {
+     "name": "カムゴクIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "忠北"
+    }
+   },
+   "course": {
+    "course_names": "27ホール",
+    "kga": {
+     "nine_hole_courses": [
+      "コットン",
+      "シルク",
+      "ラミ"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "180,000ウォン（平日）",
+    "weekend_text": "240,000ウォン（週末・祝日）",
+    "basis": "常設料金表（Pricing & Rates）1名・18ホール。悪天候時のホールごと精算表は10〜18ホール区分で運営",
+    "cart": {
+     "text": "100,000ウォン（VIPカート180,000ウォン）／公開予約情報では90,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン（指定キャディ180,000ウォン）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "course_notes": "忠州の仰城面にある27ホールです。旧名称は南江CCです。VIPカート・指定キャディを別料金で運営しています。"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」の表記と貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "coverage": "条件付き",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "同内容（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認",
+       "coverage": "条件付き"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "週末・祝日の4日前、平日の3日前までは通常キャンセルが可能です。それ以降は週末の3・2日前と平日の2日前に通常料金の10%です。"
+    },
+    "open_cycle": "平日は4週間前の同じ曜日9時、週末は4週間前の金曜9時に金・土・日をまとめてオープンします。祝日は平日と同じです。",
+    "notes": "2チーム以上の団体は予約室にお問い合わせください。"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフプレーを選択できます。"
+    },
+    "cart_type": {
+     "value": "一般カートとVIPカートを運営しています。"
+    }
+   }
+  }
  }
 }

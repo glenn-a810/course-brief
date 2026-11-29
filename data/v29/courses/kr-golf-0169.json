@@ -547,13 +547,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
+   "weekday_min": 190000,
    "weekend_min": 169000,
-   "part1": null,
-   "part2": null,
+   "part1": "13만 ~ 36만",
+   "part2": "10만 ~ 31.5만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%83%9C%EA%B4%91",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 11월 25일 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "서명하신 후 락카 키가 지급 됨은 물론 캐디 배치가 이루어지므로 사전에 동반하시는 분들께 팀의 예약자명과 시간을 정확하게 안내해주시기 바랍니다.요금정산안내그린피 및 식대 등 모든 요금은 라운딩 후 일괄 결제로 진행됩니다.요금은 팀별, 개인별 결제가 가능하며, 내장 시 개인별 선불 정산도 가능합니다.경기 진행캐디 : 캐디는 3~4인 팀 기준 1명의 캐디로 운영하고 있습니다."
@@ -999,5 +1000,391 @@
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Taekwang Country Club",
+    "address": "77, Heungdeok 4-ro, Giheung-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Heungdeok IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "South, West and North courses",
+    "night_light": "Available",
+    "kga": {
+     "address": "77, Heungdeok 4-ro, Giheung-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "South",
+      "West",
+      "North"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "South",
+       "course_name_2": "West",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "West",
+       "course_name_2": "North",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "North",
+       "course_name_2": "South",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "caddie": {
+     "note": "Night caddy fee: night (18 holes) 160,000 won per team (daytime 150,000 won)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Same-day booking and cancellation are available only for the 3rd tee time night round (no same-day bookings for the 1st and 2nd tee times)\n• For cancellations contact the course\n• Special and event offers apply after completing 18 holes and cannot be combined"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancelling up to seven days before the intended date refunds the deposit in full; later cancellation or failing to turn up brings a penalty or booking suspension."
+    },
+    "open_cycle": "Membership full members and weekday members apply by lottery four weeks ahead and are allocated before 12:00 on Wednesday. Remaining times are bookable by full members on the Thursday four weeks ahead and by cyber members, by tier, from 08:00 on the Monday, Wednesday and Thursday three weeks ahead."
+   },
+   "ops": {
+    "two_player": {
+     "value": "Two-player bookings are accepted; you join another team, and bookings open two weeks ahead."
+    },
+    "five_player": {
+     "value": "Five-player play is possible; the limousine cart must be booked in advance."
+    },
+    "cart_type": {
+     "value": "Limousine carts are available."
+    },
+    "mat": {
+     "value": "Mat tee boxes are used on some holes."
+    },
+    "checkin": {
+     "value": "Be at the tee box 15 minutes before your tee time."
+    },
+    "locker": {
+     "value": "Lockers are available."
+    },
+    "sauna": {
+     "value": "A sauna is available."
+    },
+    "dress": {
+     "value": "There is a separate dress code; please check with the course before booking."
+    },
+    "pace": {
+     "value": "An 18-hole round takes about 4 hours 30 minutes, with tee-offs every 7 minutes."
+    },
+    "cart_limousine": {
+     "value": "Registering five players requires booking the limousine cart in advance."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "There is a restaurant."
+    },
+    "locker_sauna": {
+     "value": "There is a sauna."
+    },
+    "night": {
+     "value": "Night rounds are offered."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "テグァンカントリークラブ",
+    "address": "77, Heungdeok 4-ro, Giheung-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "フンドクIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "南・西・北コース",
+    "night_light": "営業中",
+    "kga": {
+     "address": "77, Heungdeok 4-ro, Giheung-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "南",
+      "西",
+      "北"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "南",
+       "course_name_2": "西",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "西",
+       "course_name_2": "北",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "北",
+       "course_name_2": "南",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "caddie": {
+     "note": "夜間キャディフィ：夜間（18ホール）160,000ウォン／チーム（日中150,000ウォン）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "当日の予約・キャンセルは3部ナイターのみ可能です（1・2部は当日予約を受け付けません）。\n• キャンセルはゴルフ場にお問い合わせください\n• 特価・イベント商品は18ホールを終えないと適用されず、重複割引はできません"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "利用予定日の7日前までのキャンセルは予約金が全額返金されます。それ以降のキャンセルや無断欠場は違約金または予約停止が適用されます。"
+    },
+    "open_cycle": "会員制の正会員・平日会員は4週間前に抽選申請し、水曜12時までに割り当てられます。残りの枠は正会員が4週間前の木曜、サイバー会員は等級別に3週間前の月・水・木8時から予約します。"
+   },
+   "ops": {
+    "two_player": {
+     "value": "2名の予約も可能です。他のチームと一緒になり、2週間前にオープンします。"
+    },
+    "five_player": {
+     "value": "5名プレーも可能です。リムジンカートを事前に予約する必要があります。"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営しています。"
+    },
+    "mat": {
+     "value": "一部のホールにマットティーボックスを運営しています。"
+    },
+    "checkin": {
+     "value": "ティーアップ15分前までにティーボックスに到着する必要があります。"
+    },
+    "locker": {
+     "value": "ロッカーを運営しています。"
+    },
+    "sauna": {
+     "value": "サウナを運営しています。"
+    },
+    "dress": {
+     "value": "ドレスコードが別にあります。予約前にゴルフ場にご確認ください。"
+    },
+    "pace": {
+     "value": "18ホールのラウンドは約4時間30分、ティーオフは7分間隔です。"
+    },
+    "cart_limousine": {
+     "value": "5名で登録する場合はリムジンカートを事前に予約する必要があります。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランがあります。"
+    },
+    "locker_sauna": {
+     "value": "サウナがあります。"
+    },
+    "night": {
+     "value": "ナイターラウンドを運営しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   }
+  }
  }
 }

@@ -458,14 +458,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 127000,
-   "weekend_min": 200000,
-   "part1": null,
-   "part2": null,
+   "weekday_min": 115000,
+   "weekend_min": 160000,
+   "part1": "3.9만 ~ 29.7만",
+   "part2": "3.9만 ~ 28.7만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%8D%94%ED%81%AC%EB%A1%9C%EC%8A%A4%EB%B9%84",
-   "note": "공시가 아닌 최근 관측 실거래 최저가",
-   "checked_at": "2026-11-27"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 197000,
@@ -965,5 +965,425 @@
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "The Crosby Golf Club",
+    "address": "177, Jungbu-daero 798beon-gil, Hobeop-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Icheon IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "Aria, Billy and Charlotte, 9 holes each",
+    "blocks": [
+     "Aria · Billy · Charlotte"
+    ],
+    "night_light": "Night rounds available (no-caddy self-play 9 holes; review, Jul 2026)",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "177, Jungbu-daero 798beon-gil, Hobeop-myeon, Icheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Aria",
+      "Billy",
+      "Charlotte"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Aria",
+       "course_name_2": "Billy",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Billy",
+       "course_name_2": "Charlotte",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Charlotte",
+       "course_name_2": "Aria",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "Please check the exact green fee.",
+       "label": "Rates vary by tee-time band, booking timing, period and peak/off-peak season, and we always run the best available rate, so please check the exact green fee on the real-time booking page.",
+       "value": "Weekday: 197,000 won (average)"
+      },
+      {
+       "section": "Please check the exact green fee.",
+       "value": "Weekends and holidays: 258,000 won (average)"
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "November 2026 green fees"
+      },
+      {
+       "title": "Smart self-service kiosk"
+      },
+      {
+       "title": "Hole-in-one commemorative round event"
+      },
+      {
+       "title": "Flowers blooming on the course"
+      },
+      {
+       "title": "Premium cart"
+      },
+      {
+       "title": "Birthday cart event"
+      },
+      {
+       "title": "Ad-hoc group pairing form"
+      },
+      {
+       "title": "Enquiries for five-player bookings"
+      },
+      {
+       "title": "Group member information form"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "You can cancel without penalty until 17:00 eight days before; later cancellations are processed the next day.\n• If snow or rain makes play impractical you may cancel by phone on the day without penalty"
+    },
+    "open_cycle": "At 09:00 on the Monday three weeks ahead, Monday-to-Sunday tee times open all at once. Free website members can book online in real time or by phone; for same-day bookings call the reservations desk.",
+    "notes": "The final cancellation and penalty terms may differ from what the booking channel states, so please check before booking."
+   },
+   "ops": {
+    "bagdrop": {
+     "value": "Parking is next to the bag drop."
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off."
+    },
+    "locker": {
+     "value": "Lockers are available."
+    },
+    "sauna": {
+     "value": "A sauna is available."
+    },
+    "dress": {
+     "value": "There is a separate dress code; please check with the course before booking."
+    },
+    "pace": {
+     "value": "Excessive or deliberate slow play or insufficient ability brings removal."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "There is a restaurant."
+    },
+    "locker_sauna": {
+     "value": "There is a sauna."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ザ・クロスビーゴルフクラブ",
+    "address": "177, Jungbu-daero 798beon-gil, Hobeop-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "イチョンIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "アリア・ビリー・シャーロット 各9ホール",
+    "blocks": [
+     "アリア・ビリー・シャーロット"
+    ],
+    "night_light": "ナイター営業あり（セルフ9ホール、2026年7月の口コミ）",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "177, Jungbu-daero 798beon-gil, Hobeop-myeon, Icheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "アリア",
+      "ビリー",
+      "シャーロット"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "アリア",
+       "course_name_2": "ビリー",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "ビリー",
+       "course_name_2": "シャーロット",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "シャーロット",
+       "course_name_2": "アリア",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "正確なグリーンフィをご確認ください。",
+       "label": "時間帯・予約時点・期間・繁忙期／閑散期により最適な料金で運営しています。正確なグリーンフィはリアルタイム予約ページでご確認ください。",
+       "value": "平日：197,000ウォン（平均）"
+      },
+      {
+       "section": "正確なグリーンフィをご確認ください。",
+       "value": "週末および祝日：258,000ウォン（平均）"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "26年11月 グリーンフィ"
+      },
+      {
+       "title": "スマートセルフキオスク運営案内"
+      },
+      {
+       "title": "ホールインワン記念ラウンドイベント"
+      },
+      {
+       "title": "コースに咲く花"
+      },
+      {
+       "title": "プレミアムカート"
+      },
+      {
+       "title": "誕生日カートイベント"
+      },
+      {
+       "title": "臨時団体の組編成フォーム"
+      },
+      {
+       "title": "5名プレーの予約問い合わせ"
+      },
+      {
+       "title": "団体会員情報フォーム"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "8日前17時までは違約金なしでキャンセルできます。それ以降のキャンセルは翌日に処理されます。\n• 雪や雨でプレーが難しい場合は当日電話でキャンセルでき、違約金はかかりません"
+    },
+    "open_cycle": "3週間前の月曜9時に月〜日のティータイムを一斉にオープンします。ホームページの無料会員に登録するとインターネットのリアルタイム予約と電話予約ができ、当日予約は予約室に電話してください。",
+    "notes": "最終的なキャンセル・違約条件は予約チャネルの案内と異なる場合があるため、予約前にご確認ください。"
+   },
+   "ops": {
+    "bagdrop": {
+     "value": "バッグドロップの隣に駐車場があります。"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までに到着する必要があります。"
+    },
+    "locker": {
+     "value": "ロッカーを運営しています。"
+    },
+    "sauna": {
+     "value": "サウナを運営しています。"
+    },
+    "dress": {
+     "value": "ドレスコードが別にあります。予約前にゴルフ場にご確認ください。"
+    },
+    "pace": {
+     "value": "極端な遅延や故意の遅延、競技能力の不足があると退場となります。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランがあります。"
+    },
+    "locker_sauna": {
+     "value": "サウナがあります。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   }
+  }
  }
 }

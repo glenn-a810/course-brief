@@ -247,7 +247,17 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 40000,
+   "weekend_min": 45000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k201",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "평일 3일 전·주말 4일 전까지(이용약관 기준)",
@@ -560,5 +570,285 @@
   "facility": 0.8,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Solago CC 1",
+    "type": "Public",
+    "address": "Chungcheongnam-do Taean-gun Taean-eup Sogoti-gil 92-234",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Taean-gun"
+    },
+    "nearest_ic": {
+     "name": "Haemi IC"
+    }
+   },
+   "course": {
+    "course_names": "Course 1, 18 holes (of a 36-hole complex)",
+    "membership_type": "Public",
+    "night_light": "Twilight/night (third-round) play available",
+    "kga": {
+     "name": "Solago",
+     "nine_hole_courses": [
+      "Sol",
+      "Rago"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 199,000 (weekdays)",
+    "weekend_text": "KRW 259,000 (weekends and public holidays)",
+    "basis": "Per person, 18 holes, non-member. Local resident discounts separate",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (night Smile caddie KRW 100,000)",
+     "note": "Night caddie fee Smile caddie KRW 100,000 (notice of change dated 2022-08-02)"
+    },
+    "note": "KRW 199,000/259,000 per the official fee table of 2026-11-01 (the material provided). The official website opens the fee table only after member login, so it could not be verified there.",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Up to 3 days before on weekdays and 4 days before at weekends (per the terms of use)",
+    "open_cycle": "Weekdays, weekends and public holidays all open bookings at 07:00 on the same weekday four weeks before",
+    "notes": "There is no regular closing day. 18 holes take 4 hours and 9 holes 2 hours; whether tee intervals are 7 minutes could not be confirmed (no official opening cycle is published, so it is checked through website live booking)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Up to 3 days before on weekdays and 4 days before at weekends",
+      "Up to 3 days before on weekdays and 4 days before at weekends"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Available (self-play, KRW 20,000 extra per team)"
+    },
+    "three_player": {
+     "value": "Rounds from three players"
+    },
+    "five_player": {
+     "value": "Please contact the reservations office (four players are required to enter)"
+    },
+    "mat": {
+     "value": "Mat tee boxes on par 3s"
+    },
+    "locker": {
+     "value": "Sauna and locker room"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    },
+    "pace": {
+     "value": "Intentional delay or obstructing play to the discomfort of others: round forcibly ended, booking suspended for 30 days"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Available (30 min KRW 15,000, 60 min KRW 20,000, 90 min KRW 25,000, same on weekdays and weekends) · driving range"
+    },
+    "food": {
+     "value": "Café and lounge"
+    },
+    "snack_bar": {
+     "value": "Café and lounge"
+    },
+    "locker_sauna": {
+     "value": "Available · locker room also on site"
+    },
+    "lodging": {
+     "value": "Solago Resort (no cooking in rooms)"
+    },
+    "other": {
+     "value": "Pro shop and convenience store"
+    },
+    "night": {
+     "value": "Twilight/night (third-round) rounds available"
+    },
+    "closed_days": {
+     "value": "None"
+    },
+    "parking": {
+     "value": "Self-parking"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "KRW 50,000 for 18 holes (full set)",
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "The first course of a 36-hole complex in Taean-eup. No-caddie play and night rounds are available, and practice range fees are charged by the hour. If play falls behind, rules allow forced termination and a 30-day booking suspension."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ソラゴCC1",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Taean-gun Taean-eup Sogoti-gil 92-234",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "泰安郡"
+    },
+    "nearest_ic": {
+     "name": "海美IC（Haemi）"
+    }
+   },
+   "course": {
+    "course_names": "1コース18ホール（複合36ホール）",
+    "membership_type": "パブリック",
+    "night_light": "ナイト（3部）ラウンドを実施",
+    "kga": {
+     "name": "ソラゴ",
+     "nine_hole_courses": [
+      "松",
+      "ラゴ"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "199,000ウォン（平日）",
+    "weekend_text": "259,000ウォン（週末・祝日）",
+    "basis": "1人・18ホール・ビジター基準。地域住民割引は別途",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（ナイト スマイルキャディ100,000ウォン）",
+     "note": "ナイトキャディフィー スマイルキャディ100,000ウォン（2022年8月2日変更告知）"
+    },
+    "note": "2026-11-01の公式料金表（受領資料）基準で199,000/259,000ウォンです。公式ホームページは会員ログイン後に料金表を閲覧する構成のため確認できませんでした",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前まで（利用規約基準）",
+    "open_cycle": "平日・週末・祝日とも4週間前の同じ曜日07:00に予約を開放します",
+    "notes": "定期休場日はありません。18ホール4時間・9ホール2時間で、ティーオフ7分間隔かどうかは確認できませんでした（公式開放周期が掲載されておらず、ホームページのリアルタイム予約で確認します）",
+    "parsed_cancel": {
+     "basis_text": [
+      "平日3日前・週末4日前まで",
+      "平日3日前・週末4日前まで"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "可能（セルフ、1組につき20,000ウォン追加）"
+    },
+    "three_player": {
+     "value": "3名からラウンド可能"
+    },
+    "five_player": {
+     "value": "予約室にお問い合わせください（4名での入場が必須です）"
+    },
+    "mat": {
+     "value": "パー3はマットティーボックス"
+    },
+    "locker": {
+     "value": "サウナ・ロッカールーム"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    },
+    "pace": {
+     "value": "故意の進行遅延・進行妨害など他人に不快感を与える行為：プレー強制終了、予約30日停止"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "あり（30分15,000ウォン・60分20,000ウォン・90分25,000ウォン、平日・週末同料金）・ドライビングレンジ"
+    },
+    "food": {
+     "value": "カフェ・ラウンジ"
+    },
+    "snack_bar": {
+     "value": "カフェ・ラウンジ"
+    },
+    "locker_sauna": {
+     "value": "あり・ロッカールームもあり"
+    },
+    "lodging": {
+     "value": "ソラゴリゾート（客室での自炊不可）"
+    },
+    "other": {
+     "value": "プロショップ・コンビニ"
+    },
+    "night": {
+     "value": "ナイト（3部）ラウンドを実施"
+    },
+    "closed_days": {
+     "value": "なし"
+    },
+    "parking": {
+     "value": "セルフ駐車"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "18ホール 50,000ウォン（フルセット）",
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "泰安邑の36ホール団地の1コースです。キャディなしとナイトラウンドが可能で、練習場料金は時間単位で設定しています。進行が遅れた場合は強制終了と予約30日停止の規定があります。"
+   }
+  }
  }
 }

@@ -236,10 +236,13 @@
   "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 59000,
-   "weekend_min": null,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekend_min": 190000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k422",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요. 평일은 티픽에 잡힌 특가, 주말은 실제 티타임 시세라 주말이 훨씬 비싸요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -582,5 +585,317 @@
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Cheonan Sangnok Golf Course",
+    "type": "Public",
+    "address": "Chungcheongnam-do Dongnam-gu, Cheonan-si Susin-myeon Sulil-ro 576",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Dongnam-gu, Cheonan-si"
+    },
+    "nearest_ic": {
+     "name": "Seo-Ochang IC"
+    }
+   },
+   "course": {
+    "course_names": "27 holes",
+    "membership_type": "Public",
+    "kga": {
+     "name": "Cheonan Sangnok",
+     "nine_hole_courses": [
+      "East",
+      "Central",
+      "South"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 155,000 (general public, weekdays)",
+    "weekend_text": "KRW 200,000 (general public, weekends)",
+    "basis": "• Base rate per person, 18 holes\n• General public aged 75 or over KRW 150,000/190,000\n• Members such as public officials KRW 90,000/120,000 (separate eligibility)\n• Flexible rates are separate official events",
+    "cart": {
+     "text": "KRW 80,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "note": "• General public KRW 155,000 (weekdays) / KRW 200,000 (weekends and public holidays)\n• Members (public officials, pensioners and so on) KRW 90,000/120,000\n• Silver rate for those aged 75 or over KRW 150,000/190,000\n• Flexible pricing (off-peak) is operated separately",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation is possible up to 6 days before the intended date (penalties from 5 days before). Same-day cancellation or no-show means 6 months, one day before 3 months and two days before a 1-month booking restriction",
+    "open_cycle": "Lottery booking\n• Weekdays: apply 5 weeks before from Monday 09:00 to Thursday 17:00 → lottery on Friday at 10:00\n• Weekends and public holidays: apply 4 weeks before Monday to Thursday → lottery on Friday at 10:00",
+    "notes": "Confirm the booking in My Page after the draw. Resort facilities (hotel, sauna) are separate",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before means 3 months"
+      },
+      {
+       "text": "Two days before means a 1-month booking restriction"
+      },
+      {
+       "text": "Cancellation is possible up to 6 days before the intended date. Cancellation on the day or a no-show means 6 months"
+      }
+     ],
+     "penalty_text": [
+      "Cancellation is possible up to 6 days before the intended date. Cancellation on the day or a no-show means 6 months",
+      "One day before means 3 months",
+      "Two days before means a 1-month booking restriction"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday five weeks before"
+      },
+      {
+       "text": "Friday five weeks before"
+      },
+      {
+       "text": "Monday four weeks before"
+      },
+      {
+       "text": "Friday four weeks before"
+      }
+     ],
+     "text": "Lottery booking\n• Weekdays: apply 5 weeks before from Monday 09:00 to Thursday 17:00 → lottery on Friday at 10:00\n• Weekends and public holidays: apply 4 weeks before Monday to Thursday → lottery on Friday at 10:00"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Operated as self-play"
+    },
+    "five_player": {
+     "value": "Five-player play (five including yourself)"
+    },
+    "mat": {
+     "value": "Tee-box mats in use"
+    },
+    "locker": {
+     "value": "Locker room on site"
+    },
+    "sauna": {
+     "value": "Available (facility use fee)"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range (golf practice range)"
+    },
+    "food": {
+     "value": "Main dining room and Korean restaurant"
+    },
+    "lodging": {
+     "value": "Cheonan Sangnok Resort hotel"
+    },
+    "other": {
+     "value": "Grass sports field and convention centre"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Men's full set KRW 55,000 / unisex KRW 45,000 (18 holes), driver and putter KRW 10,000, golf shoes KRW 10,000",
+    "shoes": "KRW 10,000 (FootJoy)",
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Cheonan Sangnok Golf Course clubhouse improvement work notice"
+      }
+     ]
+    },
+    "recent_notice_text": "Clubhouse improvement work in progress",
+    "course_notes": "A resort-style 27 holes in Susin-myeon, Cheonan. Bookings are by lottery and booking restrictions after cancellation are on the strict side. There are separate rates by eligibility such as aged 75 or over and public officials."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "天安常緑ゴルフ場",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Dongnam-gu, Cheonan-si Susin-myeon Sulil-ro 576",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "天安市東南区"
+    },
+    "nearest_ic": {
+     "name": "西梧倉IC（Seo-Ochang）"
+    }
+   },
+   "course": {
+    "course_names": "27ホール",
+    "membership_type": "パブリック",
+    "kga": {
+     "name": "天安常緑",
+     "nine_hole_courses": [
+      "東",
+      "中央",
+      "南"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "155,000ウォン（一般、平日）",
+    "weekend_text": "200,000ウォン（一般、週末）",
+    "basis": "• 基準料金 1人・18ホール\n• 75歳以上の一般150,000/190,000ウォン\n• 公務員などの会員90,000/120,000ウォン（別途資格）\n• 弾力料金は公式イベントで別途",
+    "cart": {
+     "text": "80,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "note": "• 一般155,000ウォン（平日）／200,000ウォン（週末・祝日）\n• 会員（公務員・年金受給者など）90,000/120,000ウォン\n• 75歳以上のシルバー150,000/190,000ウォン\n• 弾力料金制（平準時）は別途運営",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "利用予定日の6日前までキャンセルできます（5日前から違約）。当日キャンセル・ノーショーは6か月、1日前は3か月、2日前は1か月の予約制限です",
+    "open_cycle": "抽選予約\n• 平日：5週間前の月曜09:00〜木曜17:00に申請→5週間前の金曜10:00に抽選\n• 週末・祝日：4週間前の月〜木に申請→4週間前の金曜10:00に抽選",
+    "notes": "抽選後にマイページで予約確定。リゾート施設（ホテル・サウナ）は別途",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前は3か月"
+      },
+      {
+       "text": "2日前は1か月の予約制限です"
+      },
+      {
+       "text": "利用予定日の6日前までキャンセルできます。当日キャンセル・ノーショーは6か月"
+      }
+     ],
+     "penalty_text": [
+      "利用予定日の6日前までキャンセルできます。当日キャンセル・ノーショーは6か月",
+      "1日前は3か月",
+      "2日前は1か月の予約制限です"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "5週間前の月曜日"
+      },
+      {
+       "text": "5週間前の金曜日"
+      },
+      {
+       "text": "4週間前の月曜"
+      },
+      {
+       "text": "4週間前の金曜日"
+      }
+     ],
+     "text": "抽選予約\n• 平日：5週間前の月曜09:00〜木曜17:00に申請→5週間前の金曜10:00に抽選\n• 週末・祝日：4週間前の月〜木に申請→4週間前の金曜10:00に抽選"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフで運営"
+    },
+    "five_player": {
+     "value": "5人適用（本人を含め5名）"
+    },
+    "mat": {
+     "value": "ティーボックスマットを運営"
+    },
+    "locker": {
+     "value": "ロッカーを運営"
+    },
+    "sauna": {
+     "value": "あり（施設利用料金）"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ（ゴルフ練習場）"
+    },
+    "food": {
+     "value": "大食堂・韓国食堂"
+    },
+    "lodging": {
+     "value": "天安常緑リゾートホテル"
+    },
+    "other": {
+     "value": "芝生運動場・コンベンションセンター"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "男性フルセット 55,000ウォン／男女兼用 45,000ウォン（18ホール）、ドライバー・パター 10,000ウォン、ゴルフシューズ 10,000ウォン",
+    "shoes": "10,000ウォン（FootJoy）",
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "天安常緑ゴルフ場クラブハウス環境改善工事のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "クラブハウス環境改善工事を実施中",
+    "course_notes": "天安・修新面のリゾート型27ホールです。抽選制で予約し、キャンセル後の予約制限が厳しめです。75歳以上・公務員など資格別の料金が別にあります。"
+   }
+  }
  }
 }

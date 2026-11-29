@@ -110,7 +110,16 @@
   "checked_at": "2026-11-29",
   "official_green_evidence": [],
   "official_rental": null,
-  "market": {}
+  "market": {
+   "weekday_min": 40000,
+   "weekend_min": 50000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(예약 채널 최저가)",
+   "url": "https://inwon.kr/c/k574",
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": null,
@@ -345,5 +354,107 @@
   "facility": 0.0,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Paju J-Public Golf Course",
+    "address": "100, Janggok-ro, Jori-eup, Paju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Tongil-ro IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The hole order has changed from 1–6 to 3, 4, 5, 2, 1, 6"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "Inwon (lowest on booking channels)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "坡州J-Publicゴルフ場",
+    "address": "100, Janggok-ro, Jori-eup, Paju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "トンイルロIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "コースのホール進行順が従来の1〜6番から3・4・5・2・1・6番の順に変わりました"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "インワン（予約チャネル最安値）"
+    }
+   }
+  }
  }
 }

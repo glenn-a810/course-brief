@@ -416,13 +416,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 83000.0,
-   "weekend_min": 113000.0,
+   "weekday_min": 83000,
+   "weekend_min": 113000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B5%AC%EB%AF%B8",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요. 평일은 오늘 새 시세가 없어 11월 27일 관측값을 그대로 두었어요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 160000,
@@ -1011,5 +1012,469 @@
   "facility": 0.2,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gumi CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Gumi-si Jangcheon-myeon Songnaeng-ro 229",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gumi-si"
+    },
+    "nearest_ic": {
+     "name": "Gunwi IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "blocks": [
+     "Geobuk Baekho Cheongnyong"
+    ],
+    "kga": {
+     "nine_hole_courses": [
+      "Cheongnyong",
+      "Geobuk",
+      "Baekho"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Cheongnyong",
+       "course_name_2": "Geobuk"
+      },
+      {
+       "course_name_1": "Geobuk",
+       "course_name_2": "Baekho"
+      },
+      {
+       "course_name_1": "Baekho",
+       "course_name_2": "Cheongnyong"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "Green fee",
+       "label": "Weekday / weekend / green fee"
+      },
+      {
+       "section": "Green fee",
+       "label": "Weekend / green fee / 160,000"
+      },
+      {
+       "section": "Per the fee table",
+       "label": "Holes 1–18 / green fee / per the fee table",
+       "value": "Base fee (KRW 15,000) +"
+      },
+      {
+       "section": "Per the fee table",
+       "value": "(usage fee − KRW 15,000) × holes played / 18 holes"
+      },
+      {
+       "section": "Cart fee",
+       "label": "Cart fee",
+       "value": "KRW 100,000"
+      },
+      {
+       "section": "Cart fee",
+       "value": "Holes 1–9: KRW 50,000"
+      },
+      {
+       "section": "Cart fee",
+       "value": "10 holes or more: KRW 100,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Caddie fee",
+       "value": "KRW 150,000"
+      },
+      {
+       "section": "Caddie fee",
+       "value": "Hole 1 (hole-out): KRW 30,000; holes 2–9: KRW 80,000; 10 holes or more: KRW 150,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "9 holes / caddie fee / per team",
+       "value": "KRW 150,000"
+      },
+      {
+       "section": "Caddie fee",
+       "value": "KRW 80,000"
+      },
+      {
+       "section": "Cart fee",
+       "label": "1 team / 1 caddie / cart fee / per team",
+       "value": "KRW 100,000"
+      },
+      {
+       "section": "Cart fee",
+       "value": "KRW 50,000"
+      },
+      {
+       "section": "Rental clubs",
+       "label": "9 holes / rental clubs / SET",
+       "value": "KRW 50,000"
+      },
+      {
+       "section": "Rental clubs",
+       "value": "KRW 50,000"
+      },
+      {
+       "section": "Rental clubs",
+       "label": "1 club",
+       "value": "KRW 10,000"
+      },
+      {
+       "section": "Rental clubs",
+       "value": "KRW 10,000"
+      },
+      {
+       "section": "Rental shoes",
+       "label": "Rental shoes",
+       "value": "KRW 10,000"
+      },
+      {
+       "section": "Rental shoes",
+       "value": "KRW 10,000"
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: by 17:00 four days before at weekends and on public holidays and 17:00 three days before on weekdays\n• 10% three days to two days before at weekends and two days before on weekdays\n• 20% one day before · 30% for cancellation on the day or non-entry"
+    },
+    "open_cycle": "Bookings from 09:00 Monday two weeks before the intended date",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before: 20% · cancellation on the day or failure to enter: 30%"
+      },
+      {
+       "text": "Weekends 3–2 days before and weekdays 2 days before: 10%"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: by 17:00 four days before at weekends and on public holidays · 17:00 three days before on weekdays",
+      "Normal cancellation: by 17:00 four days before at weekends and on public holidays · 17:00 three days before on weekdays"
+     ],
+     "penalty_text": [
+      "Weekends 3–2 days before and weekdays 2 days before: 10%",
+      "One day before: 20% · cancellation on the day or failure to enter: 30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday two weeks before"
+      }
+     ],
+     "text": "Bookings from 09:00 Monday two weeks before the intended date"
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "5-seat electronic guide golf cart"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    },
+    "dress": {
+     "value": "Jacket and other smart clothing and shoes (no slippers); soft spikes mandatory"
+    },
+    "pace": {
+     "value": "18 holes in 4 hours 30 minutes"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Main dining room in the clubhouse (meals for groups and individuals, alcoholic drinks)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "parking": {
+     "value": "Self-parking"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "KRW 50,000",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Booking notice due to an October group event"
+      }
+     ]
+    },
+    "course_notes": "A 27-hole public course in Gumi, Gyeongbuk. The nearest IC is Gunwi IC, about 7.3 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "亀尾CC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Gumi-si Jangcheon-myeon Songnaeng-ro 229",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "亀尾市"
+    },
+    "nearest_ic": {
+     "name": "軍威IC（Gunwi）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "blocks": [
+     "亀・白虎・青龍"
+    ],
+    "kga": {
+     "nine_hole_courses": [
+      "青龍",
+      "亀",
+      "白虎"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "青龍",
+       "course_name_2": "亀"
+      },
+      {
+       "course_name_1": "亀",
+       "course_name_2": "白虎"
+      },
+      {
+       "course_name_1": "白虎",
+       "course_name_2": "青龍"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "グリーンフィー",
+       "label": "平日／週末／グリーンフィー"
+      },
+      {
+       "section": "グリーンフィー",
+       "label": "週末／グリーンフィー／160,000"
+      },
+      {
+       "section": "料金表基準",
+       "label": "1〜18ホール／グリーンフィー／料金表基準",
+       "value": "基本料金（15,000ウォン）＋"
+      },
+      {
+       "section": "料金表基準",
+       "value": "（利用料金−15,000ウォン）×利用ホール数／18ホール"
+      },
+      {
+       "section": "カート料",
+       "label": "カート料",
+       "value": "100,000ウォン"
+      },
+      {
+       "section": "カート料",
+       "value": "1〜9ホール：50,000ウォン"
+      },
+      {
+       "section": "カート料",
+       "value": "10ホール以上：100,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "キャディフィー",
+       "value": "150,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "value": "1番ホール（ホールアウト基準）：30,000ウォン、2〜9ホール：80,000ウォン、10ホール以上：150,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "9ホール／キャディフィー／1組あたり",
+       "value": "150,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "value": "80,000ウォン"
+      },
+      {
+       "section": "カート料",
+       "label": "1組／1キャディ／カート代／1組あたり",
+       "value": "100,000ウォン"
+      },
+      {
+       "section": "カート料",
+       "value": "50,000ウォン"
+      },
+      {
+       "section": "レンタルクラブ",
+       "label": "9ホール／レンタルクラブ／SET",
+       "value": "50,000ウォン"
+      },
+      {
+       "section": "レンタルクラブ",
+       "value": "50,000ウォン"
+      },
+      {
+       "section": "レンタルクラブ",
+       "label": "クラブ1本",
+       "value": "10,000ウォン"
+      },
+      {
+       "section": "レンタルクラブ",
+       "value": "10,000ウォン"
+      },
+      {
+       "section": "レンタルシューズ",
+       "label": "レンタルシューズ",
+       "value": "10,000ウォン"
+      },
+      {
+       "section": "レンタルシューズ",
+       "value": "10,000ウォン"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：週末・祝日4日前17時まで・平日3日前17時まで\n• 週末3〜2日前・平日2日前：10%\n• 1日前：20%・当日キャンセル・未入場：30%"
+    },
+    "open_cycle": "利用予定日の2週間前の月曜09時から予約",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前：20%・当日キャンセル・未入場：30%"
+      },
+      {
+       "text": "週末3〜2日前・平日2日前：10%"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：週末・祝日4日前17時まで・平日3日前17時まで",
+      "通常キャンセル：週末・祝日4日前17時まで・平日3日前17時まで"
+     ],
+     "penalty_text": [
+      "週末3〜2日前・平日2日前：10%",
+      "1日前：20%・当日キャンセル・未入場：30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前の月曜日"
+      }
+     ],
+     "text": "利用予定日の2週間前の月曜09時から予約"
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "5人乗り電子誘導式ゴルフカート"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    },
+    "dress": {
+     "value": "スーツなどの上品な服装・靴（スリッパ禁止）、ソフトスパイク必須"
+    },
+    "pace": {
+     "value": "18ホール4時間30分"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "クラブハウスの大食堂を運営（4名・個人の食事、アルコールメニュー）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "parking": {
+     "value": "セルフ駐車"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "50,000ウォン",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "10月の団体行事による予約案内"
+      }
+     ]
+    },
+    "course_notes": "慶北亀尾市にあるパブリック27ホールのゴルフ場です。最寄りICは軍威ICで距離は約7.3kmです。"
+   }
+  }
  }
 }

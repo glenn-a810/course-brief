@@ -545,13 +545,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 80000,
-   "weekend_min": 150000,
+   "weekday_min": 85000,
+   "weekend_min": 130000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%9D%B4%EC%B2%9C%EC%8B%A4%ED%81%AC%EB%B0%B8%EB%A6%AC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "♡ 레스토랑 식사메뉴 안내 공지사항 ★ 셀프라운드시 주의사항 안내 ★ 2026-03-01 일자별 그린피 안내 2026-03-01 2026년 회원등급제 운영안내 2026-02-22 제10회 클럽챔피언쉽 파이널..."
@@ -932,5 +933,383 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Icheon Silk Valley Golf Club",
+    "address": "296, Imosan-ro, Yul-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Jinam IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "Lake, Silk and Valley, 9 holes each",
+    "night_light": "3rd tee time night rounds available (review, Oct 2026)",
+    "kga": {
+     "address": "296, Imosan-ro, Yul-myeon, Icheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Lake",
+      "Silk",
+      "Valley"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Lake",
+       "course_name_2": "Silk",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Silk",
+       "course_name_2": "Valley",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Valley",
+       "course_name_2": "Lake",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "A notice is up saying two- and three-player rounds run in winter with a per-player cart fee event",
+    "notices": {
+     "items": [
+      {
+       "title": "Winter two- and three-player rounds (per-player cart fee event)"
+      },
+      {
+       "title": "10th Club Championship final round groups"
+      },
+      {
+       "title": "10th Club Championship final round"
+      },
+      {
+       "title": "Additional 2027 annual group recruitment"
+      },
+      {
+       "title": "Notes for self-rounds"
+      },
+      {
+       "title": "Green fees by date"
+      },
+      {
+       "title": "2026 membership tier system"
+      },
+      {
+       "title": "Restaurant dining menu"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Non-members who cancel by four days before at weekends and holidays, or three days before on weekdays, receive a full refund of the deposit. Same-day cancellation costs 30% of the team fee, and bookings are suspended until it is paid."
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No caddy can be chosen."
+    },
+    "mat": {
+     "value": "Grass teeing grounds are used, without mats."
+    },
+    "locker": {
+     "value": "Lockers are available."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "A restaurant is operated and the menu is posted."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "利川シルクバレーゴルフクラブ",
+    "address": "296, Imosan-ro, Yul-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "チナムIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "レイク・シルク・バレー 各9ホール",
+    "night_light": "3部ナイター営業あり（2026年10月の口コミ）",
+    "kga": {
+     "address": "296, Imosan-ro, Yul-myeon, Icheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "レイク",
+      "シルク",
+      "バレー"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "レイク",
+       "course_name_2": "シルク",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "シルク",
+       "course_name_2": "バレー",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "バレー",
+       "course_name_2": "レイク",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "冬季期間に2名・3名ラウンドを1名あたりカート代イベントで運営するとの案内が掲載されました",
+    "notices": {
+     "items": [
+      {
+       "title": "冬季期間 2・3名ラウンド案内（1名あたりカート代イベント）"
+      },
+      {
+       "title": "第10回クラブチャンピオンシップ ファイナル本戦の組編成"
+      },
+      {
+       "title": "第10回クラブチャンピオンシップ ファイナル本戦案内"
+      },
+      {
+       "title": "2027年 年間団体追加募集案内"
+      },
+      {
+       "title": "セルフラウンド時の注意事項案内"
+      },
+      {
+       "title": "日付別グリーンフィ案内"
+      },
+      {
+       "title": "2026年 会員等級制運営案内"
+      },
+      {
+       "title": "レストラン食事メニュー案内"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "非会員は週末・祝日の4日前、平日の3日前までのキャンセルで予約金が全額返金されます。当日キャンセルはチーム利用料金の30%で、支払うまで予約が停止されます。"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフを選べます。"
+    },
+    "mat": {
+     "value": "マットなしで芝のティーインググラウンドで運営します。"
+    },
+    "locker": {
+     "value": "ロッカーを運営しています。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランを運営しています。メニューは掲載しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   }
+  }
  }
 }

@@ -405,13 +405,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 250000.0,
-   "weekend_min": 310000.0,
-   "part1": null,
-   "part2": null,
+   "weekday_min": 250000,
+   "weekend_min": 250000,
+   "part1": "23만 ~ 31만",
+   "part2": "19.9만 ~ 31만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%A0%88%EC%9D%B4%ED%81%AC%EC%9A%B0%EB%93%9C",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 920000,
@@ -823,5 +824,317 @@
   "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Lakewood Golf Club",
+    "address": "244, Mansong-ro, Yangju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Goam IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "Lake (Water Path), Lake (Flower Path), Wood (Forest Path) and Wood (Mountain Path), 9 holes each",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "244, Mansong-ro, Yangju-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Lake (Water Path)",
+      "Lake (Flower Path)",
+      "Wood (Forest Path)",
+      "Wood (Mountain Path)"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Lake (Water Path)",
+       "course_name_2": "Lake (Flower Path)",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Wood (Forest Path)",
+       "course_name_2": "Wood (Mountain Path)",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "label": "Non-member course (Mountain Path) / fax applications 30 days before the desired date / booking: fax application (031-840-1616)",
+       "value": "Advance deposit: to prevent no-shows and same-day non-arrivals, a booking is confirmed once a deposit of the four-player green fee per team (weekday 920,000 won, weekend 1,160,000 won) has been received."
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Using macros brings penalties — members caught once lose bookings for six months and twice forfeit their membership, while non-members are banned from registering permanently\n• Rain cancellations and per-hole settlement follow the on-site 3 mm per hour rule (below 3 mm, cancelling brings a penalty and stopping means the 18-hole fee)\n• Children of primary school age or younger cannot enter\n• The limousine cart is 220,000 won and the top caddy fee 170,000 won"
+   },
+   "rental": {
+    "fee_text": "50,000 won for 18 holes",
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "If it rains 3 mm or more per hour you can cancel or settle per hole. Below 3 mm neither is possible and cancelling brings a penalty. Stopping mid-round is charged as 18 holes."
+    },
+    "open_cycle": "General members book from 10:00 20 days before the play date; private members from 25 days before."
+   },
+   "ops": {
+    "three_player": {
+     "value": "Three or more players are required."
+    },
+    "cart_type": {
+     "value": "Limousine carts are available."
+    },
+    "sauna": {
+     "value": "A sauna is available."
+    },
+    "cart_limousine": {
+     "value": "The limousine cart fee is 220,000 won."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a driving range, putting green and short-game area."
+    },
+    "food": {
+     "value": "There is a café and lounge."
+    },
+    "locker_sauna": {
+     "value": "There is a sauna."
+    },
+    "other": {
+     "value": "There is a putting green, short-game area, driving range, café and lounge."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "レイクウッドゴルフ場",
+    "address": "244, Mansong-ro, Yangju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "コアムIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "レイク（水路）・レイク（花道）・ウッド（森道）・ウッド（山道）各9ホール",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "244, Mansong-ro, Yangju-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "レイク（水路）",
+      "レイク（花道）",
+      "ウッド（森道）",
+      "ウッド（山道）"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "レイク（水路）",
+       "course_name_2": "レイク（花道）",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "ウッド（森道）",
+       "course_name_2": "ウッド（山道）",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "label": "非会員制（山道コース）／希望日の30日前にFAX受付／予約方法：FAX申込予約（031-840-1616）",
+       "value": "事前予約金制度：ノーショーや当日の無断キャンセルを防ぐため、1チーム4名分のグリーンフィ（平日920,000ウォン、週末1,160,000ウォン）の入金確認後に予約が確定します。"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "マクロを使うと違約が付きます — 会員は1回で6か月の予約停止・2回で会員権を回収し、非会員は永久に登録停止です。\n• 雨天キャンセル・ホールごと精算は現地の1時間3mm基準です（3mm未満は、キャンセル時に違約金、プレー中断時は18ホール料金）\n• 小学生以下は入場できません\n• リムジンカートは22万ウォン、優秀キャディフィは17万ウォンです"
+   },
+   "rental": {
+    "fee_text": "18ホール基準で50,000ウォン",
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "1時間あたり3mm以上の雨ならキャンセルとホールごと精算が可能です。3mm未満ではキャンセル・ホール精算はできず、キャンセルすると違約金がかかります。プレー途中で中止した場合は18ホール分の料金です。"
+    },
+    "open_cycle": "一般会員は利用日の20日前10時から、プライベート会員は25日前から予約します。"
+   },
+   "ops": {
+    "three_player": {
+     "value": "3名から利用できます。"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営しています。"
+    },
+    "sauna": {
+     "value": "サウナを運営しています。"
+    },
+    "cart_limousine": {
+     "value": "リムジンカート代は220,000ウォンです。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ、パッティング練習グリーン、ショートゲーム練習場があります。"
+    },
+    "food": {
+     "value": "カフェとラウンジがあります。"
+    },
+    "locker_sauna": {
+     "value": "サウナがあります。"
+    },
+    "other": {
+     "value": "パッティング練習グリーン、ショートゲーム練習場、ドライビングレンジ、カフェとラウンジがあります。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   }
+  }
  }
 }

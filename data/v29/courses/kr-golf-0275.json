@@ -166,10 +166,13 @@
   "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 55000,
-   "weekend_min": 65000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekend_min": 55000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k391",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -442,5 +445,211 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Arista CC",
+    "type": "Public",
+    "address": "Chungcheongnam-do Nonsan-si Yeonmu-eup Hwanghwajeong-ri San100",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Nonsan-si"
+    },
+    "nearest_ic": {
+     "name": "Nonsan IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes",
+    "membership_type": "Public",
+    "night_light": "Operates in the twilight/night (third-round) slot (the fee table separates the third round)",
+    "grass": {
+     "fairway": {
+      "value": "Korean zoysia"
+     },
+     "green": {
+      "value": "Bentgrass"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "Round 1 KRW 90,000–130,000, round 2 KRW 140,000–160,000 (weekdays in November, by time slot)",
+    "weekend_text": "• Sat round 1 KRW 160,000–190,000, round 2 KRW 180,000–190,000\n• Sun round 1 KRW 150,000–180,000, round 2 KRW 170,000–180,000",
+    "basis": "Non-member rate per person, 18 holes (KRW 10,000 extra without internet registration). Friday is higher than weekdays and the third round is KRW 120,000–140,000",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "House caddie rounds 1 and 2 KRW 150,000 per team, round 3 KRW 160,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Online opening dates are announced on the website each month. For October 2026, one week (Monday to Sunday) opens every Monday at 11:00 for three weeks later",
+    "notes": "Online bookings are limited to one team per person per day; for two or more teams as a general group please contact the reservations office. Three-player rounds are charged the four-player rate.",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday three weeks later"
+      }
+     ],
+     "text": "Online opening dates are announced on the website each month. For October 2026, one week (Monday to Sunday) opens every Monday at 11:00 for three weeks later"
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "Available (four-player rate)"
+    },
+    "cart_type": {
+     "value": "Limousine cart on site (fee KRW 200,000)"
+    },
+    "mat": {
+     "value": "Mat tee boxes in use"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "Twilight/night (third-round) operation (the fee table separates the third round)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "November green fee notice",
+    "course_notes": "18 public holes in Yeonmu-eup, Nonsan. Real-time time-slot green fees with a third round (night), making weekday round 2 and night play cheaper."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "アリスタCC",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Nonsan-si Yeonmu-eup Hwanghwajeong-ri San100",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "論山市"
+    },
+    "nearest_ic": {
+     "name": "論山IC（Nonsan）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール",
+    "membership_type": "パブリック",
+    "night_light": "3部（ナイト）で運営（料金表に3部の区分あり）",
+    "grass": {
+     "fairway": {
+      "value": "コウライ芝"
+     },
+     "green": {
+      "value": "ベントグラス"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "1部90,000〜130,000ウォン・2部140,000〜160,000ウォン（11月平日、時間帯別）",
+    "weekend_text": "• 土 1部160,000〜190,000ウォン・2部180,000〜190,000ウォン\n• 日 1部150,000〜180,000ウォン・2部170,000〜180,000ウォン",
+    "basis": "1人・18ホールのビジター価格（インターネット会員未登録は1万ウォン追加）。金曜は平日より高く、3部は120,000〜140,000ウォン",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "ハウスキャディ1・2部150,000ウォン／組、3部160,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "open_cycle": "インターネット開放日は毎月ホームページで告知。2026年10月分は毎週月曜11時に3週間後の月〜日1週間分を開放",
+    "notes": "インターネットは1人1日1組のみ申請でき、2組以上の一般団体は予約室にお問い合わせください。3人プレーなら4人料金です。",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間後の月曜"
+      }
+     ],
+     "text": "インターネット開放日は毎月ホームページで告知。2026年10月分は毎週月曜11時に3週間後の月〜日1週間分を開放"
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "可能（4人料金）"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営（利用料200,000ウォン）"
+    },
+    "mat": {
+     "value": "マットティーボックスを運営"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "3部（ナイト）で運営（料金表に3部の区分あり）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "11月のグリーンフィー案内",
+    "course_notes": "論山・連武邑の18ホールパブリック。時間帯別のリアルタイムグリーンフィーに3部（ナイト）を運営し、平日2部・夜間が安いです。"
+   }
+  }
  }
 }

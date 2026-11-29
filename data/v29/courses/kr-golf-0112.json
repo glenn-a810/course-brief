@@ -138,13 +138,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 230000.0,
-   "weekend_min": 230000.0,
+   "weekday_min": null,
+   "weekend_min": 230000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%9C%EB%A6%BC%EA%B4%91%EB%A6%89",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "주말은 티픽골프장이 집계한 최근 관측 최저가이고, 주중은 아직 올라온 티가 없어요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green_member": {
@@ -606,5 +607,207 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gwangneung CC",
+    "type": "Membership",
+    "address": "280, Palya-ro, Jinjeop-eup, Namyangju-si, Gyeonggi-do",
+    "region": {
+     "sido_name": "Gyeonggi-do",
+     "sigungu_name": "Namyangju-si",
+     "sido_short": "Gyeonggi"
+    },
+    "nearest_ic": {
+     "name": "Naechon IC"
+    },
+    "holes_note": "Registered (ministry) 24 holes, collected 18 holes — a difference in labelling between the register and the collection sources (Teepick, surveys). The registered 24 holes are treated as authoritative and master.holes is used for counts. Whether a complex site is combined is undecided."
+   },
+   "course": {
+    "membership_type": "Membership",
+    "night_light": "Third (night) round operating (as of November 2026; third-round night play opening notice of 2026-03-12)",
+    "grass": {
+     "green": "Bent (Penncross)"
+    },
+    "holes_note": "Registered (ministry) 24 holes, collected 18 holes — a difference in labelling between the register and the collection sources (Teepick, surveys). The registered 24 holes are treated as authoritative and master.holes is used for counts. Whether a complex site is combined is undecided."
+   },
+   "fee": {
+    "market": {
+     "source": "Teepick Golf"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Free cancellation: by 17:00 six days ahead on weekdays and weekends\n• 4–5 days ahead 1 month, 2–3 days 2 months, 1 day 3 months suspension\n• After 17:00 one day ahead: 6-month suspension\n• No-show or same-day cancellation: permanent suspension"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day ahead: 3-month booking suspension"
+      },
+      {
+       "text": "After 17:00 one day ahead: 6-month suspension"
+      },
+      {
+       "text": "2–3 days ahead: 2 months"
+      },
+      {
+       "text": "4–5 days ahead: 1 month"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "The public 9-hole course is no-caddy (self) play"
+    },
+    "two_player": {
+     "value": "No 2-player play on the regular 18 holes (surcharge if unavoidable); the separate public 9-hole course accepts two or more"
+    },
+    "cart_type": {
+     "value": "Limousine cart"
+    },
+    "pace": {
+     "value": "Tee times every 9 minutes"
+    },
+    "cart_limousine": {
+     "value": "Limousine cart 200,000 won per team"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "Night rounds offered (including the third night round)"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Posted winter (December–February) operations guidance",
+    "notices": {
+     "items": [
+      {
+       "title": "Winter (December–February) operations guidance",
+       "date": "2026-11-12"
+      },
+      {
+       "title": "Weekday member admission period expiry guidance",
+       "date": "2026-11-09"
+      },
+      {
+       "title": "2027 annual group booking recruitment",
+       "date": "2026-10-13"
+      }
+     ]
+    },
+    "unconfirmed": [
+     "Cancellation and penalty rules not confirmed",
+     "Booking opening cycle not confirmed",
+     "Grass type not confirmed",
+     "Collection limit (2026-11-27): the official website blocks automated collection (HTTP 403/406 — WAF, Incapsula, country block)"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "クァンヌンCC",
+    "type": "会員制",
+    "address": "京畿道 Namyangju-si Jinjeop-eup Palya-ro 280",
+    "region": {
+     "sido_name": "京畿道",
+     "sigungu_name": "南楊州市",
+     "sido_short": "京畿"
+    },
+    "nearest_ic": {
+     "name": "Naechon IC"
+    },
+    "holes_note": "登録（文化体育観光部）24ホール・収集18ホール — 登録基準と収集先（ティーピック・調査）の表記の違いです。登録24ホールを正本とし、集計にはmaster.holesを使用。複合団地の合算可否は未確定。"
+   },
+   "course": {
+    "membership_type": "会員制",
+    "night_light": "3部（ナイター）運営（2026年11月現在、3部ナイター競技開場案内2026-03-12）",
+    "grass": {
+     "green": "ベント（ペンクロス）"
+    },
+    "holes_note": "登録（文化体育観光部）24ホール・収集18ホール — 登録基準と収集先（ティーピック・調査）の表記の違いです。登録24ホールを正本とし、集計にはmaster.holesを使用。複合団地の合算可否は未確定。"
+   },
+   "fee": {
+    "market": {
+     "source": "ティーピックゴルフ"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 違約なしでキャンセル可能：平日・週末とも6日前17:00まで\n• 4〜5日前は1か月、2〜3日前は2か月、1日前は3か月の予約停止\n• 1日前17時以降は6か月停止\n• 未来場・当日キャンセルは永久停止"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前：3か月の予約停止"
+      },
+      {
+       "text": "1日前17時以降は6か月停止"
+      },
+      {
+       "text": "2〜3日前：2か月"
+      },
+      {
+       "text": "4〜5日前：1か月"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "パブリック9ホールはセルフプレー"
+    },
+    "two_player": {
+     "value": "通常18ホールは2名不可（やむを得ない場合は追加料金）。別のパブリック9ホールは2名以上予約可"
+    },
+    "cart_type": {
+     "value": "リムジンカート"
+    },
+    "pace": {
+     "value": "ティーオフ9分間隔"
+    },
+    "cart_limousine": {
+     "value": "リムジンカート200,000ウォン（1チーム）"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "ナイターラウンド運営（3部ナイター含む）"
+    },
+    "proshop": {
+     "value": "運営あり"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "冬季（12月〜2月）の運営案内を掲載しました",
+    "notices": {
+     "items": [
+      {
+       "title": "冬季期間運営案内（12月〜2月）",
+       "date": "2026-11-12"
+      },
+      {
+       "title": "平日会員入会期間満了案内",
+       "date": "2026-11-09"
+      },
+      {
+       "title": "2027年 年団体募集案内",
+       "date": "2026-10-13"
+      }
+     ]
+    },
+    "unconfirmed": [
+     "キャンセル・違約規程未確認",
+     "予約オープン周期未確認",
+     "芝の種類未確認",
+     "収集限界（2026-11-27）：公式サイトが自動収集を遮断（HTTP 403/406 — WAF・Incapsula・国別ブロック）"
+    ]
+   }
+  }
  }
 }

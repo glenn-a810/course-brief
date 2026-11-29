@@ -129,7 +129,16 @@
    }
   ],
   "checked_at": "2026-11-29",
-  "market": {}
+  "market": {
+   "weekday_min": 120000,
+   "weekend_min": 200000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(예약 채널 최저가)",
+   "url": "https://inwon.kr/c/k78",
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -501,5 +510,229 @@
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Jisan Public",
+    "address": "60, Jugyang-daero 2100beon-gil, Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Yangji IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "fee": {
+    "note": "Rate for one 9-hole round",
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Single-seat electric cart (pull cart free)"
+    },
+    "caddie": {
+     "note": "Fully no-caddy (self-play on every round)"
+    },
+    "market": {
+     "source": "Inwon (lowest on booking channels)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Winter operation and the Monday opening and booking schedule are posted\n• The snack house is unmanned",
+    "notices": {
+     "items": [
+      {
+       "title": "Monday opening and booking schedule"
+      },
+      {
+       "title": "Winter operation notice"
+      },
+      {
+       "title": "Unmanned snack house: how to use it"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Failing to turn up without notice (including same-day cancellation) brings three months the first time and a permanent suspension for a second within a year.\n• Late cancellation (after 17:00 three days before until 17:00 the day before) brings one month the first time, three months for a second within six months, and a permanent suspension for a third"
+    },
+    "open_cycle": "You can book from 11:00 on the Monday three weeks before the desired date until 17:00 the day before."
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "All rounds are no-caddy."
+    },
+    "two_player": {
+     "value": "Two can play on weekdays; at weekends and holidays the three-player rate applies."
+    },
+    "three_player": {
+     "value": "Three-player play is also possible."
+    },
+    "checkin": {
+     "value": "Arrive at the clubhouse 30 minutes before tee-off and be at the starter/cart 10 minutes before."
+    },
+    "pace": {
+     "value": "A nine-hole round must be completed within 2 hours 10 minutes."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a driving range and an approach practice area."
+    },
+    "food": {
+     "value": "The membership main dining hall is operated."
+    },
+    "lodging": {
+     "value": "The Maple Condo inside the resort is available."
+    },
+    "ev_charge": {
+     "value": "The course offers EV charging."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "チサン公共",
+    "address": "60, Jugyang-daero 2100beon-gil, Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "ヤンジIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "fee": {
+    "note": "9ホール1回基準の料金",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1人乗り電動カート（手引きカート無料）"
+    },
+    "caddie": {
+     "note": "全面セルフ（すべてのラウンドでセルフプレー）"
+    },
+    "market": {
+     "source": "インワン（予約チャネル最安値）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "冬季運営と月曜の営業・予約スケジュールを案内します。\n• 日陰小屋は無人で運営します",
+    "notices": {
+     "items": [
+      {
+       "title": "月曜営業および予約スケジュール案内"
+      },
+      {
+       "title": "ゴルフ場 冬季運営案内"
+      },
+      {
+       "title": "日陰小屋の無人運営と利用方法の案内"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "無断欠場（当日キャンセルを含む）は1回目3か月、1年以内に2回目で永久予約停止です。\n• 直前キャンセル（3日前17時以降〜1日前17時）は1回目1か月、6か月以内に2回目で3か月、3回目で永久停止です"
+    },
+    "open_cycle": "ラウンド希望日の3週間前の月曜11時から前日17時まで予約できます。"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "全面セルフで運営します。"
+    },
+    "two_player": {
+     "value": "平日は2名でプレーでき、週末・祝日は3名料金を支払います。"
+    },
+    "three_player": {
+     "value": "3名プレーも可能です。"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までにクラブハウスに到着し、10分前までにスタート・カートに並ぶ必要があります。"
+    },
+    "pace": {
+     "value": "9ホールのラウンドは2時間10分以内に終える必要があります。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジとアプローチ練習場があります。"
+    },
+    "food": {
+     "value": "会員制の大食堂を運営しています。"
+    },
+    "lodging": {
+     "value": "リゾート内のメイプルコンドを運営しています。"
+    },
+    "ev_charge": {
+     "value": "ゴルフ場でEV充電を案内しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   }
+  }
  }
 }

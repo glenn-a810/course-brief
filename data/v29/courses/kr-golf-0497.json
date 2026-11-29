@@ -272,13 +272,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 91000.0,
-   "weekend_min": 140000.0,
+   "weekday_min": 91000,
+   "weekend_min": 140000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%9B%85%ED%8F%ACcc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "오늘은 새로 올라온 티가 없어 최근에 관측된 최저가를 그대로 뒀어요. 공시가가 아니라 실제 판매가 기준이에요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "예약시점, 예약률 등에 따라 최적의 요금으로 운영되오니, 예약페이지에서 실시간 그린피를 확인 부탁드립니다.",
@@ -807,5 +808,199 @@
   "facility": 0.1,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Ungpo Country Club",
+    "type": "Public course",
+    "address": "130 Gangbyeon-ro, Ungpo-myeon, Iksan-si, Jeollabuk-do",
+    "addresses": [
+     "130 Gangbyeon-ro, Ungpo-myeon, Iksan-si, Jeollabuk-do"
+    ],
+    "operators": [
+     "Bearport Resort Co., Ltd. (Jaehyung Park)"
+    ],
+    "region": {
+     "sido_name": "Jeonbuk Special Self-Governing Province",
+     "sigungu_name": "Iksan-si",
+     "sido_short": "Jeonbuk"
+    }
+   },
+   "course": {
+    "membership_type": "Public course",
+    "kga": {
+     "kga_name": "Ungpo",
+     "region_short": "Jeonbuk",
+     "address": "130 Gangbyeon-ro, Ungpo-myeon, Iksan-si, Jeollabuk-do",
+     "match_method": "Exact",
+     "match_confidence": "High",
+     "nine_hole_courses": [
+      "Out",
+      "Person"
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "note": "Green fees are based on a real-time rate by date, time, and course, and must be confirmed on the reservation page. Cart 80,000 won/team, caddy 150,000 won (5 people 220,000 won).",
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "If you cancel 4 days before the use date on a weekend or public holiday, or 3 days before the use date on a weekday, the reservation fee will be fully refunded.",
+    "open_cycle": "Reservation from 09:00 on Monday 4 weeks before the relevant date to 23:59 on the previous day"
+   },
+   "ops": {
+    "two_player": {
+     "value": "Green fee for 3 people applies"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before your reservation time."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "parking": {
+     "value": "Drop off your golf bag at the entrance and park yourself."
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "No store/quick information. ‘National same-day delivery’ indication and cargo delivery only.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Conditional",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery to all regions, separate consultation).",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "unconfirmed": [
+     "Check-in",
+     "Dress code",
+     "Round time",
+     "Closing days"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ウンポカントリークラブ",
+    "type": "大衆制（パブリック）",
+    "address": "全北特別自治道益山市雲浦面江辺路130",
+    "addresses": [
+     "全北特別自治道益山市雲浦面江辺路130"
+    ],
+    "operators": [
+     "㈱ベアポートリゾート（パク・ジェヒョン）"
+    ],
+    "region": {
+     "sido_name": "全北特別自治道",
+     "sigungu_name": "益山市",
+     "sido_short": "全北"
+    }
+   },
+   "course": {
+    "membership_type": "大衆制（パブリック）",
+    "kga": {
+     "kga_name": "ウンポ",
+     "region_short": "全北",
+     "address": "全北益山市雲浦面江辺路130",
+     "match_method": "exact",
+     "match_confidence": "high",
+     "nine_hole_courses": [
+      "アウト",
+      "人"
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "note": "グリーンフィーは日付・時間帯・コース別リアルタイム料金制で予約ページで確認が必要です。カート80,000ウォン/チーム、キャディー150,000ウォン（5人220,000ウォン）。",
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "週末・祝日の利用日の4日前まで、平日の利用日の3日前までにキャンセルすると予約金全額返金",
+    "open_cycle": "該当日の4週間前月曜日09:00から前日23:59まで予約"
+   },
+   "ops": {
+    "two_player": {
+     "value": "3人グリーンフィー適用"
+    },
+    "checkin": {
+     "value": "予約時間の40分前に到着します"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "parking": {
+     "value": "玄関でゴルフバッグを降りてから直接駐車します"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "店舗・クイック案内なし。 「全国当日配送」表記及び貨物宅配のみ",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "条件付き",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "同一（全地域配送・別途相談）",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "unconfirmed": [
+     "チェックイン",
+     "服装",
+     "プレー時間",
+     "休場日"
+    ]
+   }
+  }
  }
 }

@@ -201,13 +201,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 90000,
+   "weekend_min": 150000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%98%A4%EC%85%98%ED%9E%90%EC%8A%A4%ED%8F%AC%ED%95%AD",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k277",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green": {
@@ -518,5 +519,191 @@
   "facility": 0.0,
   "briefing": 1.0,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Ocean Hills Pohang CC",
+    "type": "Members only",
+    "address": "Gyeongsangbuk-do Buk-gu, Pohang-si Songra-myeon Daejeon-gil 7",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Buk-gu, Pohang-si"
+    },
+    "nearest_ic": {
+     "name": "Nam-Yeongdeok Hi-Pass IC"
+    }
+   },
+   "course": {
+    "membership_type": "Members only",
+    "blocks": [
+     "Ocean",
+     "Hill",
+     "Pine"
+    ]
+   },
+   "fee": {
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: up to 4 days before the booking date\n• Non-member (public) 3 days before: no penalty on weekdays and 10% of the regular rate at weekends\n• 10% two days before, 20% one day before, 30% on the day"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "10% two days before, 20% one day before, 30% on the day"
+      },
+      {
+       "text": "10% two days before, 20% one day before, 30% on the day"
+      },
+      {
+       "text": "Non-member 3 days before: no penalty on weekdays and 10% of the regular rate at weekends"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: up to 4 days before the booking date"
+     ],
+     "penalty_text": [
+      "Non-member 3 days before: no penalty on weekdays and 10% of the regular rate at weekends",
+      "10% two days before, 20% one day before, 30% on the day",
+      "10% two days before, 20% one day before, 30% on the day"
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Winter round-segment operation notice"
+      }
+     ]
+    },
+    "recent_notice_text": "Online golf package booking opens (from 12/1)\n• A winter round-segment system operates\n• Local resident winter events and member winter events (from 12/21)\n• December member and online member booking schedule\n• Additional 2027 consecutive-group recruitment",
+    "course_notes": "A 27-hole members-only course in Buk-gu, Pohang, Gyeongbuk. The nearest IC is Nam-Yeongdeok Hi-Pass IC, about 4.3 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "オーシャンヒルズ浦項CC",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangbuk-do Buk-gu, Pohang-si Songra-myeon Daejeon-gil 7",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "浦項市北区"
+    },
+    "nearest_ic": {
+     "name": "南盈徳ハイパスIC（Nam-Yeongdeok）"
+    }
+   },
+   "course": {
+    "membership_type": "メンバーシップ",
+    "blocks": [
+     "オーシャン",
+     "ヒル",
+     "パイン"
+    ]
+   },
+   "fee": {
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：予約日の4日前まで\n• ビジター（パブリック）3日前：平日は違約なし、週末は正規料金の10%\n• 2日前10%・1日前20%・当日30%"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "2日前10%・1日前20%・当日30%"
+      },
+      {
+       "text": "2日前10%・1日前20%・当日30%"
+      },
+      {
+       "text": "ビジター3日前：平日は違約なし、週末は正規料金の10%"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：予約日の4日前まで"
+     ],
+     "penalty_text": [
+      "ビジター3日前：平日は違約なし、週末は正規料金の10%",
+      "2日前10%・1日前20%・当日30%",
+      "2日前10%・1日前20%・当日30%"
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "冬季部制運営のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "ゴルフパッケージのインターネット予約を開放します（12/1〜）\n• 冬季の部制（時間帯区分）を運営します\n• 地域住民の冬季イベント・会員の冬イベント（12/21〜）\n• 12月の会員・オンラインメンバー予約日程\n• 2027連続団体の追加募集",
+    "course_notes": "慶北浦項市北区にあるメンバー制27ホールのゴルフ場です。最寄りICは南盈徳ハイパスICで距離は約4.3kmです。"
+   }
+  }
  }
 }

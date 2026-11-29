@@ -169,11 +169,14 @@
   "resident": null,
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 145000,
-   "weekend_min": 185000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 130000,
+   "weekend_min": 165000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k374",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -491,5 +494,279 @@
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Castle Lex Jeju",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Andeong-myeon Pyeonghwa-ro 1241",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    },
+    "nearest_ic": {
+     "name": "Donggwang IC"
+    }
+   },
+   "course": {
+    "course_names": "Members-only South and East 18 holes + public North 9 holes",
+    "membership_type": "Members only + public",
+    "grass": {
+     "fairway": "Jangseong zoysia (Korean zoysia)",
+     "green": "Bentgrass"
+    }
+   },
+   "fee": {
+    "weekday_text": "Regular course KRW 200,000 / public 9 holes KRW 65,000",
+    "weekend_text": "Regular course KRW 270,000 / public 9 holes KRW 80,000",
+    "basis": "Per person, non-member. 18 holes on the regular course; the public course is one 9-hole round",
+    "cart": {
+     "text": "5-seat 18 holes KRW 100,000 (9 holes KRW 50,000), public manual cart 9 holes KRW 10,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000 (9 holes KRW 80,000)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "(Public 9 holes) No refunds or settlement by hole if play stops, and non-entry after payment is refunded only on the same day"
+    },
+    "notes": "Regular course in-course same-day allocation (in-course South → out East, in-course East → out South); public play by date booking and time, first come first served"
+   },
+   "ops": {
+    "two_player": {
+     "value": "Available (public 9 holes; single-player rounds not allowed)"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "five_player": {
+     "value": "Five-player rounds available (with two caddies and two carts)"
+    },
+    "cart_type": {
+     "value": "5-seat riding cart and manual carts (public play)"
+    },
+    "checkin": {
+     "value": "Enter and register at the front desk 30 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Locker use on the public course is limited (showers only, no locker key provided)"
+    },
+    "dress": {
+     "value": "Men wearing shorts must wear long socks, and metal spikes are prohibited"
+    },
+    "pace": {
+     "value": "7-minute tee intervals"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Range"
+    },
+    "lodging": {
+     "value": "Golf tel (on-site rooms)"
+    },
+    "other": {
+     "value": "Two caddies and two carts from groups that include two foreign players"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Clubs KRW 40,000 for 18 holes (KRW 20,000 for 9 holes), golf shoes KRW 5,500",
+    "shoes": "KRW 5,500",
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "The South and East courses make use of the undulations characteristic of Jeju's oreum. The public North 9 holes operate separately. Opened in 1995, it was the first in Korea to host an official LPGA tour event (Samsung World Championship). The stone walls and camellia landscaping at the entrance are a winter photo spot. It sits 400 m above sea level."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "キャッスルレックス済州",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Andeong-myeon Pyeonghwa-ro 1241",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    },
+    "nearest_ic": {
+     "name": "東光IC（Donggwang）"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップSouth・East 18ホール＋パブリックNorth 9ホール",
+    "membership_type": "メンバーシップ＋パブリック",
+    "grass": {
+     "fairway": "長城中芝（コウライ芝）",
+     "green": "ベントグラス"
+    }
+   },
+   "fee": {
+    "weekday_text": "正規ホール200,000ウォン／パブリック9ホール65,000ウォン",
+    "weekend_text": "正規ホール270,000ウォン／パブリック9ホール80,000ウォン",
+    "basis": "1人・ビジター。正規ホール18ホール、パブリックは9ホール1回",
+    "cart": {
+     "text": "5人乗り18ホール100,000ウォン（9ホール50,000ウォン）、パブリック手動カート9ホール10,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン（9ホール80,000ウォン）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "（パブリック9ホール）プレー中断時の返金・ホール精算はなく、決済後の未入場は当日に限り返金します"
+    },
+    "notes": "正規ホールのインコース当日割当（インコース南→アウト東、インコース東→アウト南）、パブリックは日付予約・時間先着順"
+   },
+   "ops": {
+    "two_player": {
+     "value": "可能（パブリック9ホール、1人プレーはできません）"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "five_player": {
+     "value": "5人プレーが可能（キャディ2名・カート2台で進行）"
+    },
+    "cart_type": {
+     "value": "5人乗り乗用カート・手動カート（パブリック）"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までに入場してフロントデスクで受付"
+    },
+    "locker": {
+     "value": "パブリックコースのロッカー利用は制限（シャワーのみ、ロッカーキーは提供しません）"
+    },
+    "dress": {
+     "value": "男性が短パンを履く場合はロングソックスが必須で、金属スパイクは禁止です"
+    },
+    "pace": {
+     "value": "ティーオフ7分間隔"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "レンジ"
+    },
+    "lodging": {
+     "value": "ゴルフテル（宿泊施設）"
+    },
+    "other": {
+     "value": "外国人2名を含む組から2キャディ・2カート"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ18ホール 40,000ウォン（9ホール 20,000ウォン）、ゴルフシューズ 5,500ウォン",
+    "shoes": "5,500ウォン",
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "済州のオルム特有のうねりを生かしたSouth・Eastコースです。パブリックのNorth 9ホールは別に運営しています。1995年に開場し、国内で初めてLPGA公式ツアー（サムスンワールドチャンピオンシップ）を誘致しました。入口の石垣と椿の植栽は冬の撮影スポットです。標高400mです。"
+   }
+  }
  }
 }

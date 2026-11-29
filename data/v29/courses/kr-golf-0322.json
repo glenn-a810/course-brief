@@ -382,13 +382,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 60000,
+   "weekend_min": 120000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EB%AC%B8%EA%B2%BD",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k267",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -638,5 +639,175 @@
   "facility": 0.1,
   "briefing": 1.0,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Mungyeong Leisure Town Golf Course",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Mungyeong-si Maseong-myeon Mungyeonggolpeujang-gil 240",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Mungyeong-si"
+    },
+    "nearest_ic": {
+     "name": "Yecheon IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "KRW 100,000 to 150,000 (official fee table)",
+    "weekend_text": "KRW 150,000 to 190,000 (official fee table)",
+    "basis": "Official fee table",
+    "cart": {
+     "note": "Per team (one cart for 4 players)"
+    },
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Opening dates and times are announced monthly in a notice (e.g. April bookings open on Tuesday 3/3 at 09:00)"
+   },
+   "facilities": {
+    "lodging": {
+     "value": "Resort"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December golf booking notice (2026.12.1–12.31)"
+      },
+      {
+       "title": "Group event application notice (2026.12.1–2027.2.28)"
+      },
+      {
+       "title": "Two-meal and three-meal package notice (from 2026.3.1)"
+      },
+      {
+       "title": "Preferential treatment change notice (from 2026.1.1)"
+      }
+     ]
+    },
+    "recent_notice_text": "December bookings are open (12/1–12/31)\n• Group event applications also accepted (12/1–2027.2.28)\n• Two-meal and three-meal packages operate\n• Preferential treatment terms have changed",
+    "course_notes": "An 18-hole public course in Mungyeong, Gyeongbuk. The nearest IC is Yecheon IC, about 34.2 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "聞慶レジャータウンゴルフ場",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Mungyeong-si Maseong-myeon Mungyeonggolpeujang-gil 240",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "聞慶市"
+    },
+    "nearest_ic": {
+     "name": "醴泉IC（Yecheon）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "100,000〜150,000ウォン（公式料金表）",
+    "weekend_text": "150,000〜190,000ウォン（公式料金表）",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "組あたり（4名1台）"
+    },
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "open_cycle": "毎月の告知で開放日・時刻を案内（例：4月分は3/3（火）09:00開放）"
+   },
+   "facilities": {
+    "lodging": {
+     "value": "リゾート"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月のゴルフ予約案内（2026.12.1〜12.31）"
+      },
+      {
+       "title": "団体行事の申請案内（2026.12.1〜2027.2.28）"
+      },
+      {
+       "title": "2食・3食パッケージのご案内（2026.3.1〜）"
+      },
+      {
+       "title": "優待適用変更のご案内（2026.1.1〜）"
+      }
+     ]
+    },
+    "recent_notice_text": "12月の予約を受け付けています（12/1〜12/31）\n• 団体行事の申請も受け付けます（12/1〜2027.2.28）\n• 2食・3食パッケージを運営しています\n• 優待の適用が変わりました",
+    "course_notes": "慶北聞慶市にあるパブリック18ホールのゴルフ場です。最寄りICは醴泉ICで距離は約34.2kmです。"
+   }
+  }
  }
 }

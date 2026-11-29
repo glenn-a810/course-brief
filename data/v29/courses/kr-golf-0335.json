@@ -498,13 +498,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 40000,
+   "weekend_min": 40000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%97%A0%EC%8A%A4%ED%81%B4%EB%9F%BD%EC%9D%98%EC%84%B1cc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k257",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요. 12월 4일부터 6일까지 특가가 기준이라 그 전 날짜는 더 비싸요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "FRONT 품위 있는 고객서비스 프론트는 고객내장시 체크인, 체크아웃 뿐만 아니라 클럽 이용시 각종 문의사항을 안내하는 역할을 담당하고 있습니다.품위있는 고객서비스를 위하여 그린피, 식음료등 모든 요금은 후불제로 운영하고 있습니다.도우미 피도 고객의 편의를 도모코자 현장에서 지불하지 않고 프론트에서 나가실때 정산하도록 운영하고 있습니다.",
@@ -921,5 +922,305 @@
   "facility": 0.4,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "MS Club Uiseong",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Uiseong-gun Bongyang-myeon Nonggongmajeon-gil 125-78",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Uiseong-gun"
+    },
+    "nearest_ic": {
+     "name": "Uiseong IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "night_light": "Open for night rounds",
+    "kga": {
+     "nine_hole_courses": [
+      "Challenge",
+      "Champion",
+      "Master"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Challenge",
+       "course_name_2": "Champion"
+      },
+      {
+       "course_name_1": "Champion",
+       "course_name_2": "Master"
+      },
+      {
+       "course_name_1": "Master",
+       "course_name_2": "Challenge"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "caddie": {
+     "note": "Night caddie fee holes 10–18 KRW 140,000 · night KRW 160,000"
+    },
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "There is no penalty up to 3 days before on weekdays and 4 days before at weekends and on public holidays; afterwards penalties are 10% two days before (3–2 days before at weekends), 20% one day before and 30% on the day"
+    },
+    "open_cycle": "Bookings open four weeks later",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "After that, penalties are 10% two days before at weekends, 20% one day before and 30% on the day"
+      },
+      {
+       "text": "After that, penalties are 10% two days before at weekends, 20% one day before and 30% on the day"
+      },
+      {
+       "text": "There is no penalty up to three days before on weekdays and four days before at weekends and public holidays"
+      },
+      {
+       "text": "There is no penalty up to three days before on weekdays and four days before at weekends and public holidays"
+      }
+     ],
+     "penalty_text": [
+      "There is no penalty up to three days before on weekdays and four days before at weekends and public holidays",
+      "There is no penalty up to three days before on weekdays and four days before at weekends and public holidays",
+      "After that, penalties are 10% two days before at weekends, 20% one day before and 30% on the day"
+     ]
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "Limousine cart"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before the booking time; board the cart 10 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Locker room on site"
+    },
+    "dress": {
+     "value": "No jeans or slippers; collarless tops and revealing clothing are restricted, and tracksuits are not allowed either"
+    },
+    "pace": {
+     "value": "7-minute tee intervals"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "No snack bar on the course; clubhouse restaurant open (drinks available)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "night": {
+     "value": "Available"
+    },
+    "closed_days": {
+     "value": "None"
+    },
+    "parking": {
+     "value": "Self-parking"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "[Yangpyeong TPC] Video of the Yangpyeong TPC celebrity charity golf tournament"
+      },
+      {
+       "title": "[Yangpyeong TPC] [Press release] The one and only 'TPC' in Korea… 27 holes embracing the sun, moon and stars, the class of Yangpyeong TPC"
+      }
+     ]
+    },
+    "course_notes": "A 27-hole public course in Uiseong-gun, Gyeongbuk. The nearest IC is Uiseong IC, about 2.1 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "エムエスクラブ義城",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Uiseong-gun Bongyang-myeon Nonggongmajeon-gil 125-78",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "義城郡"
+    },
+    "nearest_ic": {
+     "name": "義城IC（Uiseong）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施",
+    "kga": {
+     "nine_hole_courses": [
+      "チャレンジ",
+      "チャンピオン",
+      "マスター"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "チャレンジ",
+       "course_name_2": "チャンピオン"
+      },
+      {
+       "course_name_1": "チャンピオン",
+       "course_name_2": "マスター"
+      },
+      {
+       "course_name_1": "マスター",
+       "course_name_2": "チャレンジ"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "caddie": {
+     "note": "ナイトキャディフィー10〜18ホール140,000ウォン・ナイト160,000ウォン"
+    },
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "平日3日前・週末・祝日4日前までは違約がなく、以降は2日前（週末3〜2日前）10%・1日前20%・当日30%の違約です"
+    },
+    "open_cycle": "4週間後に予約が開放されます",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "以降は2日前の週末10%・1日前20%・当日30%の違約です"
+      },
+      {
+       "text": "以降は2日前の週末10%・1日前20%・当日30%の違約です"
+      },
+      {
+       "text": "平日3日前・週末・祝日4日前までは違約がなく"
+      },
+      {
+       "text": "平日3日前・週末・祝日4日前までは違約がなく"
+      }
+     ],
+     "penalty_text": [
+      "平日3日前・週末・祝日4日前までは違約がなく",
+      "平日3日前・週末・祝日4日前までは違約がなく",
+      "以降は2日前の週末10%・1日前20%・当日30%の違約です"
+     ]
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "リムジンカート"
+    },
+    "checkin": {
+     "value": "予約時間40分前到着、ティーオフ10分前にカート乗車"
+    },
+    "locker": {
+     "value": "ロッカーを運営"
+    },
+    "dress": {
+     "value": "ジーンズ・スリッパでは入場できず、襟なしシャツ・露出の多い服装は制限、トレーニングウェアも入場できません"
+    },
+    "pace": {
+     "value": "ティーオフ7分間隔"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "コース内の売店はなし、クラブハウスレストランを運営（飲料購入可）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "night": {
+     "value": "あり"
+    },
+    "closed_days": {
+     "value": "なし"
+    },
+    "parking": {
+     "value": "セルフ駐車"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "[楊平TPC] 楊平TPC芸能人チャリティゴルフ大会の映像"
+      },
+      {
+       "title": "[楊平TPC] [報道資料] 韓国にただ一つしかない「TPC」…太陽・月・星を抱く27ホール、「楊平TPC」の品格"
+      }
+     ]
+    },
+    "course_notes": "慶北義城郡にあるパブリック27ホールのゴルフ場です。最寄りICは義城ICで距離は約2.1kmです。"
+   }
+  }
  }
 }

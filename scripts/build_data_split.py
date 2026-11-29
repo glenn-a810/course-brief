@@ -315,6 +315,27 @@ def index_record(course: dict) -> dict:
         rec["status_label"] = STATUS_LABEL.get(m.get("status"), m.get("status"))
         rec["status_note"] = m.get("status_note") or m.get("expected_open")
     rec.update(summary_fields(course))
+    # 목록 카드용 번역 요약 — 카드가 그리는 이름·지역·구분만 담는다.
+    # 원문과 같은 값(예: ROUTE52CC)은 넣지 않는다. 상세 본문 번역은 courses/{id}.json 의 i18n 이다.
+    i18n = course.get("i18n") if isinstance(course.get("i18n"), dict) else {}
+    i18n_summary: dict = {}
+    for lang in ("en", "jp"):
+        tree = i18n.get(lang) or {}
+        master = tree.get("master") or {}
+        region = master.get("region") or {}
+        entry = {}
+        for key, value, korean in (
+            ("name", master.get("name"), rec.get("name")),
+            ("sido", region.get("sido_short"), rec.get("sido")),
+            ("sigungu", region.get("sigungu_name"), rec.get("sigungu")),
+            ("type", master.get("type"), rec.get("type")),
+        ):
+            if isinstance(value, str) and value.strip() and value.strip() != (korean or "").strip():
+                entry[key] = value.strip()
+        if entry:
+            i18n_summary[lang] = entry
+    if i18n_summary:
+        rec["i18n"] = i18n_summary
     return {k: v for k, v in rec.items() if v is not None}
 
 
@@ -540,6 +561,7 @@ def build(src: str, out_root: str) -> dict:
                 "notice": "최근 운영 공지 날짜(YYYY-MM-DD). 상품·게시판 머리글 항목은 제외",
                 "alert": "true면 확인이 필요한 운영 알림(휴장·공사 등) 존재",
                 "cov": "7개 영역 평균 정보 충실도(0~100)",
+                "i18n": "목록 카드용 번역 요약 {en:{name,sido,sigungu,type}, jp:{…}} — 원문과 같은 값은 생략, 없으면 한국어 원문",
                 "slope": "KGA 대표 슬로프 레이팅 {value, tee, combos} — 남자 Regular 티 18홀 조합 평균(L3)",
             },
         },
@@ -636,7 +658,9 @@ def check(out_root: str) -> int:
 
     size_kb = os.path.getsize(os.path.join(v29, "index.json")) / 1024
     print(f"index.json {size_kb:.1f} KB / courses {len(files)}개 / total {len(courses)}")
-    if size_kb > 300:
+    # 300KB → 400KB: 2026-11-29 540곳 EN/JP 목록 요약(`i18n`)이 붙어 365KB 가 됐다(gzip 58KB).
+    # 목록 첫 화면이 한 번에 받는 파일이라 이 선을 넘으면 다시 쪼갠다.
+    if size_kb > 400:
         errors.append(f"index.json 이 300KB 초과({size_kb:.1f}KB)")
     if errors:
         print("검증 실패:")

@@ -222,7 +222,17 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 45000,
+   "weekend_min": 89000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k187",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "평일 3일 전·주말 4일 전까지(이용약관 기준)",
@@ -531,5 +541,263 @@
   "facility": 0.7,
   "briefing": 0.25,
   "rental": 0.75
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Royal Links 1",
+    "type": "Public",
+    "address": "Chungcheongnam-do Taean-gun Taean-eup Bangok-gil 284",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Taean-gun"
+    },
+    "nearest_ic": {
+     "name": "Haemi IC"
+    }
+   },
+   "course": {
+    "course_names": "Course 1, 18 holes (of a 36-hole complex)",
+    "membership_type": "Public",
+    "night_light": "Open for night rounds"
+   },
+   "fee": {
+    "weekday_text": "KRW 180,000 (weekdays, regular rate)",
+    "weekend_text": "KRW 240,000 (weekends and public holidays, regular rate)",
+    "basis": "Regular rate per person, 18 holes. Internet members get the monthly green fee table, which is lower. Four players required at weekends and on public holidays",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "House caddie KRW 150,000 per team, intern caddie KRW 120,000 per team"
+    },
+    "note": "The regular rates are KRW 180,000/240,000. The official fee table only gives monthly internet member rates, so the regular rates could not be verified directly.",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Up to 3 days before on weekdays and 4 days before at weekends (per the terms of use)",
+    "open_cycle": "Bookings open on Monday at 09:00 three weeks before on weekdays and Saturday at 09:00 three weeks before at weekends",
+    "notes": "Four players are required at weekends and on public holidays. Whether it shares a complex (36 holes) with Royal Links 2 could not be confirmed (no official opening cycle is published, so it is checked through online live booking and package booking)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Up to 3 days before on weekdays and 4 days before at weekends",
+      "Up to 3 days before on weekdays and 4 days before at weekends"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Available (self-play, KRW 20,000 extra per team)"
+    },
+    "two_player": {
+     "value": "Two-player rounds not available"
+    },
+    "three_player": {
+     "value": "Three-player rounds available on weekdays (weekends at the four-player rate)"
+    },
+    "cart_type": {
+     "value": "Self-driving cart"
+    },
+    "mat": {
+     "value": "Grass tees (mats for the third round)"
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off; ready at the start and cart 20 minutes before"
+    },
+    "locker": {
+     "value": "Available (second floor of the clubhouse)"
+    },
+    "pace": {
+     "value": "7-minute tee intervals"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Available (next to the start plaza)"
+    },
+    "food": {
+     "value": "Restaurant on site"
+    },
+    "snack_bar": {
+     "value": "Beside the tees on holes 6 and 15"
+    },
+    "locker_sauna": {
+     "value": "Available (second floor of the clubhouse)"
+    },
+    "lodging": {
+     "value": "Room packages available"
+    },
+    "other": {
+     "value": "Penalty look-up and job board"
+    },
+    "night": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Request when booking or at the front desk",
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "The first course (18 holes) of a 36-hole complex in Bangok-ri, Taean-eup. No-caddie play can be chosen and night rounds also operate."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ロイヤルリンクス1",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Taean-gun Taean-eup Bangok-gil 284",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "泰安郡"
+    },
+    "nearest_ic": {
+     "name": "海美IC（Haemi）"
+    }
+   },
+   "course": {
+    "course_names": "1コース18ホール（複合36ホールのうち）",
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施"
+   },
+   "fee": {
+    "weekday_text": "180,000ウォン（平日、正規料金）",
+    "weekend_text": "240,000ウォン（週末・祝日、正規料金）",
+    "basis": "1人・18ホールの正規料金です。インターネット会員は月別グリーンフィー表が適用されより安くなります。週末・祝日は4名が必須",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "ハウスキャディ150,000ウォン／組、インターンキャディ120,000ウォン／組"
+    },
+    "note": "正規料金は180,000/240,000ウォンです。公式料金表はインターネット会員の月別料金で運営されており、正規料金を直接確認できませんでした。",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前まで（利用規約基準）",
+    "open_cycle": "平日は3週間前の月曜09:00、週末は3週間前の土曜09:00に予約を開放します",
+    "notes": "週末・祝日は4名が必須です。ロイヤルリンクス2と同じ団地（36ホール）かどうかは確認できませんでした（公式開放周期が掲載されておらず、インターネットのリアルタイム予約・パッケージ予約で確認します）",
+    "parsed_cancel": {
+     "basis_text": [
+      "平日3日前・週末4日前まで",
+      "平日3日前・週末4日前まで"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "可能（セルフ、1組につき20,000ウォン追加）"
+    },
+    "two_player": {
+     "value": "2人プレーは不可"
+    },
+    "three_player": {
+     "value": "平日は3人プレーが可能（週末は4人料金）"
+    },
+    "cart_type": {
+     "value": "自動走行カート"
+    },
+    "mat": {
+     "value": "芝のティーで運営（3部はマット）"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前到着、20分前にスタート・カート待機"
+    },
+    "locker": {
+     "value": "あり（クラブハウス2階）"
+    },
+    "pace": {
+     "value": "ティーオフ7分間隔"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "あり（スタート広場の隣）"
+    },
+    "food": {
+     "value": "レストランを運営"
+    },
+    "snack_bar": {
+     "value": "6番ホール・15番ホールのティー横"
+    },
+    "locker_sauna": {
+     "value": "あり（クラブハウス2階）"
+    },
+    "lodging": {
+     "value": "客室パッケージを運営"
+    },
+    "other": {
+     "value": "違約情報照会・求人掲示板"
+    },
+    "night": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "予約時またはフロントで依頼",
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "泰安邑・盤谷里の36ホール団地の1コース（18ホール）です。キャディなしを選択でき、ナイトラウンドも運営しています。"
+   }
+  }
  }
 }

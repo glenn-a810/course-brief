@@ -453,13 +453,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
+   "weekday_min": 140000,
    "weekend_min": null,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%8F%AC%EC%B2%9C%EC%95%84%EB%8F%84%EB%8B%88%EC%8A%A4",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(예약 채널 최저가)",
+   "url": "https://inwon.kr/c/k455",
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중 최저가만 확인됐어요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -836,5 +837,325 @@
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Pocheon Adonis CC",
+    "address": "2499, Pocheon-ro, Sinbuk-myeon, Pocheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Sinbuk IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "East, West and Central, 9 holes each",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "2499, Pocheon-ro, Sinbuk-myeon, Pocheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "East",
+      "West",
+      "Central"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "East",
+       "course_name_2": "West",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "West",
+       "course_name_2": "Central",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Central",
+       "course_name_2": "East",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Inwon (lowest on booking channels)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The caddy fee has risen from 150,000 won to 160,000 won (from June 15, 2026)\n• Under-19s cannot enter, with or without a guardian"
+   },
+   "rental": {
+    "fee_text": "80,000–100,000 won depending on the brand",
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Private-team bookings can be cancelled until 17:00 four days before the round."
+    },
+    "open_cycle": "Bookings start at 09:00 on the same weekday three weeks before the round. Full members go first, with a second round of applications 17 days ahead."
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "A course operations team handles pace of play and caddy training and management."
+    },
+    "cart_type": {
+     "value": "Limousine carts are available."
+    },
+    "mat": {
+     "value": "Tee shots are from grass on every hole, without mats."
+    },
+    "locker": {
+     "value": "Lockers are available."
+    },
+    "dress": {
+     "value": "Improper attire such as shorts means you cannot play."
+    },
+    "cart_limousine": {
+     "value": "The limousine cart is 200,000 won per team."
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "You can stay at Adonis Hotel."
+    },
+    "closed_days": {
+     "value": "There is a winter closure in the coldest period; the dates are announced on the website."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ポチョンアドニスCC",
+    "address": "2499, Pocheon-ro, Sinbuk-myeon, Pocheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "シンブクIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "東・西・中 各9ホール",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "2499, Pocheon-ro, Sinbuk-myeon, Pocheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "東",
+      "西",
+      "中"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "東",
+       "course_name_2": "西",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "西",
+       "course_name_2": "中",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "中",
+       "course_name_2": "東",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "インワン（予約チャネル最安値）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "キャディフィが15万ウォンから16万ウォンに上がりました（2026年6月15日から）。\n• 満19歳未満は保護者同伴の有無にかかわらず入場できません"
+   },
+   "rental": {
+    "fee_text": "ブランドにより80,000〜100,000ウォン",
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "個人チームの予約はラウンド4日前の午後5時までキャンセルできます。"
+    },
+    "open_cycle": "ラウンド日の3週間前の同じ曜日午前9時から予約します。正会員が先で、17日前に2次受付を行います。"
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "競技運営チームが進行とキャディの教育・管理を担当します。"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営しています。"
+    },
+    "mat": {
+     "value": "マットなしで全ホール芝からティーショットします。"
+    },
+    "locker": {
+     "value": "ロッカーを運営しています。"
+    },
+    "dress": {
+     "value": "短パンなど服装が不適切な場合はラウンドできません。"
+    },
+    "cart_limousine": {
+     "value": "リムジンカートは1チーム200,000ウォンです。"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "アドニスホテルに宿泊できます。"
+    },
+    "closed_days": {
+     "value": "厳寒期の冬季クローズがあります。日程はホームページのお知らせで案内します。"
+    }
+   }
+  }
  }
 }

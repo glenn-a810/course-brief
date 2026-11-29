@@ -373,13 +373,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 90000.0,
-   "weekend_min": 140000.0,
-   "part1": null,
-   "part2": null,
+   "weekday_min": 70000,
+   "weekend_min": 120000,
+   "part1": "4.9만 ~ 24만",
+   "part2": "3.9만 ~ 21만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%82%A8%EC%97%AC%EC%A3%BC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -736,5 +737,291 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Namyeoju Public Golf Course",
+    "address": "532, Gayeo-ro, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Yeoju IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi",
+     "sigungu_name": "Yeoju-si"
+    }
+   },
+   "course": {
+    "course_names": "Maru, Nuri and Garam, 9 holes each",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "532, Gayeo-ro, Yeoju-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Maru",
+      "Nuri",
+      "Garam"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Maru",
+       "course_name_2": "Nuri",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Garam",
+       "course_name_2": "Maru",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Nuri",
+       "course_name_2": "Garam",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "A year-end and New Year discount event runs from 2026-12-14 to 2027-01-14\n• Green fees are announced weekly (the latest covers 12/07–12/13)",
+    "notices": {
+     "items": [
+      {
+       "title": "Year-end and New Year discount event"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "fee_text": "30,000 won for 18 holes",
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Bookings can be cancelled up to seven days before the play date; accumulating later cancellations brings penalties."
+    },
+    "open_cycle": "Applications are taken at 13:00 on the Monday three weeks before the play date."
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "Course marshals are on duty."
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "The restaurant sells Namyeoju hangover soup for 14,000 won."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ナムヨジュ公共ゴルフ場",
+    "address": "532, Gayeo-ro, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "ヨジュIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿",
+     "sigungu_name": "驪州市"
+    }
+   },
+   "course": {
+    "course_names": "マル・ヌリ・カラム 各9ホール",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "532, Gayeo-ro, Yeoju-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "マル",
+      "ヌリ",
+      "カラム"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "マル",
+       "course_name_2": "ヌリ",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "カラム",
+       "course_name_2": "マル",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "ヌリ",
+       "course_name_2": "カラム",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "送旧迎新割引イベントを2026-12-14〜2027-01-14に実施します。\n• 週単位でグリーンフィを案内します（最新は12/07〜12/13）",
+    "notices": {
+     "items": [
+      {
+       "title": "送旧迎新割引イベント"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "fee_text": "18ホール基準で30,000ウォン",
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "利用日の7日前まで予約をキャンセルできます。それ以降のキャンセルが重なると違約が適用されます。"
+    },
+    "open_cycle": "利用日の3週間前の月曜13時に予約を申請します。"
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "進行委員が常駐しています。"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までに到着する必要があります。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "食堂でナムヨジュの解酲湯を14,000ウォンで販売しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   }
+  }
  }
 }

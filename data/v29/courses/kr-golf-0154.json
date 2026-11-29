@@ -448,13 +448,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 80000.0,
-   "weekend_min": 150000.0,
-   "part1": null,
-   "part2": null,
+   "weekday_min": 80000,
+   "weekend_min": 130000,
+   "part1": "3.9만 ~ 31만",
+   "part2": "3.9만 ~ 44.8만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%8B%A0%EB%9D%BC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "확인 취소 Close 알펜시아리조트 호텔/콘도 분양회원의 그린피 결제 안내 레저플러스에서 알펜시아700GC를 이용하시는 KH강원개발의 알펜시아리조트 호텔/콘도 분양회원(이하 \"분양회원\")께 그린피 결제 등에 대해 안내 말씀 올립니다.",
@@ -833,5 +834,323 @@
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Silla Country Club",
+    "address": "84, Silla Green-gil, Buknae-myeon, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Dong-Yeoju IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi",
+     "sigungu_name": "Yeoju-si"
+    }
+   },
+   "course": {
+    "course_names": "East, West and South, 9 holes each",
+    "kga": {
+     "address": "84, Silla Green-gil, Buknae-myeon, Yeoju-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "East",
+      "West",
+      "South"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "East",
+       "course_name_2": "West",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "West",
+       "course_name_2": "South",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "South",
+       "course_name_2": "East",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "caddie": {
+     "text": "Per team (official website)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancelling within the penalty period incurs a cancellation charge."
+    },
+    "open_cycle": "First-come booking starts at 09:00 on the Monday four weeks before the round, one team per player per day."
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No caddy can be chosen."
+    },
+    "three_player": {
+     "value": "Three-player play is also possible."
+    },
+    "five_player": {
+     "value": "Five-player play is possible; book by phone, and limousine carts are first come, first served."
+    },
+    "cart_type": {
+     "value": "Pull carts are available."
+    },
+    "mat": {
+     "value": "Mat tee boxes are used on some holes."
+    },
+    "checkin": {
+     "value": "Be at your starting course 30 minutes before tee-off."
+    },
+    "dress": {
+     "value": "Shorts, collarless T-shirts and sandals are not allowed, nor is untidy attire."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "A practice range is operated."
+    },
+    "food": {
+     "value": "A restaurant is operated; you can eat before and after the round and coffee is free."
+    },
+    "night": {
+     "value": "Night rounds are offered."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "シンラカントリークラブ",
+    "address": "84, Silla Green-gil, Buknae-myeon, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "トンヨジュIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿",
+     "sigungu_name": "驪州市"
+    }
+   },
+   "course": {
+    "course_names": "東・西・南 各9ホール",
+    "kga": {
+     "address": "84, Silla Green-gil, Buknae-myeon, Yeoju-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "東",
+      "西",
+      "南"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "東",
+       "course_name_2": "西",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "西",
+       "course_name_2": "南",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "南",
+       "course_name_2": "東",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "caddie": {
+     "text": "1チーム（公式サイト案内）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "違約期間中のキャンセルには違約金が発生します。"
+    },
+    "open_cycle": "ラウンド日の4週間前の月曜午前9時から先着順で予約します。1名につき1日1チームまでです。"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフを選べます。"
+    },
+    "three_player": {
+     "value": "3名プレーも可能です。"
+    },
+    "five_player": {
+     "value": "5名プレーも可能です。電話で予約する必要があり、リムジンカートは先着順です。"
+    },
+    "cart_type": {
+     "value": "手引きカートを運営しています。"
+    },
+    "mat": {
+     "value": "一部のホールにマットティーボックスを運営しています。"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までにスタートコースに到着する必要があります。"
+    },
+    "dress": {
+     "value": "短パン・襟なしTシャツ・サンダルでは入場できず、だらしない服装も不可です。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "練習場を運営しています。"
+    },
+    "food": {
+     "value": "レストランを運営しています。ラウンド前後に食事ができ、コーヒーは無料です。"
+    },
+    "night": {
+     "value": "ナイターラウンドを運営しています。"
+    }
+   }
+  }
  }
 }

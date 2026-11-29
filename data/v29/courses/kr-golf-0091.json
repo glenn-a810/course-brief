@@ -134,13 +134,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 140000.0,
-   "weekend_min": 180000.0,
+   "weekday_min": 110000,
+   "weekend_min": 180000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%8D%AC%ED%9E%90cc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": {
@@ -680,5 +681,261 @@
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Sunhill G.C.",
+    "type": "Public course",
+    "address": "809, Unakcheonggye-ro, Jojong-myeon, Gapyeong-gun, Gyeonggi-do",
+    "region": {
+     "sido_name": "Gyeonggi-do",
+     "sigungu_name": "Gapyeong-gun",
+     "sido_short": "Gyeonggi"
+    },
+    "nearest_ic": {
+     "name": "Pocheon IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public course"
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "Category",
+       "value": "KRW 140,000–188,000 (tiered by time slot)"
+      },
+      {
+       "section": "Category",
+       "value": "KRW 190,000–247,000 (tiered by time slot)"
+      },
+      {
+       "section": "Sunhill caddie",
+       "value": "KRW 130,000"
+      },
+      {
+       "section": "Sunhill caddie",
+       "value": "KRW 150,000 (tiered by time slot)"
+      },
+      {
+       "section": "Electric cart rate (effective 31 September 2021)",
+       "value": "KRW 100,000 per team"
+      },
+      {
+       "section": "Club rental",
+       "value": "Non-Callaway / KRW 40,000 (18 holes)"
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick booking · Teepick Golf"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Weekday tee times open on the official website from 10:00 on the Tuesday four weeks ahead; popular slots close as soon as they open.",
+    "cancel_policy": {
+     "value": "Cancelling a weekend or holiday round 3–2 days ahead, or a weekday round 2 days ahead, costs 10% of the team fee; 1 day ahead 20%; same-day cancellation or no-show 30%."
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "20% one day ahead"
+      },
+      {
+       "text": "Cancelling a weekday round two days ahead is 10% of the team fee"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "Three players are charged the four-player rate"
+    },
+    "cart_type": {
+     "value": "Electric cart"
+    },
+    "locker": {
+     "value": "Available"
+    },
+    "pace": {
+     "value": "About 4 hours 30 minutes for 18 holes; tee times every 7 minutes"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Americano 9,000 won / makgeolli 15,000 won"
+    },
+    "lodging": {
+     "value": "Golf village"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Non-Callaway / KRW 40,000 (18 holes)"
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "2027 annual group booking recruitment closed",
+       "date": "2026-11-12"
+      },
+      {
+       "title": "November green fee guidance",
+       "date": "2026-10-29"
+      },
+      {
+       "title": "Special discount for online bookers",
+       "date": "2026-09-04"
+      },
+      {
+       "title": "Booking opening date change guidance",
+       "date": "2026-08-31"
+      },
+      {
+       "title": "Date established:",
+       "date": "2026-04-21"
+      }
+     ]
+    },
+    "unconfirmed": [
+     "Booking opening cycle not confirmed",
+     "Night (third-round) operation not confirmed",
+     "Collection limit (2026-11-27): the official website body could not be retrieved over HTTP (connection error)"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "サンヒルG.C",
+    "type": "大衆制",
+    "address": "京畿道 Gapyeong-gun Jojong-myeon Unakcheonggye-ro 809",
+    "region": {
+     "sido_name": "京畿道",
+     "sigungu_name": "加平郡",
+     "sido_short": "京畿"
+    },
+    "nearest_ic": {
+     "name": "Pocheon IC"
+    }
+   },
+   "course": {
+    "membership_type": "大衆制"
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "区分",
+       "value": "140,000〜188,000ウォン（時間帯別の差等料金）"
+      },
+      {
+       "section": "区分",
+       "value": "190,000〜247,000ウォン（時間帯別の差等料金）"
+      },
+      {
+       "section": "サンヒルキャディ",
+       "value": "130,000ウォン"
+      },
+      {
+       "section": "サンヒルキャディ",
+       "value": "150,000ウォン（時間帯別の差等料金）"
+      },
+      {
+       "section": "電動カート料金（2021年9月31日から適用）",
+       "value": "100,000ウォン/チーム当たり"
+      },
+      {
+       "section": "クラブレンタル",
+       "value": "キャロウェイ以外／40,000ウォン（18ホール基準）"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピック予約・ティーピックゴルフ"
+    }
+   },
+   "cancel": {
+    "open_cycle": "平日のティータイムは4週前の火曜10:00から公式サイトでオープン、人気時間帯はオープン直後に締切",
+    "cancel_policy": {
+     "value": "週末・祝日利用予定日の3〜2日前、平日2日前のキャンセルはチーム別利用料金の10％、1日前20％、当日キャンセル・ノーショーは30％です"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前20％"
+      },
+      {
+       "text": "平日2日前のキャンセルはチーム別利用料金の10％"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "3名は4名料金で入場"
+    },
+    "cart_type": {
+     "value": "電動カート"
+    },
+    "locker": {
+     "value": "運営あり"
+    },
+    "pace": {
+     "value": "18ホール4時間30分程度・ティーオフ7分間隔"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "アメリカーノ9,000ウォン／マッコリ15,000ウォン"
+    },
+    "lodging": {
+     "value": "ゴルフビレッジ"
+    },
+    "proshop": {
+     "value": "運営あり"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "キャロウェイ以外／40,000ウォン（18ホール基準）"
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "2027年 年団体募集締切",
+       "date": "2026-11-12"
+      },
+      {
+       "title": "11月グリーンフィ案内",
+       "date": "2026-10-29"
+      },
+      {
+       "title": "インターネット予約者特価割引",
+       "date": "2026-09-04"
+      },
+      {
+       "title": "予約オープン日変更案内",
+       "date": "2026-08-31"
+      },
+      {
+       "title": "制定日：",
+       "date": "2026-04-21"
+      }
+     ]
+    },
+    "unconfirmed": [
+     "予約オープン周期未確認",
+     "ナイター（3部）運営の有無未確認",
+     "収集限界（2026-11-27）：公式サイト本文をHTTP収集で取得できませんでした（接続エラー）"
+    ]
+   }
+  }
  }
 }

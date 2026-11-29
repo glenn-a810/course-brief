@@ -1308,13 +1308,19 @@ export function manwonLabel(n: number): string {
   return current === "ko" ? `${text}만` : `₩${text}만`;
 }
 
-/** 이용형태(데이터는 한국어) → 화면 언어 */
+/**
+ * 이용형태 → 화면 언어.
+ * 데이터는 한국어(`대중제`·`회원제`·`비회원제`)가 기본이지만, 화면 언어가 EN/JP 일 때는
+ * 구장 JSON 의 `i18n` 번역값(`Public course`·`Membership`·`会員制` 등)이 들어오므로
+ * 두 형태를 모두 같은 사전 라벨로 맞춘다(목록·상세의 배지와 필터 라벨이 어긋나지 않게).
+ */
 export function membership(value: string | null | undefined): string {
   if (!value) return "";
-  if (value === "대중제") return t("type.public");
-  if (value === "회원제") return t("type.member");
-  if (value === "비회원제") return t("type.nonmember");
-  return value;
+  const v = value.trim();
+  if (v === "대중제" || /^public/i.test(v) || v === "パブリック" || v === "パブリックコース") return t("type.public");
+  if (v === "회원제" || /^members/i.test(v) || v === "メンバーシップ" || v === "会員制") return t("type.member");
+  if (v === "비회원제" || /^non-?member/i.test(v) || v === "ビジター" || v === "非会員制") return t("type.nonmember");
+  return v;
 }
 
 /** 골프장이 쓴 한국어 원문을 그대로 보여 준다는 사실을 알리는 한 줄(한국어 화면에서는 빈 문자열) */

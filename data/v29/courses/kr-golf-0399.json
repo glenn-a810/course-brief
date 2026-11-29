@@ -228,11 +228,14 @@
   "resident": null,
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 140000,
-   "weekend_min": 180000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 110000,
+   "weekend_min": 135000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k423",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -554,5 +557,301 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Haevichi CC",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Namwon-eup Wonnim-ro 399beon-gil 319",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    }
+   },
+   "course": {
+    "course_names": "Members-only 18 holes (SKY, FARM) + public 18 holes (LAKE, VALLEY), 9 holes each, par 36",
+    "membership_type": "Members only + public",
+    "grass": {
+     "tee": "Bentgrass",
+     "fairway": "Bentgrass (rough: Korean zoysia)",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Haevichi Jeju",
+     "nine_hole_courses": [
+      "Sky",
+      "Palm",
+      "Lake",
+      "Valley"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Members-only KRW 200,000 / public KRW 170,000 (self KRW 180,000)",
+    "weekend_text": "Members-only KRW 240,000 / public KRW 210,000 (self KRW 220,000)",
+    "basis": "Per person, 18 holes, non-member. The members-only course (Sky–Palm) includes individual consumption tax and the public course (Lake–Valley) includes VAT",
+    "tax_included": "Members-only rates include individual consumption tax and public rates include VAT",
+    "cart": {
+     "text": "Two players KRW 60,000, three players KRW 90,000, four players KRW 100,000 (18 holes, by group size)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team / driving caddie KRW 90,000"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Weekday entries can be cancelled up to three days before; at weekends and on public holidays a penalty applies from three days before",
+    "open_cycle": "Non-members open from the second Tuesday of the month two months before (the next day if a holiday). Members from Wednesday 13 weeks before",
+    "notes": "Arrive and register yourself 30 minutes before tee-off",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "At weekends and on public holidays a penalty applies from three days before"
+      }
+     ],
+     "basis_text": [
+      "Weekday entries can be cancelled up to three days before"
+     ],
+     "penalty_text": [
+      "At weekends and on public holidays a penalty applies from three days before"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Two months before"
+      }
+     ],
+     "text": "Non-members open from the second Tuesday of the month two months before (the next day if a holiday). Members from Wednesday 13 weeks before"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Available (Lake–Valley only, per information valid to late 2026)"
+    },
+    "two_player": {
+     "value": "Available (weekdays, member basis)"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "five_player": {
+     "value": "Available (Sky–Palm only, two carts and two caddies)"
+    },
+    "marshal_caddie": {
+     "value": "Driving caddie KRW 90,000"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "Haevichi Hotel & Resort"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The 2025–26 season operates year-round",
+    "course_notes": "26.9 km in a straight line from Jeju Airport. Fees and bookings are split between the members-only Sky and Farm courses and the public Lake and Valley courses. At 300 m above sea level it is the closest to Hallasan, with wide fairways and four courses of different character; reviews mention strong winds on some days."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ヘビチCC",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Namwon-eup Wonnim-ro 399beon-gil 319",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップ18ホール（SKY・FARM）＋パブリック18ホール（LAKE・VALLEY）、各9ホールパー36",
+    "membership_type": "メンバーシップ＋パブリック",
+    "grass": {
+     "tee": "ベントグラス",
+     "fairway": "ベントグラス（ラフ：コウライ芝）",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "ヘビチ済州",
+     "nine_hole_courses": [
+      "スカイ",
+      "パーム",
+      "レイク",
+      "バレー"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "メンバーシップ200,000ウォン／パブリック170,000ウォン（セルフ180,000ウォン）",
+    "weekend_text": "メンバーシップ240,000ウォン／パブリック210,000ウォン（セルフ220,000ウォン）",
+    "basis": "1人・18ホール・ビジター基準。メンバー制（スカイ〜パーム）は個別消費税が、パブリック（レイク〜バレー）は付加価値税が含まれます",
+    "tax_included": "メンバー制は個別消費税、パブリックはVATが含まれます",
+    "cart": {
+     "text": "2名60,000ウォン・3名90,000ウォン・4名100,000ウォン（18ホール、人数別）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組／ドライビングキャディ90,000ウォン"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日入場は3日前までキャンセルでき、週末・祝日は3日前から違約手数料が付きます",
+    "open_cycle": "ビジターは2か月前の第2火曜に開放（休日の場合は翌日）。会員は13週間前の水曜",
+    "notes": "ティーオフ30分前到着・本人登録",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "週末・祝日は3日前から違約手数料が付きます"
+      }
+     ],
+     "basis_text": [
+      "平日入場は3日前までキャンセルできます"
+     ],
+     "penalty_text": [
+      "週末・祝日は3日前から違約手数料が付きます"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2か月前"
+      }
+     ],
+     "text": "ビジターは2か月前の第2火曜に開放（休日の場合は翌日）。会員は13週間前の水曜"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "可能（レイク〜バレーのみ、2026年末までの案内）"
+    },
+    "two_player": {
+     "value": "可能（平日、会員基準）"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "five_player": {
+     "value": "可能（スカイ〜パームのみ、カート2台・キャディ2名）"
+    },
+    "marshal_caddie": {
+     "value": "ドライビングキャディ90,000ウォン"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "ヘビチホテル＆リゾート"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2025-26シーズンは年中無休で運営します",
+    "course_notes": "済州空港から直線26.9kmです。メンバー制のスカイ・ファームとパブリックのレイク・バレーで料金・予約が分かれて運営されています。標高300mで漢拏山に最も近く、フェアウェイが広く、4コースの性格がそれぞれ異なり、風が強い日があるとのレビューがあります。"
+   }
+  }
  }
 }

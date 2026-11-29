@@ -161,11 +161,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 89000,
-   "weekend_min": 348000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 58000,
+   "weekend_min": 78000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k245",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -552,5 +555,303 @@
   "facility": 0.4,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gyeongnam Sky View CC",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Hamyang-gun Seosang-myeon Soro-gil 226",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Hamyang-gun"
+    },
+    "nearest_ic": {
+     "name": "Seosang IC"
+    }
+   },
+   "course": {
+    "course_names": "IN 9 holes + OUT 9 holes, 6,276 m in total (shortest 5,965 m)",
+    "membership_type": "Public",
+    "grass": {
+     "fairway": "Korean zoysia"
+    },
+    "kga": {
+     "name": "Sky View"
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 79,000–99,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 99,000–119,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member, lowest to highest by time slot and season (official fee table of 2026-11-01). Weekday minimum is on the low side among Gyeongnam 18-hole courses",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 4 players, 5-seat)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 18-hole booking cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays (penalty per team)\n• 2–3 days before: a 2-month booking ban and 10% of the fee\n• One day before: 3 months and 20% · on the day or cancellation of a remaining booking: 6 months and 30%"
+    },
+    "open_cycle": "Online booking 24 hours a year round. From 09:00 every Monday six weeks ahead, one week (Monday to Sunday) opens six weeks later.",
+    "notes": "Open year-round",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before: 3 months and 20% · on the day or cancellation of a remaining booking: 6 months and 30%"
+      },
+      {
+       "text": "2–3 days before: a 2-month booking ban and 10% of the fee"
+      }
+     ],
+     "basis_text": [
+      "18-hole booking cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays",
+      "18-hole booking cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays"
+     ],
+     "penalty_text": [
+      "2–3 days before: a 2-month booking ban and 10% of the fee",
+      "One day before: 3 months and 20% · on the day or cancellation of a remaining booking: 6 months and 30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Six weeks before"
+      },
+      {
+       "text": "Monday six weeks later"
+      }
+     ],
+     "text": "Online booking 24 hours a year round. From 09:00 every Monday six weeks ahead, one week (Monday to Sunday) opens six weeks later."
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible (only three to four players, weekdays and weekends)"
+    },
+    "three_player": {
+     "value": "Three or four players may play"
+    },
+    "five_player": {
+     "value": "Not possible"
+    },
+    "marshal_caddie": {
+     "value": "One field manager assigned per team of four (accompanies the bags after the round)"
+    },
+    "cart_type": {
+     "value": "5-seat electric cart"
+    },
+    "bagdrop": {
+     "value": "Yes — after the round the field manager loads your golf bag into your car (bring your car key)"
+    },
+    "checkin": {
+     "value": "Wait at the plaza 15 minutes before the booked tee time"
+    },
+    "locker": {
+     "value": "Available (opened after club procedure if the PIN is lost)"
+    },
+    "pace": {
+     "value": "Removal for intentional delay of play"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Main dining room on site"
+    },
+    "lodging": {
+     "value": "Golf tel on site (twin, quad and field-view quad rooms)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "Open year-round"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "Mountainous with ups and downs and fairly fast greens. Lakes and bunkers are placed around the course. Difficulty feels above intermediate for its length"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "慶南スカイビューCC",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Hamyang-gun Seosang-myeon Soro-gil 226",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "咸陽郡"
+    },
+    "nearest_ic": {
+     "name": "西上IC（Seosang）"
+    }
+   },
+   "course": {
+    "course_names": "IN 9ホール＋OUT 9ホール、計6,276m（最短5,965m）",
+    "membership_type": "パブリック",
+    "grass": {
+     "fairway": "コウライ芝"
+    },
+    "kga": {
+     "name": "スカイビュー"
+    }
+   },
+   "fee": {
+    "weekday_text": "79,000〜99,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "99,000〜119,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター、時間帯・シーズン別の最低〜最高（2026-11-01公式料金表）。慶南の18ホールゴルフ場の中では平日最低価格が低めです",
+    "cart": {
+     "text": "100,000ウォン／組（4名1台、5人乗り）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 18ホール予約キャンセル：平日3日前・週末・祝日4日前まで（違約金は組あたり）\n• 2〜3日前：2か月の予約禁止・利用料金10%\n• 1日前：3か月・20%・当日・残り予約のキャンセル：6か月・30%"
+    },
+    "open_cycle": "インターネット予約は年中24時間。6週間前の毎週月曜午前9時から6週間後の月曜〜日曜1週間分を開放。",
+    "notes": "年中無休",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前：3か月・20%・当日・残り予約のキャンセル：6か月・30%"
+      },
+      {
+       "text": "2〜3日前：2か月の予約禁止・利用料金10%"
+      }
+     ],
+     "basis_text": [
+      "18ホール予約キャンセル：平日3日前・週末・祝日4日前まで",
+      "18ホール予約キャンセル：平日3日前・週末・祝日4日前まで"
+     ],
+     "penalty_text": [
+      "2〜3日前：2か月の予約禁止・利用料金10%",
+      "1日前：3か月・20%・当日・残り予約のキャンセル：6か月・30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "6週間前"
+      },
+      {
+       "text": "6週間後の月曜日"
+      }
+     ],
+     "text": "インターネット予約は年中24時間。6週間前の毎週月曜午前9時から6週間後の月曜〜日曜1週間分を開放。"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可（平日・週末とも3〜4名のみ可能）"
+    },
+    "three_player": {
+     "value": "3〜4名でプレーできます"
+    },
+    "five_player": {
+     "value": "不可"
+    },
+    "marshal_caddie": {
+     "value": "4名1組にフィールドマネージャー1名を配置（ラウンド後のゴルフバッグ運搬に同行）"
+    },
+    "cart_type": {
+     "value": "5人乗り電動カート"
+    },
+    "bagdrop": {
+     "value": "あり — ラウンド後、フィールドマネージャーがゴルフバッグを車に積んでくれます（車のキーをお持ちください）"
+    },
+    "checkin": {
+     "value": "ティーオフ予約15分前に広場で待機"
+    },
+    "locker": {
+     "value": "あり（暗証番号を紛失した場合はクラブ手続き後に開放）"
+    },
+    "pace": {
+     "value": "故意の進行遅延時は退場"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "大食堂を運営"
+    },
+    "lodging": {
+     "value": "ゴルフテルを運営（2人部屋・4人部屋・フィールドビュー4人部屋）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "年中無休"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "山岳地形でアップダウンがあり、グリーンスピードは速めです。湖とバンカーを配置しています。距離の割に体感難易度は中級以上です"
+   }
+  }
  }
 }

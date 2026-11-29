@@ -246,11 +246,14 @@
   "resident": null,
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 135000,
-   "weekend_min": 155000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 105000,
+   "weekend_min": 135000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k373",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -573,5 +576,305 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Cypress Golf",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Beonyeong-ro 2300",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    }
+   },
+   "course": {
+    "course_names": "Members-only 18 holes (West, North) + public 18 holes (South, East). Four 9-hole courses (West/North/East/South)",
+    "membership_type": "Members only + public",
+    "grass": {
+     "tee": "Bentgrass",
+     "fairway": "Bentgrass (rough: KBG and Siesta mix)",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Cypress",
+     "nine_hole_courses": [
+      "West",
+      "North",
+      "East",
+      "South"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Members-only KRW 200,000 (Fri KRW 220,000) / public KRW 170,000 (Fri KRW 185,000)",
+    "weekend_text": "Members-only KRW 240,000 / public KRW 210,000",
+    "basis": "Per person, 18 holes, non-member. Members-only rates include individual consumption tax",
+    "tax_included": "Included for members-only / separate for public",
+    "cart": {
+     "text": "KRW 100,000 per team (five players KRW 110,000)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (five players KRW 180,000)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "In bad weather settlement is by hole (based on whether a tee shot was played). Refunds at the player's discretion are not possible",
+    "open_cycle": "Standard: opens 09:00 Monday eight weeks before, one week at a time",
+    "notes": "With three players the four-player green fee applies and a no-show is charged 100%; two players are difficult",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday eight weeks before"
+      }
+     ],
+     "text": "Standard: opens 09:00 Monday eight weeks before, one week at a time"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible"
+    },
+    "three_player": {
+     "value": "Available (four-player green fee when three enter)"
+    },
+    "five_player": {
+     "value": "Available (cart KRW 110,000, caddie KRW 180,000)"
+    },
+    "checkin": {
+     "value": "Arrive by 30 minutes before the booking time"
+    },
+    "locker": {
+     "value": "Locker room on site"
+    },
+    "pace": {
+     "value": "18 holes in 4 hours 20 minutes"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Café and lounge"
+    },
+    "snack_bar": {
+     "value": "Café and lounge"
+    },
+    "lodging": {
+     "value": "Cypress Golf Tel and CYPRESS Village"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "None (closures for club reasons are announced in advance)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The 2025–26 season operates year-round",
+    "course_notes": "Designed by Dye and opened in December 2006. It is a long 18-hole 7,213 yd course with elevation changes within 50 m. Eleven bridges, 13 lakes, seven oreum (volcanic hills) and cedar forest block the wind, keeping it comfortable even in winter. An 18-hole round takes 4 hours 20 minutes at 7-minute intervals, with no regular closing."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "サイプレスゴルフ",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Beonyeong-ro 2300",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップ18ホール（西・北）＋パブリック18ホール（南・東）。9ホールコース4本（West/North/East/South）",
+    "membership_type": "メンバーシップ＋パブリック",
+    "grass": {
+     "tee": "ベントグラス",
+     "fairway": "ベントグラス（ラフ：KBG・シエスタ混合）",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "サイプレス",
+     "nine_hole_courses": [
+      "西",
+      "北",
+      "東",
+      "南"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "メンバーシップ200,000ウォン（金220,000）／パブリック170,000ウォン（金185,000）",
+    "weekend_text": "メンバーシップ240,000ウォン／パブリック210,000ウォン",
+    "basis": "1人・18ホール・ビジター基準。メンバー制料金には個別消費税が含まれます",
+    "tax_included": "メンバーシップ込み／パブリック別途",
+    "cart": {
+     "text": "100,000ウォン／組（5名110,000ウォン）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（5名180,000ウォン）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "悪天候時はホール別に精算します（ティーショットの有無基準）。プレーヤーの判断による返金はできません",
+    "open_cycle": "一般：8週間前の月曜9時開放、1週間単位の予約",
+    "notes": "3名入場なら4人グリーンフィーで、ノーショーは100%、2名は難しいです",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8週間前の月曜日"
+      }
+     ],
+     "text": "一般：8週間前の月曜9時開放、1週間単位の予約"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可"
+    },
+    "three_player": {
+     "value": "可能（3名入場時は4人グリーンフィー）"
+    },
+    "five_player": {
+     "value": "可能（カート110,000ウォン・キャディ180,000ウォン）"
+    },
+    "checkin": {
+     "value": "予約時間30分前までに到着"
+    },
+    "locker": {
+     "value": "ロッカーを運営"
+    },
+    "pace": {
+     "value": "18ホール4時間20分"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "カフェ・ラウンジ"
+    },
+    "snack_bar": {
+     "value": "カフェ・ラウンジ"
+    },
+    "lodging": {
+     "value": "サイプレスゴルフテル・CYPRESSヴィレッジ"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "なし（クラブ都合による休場は事前通告）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2025-26シーズンは年中無休で運営します",
+    "course_notes": "Dye設計で2006年12月に開場しました。18ホール7,213ydの長いコースで、標高差は50m以内です。11の橋と13の湖、7つのオルム（火山丘）と杉林が風を遮り、冬でも快適です。18ホールは4時間20分、7分間隔で、定期休場はありません。"
+   }
+  }
  }
 }

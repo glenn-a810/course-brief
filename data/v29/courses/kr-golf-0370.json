@@ -155,11 +155,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 96000,
-   "weekend_min": 166000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 60000,
+   "weekend_min": 60000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k298",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -474,5 +477,263 @@
   "facility": 0.6,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Yangsan Country Club",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Yangsan-si Sangbung-myeon Chunglyeol-ro 687",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Yangsan-si"
+    },
+    "nearest_ic": {
+     "name": "Yangsan IC"
+    }
+   },
+   "course": {
+    "course_names": "Nuri, Gaon and Maru 9 holes each",
+    "membership_type": "Public",
+    "night_light": "All 27 holes are floodlit, so night rounds are available (also operating in November 2026)",
+    "grass": {
+     "fairway": "Korean zoysia"
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 160,000 (non-member, 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 190,000 (Saturday, Sunday and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-10-05)",
+    "cart": {
+     "text": "KRW 90,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 140,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation without penalty by 17:00 three days before on weekdays and four days before at weekends",
+    "open_cycle": "Opens 09:00 on the same weekday three weeks before the play date (21 days) — Monday to Sunday and public holidays alike",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation without penalty by 17:00 three days before on weekdays and four days before at weekends",
+      "Cancellation without penalty by 17:00 three days before on weekdays and four days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3 weeks ahead"
+      }
+     ],
+     "text": "Opens 09:00 on the same weekday three weeks before the play date (21 days) — Monday to Sunday and public holidays alike"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Available — two-player rounds are also possible in the night third round"
+    },
+    "three_player": {
+     "value": "Teams of three cannot use group discounts"
+    },
+    "cart_type": {
+     "value": "Limousine cart"
+    },
+    "checkin": {
+     "value": "Complete entry 30 minutes before tee-off and depart by 10 minutes before"
+    },
+    "locker": {
+     "value": "Locker room and sauna on site"
+    },
+    "sauna": {
+     "value": "Available · locker room and sauna also on site"
+    },
+    "dress": {
+     "value": "Excessive betting and clothing that discomforts others may restrict use"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Available"
+    },
+    "food": {
+     "value": "Restaurant"
+    },
+    "locker_sauna": {
+     "value": "Locker room and sauna"
+    },
+    "lodging": {
+     "value": "Benikea Yangsan Hotel discount on lodging (60–40%)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "night": {
+     "value": "All 27 holes are floodlit, so night rounds are available (also operating in November 2026)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "All courses face south, so play is possible in every season. The Nuri course has gentle fairways but strong elevation changes from tee to green, and the Gaon course is laid out around a valley. Local resident and women's discounts are available"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "梁山カントリークラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Yangsan-si Sangbung-myeon Chunglyeol-ro 687",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "梁山市"
+    },
+    "nearest_ic": {
+     "name": "梁山IC（Yangsan）"
+    }
+   },
+   "course": {
+    "course_names": "ヌリ・ガオン・マル 各9ホール",
+    "membership_type": "パブリック",
+    "night_light": "27ホールすべてに照明がありナイトラウンドを実施（2026年11月も営業）",
+    "grass": {
+     "fairway": "コウライ芝"
+    }
+   },
+   "fee": {
+    "weekday_text": "160,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "190,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-10-05公式料金表）",
+    "cart": {
+     "text": "90,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "140,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前17:00まで違約なしでキャンセル",
+    "open_cycle": "プレー日の3週間前の該当曜日（21日前）09:00に開放 — 月〜日・祝日同様",
+    "parsed_cancel": {
+     "basis_text": [
+      "平日3日前・週末4日前17:00まで違約なしでキャンセル",
+      "平日3日前・週末4日前17:00まで違約なしでキャンセル"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前"
+      }
+     ],
+     "text": "プレー日の3週間前の該当曜日（21日前）09:00に開放 — 月〜日・祝日同様"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "可能 — 3部ナイトでは2人プレーもできます"
+    },
+    "three_player": {
+     "value": "3名のチームは団体割引を適用できません"
+    },
+    "cart_type": {
+     "value": "リムジンカート"
+    },
+    "checkin": {
+     "value": "Tee-off 30分前までに入場完了、10分前までに出発"
+    },
+    "locker": {
+     "value": "ロッカールームとサウナを運営"
+    },
+    "sauna": {
+     "value": "あり・ロッカールームとサウナもあり"
+    },
+    "dress": {
+     "value": "過度な賭け・他人に不快感を与える服装は利用制限"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "あり"
+    },
+    "food": {
+     "value": "レストラン"
+    },
+    "locker_sauna": {
+     "value": "ロッカールーム・サウナ"
+    },
+    "lodging": {
+     "value": "ベニキア梁山ホテルの宿泊割引（60〜40%）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "night": {
+     "value": "27ホールすべてに照明がありナイトラウンドを実施（2026年11月も営業）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "全コースが南向きのため四季を通じてラウンドできます。ヌリコースはフェアウェイが緩やかですがティー〜グリーンの起伏が強く、ガオンコースは渓谷の周辺に配置されています。地域住民・女性割引もあります"
+   }
+  }
  }
 }

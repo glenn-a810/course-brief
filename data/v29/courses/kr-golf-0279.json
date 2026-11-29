@@ -310,7 +310,17 @@
   },
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 40000,
+   "weekend_min": 59000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k465",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요. 9홀 코스라 18홀 요금과 바로 비교하기는 어려워요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요",
@@ -599,5 +609,273 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Boryeong Base CC",
+    "type": "Public",
+    "address": "Chungcheongnam-do Boryeong-si Ongmabeot-gil 10",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Boryeong-si"
+    },
+    "nearest_ic": {
+     "name": "Muchangpo IC"
+    }
+   },
+   "course": {
+    "course_names": "9 holes, two greens — 18-hole rounds",
+    "membership_type": "Public",
+    "night_light": "Open for twilight/night rounds — third round KRW 69,000–89,000"
+   },
+   "fee": {
+    "weekday_text": "Monday to Thursday KRW 89,000–109,000 / Friday KRW 99,000–129,000 (November regular rates, per person, 18 holes, by time slot)",
+    "weekend_text": "Sat and public holidays KRW 119,000–149,000 / Sunday KRW 109,000–129,000 (November regular rates)",
+    "basis": "• Basis: per person, 18 holes, November regular rate (highest price of the day)\n• Online registration required (KRW 10,000 extra without it)\n• Three-player rounds +KRW 10,000 on weekdays, +KRW 15,000 at weekends\n• December green fees are separate per the official notice of 2026-10-19 (fee.december_2026)",
+    "cart": {
+     "text": "KRW 100,000 per team (up to 4 players) / KRW 130,000 (5 players)"
+    },
+    "caddie": {
+     "text": "• House caddie KRW 150,000 per team (same for rounds 1–3, KRW 220,000 for five players)\n• Senior caddie KRW 100,000\n• Self (no caddie) KRW 120,000",
+     "note": "Night caddie fee house caddie rounds 1, 2 and 3 (night) all KRW 150,000"
+    },
+    "note": "• Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong)\n• Boryeong Base condominium on site\n• Three players add KRW 10,000 on weekdays and KRW 15,000 at weekends; for five players please call",
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancelling by internet or phone by 17:00 four days before, excluding the booking day, carries no penalty. Penalty rules apply from three days before.",
+    "notes": "• One caddie per team of four\n• For five-player rounds please call\n• The KRW 10,000 weekday and KRW 15,000 weekend surcharge for three players could not be confirmed (no booking opening cycle is published, so it is checked through live booking on the website or with the booking desk)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Cancelling by internet or phone by 17:00 four days before, excluding the booking day, carries no penalty. Penalty rules apply from three days before."
+      },
+      {
+       "text": "Cancelling by internet or phone by 17:00 four days before, excluding the booking day, carries no penalty. Penalty rules apply from three days before."
+      }
+     ],
+     "penalty_text": [
+      "Cancelling by internet or phone by 17:00 four days before, excluding the booking day, carries no penalty. Penalty rules apply from three days before.",
+      "Cancelling by internet or phone by 17:00 four days before, excluding the booking day, carries no penalty. Penalty rules apply from three days before."
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No caddie at certain times and on certain courses (KRW 20,000 extra per team)"
+    },
+    "three_player": {
+     "value": "Available (KRW 10,000 extra on weekdays, KRW 15,000 at weekends)"
+    },
+    "five_player": {
+     "value": "Available (enquire by phone)"
+    },
+    "cart_type": {
+     "value": "5-seat cart"
+    },
+    "cart_entry": {
+     "value": "Cannot enter the fairway; leaving the cart path and driving the wrong way are prohibited"
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off"
+    },
+    "sauna": {
+     "value": "Available (notice of repair work on the men's cold bath)"
+    },
+    "pace": {
+     "value": "In self (no-caddie) rounds, players who disrupt the flow by delaying play are removed after two warnings"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Practice putting green"
+    },
+    "snack_bar": {
+     "value": "The start house sells light meals and drinks"
+    },
+    "lodging": {
+     "value": "Boryeong Base condominium"
+    },
+    "other": {
+     "value": "Pro shop, convenience store and pool"
+    },
+    "night": {
+     "value": "Open for twilight/night rounds — third round KRW 69,000–89,000"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Recruiting an operator for the clubhouse pro shop\n• Repair work on the men's sauna cold bath",
+    "course_notes": "A 9-hole, two-green course in the Okmasan foothills of Boryeong played as 18 holes (the 9-hole facility has two greens). Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong and so on).",
+    "alert": {
+     "summary": "Normal operation in winter too — December and January green fees announced one after the other",
+     "detail": "After December, January 2026 green fees were also announced, and there is no winter closure notice."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "保寧ベースCC",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Boryeong-si Ongmabeot-gil 10",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "保寧市"
+    },
+    "nearest_ic": {
+     "name": "武昌浦IC（Muchangpo）"
+    }
+   },
+   "course": {
+    "course_names": "9ホール・2グリーン — 18ホールラウンド",
+    "membership_type": "パブリック",
+    "night_light": "ナイト3部を実施 — 3部69,000〜89,000ウォン"
+   },
+   "fee": {
+    "weekday_text": "月〜木89,000〜109,000ウォン／金99,000〜129,000ウォン（11月正規料金、1人・18ホール、時間帯別）",
+    "weekend_text": "土・祝日119,000〜149,000ウォン／日109,000〜129,000ウォン（11月正規料金）",
+    "basis": "• 基準：1人・18ホール 11月の正規料金（時間帯最高価格基準）\n• インターネット会員登録必須（未登録は10,000ウォン追加）\n• 3人プレーは平日＋10,000ウォン・週末＋15,000ウォン\n• 12月のグリーンフィーは2026-10-19の公式告知で別途（fee.december_2026）",
+    "cart": {
+     "text": "100,000ウォン／組（4名以下）／130,000ウォン（5名）"
+    },
+    "caddie": {
+     "text": "• ハウスキャディ150,000ウォン／組（1・2・3部共通、5名は220,000ウォン）\n• シニアキャディ100,000ウォン\n• セルフ（キャディなし）120,000ウォン",
+     "note": "ナイトキャディフィー ハウスキャディ1・2部・3部（ナイト）ともに150,000ウォン"
+    },
+    "note": "• 大英ベース系列（モカCC・大英ヒルズ・アルプス大英）\n• 保寧ベースコンドミニアムが併設\n• 3名は平日1万・週末1万5千ウォン追加、5名は電話でお問い合わせください",
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "予約日を除く4日前17:00までにインターネット・電話でキャンセルすれば違約はありません。3日前から違約規定を適用します",
+    "notes": "• キャディは1組（4名）に1名\n• 5人プレーは電話でお問い合わせください\n• 3人プレーの平日1万ウォン・週末1万5千ウォンの追加は確認できませんでした（公式の予約開放周期が掲載されておらず、ホームページ・予約窓口のリアルタイム予約で確認します）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "予約日を除く4日前17:00までにインターネット・電話でキャンセルすれば違約はありません。3日前から違約規定を適用します"
+      },
+      {
+       "text": "予約日を除く4日前17:00までにインターネット・電話でキャンセルすれば違約はありません。3日前から違約規定を適用します"
+      }
+     ],
+     "penalty_text": [
+      "予約日を除く4日前17:00までにインターネット・電話でキャンセルすれば違約はありません。3日前から違約規定を適用します",
+      "予約日を除く4日前17:00までにインターネット・電話でキャンセルすれば違約はありません。3日前から違約規定を適用します"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "一部の時間・コースのみキャディなし（1組につき20,000ウォン追加）"
+    },
+    "three_player": {
+     "value": "可能（平日1万・週末1.5万ウォン追加）"
+    },
+    "five_player": {
+     "value": "可能（お電話でお問い合わせください）"
+    },
+    "cart_type": {
+     "value": "5人乗りカート"
+    },
+    "cart_entry": {
+     "value": "フェアウェイには入れず、カート道の逸脱と逆走は禁止です"
+    },
+    "checkin": {
+     "value": "ティーアップ30分前到着"
+    },
+    "sauna": {
+     "value": "あり（男性冷水浴槽の補修工事のお知らせ）"
+    },
+    "pace": {
+     "value": "セルフ（キャディなし）ラウンドで進行遅延などで流れを妨げる場合、2回の警告で退場"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "パッティング練習グリーン"
+    },
+    "snack_bar": {
+     "value": "スタートハウスで軽食と飲み物を販売"
+    },
+    "lodging": {
+     "value": "保寧ベースコンドミニアム"
+    },
+    "other": {
+     "value": "プロショップ・コンビニ・プール"
+    },
+    "night": {
+     "value": "ナイト3部を実施 — 3部69,000〜89,000ウォン"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "クラブハウスプロショップの運営者募集\n• 男性サウナ冷水浴槽の補修工事",
+    "course_notes": "保寧・玉馬山麓の9ホール2グリーンコースで18ホールをラウンドします（9ホール施設を2グリーンで運営）。大英ベース系列（モカCC・大英ヒルズ・アルプス大英などのグループ）です。",
+    "alert": {
+     "summary": "冬も通常営業です — 12月・1月のグリーンフィーを続けて告知しました",
+     "detail": "12月に続いて2026年1月のグリーンフィーも告知され、冬季休場の告知はありません。"
+    }
+   }
+  }
  }
 }

@@ -137,12 +137,13 @@
   "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 80000,
-   "weekend_min": 100000,
-   "part1": null,
-   "part2": null,
+   "weekend_min": 190000,
+   "part1": "5만 ~ 23만",
+   "part2": "3만 ~ 24만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%84%B1cc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -476,5 +477,209 @@
   "facility": 0.2,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Hwaseong Golf Club",
+    "address": "1393-27, Hwaseong-ro, Namyang-eup, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Yangno IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "grass": {
+     "green": "Bentgrass"
+    }
+   },
+   "fee": {
+    "note": "Rate for one 9-hole round",
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "First-half December rates are posted\n• Rates are announced monthly in first and second halves, and 2027 annual groups are being recruited",
+    "notices": {
+     "items": [
+      {
+       "title": "December 2026 first-half rates"
+      },
+      {
+       "title": "November 2026 second-half rates"
+      },
+      {
+       "title": "November 2026 first-half rates"
+      },
+      {
+       "title": "2027 Hwaseong Golf Club annual group recruitment"
+      },
+      {
+       "title": "October 2026 rate notice"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancelling by 17:00 three days before on weekdays or four days before at weekends carries no penalty; after the deadline penalties and booking restrictions apply."
+    },
+    "notes": "The final cancellation and penalty terms may differ from what the booking channel states, so please check before booking."
+   },
+   "ops": {
+    "mat": {
+     "value": "Every hole has mat tee boxes."
+    },
+    "locker": {
+     "value": "Lockers and showers are available, though extensive tattoos restrict entry."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a driving range and a putting green."
+    },
+    "other": {
+     "value": "There is a putting green and a driving range."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "華城ゴルフクラブ",
+    "address": "1393-27, Hwaseong-ro, Namyang-eup, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "ヤンノIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "grass": {
+     "green": "ベントグラス"
+    }
+   },
+   "fee": {
+    "note": "9ホール1回基準の料金",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12月前半の料金を案内します。\n• 毎月前半・後半に分けて料金を案内し、2027年の年間団体も募集しています",
+    "notices": {
+     "items": [
+      {
+       "title": "2026年12月 前半料金案内"
+      },
+      {
+       "title": "2026年11月 後半料金案内"
+      },
+      {
+       "title": "2026年11月 前半料金案内"
+      },
+      {
+       "title": "2027年 華城ゴルフクラブ年間団体募集"
+      },
+      {
+       "title": "2026年10月 料金案内"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "平日3日前、週末4日前の17時までのキャンセルは違約金なしです。期限を過ぎると違約金と予約制限が適用されます。"
+    },
+    "notes": "最終的なキャンセル・違約条件は予約チャネルの案内と異なる場合があるため、予約前にご確認ください。"
+   },
+   "ops": {
+    "mat": {
+     "value": "全ホールにマットティーボックスを運営しています。"
+    },
+    "locker": {
+     "value": "ロッカーとシャワールームを利用できます。ただし過度なタトゥーは入場が制限されます。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジとパッティング練習グリーンがあります。"
+    },
+    "other": {
+     "value": "パッティング練習グリーンとドライビングレンジがあります。"
+    }
+   }
+  }
  }
 }

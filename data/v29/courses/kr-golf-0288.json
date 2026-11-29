@@ -214,11 +214,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 90000,
-   "weekend_min": 140000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 60000,
+   "weekend_min": 110000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k389",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -517,5 +520,263 @@
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Marron Country Club",
+    "type": "Public",
+    "address": "Chungcheongnam-do Dongnam-gu, Cheonan-si Dongnam-gu Bung-myeon Napan5gil 74",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Dongnam-gu, Cheonan-si"
+    },
+    "nearest_ic": {
+     "name": "Buk-Cheonan IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes",
+    "membership_type": "Public",
+    "grass": {
+     "green": {
+      "value": "Bentgrass"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 183,000–183,000 (weekdays, 18 holes internet member)",
+    "weekend_text": "KRW 242,000–242,000 (Sat and public holidays, 18 holes internet member)",
+    "basis": "Range of published regular rates that Wondergolf collected from each course's official fee table (collected October 2026). Rates differ by day, time slot and season, so they are shown as lowest to highest",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 160,000 per team"
+    },
+    "note": "The actual price may differ with season, time slot and remaining availability.",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation is possible up to 4 days before, and penalty rules apply from 3 days before. Cancellation for rain can only be made on site after check-in.",
+    "open_cycle": "New bookings open every Tuesday at 10:00 (Monday to Sunday four weeks later)",
+    "notes": "Bookings are one team per day and the booking person must enter. Three-player rounds are charged the four-player rate",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Cancellation is possible up to 4 days before, and penalty rules apply from 3 days before. Cancellation for rain can only be made on site after check-in."
+      },
+      {
+       "text": "Cancellation is possible up to 4 days before, and penalty rules apply from 3 days before. Cancellation for rain can only be made on site after check-in."
+      }
+     ],
+     "penalty_text": [
+      "Cancellation is possible up to 4 days before, and penalty rules apply from 3 days before. Cancellation for rain can only be made on site after check-in.",
+      "Cancellation is possible up to 4 days before, and penalty rules apply from 3 days before. Cancellation for rain can only be made on site after check-in."
+     ]
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "Available (four-player rate)"
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Available · sauna also on site"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "Available"
+    },
+    "locker_sauna": {
+     "value": "Available · locker room also on site"
+    },
+    "other": {
+     "value": "Rubber-spike golf shoes required"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December fee notice"
+      },
+      {
+       "title": "December early booking opening notice"
+      }
+     ]
+    },
+    "recent_notice_text": "December fees and early booking opening (December fees 2026-11-06, early booking opening 2026-11-02)",
+    "course_notes": "18 public holes in Buk-myeon, Cheonan. The former name was Marron New Day CC, changed to Marron in December 2023. The booking person must enter and the one-team-per-day limit is strict."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "マロンカントリークラブ",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Dongnam-gu, Cheonan-si Dongnam-gu Bung-myeon Napan5gil 74",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "天安市東南区"
+    },
+    "nearest_ic": {
+     "name": "北天安IC（Buk-Cheonan）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール",
+    "membership_type": "パブリック",
+    "grass": {
+     "green": {
+      "value": "ベントグラス"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "183,000〜183,000ウォン（平日、18ホールインターネット会員）",
+    "weekend_text": "242,000〜242,000ウォン（土・祝日、18ホールインターネット会員）",
+    "basis": "ワンダーゴルフが各ゴルフ場の公式料金表から収集した公示正規料金の範囲（2026年10月収集）。曜日・時間帯・季節で異なるため最低〜最高で表記",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "160,000ウォン／組"
+    },
+    "note": "季節・時間帯・残り予約状況により実際の決済額は変わる場合があります。",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "4日前までキャンセル可能で、3日前から違約規定を適用します。雨天キャンセルは入場後の現場でのみ可能です",
+    "open_cycle": "毎週火曜10時に新規予約を開放（4週間後の月曜〜日曜）",
+    "notes": "予約は1日1組のみで予約者本人の入場が必須です。3人プレーなら4人料金です",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "4日前までキャンセル可能で、3日前から違約規定を適用します。雨天キャンセルは入場後の現場でのみ可能です"
+      },
+      {
+       "text": "4日前までキャンセル可能で、3日前から違約規定を適用します。雨天キャンセルは入場後の現場でのみ可能です"
+      }
+     ],
+     "penalty_text": [
+      "4日前までキャンセル可能で、3日前から違約規定を適用します。雨天キャンセルは入場後の現場でのみ可能です",
+      "4日前までキャンセル可能で、3日前から違約規定を適用します。雨天キャンセルは入場後の現場でのみ可能です"
+     ]
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "可能（4人料金）"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までに到着"
+    },
+    "locker": {
+     "value": "あり・サウナもあり"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "あり"
+    },
+    "locker_sauna": {
+     "value": "あり・ロッカー室もあり"
+    },
+    "other": {
+     "value": "ゴム鋲ゴルフシューズの着用が必要"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月利用料金のご案内"
+      },
+      {
+       "title": "12月予約先行オープンのご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "12月の利用料金と予約先行開放をご案内します（12月利用料金2026-11-06、予約先行開放2026-11-02）",
+    "course_notes": "天安・北面の18ホールパブリックです。旧名称はマロンニューデイCCで、2023年12月にマロンに変わりました。予約者本人の入場が必須で、1日1組の制限が厳格です。"
+   }
+  }
  }
 }

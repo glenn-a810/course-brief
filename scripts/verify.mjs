@@ -138,7 +138,10 @@ for (const [k, v] of Object.entries({ operating: 512, suspended: 1, closed: 2, u
 }
 
 const indexSize = (await stat(path.join(dist, "data/v29/index.json"))).size;
-ok(indexSize <= 300 * 1024, `index.json ${(indexSize / 1024).toFixed(1)}KB ≤ 300KB`);
+// 2026-11-29: 540곳 EN/JP 목록 요약(i18n)이 붙어 365KB(gzip 58KB)가 됐다 — 상한을 400KB 로 올린다.
+ok(indexSize <= 400 * 1024, `index.json ${(indexSize / 1024).toFixed(1)}KB ≤ 400KB`);
+const indexI18n = index.courses.filter((c) => c.i18n?.en?.name && c.i18n?.jp?.name).length;
+ok(indexI18n >= 530, `index 목록 번역 요약 ${indexI18n}곳 ≥ 530`);
 
 // 3) 구장 파일
 const dir = path.join(dist, "data/v29/courses");
@@ -146,10 +149,51 @@ const files = (await readdir(dir)).filter((f) => f.endsWith(".json"));
 ok(files.length === 540, `courses/*.json = ${files.length}개`);
 const KEYS = ["course_id", "meta", "master", "course", "fee", "cancel", "ops", "facilities", "rental", "briefing", "collection", "coverage"];
 let keyIssues = 0;
+let marketCount = 0;
+let marketPriced = 0;
+let i18nCount = 0;
+let i18nBroken = 0;
+/** 번역 잎의 경로가 한국어 원문에 실제로 있는가 — 없는 경로는 화면에 아무 일도 하지 않는다 */
+function resolves(base, path) {
+  let cur = base;
+  for (const key of path) {
+    if (Array.isArray(cur) && typeof key === "number") {
+      if (key >= cur.length) return false;
+      cur = cur[key];
+    } else if (cur && typeof cur === "object" && key in cur) {
+      cur = cur[key];
+    } else {
+      return false;
+    }
+  }
+  return true;
+}
+function scanI18n(base, node, path = []) {
+  // `data:rules` 가 만드는 파생 필드는 번역이 먼저 들어와도 된다(빌드 뒤 rules 가 채운다)
+  const derived = path[0] === "cancel" && ["parsed_open", "parsed_cancel", "weather_summary"].includes(path[1]);
+  let broken = 0;
+  for (const [key, value] of Object.entries(node)) {
+    const p = [...path, Array.isArray(node) ? Number(key) : key];
+    if (value && typeof value === "object") broken += scanI18n(base, value, p);
+    else if (!derived) broken += resolves(base, p) ? 0 : 1;
+  }
+  return broken;
+}
 for (const f of files) {
   const obj = JSON.parse(await readFile(path.join(dir, f), "utf8"));
   if (KEYS.some((k) => !(k in obj)) || obj.course_id + ".json" !== f) keyIssues++;
+  const market = obj.fee?.market;
+  if (market && typeof market === "object") marketCount++;
+  if (market && (market.weekday_min != null || market.weekend_min != null)) marketPriced++;
+  if (obj.i18n?.en && obj.i18n?.jp) {
+    i18nCount++;
+    i18nBroken += scanI18n(obj, obj.i18n.en) + scanI18n(obj, obj.i18n.jp);
+  }
 }
+ok(marketCount >= 500, `관측최저가 fee.market ${marketCount}곳 ≥ 500`);
+ok(marketPriced >= 370, `관측최저가 값 보유 ${marketPriced}곳 ≥ 370`);
+ok(i18nCount >= 530, `구장 본문 번역 i18n.en/jp ${i18nCount}곳 ≥ 530`);
+ok(i18nBroken === 0, `번역 경로가 원문과 모두 맞물림${i18nBroken ? ` — 맞지 않는 잎 ${i18nBroken}개` : ""}`);
 ok(keyIssues === 0, `12키 구조·파일명 일치 (문제 ${keyIssues}건)`);
 
 // 4) 금지 문자열 (개인정보·내부 경로)

@@ -219,9 +219,12 @@
   "market": {
    "weekday_min": 170000,
    "weekend_min": 240000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/SG%EC%95%84%EB%A6%84%EB%8B%A4%EC%9A%B4",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -597,5 +600,345 @@
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "SG Areumdaun Golf & Resort",
+    "type": "Public",
+    "address": "Chungcheongnam-do Asan-si Yeongin-myeon Yeonginlal-ro 440",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Asan-si"
+    },
+    "nearest_ic": {
+     "name": "Yeongin IC"
+    }
+   },
+   "course": {
+    "course_names": "Hill 3,353 m, Lake 3,358 m, Rock 3,228 m (27 holes)",
+    "membership_type": "Public",
+    "night_light": "Third round from 17:00 — the third round is KRW 130,000–150,000",
+    "grass": {
+     "tee": "Kentucky bluegrass (tee boxes and green surrounds)",
+     "fairway": "Zoysia (Korean zoysia)",
+     "green": "Bentgrass"
+    }
+   },
+   "fee": {
+    "weekday_text": "Rounds 1 and 2 KRW 140,000–197,000 (11/16–30 weekdays, VAT-included base rate)",
+    "weekend_text": "Sat KRW 259,000 / Sun KRW 230,000–240,000",
+    "basis": "• VAT-included base rate per person, 18 holes\n• 11/1–15 weekdays KRW 150,000–197,000, Sat KRW 259,000, Sun KRW 250,000\n• Third round (11/1–15) Tue–Thu KRW 130,000, Fri KRW 140,000, Sat KRW 150,000, Sun KRW 130,000",
+    "tax_included": "Included (VAT)",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Booking and entry suspension by cancellation timing\n• Cancellation six days before: 1 month\n• Five days before: 2 months\n• Four days before: 3 months\n• Three days before: 4 months\n• Two days before: 5 months\n• One day before: 6 months\n• On the day or non-entry: 12 months (or 10–30% of the team fee)",
+    "open_cycle": "• Golf: Monday to Thursday play opens 4 weeks before on Monday at 10:00, Friday to Sunday play 4 weeks before on Friday at 10:00 (live booking)\n• The resort opens 8 weeks before on the same weekday at 10:00",
+    "notes": "The booking person must enter, and failure to enter means a 3-month suspension. Online bookings are one team per day, and discounts do not apply to three-player entries or bookings through external sites",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before: 6 months"
+      },
+      {
+       "text": "Two days before: 5 months"
+      },
+      {
+       "text": "Three days before: 4 months"
+      },
+      {
+       "text": "Four days before: 3 months"
+      },
+      {
+       "text": "Five days before: 2 months"
+      },
+      {
+       "text": "Cancellation six days before: 1 month"
+      }
+     ],
+     "penalty_text": [
+      "Cancellation six days before: 1 month",
+      "Five days before: 2 months",
+      "Four days before: 3 months"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday four weeks before"
+      },
+      {
+       "text": "Friday four weeks before"
+      },
+      {
+       "text": "8 weeks before"
+      }
+     ],
+     "text": "• Golf: Monday to Thursday play opens 4 weeks before on Monday at 10:00, Friday to Sunday play 4 weeks before on Friday at 10:00 (live booking)\n• The resort opens 8 weeks before on the same weekday at 10:00"
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "Available (no discounts apply)"
+    },
+    "five_player": {
+     "value": "• Four players per team on weekdays and weekends as a rule; five-player rounds by advance enquiry (two caddies assigned)\n• One team per day for online booking\n• The person booking must play (a 3-month booking suspension applies if they do not)"
+    },
+    "mat": {
+     "value": "Mat tee boxes on par 3s"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off and complete check-in"
+    },
+    "locker": {
+     "value": "Available · sauna also on site"
+    },
+    "sauna": {
+     "value": "Available · locker room also on site"
+    },
+    "pace": {
+     "value": "Intentional delay or obstructing play: forced removal after three failures to follow staff requests, 3-month booking suspension"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "Start house"
+    },
+    "locker_sauna": {
+     "value": "Available · sauna also on site"
+    },
+    "lodging": {
+     "value": "Resort"
+    },
+    "other": {
+     "value": "Hot spring (Asan)"
+    },
+    "night": {
+     "value": "Third round from 17:00 — the third round is KRW 130,000–150,000"
+    },
+    "proshop": {
+     "value": "Available"
+    },
+    "parking": {
+     "value": "Park yourself as directed"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "KRW 50,000 for 18 holes",
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Fee table for 16–30 November (including third-round fees) and penalty notice",
+    "course_notes": "27 holes (Hill, Lake, Rock) in the Yeonginsan foothills of Asan. Bentgrass greens, zoysia fairways (Korean zoan), Kentucky blue on tees and green surrounds. Strict rules charge penalties in months of booking suspension."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "SGアルムダウンゴルフ＆リゾート",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Asan-si Yeongin-myeon Yeonginlal-ro 440",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "牙山市"
+    },
+    "nearest_ic": {
+     "name": "永仁IC（Yeongin）"
+    }
+   },
+   "course": {
+    "course_names": "ヒル3,353m・レイク3,358m・ロック3,228m（27ホール）",
+    "membership_type": "パブリック",
+    "night_light": "3部（17時〜）を実施 — 3部130,000〜150,000ウォン",
+    "grass": {
+     "tee": "ケンタッキーブルーグラス（ティーイングエリア・グリーン周り）",
+     "fairway": "中芝（コウライ芝）",
+     "green": "ベントグラス"
+    }
+   },
+   "fee": {
+    "weekday_text": "1・2部140,000〜197,000ウォン（11/16〜30の平日、VAT込み基準料金）",
+    "weekend_text": "土259,000ウォン／日230,000〜240,000ウォン",
+    "basis": "• VAT込みの1人・18ホール基準料金\n• 11/1〜15 平日150,000〜197,000ウォン・土259,000ウォン・日250,000ウォン\n• 3部（11/1〜15）火〜木130,000ウォン・金140,000ウォン・土150,000ウォン・日130,000ウォン",
+    "tax_included": "込み（VAT）",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "キャンセル時点別の予約・入場停止期間\n• 6日前キャンセル：1か月\n• 5日前：2か月\n• 4日前：3か月\n• 3日前：4か月\n• 2日前：5か月\n• 1日前：6か月\n• 当日・未入場：12か月（または組利用料金の10〜30%）",
+    "open_cycle": "• ゴルフ：月〜木利用分は4週間前の月曜10時、金〜日利用分は4週間前の金曜10時に開放（リアルタイム予約）\n• リゾートは8週間前の該当曜日10時に開放",
+    "notes": "予約者本人の入場が原則で、未入場時は3か月停止です。インターネットは1日1組で、3名入場と外部サイト予約は割引を適用しません",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前：6か月"
+      },
+      {
+       "text": "2日前：5か月"
+      },
+      {
+       "text": "3日前：4か月"
+      },
+      {
+       "text": "4日前：3か月"
+      },
+      {
+       "text": "5日前：2か月"
+      },
+      {
+       "text": "6日前のキャンセル：1か月"
+      }
+     ],
+     "penalty_text": [
+      "6日前のキャンセル：1か月",
+      "5日前：2か月",
+      "4日前：3か月"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "4週間前の月曜日"
+      },
+      {
+       "text": "4週間前の金曜日"
+      },
+      {
+       "text": "8週間前"
+      }
+     ],
+     "text": "• ゴルフ：月〜木利用分は4週間前の月曜10時、金〜日利用分は4週間前の金曜10時に開放（リアルタイム予約）\n• リゾートは8週間前の該当曜日10時に開放"
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "可能（割引適用なし）"
+    },
+    "five_player": {
+     "value": "• 平日・週末とも4名1組が原則、5人プレーは事前問い合わせ（キャディ2名配置）\n• インターネット予約は1日1組\n• 予約者本人が入場するのが原則（未入場の場合は3か月の予約停止）"
+    },
+    "mat": {
+     "value": "パー3はマットティーボックス"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前到着・チェックイン完了"
+    },
+    "locker": {
+     "value": "あり・サウナもあり"
+    },
+    "sauna": {
+     "value": "あり・ロッカー室もあり"
+    },
+    "pace": {
+     "value": "故意の進行遅延・進行妨害：スタッフの協力要請に3回応じない場合は強制退場、3か月の予約停止"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "スタートハウス"
+    },
+    "locker_sauna": {
+     "value": "あり・サウナもあり"
+    },
+    "lodging": {
+     "value": "リゾート"
+    },
+    "other": {
+     "value": "温泉（牙山）"
+    },
+    "night": {
+     "value": "3部（17時〜）を実施 — 3部130,000〜150,000ウォン"
+    },
+    "proshop": {
+     "value": "あり"
+    },
+    "parking": {
+     "value": "案内に従ってセルフ駐車"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "18ホール 50,000ウォン",
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "11月16〜30日の利用料金表（3部料金含む）と違約のご案内",
+    "course_notes": "牙山・霊仁山麓の27ホール（ヒル・レイク・ロック）。グリーンはベントグラス、フェアウェイは中芝（コウライ芝）、ティー・グリーン周りはケンタッキーブルーです。違約を予約停止の月数で課す厳しい規定があります。"
+   }
+  }
  }
 }

@@ -166,10 +166,13 @@
   "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 70000,
-   "weekend_min": 150000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekend_min": 130000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k189",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -471,5 +474,245 @@
   "facility": 0.1,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Princess Golf Club",
+    "type": "Public",
+    "address": "Chungcheongnam-do Gongju-si Jeongan-myeon Bangjadeul-gil 81-50 (Inpung-ri)",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Gongju-si"
+    },
+    "nearest_ic": {
+     "name": "Jeongan IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes",
+    "membership_type": "Public",
+    "night_light": "Operates in the twilight/night (third-round) time slot (the fee table separates the third round)",
+    "kga": {
+     "name": "Pohwol CC Princess",
+     "nine_hole_courses": [
+      "East",
+      "West"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Round 1 KRW 90,000–160,000, round 2 KRW 140,000–170,000 (weekdays in November, by time slot)",
+    "weekend_text": "Round 1 KRW 150,000–230,000, round 2 KRW 160,000–230,000 (weekends and public holidays in November)",
+    "basis": "• Basis: per person, 18 holes, internet member rate (KRW 5,000 extra without registration)\n• 11/23–30 weekday round 1 KRW 90,000–130,000, round 2 KRW 100,000–150,000\n• Round 3 KRW 70,000–120,000",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (rounds 1 and 2), round 3 KRW 160,000 per team",
+     "note": "Night caddie fee KRW 150,000 per team · third-round night round KRW 160,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Team fee by cancellation timing\n• Three days before: 10% (2-month booking suspension)\n• Two days before: 20% (2-month booking suspension plus cancellation of existing bookings)\n• One day before, on the day, no-show, non-entry: 30% (permanent booking and entry suspension)"
+    },
+    "open_cycle": "Live booking from 10:00 eight weeks before the desired date (website login). Reservations office 041-851-6320",
+    "notes": "Four players required (surcharge for a three-player round)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before, on the day, no-show, failure to enter: 30%"
+      },
+      {
+       "text": "Two days before: 20%"
+      },
+      {
+       "text": "Three days before: 10%"
+      }
+     ],
+     "penalty_text": [
+      "Three days before: 10%",
+      "Two days before: 20%",
+      "One day before, on the day, no-show, failure to enter: 30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8 weeks before"
+      }
+     ],
+     "text": "Live booking from 10:00 eight weeks before the desired date (website login). Reservations office 041-851-6320"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible (four players required)"
+    },
+    "three_player": {
+     "value": "Available (extra charge)"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "Operates in the twilight/night (third-round) slot (the fee table separates the third round)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "18 public holes in Jeongan-myeon, Gongju. A real-time time-slot pricing system makes early round 1 the cheapest. Bookings open eight weeks ahead, early among Chungnam courses."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "プリンセスゴルフクラブ",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Gongju-si Jeongan-myeon Bangjadeul-gil 81-50 (Inpung-ri)",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "公州市"
+    },
+    "nearest_ic": {
+     "name": "正安IC（Jeongan）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール",
+    "membership_type": "パブリック",
+    "night_light": "3部（ナイト）時間帯に運営（料金表に3部の区分あり）",
+    "kga": {
+     "name": "ポウォルCCプリンセス",
+     "nine_hole_courses": [
+      "東",
+      "西"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "1部90,000〜160,000ウォン・2部140,000〜170,000ウォン（11月平日、時間帯別）",
+    "weekend_text": "1部150,000〜230,000ウォン・2部160,000〜230,000ウォン（11月週末・祝日）",
+    "basis": "• 基準：1人・18ホール インターネット会員価格（未登録は5,000ウォン追加）\n• 11/23〜30 平日1部90,000〜130,000ウォン・2部100,000〜150,000ウォン\n• 3部70,000〜120,000ウォン",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（1・2部）、3部160,000ウォン／組",
+     "note": "ナイトキャディフィー150,000ウォン／組・3部ナイトラウンド160,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "キャンセル時点別の組利用料金基準\n• 3日前：10%（2か月の予約停止）\n• 2日前：20%（2か月の予約停止＋既存予約のキャンセル）\n• 1日前・当日・ノーショー・未入場：30%（永久予約・入場停止）"
+    },
+    "open_cycle": "希望日の8週間前午前10時からリアルタイム予約（ホームページログイン）。予約室041-851-6320",
+    "notes": "4名必須（3人プレーの場合は追加料金）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前・当日・ノーショー・未入場：30%"
+      },
+      {
+       "text": "2日前：20%"
+      },
+      {
+       "text": "3日前：10%"
+      }
+     ],
+     "penalty_text": [
+      "3日前：10%",
+      "2日前：20%",
+      "1日前・当日・ノーショー・未入場：30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8週間前"
+      }
+     ],
+     "text": "希望日の8週間前午前10時からリアルタイム予約（ホームページログイン）。予約室041-851-6320"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可（4名が必須です）"
+    },
+    "three_player": {
+     "value": "可能（追加料金）"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "3部（ナイト）時間帯に運営（料金表に3部の区分あり）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "公州・正安面の18ホールパブリックです。時間帯別のリアルタイム料金制で1部の早い時間が最も安いです。8週間前開放で、忠南圏で予約開放が早いほうです。"
+   }
+  }
  }
 }

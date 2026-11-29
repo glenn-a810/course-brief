@@ -385,13 +385,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 220000,
+   "weekday_min": 210000,
    "weekend_min": 279000,
-   "part1": null,
-   "part2": null,
+   "part1": "11만 ~ 30만",
+   "part2": "11만 ~ 36만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%A0%88%EC%9D%B4%ED%81%AC%EC%82%AC%EC%9D%B4%EB%93%9C",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "member_west": {
@@ -868,5 +869,345 @@
   "facility": 0.3,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Lakeside CC",
+    "address": "181, Neungwon-ro, Mohyeon-eup, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Neungwon IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "West, East and South courses",
+    "kga": {
+     "address": "San 5-12, Neungwon-ri, Mohyeon-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "West",
+      "East",
+      "South"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "West (Out)",
+       "course_name_2": "West (In)",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "East (Out)",
+       "course_name_2": "East (In)",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "South (Out)",
+       "course_name_2": "South (In)",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Members who no-show lose web booking permanently\n• Also posted: 2026 local rule changes, a change to the ownership transfer fee, and recruiting advertisers for par-3 hole-in-one spots",
+    "notices": {
+     "items": [
+      {
+       "title": "Recruiting advertisers for par-3 hole-in-one spots"
+      },
+      {
+       "title": "2026 local rule changes and additions you need to know"
+      },
+      {
+       "title": "40th fiscal year settlement announcement"
+      },
+      {
+       "title": "Clubhouse eaves repair work"
+      },
+      {
+       "title": "Ownership transfer fee change (in force 2026.02.15)"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "fee_text": "100,000 won for 18 holes",
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Web members can cancel until 17:00 seven days before the play date; West course members until 17:00 four days before.\n• Later cancellations suspend web members for one to three months on weekdays and two to seven months at weekends\n• Same-day cancellation or failing to register the player brings a six-month suspension on weekdays and eight months at weekends\n• A no-show is a permanent suspension, and for same-day cancellation or a no-show you may choose 30% of the team fee instead of a suspension"
+    },
+    "open_cycle": "The East and South courses are allocated by lottery eight weeks ahead: weekdays on the same weekday, weekends and holidays after 15:00 on the Tuesday eight weeks before. The West course is booked in real time four weeks ahead, with remaining times two weeks ahead."
+   },
+   "ops": {
+    "cart_type": {
+     "value": "Self-driving carts are available."
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off."
+    },
+    "sauna": {
+     "value": "A sauna is available."
+    },
+    "dress": {
+     "value": "Jeans, tracksuits and revealing clothing are not allowed."
+    }
+   },
+   "facilities": {
+    "locker_sauna": {
+     "value": "There is a sauna."
+    },
+    "other": {
+     "value": "There is parking and valet parking."
+    },
+    "closed_days": {
+     "value": "Open all year round."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    },
+    "parking": {
+     "value": "Both self-parking and valet parking are available."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "レイクサイドCC",
+    "address": "181, Neungwon-ro, Mohyeon-eup, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "ヌンウォンIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "西・東・南コース",
+    "kga": {
+     "address": "San 5-12, Neungwon-ri, Mohyeon-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "西",
+      "東",
+      "南"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "西（Out）",
+       "course_name_2": "西（In）",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "東（Out）",
+       "course_name_2": "東（In）",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "南（Out）",
+       "course_name_2": "南（In）",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "ノーショーした会員はウェブ予約が永久停止されます。\n• 2026年のローカルルールの変更・新設、名義変更手数料の変更案内、パー3ホールのホールインワン広告主募集も併せて掲載しました",
+    "notices": {
+     "items": [
+      {
+       "title": "パー3ホール ホールインワン広告主募集案内"
+      },
+      {
+       "title": "必ず知っておきたい2026年ローカルルールの変更・新設"
+      },
+      {
+       "title": "第40期 決算公告"
+      },
+      {
+       "title": "クラブハウスの軒の補修工事案内"
+      },
+      {
+       "title": "名義変更手数料の変更案内（2026.02.15施行）"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "fee_text": "18ホール基準で100,000ウォン",
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "ウェブ会員は利用日の7日前17時まで、西コースの会員制会員は4日前17時までキャンセルできます。\n• 期限後のキャンセルは、ウェブ会員は平日1〜3か月、週末2〜7か月の予約停止です\n• 当日キャンセルや本人の未登録は平日6か月、週末8か月の予約停止です\n• ノーショーは永久停止で、当日キャンセル・ノーショーは停止の代わりにチーム利用料金の30%を選べます"
+    },
+    "open_cycle": "東・南コースは8週間前に抽選します。平日は該当曜日、週末・祝日は8週間前の火曜15時以降に割り当てられます。西コースは4週間前のリアルタイム、2週間前の残席リアルタイムで予約します。"
+   },
+   "ops": {
+    "cart_type": {
+     "value": "自動走行カートを運営しています。"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前までに到着する必要があります。"
+    },
+    "sauna": {
+     "value": "サウナを運営しています。"
+    },
+    "dress": {
+     "value": "ジーンズ・トレーニングウェア・露出の多い服装では入場できません。"
+    }
+   },
+   "facilities": {
+    "locker_sauna": {
+     "value": "サウナがあります。"
+    },
+    "other": {
+     "value": "駐車場とバレーパーキングがあります。"
+    },
+    "closed_days": {
+     "value": "年中無休で運営しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    },
+    "parking": {
+     "value": "自車駐車とバレーパーキングの両方を利用できます。"
+    }
+   }
+  }
  }
 }

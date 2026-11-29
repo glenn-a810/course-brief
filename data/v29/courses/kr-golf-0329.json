@@ -175,13 +175,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": 88000.0,
+   "weekday_min": 40000,
+   "weekend_min": 45000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%8B%9C%EC%97%98GC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k482",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green": {
@@ -617,5 +618,273 @@
   "facility": 0.0,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Ciel GC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Yeongcheon-si Cheongtong-myeon Cheongtong-ro 334-41",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Yeongcheon-si"
+    },
+    "nearest_ic": {
+     "name": "Cheongtong-Wachon IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "KRW 60,000–70,000 (two 9-hole laps, actual booking-channel price)",
+    "weekend_text": "KRW 80,000–90,000 (two 9-hole laps, actual booking-channel price)",
+    "basis": "• The official fee table is not posted on the website; only 'monthly variable and cap (monthly average) amounts' are given\n• The confirmed value is the public booking-channel price (not a published rate): 9 holes KRW 40,000–45,000\n• 9 holes × 2 (18 holes) weekdays KRW 60,000–70,000, weekends KRW 70,000–90,000 (checked 11/26–12/3)",
+    "cart": {
+     "text": "KRW 90,000 per team (18 holes) / KRW 45,000 (9 holes, same on weekdays and weekends)"
+    },
+    "caddie": {
+     "text": "None (no caddie throughout) — facility fee KRW 15,000 separate"
+    },
+    "note": "• Bookings two weeks ahead on Mondays 09:00–17:00 by internet or phone\n• Prior customer registration (membership) on the website is required, the booking person must play, and proxy bookings are penalised if detected\n• Teams of fewer than four are charged separately",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: by 17:00 five days before on weekdays by internet or phone (after 17:00 counts as the next day)\n• Winter (December, January, February): by 17:00 five days before on weekdays, weekends and public holidays alike\n• Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20% · on the day or no-show 4 months plus 30%\n• Bad-weather cancellation: possible on the day from one hour before tee-off depending on conditions (2 mm or more rain per hour, lightning, snow, fog and so on)"
+    },
+    "open_cycle": "Applications by internet or phone from Monday two weeks before (bookable hours 09:00–17:00)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20%…"
+      },
+      {
+       "text": "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20%…"
+      },
+      {
+       "text": "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20%…"
+      },
+      {
+       "text": "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20%…"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: by 17:00 five days before on weekdays by internet or phone"
+     ],
+     "penalty_text": [
+      "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20% · on the day or no-show 4 months plus 30%",
+      "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20% · on the day or no-show 4 months plus 30%",
+      "Thereafter: 4 days before 20-day booking suspension · 3 days before 1 month · 2 days before 2 months plus 10% of the team fee · 1 day before 3 months plus 20% · on the day or no-show 4 months plus 30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday two weeks before"
+      }
+     ],
+     "text": "Applications by internet or phone from Monday two weeks before (bookable hours 09:00–17:00)"
+    }
+   },
+   "ops": {
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off; ready at the start and cart 20 minutes before"
+    },
+    "dress": {
+     "value": "No separate dress code, but avoid clothing that reveals underwear and wear soft spikes"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December first-week event notice"
+      },
+      {
+       "title": "Fourth-week November event notice"
+      },
+      {
+       "title": "December first-week tee times and green fee notice"
+      },
+      {
+       "title": "Tee times and green fees in the fourth week of November"
+      },
+      {
+       "title": "Changes to tee times and green fees in the third week of November"
+      }
+     ]
+    },
+    "recent_notice_text": "Website registration is required — without it the discount rate does not apply\n• All tee times operate without a caddie\n• With two players the three-player green fee applies\n• Same-day booking and cancellation only for rounds 2 and 3\n• The cafeteria is open 08:00–18:00 (last order 17:30) and outside food may not be brought in",
+    "course_notes": "Bookings are by internet or phone from 09:00 to 17:00 two weeks before on Monday. Customer registration (membership) on the website is required first, the booking person must enter, and proxy bookings attract a penalty if detected. Teams of fewer than four are charged separately.",
+    "alert": {
+     "summary": "Night rounds and same-day booking operate — December bookings are normal",
+     "detail": "No winter closure; night rounds and same-day booking operate, and tee times are open for 1–3 December, so December operates normally."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "シエルGC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Yeongcheon-si Cheongtong-myeon Cheongtong-ro 334-41",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "永川市"
+    },
+    "nearest_ic": {
+     "name": "清通瓦村IC（Cheongtong-Wachon）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "60,000〜70,000ウォン（18ホール2周、予約チャネル実取引）",
+    "weekend_text": "80,000〜90,000ウォン（18ホール2周、予約チャネル実取引）",
+    "basis": "• 公式料金表はホームページに掲載せず「月別変動・上限（月平均）金額」のみ案内\n• 確認できた値は予約チャネル公開価格（公示価格ではない）：9ホール40,000〜45,000ウォン\n• 9ホール×2（18ホール）平日60,000〜70,000ウォン・週末70,000〜90,000ウォン（11/26〜12/3照会）",
+    "cart": {
+     "text": "90,000ウォン／組（18ホール）／45,000ウォン（9ホール、平日・週末同額）"
+    },
+    "caddie": {
+     "text": "なし（全面キャディなし）— 施設利用料15,000ウォン別途"
+    },
+    "note": "• 予約は2週間前の月曜09:00〜17:00、インターネット・電話\n• ホームページでの顧客登録（会員）が先行して必要、予約者本人の入場が必須・代理予約は発覚時に違約\n• 4名未満の組は別料金",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：平日5日前17:00までにインターネット・電話（17:00以降は翌日扱い）\n• 冬季（12・1・2月）：平日・週末・祝日とも5日前17:00まで\n• 以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%・当日・無断欠席4か月＋30%\n• 悪天候キャンセル：当日ティーアップ1時間前に現場状況に応じて可能（1時間2mm以上の降雨・落雷・降雪・霧など）"
+    },
+    "open_cycle": "2週間前の月曜からインターネット・電話で受付可能（予約可能時間09:00〜17:00）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%…"
+      },
+      {
+       "text": "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%…"
+      },
+      {
+       "text": "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%…"
+      },
+      {
+       "text": "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%…"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：平日5日前17:00までインターネット・電話"
+     ],
+     "penalty_text": [
+      "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%・当日・無断欠席4か月＋30%",
+      "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%・当日・無断欠席4か月＋30%",
+      "以降の違約：4日前20日の予約停止・3日前1か月・2日前2か月＋組利用料金10%・1日前3か月＋20%・当日・無断欠席4か月＋30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前の月曜日"
+      }
+     ],
+     "text": "2週間前の月曜からインターネット・電話で受付可能（予約可能時間09:00〜17:00）"
+    }
+   },
+   "ops": {
+    "checkin": {
+     "value": "ティーオフ40分前到着、20分前にスタート・カート待機"
+    },
+    "dress": {
+     "value": "別途のドレスコードはありませんが、下着が透ける服装は控え、ソフトスパイクを着用します"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月第1週イベントのご案内"
+      },
+      {
+       "title": "11月第4週イベントのご案内"
+      },
+      {
+       "title": "12月第1週のティー時間とグリーンフィー案内"
+      },
+      {
+       "title": "11月第4週のティー時間とグリーンフィー案内"
+      },
+      {
+       "title": "11月第3週のティー時間とグリーンフィーの変更"
+      }
+     ]
+    },
+    "recent_notice_text": "ホームページ会員登録が必須です — 登録しないと割引価格は適用されません\n• 全時間帯をキャディなしで運営します\n• 2名入場なら3人グリーンフィーを適用します\n• 当日予約・キャンセルは2〜3部のみ可能です\n• カフェテリアは08:00〜18:00（ラストオーダー17:30）で、外部からの飲食物は持ち込めません",
+    "course_notes": "予約は2週間前の月曜09:00〜17:00にインターネット・電話で行います。ホームページでの顧客登録（会員）が先に必要で、予約者本人の入場が必須、代理予約は発覚時に違約が付きます。4名未満の組は別料金です。",
+    "alert": {
+     "summary": "ナイトラウンドと当日予約を運営します — 12月の予約は通常どおりです",
+     "detail": "冬季休場なしでナイトラウンドと当日予約を運営し、12月1〜3日のティータイムが開いているため12月は通常営業です。"
+    }
+   }
+  }
  }
 }

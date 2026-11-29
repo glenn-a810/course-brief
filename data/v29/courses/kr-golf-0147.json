@@ -398,9 +398,10 @@
    "weekend_min": null,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽골프장(등급 기준 추정)",
    "url": "https://teepickgolf.com/course/%EB%A0%89%EC%8A%A4%ED%95%84%EB%93%9CCC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "아직 실거래 기록이 적어서 등급 기준으로 추정한 참고가가 21만 원이에요. 실제 예약 가격과 다를 수 있어요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "렉스필드소개 이용안내 이용요금 이용요금 구분 비회원 그린피 정회원 가족회원 지정회원 주중회원 주중 250,000 21,120 50,000 130,000 130,000 주말 310,000 21,120 105,000 160,000 180,000 악천후로 인한 중간 정산 기준 구분 그린피 비고 1홀~18홀 해당일 적용 그린피×(이용홀수÷18) Tee-Off 기준 - 고객 사정으로 인한 경기 종료 시 이용요금 (그린피, 카트비, 캐디피)은 전액 징수 합니다.",
@@ -842,5 +843,355 @@
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Rexfield Country Club",
+    "address": "1115, Gwangyeo-ro, Sanbuk-myeon, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Dong-Gonjiam IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi",
+     "sigungu_name": "Yeoju-si"
+    }
+   },
+   "course": {
+    "course_names": "Lake, Mountain and Valley, 9 holes each",
+    "kga": {
+     "address": "San 108, Sangpum-ri, Sanbuk-myeon, Yeoju-gun, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Lake",
+      "Mountain",
+      "Valley"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Lake",
+       "course_name_2": "Mountain",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Valley",
+       "course_name_2": "Lake",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Mountain",
+       "course_name_2": "Valley",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "caddie": {
+     "note": "13–18 holes, per team (professional caddy 200,000 won)"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "- The cart fee is 60,000 won per team (9 holes).",
+       "label": "32,836 / 155,000 / − 9-hole rate (special excise tax exempt)",
+       "value": "- The cart fee is 60,000 won per team (9 holes)."
+      },
+      {
+       "section": "Category",
+       "label": "Category / usage fee / valet",
+       "value": "10,000 won"
+      },
+      {
+       "section": "Category",
+       "label": "Car wash",
+       "value": "40,000–70,000 won"
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick Golf (estimated from grade)",
+     "note": "Transaction records are still thin, so this KRW 210,000 is an estimate from the course grade. It may differ from the actual booking price."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Shorts are not allowed (in force 2026-10-01)\n• The 2026 weekend booking timetable is also posted",
+    "notices": {
+     "items": [
+      {
+       "title": "Shorts not allowed"
+      },
+      {
+       "title": "2026 weekend booking timetable"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancellation by 17:00 seven days before the play date carries no penalty. After that the penalty is 1,000,000 won per team on weekdays and 1,240,000 won at weekends."
+    },
+    "open_cycle": "Full members can book from four weeks ahead; weekend bookings from 09:00 on the Tuesday four weeks ahead."
+   },
+   "ops": {
+    "cart_type": {
+     "value": "Limousine carts are available."
+    },
+    "locker": {
+     "value": "Lockers are available."
+    },
+    "dress": {
+     "value": "There is a separate dress code; please check with the course before booking."
+    },
+    "cart_limousine": {
+     "value": "The limousine cart is 220,000 won per team."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "There is a restaurant."
+    },
+    "other": {
+     "value": "Valet parking is provided."
+    },
+    "parking": {
+     "value": "Valet parking is 10,000 won."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "レックスフィールドカントリークラブ",
+    "address": "1115, Gwangyeo-ro, Sanbuk-myeon, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "トンコンヂアムIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿",
+     "sigungu_name": "驪州市"
+    }
+   },
+   "course": {
+    "course_names": "レイク・マウンテン・バレー 各9ホール",
+    "kga": {
+     "address": "San 108, Sangpum-ri, Sanbuk-myeon, Yeoju-gun, Gyeonggi-do",
+     "nine_hole_courses": [
+      "レイク",
+      "マウンテン",
+      "バレー"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "レイク",
+       "course_name_2": "マウンテン",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "バレー",
+       "course_name_2": "レイク",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "マウンテン",
+       "course_name_2": "バレー",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "caddie": {
+     "note": "13〜18ホール 1チーム（専門キャディ200,000ウォン）"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "- カート代は1チーム60,000ウォン（9ホール）です。",
+       "label": "32,836／155,000／- 9ホール利用料金（特別消費税は免除）",
+       "value": "- カート代は1チーム60,000ウォン（9ホール）です。"
+      },
+      {
+       "section": "区分",
+       "label": "区分／利用料金／バレー",
+       "value": "10,000ウォン"
+      },
+      {
+       "section": "区分",
+       "label": "洗車",
+       "value": "40,000〜70,000ウォン"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピックゴルフ（格付け基準の推定）",
+     "note": "実取引の記録がまだ少ないため、格付け基準で推定した参考価格は21万ウォンです。実際の予約価格と異なる場合があります。"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "短パンは着用できません（2026-10-01施行）。\n• 2026年の週末予約日程表も掲載しました",
+    "notices": {
+     "items": [
+      {
+       "title": "短パン着用不可"
+      },
+      {
+       "title": "2026年 週末予約日程表"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "プレー日の7日前17時までのキャンセルは違約金なしです。それ以降の違約金は1チーム基準で平日100万ウォン、週末124万ウォンです。"
+    },
+    "open_cycle": "正会員は4週間前から、週末は4週間前の火曜午前9時から予約します。"
+   },
+   "ops": {
+    "cart_type": {
+     "value": "リムジンカートを運営しています。"
+    },
+    "locker": {
+     "value": "ロッカーを運営しています。"
+    },
+    "dress": {
+     "value": "ドレスコードが別にあります。予約前にゴルフ場にご確認ください。"
+    },
+    "cart_limousine": {
+     "value": "リムジンカートは1チーム基準で22万ウォンです。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランがあります。"
+    },
+    "other": {
+     "value": "バレーパーキングを行っています。"
+    },
+    "parking": {
+     "value": "バレーパーキングは10,000ウォンです。"
+    }
+   }
+  }
  }
 }

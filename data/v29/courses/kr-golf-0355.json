@@ -198,7 +198,17 @@
     "checked_at": "2026-08-11"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 170000,
+   "weekend_min": null,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k290",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요. 주말 시세는 아직 확인되지 않았어요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -526,5 +536,267 @@
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gimhae Jeongsan Country Club",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Gimhae-si Juchon-myeon Seobu-ro 1637beon-gil 299-194",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Gimhae-si"
+    },
+    "nearest_ic": {
+     "name": "Hallim IC"
+    }
+   },
+   "course": {
+    "course_names": "Haeu, Dalu and Byeolu 9 holes each (27 holes, par 108) — Haeu 3,245 m, Dalu 3,400 m, Byeolu 3,332 m",
+    "membership_type": "Members only",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": {
+      "value": "Bentgrass"
+     }
+    },
+    "kga": {
+     "name": "Jeongsan",
+     "nine_hole_courses": [
+      "Byeol",
+      "Hae",
+      "Dal"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 210,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 260,000 (Saturday, Sunday and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-08-11). Information sites list weekdays KRW 200,000 and weekends KRW 250,000 (different timing)",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Member cancellations are accepted by 12:00 five days before the booking date (later cancellation or non-entry means a penalty and a suspension or restriction of use based on points)"
+    },
+    "open_cycle": "• Full members: weekdays and public holidays 2 weeks before on Monday at 10:00 · weekends 2 weeks before on Wednesday at 10:00\n• Other members (weekdays): 2 weeks before on Tuesday at 10:00\n• Booking until 17:00 the day before",
+    "notes": "The regular closing day is the day of the holiday itself. Only course helpers may drive carts. The Choi Kyung-ju Invitational was held here from 2017 to 2019",
+    "parsed_cancel": {
+     "basis_text": [
+      "Member cancellations are accepted by 12:00 five days before the booking date"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday two weeks before"
+      },
+      {
+       "text": "Wednesday two weeks before"
+      },
+      {
+       "text": "Tuesday two weeks before"
+      },
+      {
+       "text": "One day before"
+      }
+     ],
+     "text": "• Full members: weekdays and public holidays 2 weeks before on Monday at 10:00 · weekends 2 weeks before on Wednesday at 10:00\n• Other members (weekdays): 2 weeks before on Tuesday at 10:00\n• Booking until 17:00 the day before"
+    }
+   },
+   "ops": {
+    "five_player": {
+     "value": "Five-player rounds are possible with a member (not with non-members only). A limousine cart and two caddies apply by default."
+    },
+    "cart_type": {
+     "value": "Only course helpers may drive the golf cart"
+    },
+    "locker": {
+     "value": "Lockers and washrooms on the first floor of the clubhouse"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Café and lounge"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "Lunar holiday days"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set of clubs KRW 70,000 · 18 holes",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "Opened in October 2005, designed by Ronald Fream (Golf Plan). A Scottish-style 27 holes making use of the Hwangsaebong ridge, valleys, lakes and pot bunkers. Green conditions and speed are said to hold up through winter"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "金海定山カントリークラブ",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Gimhae-si Juchon-myeon Seobu-ro 1637beon-gil 299-194",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "金海市"
+    },
+    "nearest_ic": {
+     "name": "翰林IC（Hallim）"
+    }
+   },
+   "course": {
+    "course_names": "海牛・月牛・星牛 各9ホール（27ホール、パー108）— 海牛3,245m・月牛3,400m・星牛3,332m",
+    "membership_type": "メンバーシップ",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": {
+      "value": "ベントグラス"
+     }
+    },
+    "kga": {
+     "name": "定山",
+     "nine_hole_courses": [
+      "星",
+      "海",
+      "月"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "210,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "260,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-08-11公式料金表）。情報サイトは平日200,000・週末250,000ウォンと表記（時点の違い）",
+    "cart": {
+     "text": "100,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "会員の予約キャンセルは予約日5日前12時まで（以降のキャンセル・未入場は違約金・減点による予約停止または利用制限）"
+    },
+    "open_cycle": "• 正会員：平日・祝日は該当日の2週間前月曜10:00・週末は2週間前水曜10:00\n• その他会員（平日）：2週間前火曜10:00\n• 予約は該当日の1日前17:00まで",
+    "notes": "定期休場は祝日当日です。カートはコース補助員のみ運転できます。2017〜2019年には崔京周インビテーショナルを開催しました",
+    "parsed_cancel": {
+     "basis_text": [
+      "会員の予約キャンセルは予約日5日前12時まで"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前の月曜日"
+      },
+      {
+       "text": "2週間前の水曜日"
+      },
+      {
+       "text": "2週間前の火曜日"
+      },
+      {
+       "text": "1日前"
+      }
+     ],
+     "text": "• 正会員：平日・祝日は該当日の2週間前月曜10:00・週末は2週間前水曜10:00\n• その他会員（平日）：2週間前火曜10:00\n• 予約は該当日の1日前17:00まで"
+    }
+   },
+   "ops": {
+    "five_player": {
+     "value": "5人プレーは会員と同伴すれば可能（ビジターのみでは不可）。リムジンカートとキャディ2名が基本適用されます"
+    },
+    "cart_type": {
+     "value": "ゴルフカートはコース補助員のみ運転できます"
+    },
+    "locker": {
+     "value": "クラブハウス1階にロッカー・洗面所などを配置"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "カフェ・ラウンジ"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "旧正月・秋夕当日"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ（フルセット）70,000ウォン・18ホール",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "2005年10月開場、ロナルド・フリーム（Golf Plan）の設計です。黄鷲峰の稜線・渓谷・湖・ポットバンカーを生かしたスコットランド式27ホール。冬でもグリーンのコンディションとスピードが保たれるという評価です"
+   }
+  }
  }
 }

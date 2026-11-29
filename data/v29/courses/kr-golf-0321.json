@@ -316,13 +316,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 121000.0,
-   "weekend_min": 150000.0,
+   "weekday_min": 90000,
+   "weekend_min": 125000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%8F%AC%EB%8F%84%20CC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k453",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green": {
@@ -781,5 +782,343 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Podo CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Gimcheon-si Guseong-myeon Namgimcheon-daero 2532",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gimcheon-si"
+    },
+    "nearest_ic": {
+     "name": "Gimcheon IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "night_light": "Operates up to the third round (caddie fee the same for rounds 1–3, February 2026 fee table)",
+    "blocks": [
+     "Shine",
+     "Podo",
+     "Jadu"
+    ],
+    "kga": {
+     "nine_hole_courses": [
+      "Shine",
+      "Podo"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Shine",
+       "course_name_2": "Podo"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 100,000–145,000 (November, by time slot)",
+    "weekend_text": "KRW 100,000–170,000 (November Sat, Sun and public holidays)",
+    "basis": "• Per person, 18 holes, November notice (11/1–11/30)\n• Weekday round 1: KRW 110,000 before 07:29, KRW 130,000 from 07:30\n• Weekday round 2 KRW 145,000, round 3 Mon–Thu KRW 100,000 (Fri KRW 110,000)\n• Weekend rounds 1 and 2 KRW 170,000, round 3 Sat and public holidays KRW 120,000 (Sun KRW 100,000)\n• December booking price KRW 100,000–115,000 (booking channel)",
+    "cart": {
+     "text": "KRW 100,000 per team (riding cart)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (rounds 1–3, official fee page) — the booking channel lists experienced caddie KRW 140,000 and intern caddie KRW 90,000"
+    },
+    "note": "A caddie is required. For two- and three-player rounds please call the reservations office. Green fee and cart fee are paid upfront at the front desk, and the caddie fee is paid directly to the caddie after the round.",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: by 17:00 three days before the round\n• 17:00 three days before to 17:00 two days before: 10% of the team's regular rate (cart included) plus a 2-month suspension\n• 17:00 two days before to 17:00 one day before: 20% plus a 3-month suspension\n• After 17:00 one day before or a no-show on the day: 30% plus a permanent suspension until the penalty is paid\n• Exceptional release: death of a direct ascendant or descendant (death notice, death certificate), accident or worsening condition of the member or a direct relative (medical certificate, hospital confirmation, original insurer's accident report), once a year"
+    },
+    "open_cycle": "Every Tuesday at 09:00, one week at a time opens three weeks later (Tuesday to Monday)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "17:00 two days before to 17:00 one day before: 20% plus a 3-month suspension"
+      },
+      {
+       "text": "17:00 three days before to 17:00 two days before: 10% of the team's regular rate plus a 2-month suspension"
+      },
+      {
+       "text": "After 17:00 one day before or a no-show on the day: 30% plus a permanent suspension until the penalty is paid"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: by 17:00 three days before the round"
+     ],
+     "penalty_text": [
+      "17:00 three days before to 17:00 two days before: 10% of the team's regular rate plus a 2-month suspension",
+      "17:00 two days before to 17:00 one day before: 20% plus a 3-month suspension",
+      "After 17:00 one day before or a no-show on the day: 30% plus a permanent suspension until the penalty is paid"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Three weeks later"
+      }
+     ],
+     "text": "Every Tuesday at 09:00, one week at a time opens three weeks later (Tuesday to Monday)"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Please call the reservations office"
+    },
+    "three_player": {
+     "value": "Please call the reservations office"
+    },
+    "cart_type": {
+     "value": "Only the caddie drives the cart"
+    },
+    "pace": {
+     "value": "Intentional delay: first a warning, then removal with a 12-month booking and entry ban"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "2027 consecutive groups"
+      },
+      {
+       "title": "November 2026 green fee notice"
+      },
+      {
+       "title": "November 2026 package notice"
+      },
+      {
+       "title": "Third-round caddie fee increase"
+      },
+      {
+       "title": "Third-round operation change notice"
+      },
+      {
+       "title": "Dress etiquette"
+      },
+      {
+       "title": "No-caddie website open"
+      },
+      {
+       "title": "Limousine cart"
+      }
+     ]
+    },
+    "recent_notice_text": "November green fee notice (11/1–11/30)",
+    "course_notes": "A caddie is required. For two- and three-player rounds please call the reservations office. Green fee and cart fee are paid upfront at the front desk, and the caddie fee is paid directly to the caddie after the round.",
+    "alert": {
+     "summary": "Winter operates as the low season — December bookings are normal",
+     "detail": "December to February operate as the low season, and December tee times are booked normally. Weekday rates for 12/1–3 are in the KRW 100,000 range."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ポドCC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Gimcheon-si Guseong-myeon Namgimcheon-daero 2532",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "金泉市"
+    },
+    "nearest_ic": {
+     "name": "金泉IC（Gimcheon）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "night_light": "3部まで実施（キャディフィーは1〜3部同額、2026年2月料金表）",
+    "blocks": [
+     "シャイン",
+     "ぶどう",
+     "すもも"
+    ],
+    "kga": {
+     "nine_hole_courses": [
+      "シャイン",
+      "ぶどう"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "シャイン",
+       "course_name_2": "ぶどう"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "100,000〜145,000ウォン（11月、時間帯別）",
+    "weekend_text": "100,000〜170,000ウォン（11月の土・日・祝日）",
+    "basis": "• 1人・18ホール、11月の告知（11/1〜11/30）\n• 平日1部 07:29以前110,000ウォン・07:30以降130,000ウォン\n• 平日2部145,000ウォン・3部 月〜木100,000ウォン（金110,000）\n• 週末1・2部170,000ウォン・3部 土・祝日120,000ウォン（日100,000）\n• 12月予約価格100,000〜115,000ウォン（予約チャネル）",
+    "cart": {
+     "text": "100,000ウォン／組（乗用カート）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（1〜3部、公式利用料金ページ）— 予約チャネルには経験キャディ140,000・インターンキャディ90,000ウォンと表記"
+    },
+    "note": "キャディ同行が必須です。2・3人プレーは予約室にお電話ください。グリーンフィーとカート代はフロントで前払いし、キャディフィーはプレー後にキャディへ直接お渡しします。",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：ラウンド3日前17:00まで\n• 3日前17:00〜2日前17:00：組正規料金（カート込み）10%＋2か月停止\n• 2日前17:00〜1日前17:00：20%＋3か月停止\n• 1日前17:00以降・当日ノーショー：30%＋違約金納付までの永久停止\n• 例外解除：直系尊属・卑属の死亡（死亡告知書・死亡診断書）、本人・直系の事故・病変悪化（診断書・入院確認書・保険会社の事故証明原本）、年1回限り"
+    },
+    "open_cycle": "毎週火曜09:00、3週間後（火〜月）を1週間単位で開放",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "2日前17:00〜1日前17:00：20%＋3か月停止"
+      },
+      {
+       "text": "3日前17:00〜2日前17:00：組の正規料金10%＋2か月停止"
+      },
+      {
+       "text": "1日前17:00以降・当日ノーショー：30%＋違約金納付までの永久停止"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：ラウンド3日前17:00まで"
+     ],
+     "penalty_text": [
+      "3日前17:00〜2日前17:00：組の正規料金10%＋2か月停止",
+      "2日前17:00〜1日前17:00：20%＋3か月停止",
+      "1日前17:00以降・当日ノーショー：30%＋違約金納付までの永久停止"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間後"
+      }
+     ],
+     "text": "毎週火曜09:00、3週間後（火〜月）を1週間単位で開放"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "予約室にお電話ください"
+    },
+    "three_player": {
+     "value": "予約室にお電話ください"
+    },
+    "cart_type": {
+     "value": "カートの運転はキャディが専任"
+    },
+    "pace": {
+     "value": "故意の進行遅延：1次警告措置、2次退場および12か月の予約・入場禁止"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "27年連続団体"
+      },
+      {
+       "title": "2026年11月のグリーンフィー案内"
+      },
+      {
+       "title": "2026年11月のパッケージ案内"
+      },
+      {
+       "title": "3部キャディフィー値上げ"
+      },
+      {
+       "title": "3部変更改定運営のご案内"
+      },
+      {
+       "title": "服装エチケット"
+      },
+      {
+       "title": "キャディなしホームページオープン"
+      },
+      {
+       "title": "リムジンカート"
+      }
+     ]
+    },
+    "recent_notice_text": "11月のグリーンフィー案内（11/1〜11/30）",
+    "course_notes": "キャディ同行が必須です。2・3人プレーは予約室にお電話ください。グリーンフィーとカート代はフロントで前払いし、キャディフィーはプレー後にキャディへ直接お渡しします。",
+    "alert": {
+     "summary": "冬を閑散期シーズンとして運営します — 12月の予約は通常どおりです",
+     "detail": "12〜2月を閑散期シーズンとして運営し、12月のティータイムも通常どおり予約を受け付けます。12/1〜3の平日料金は100,000ウォン台です。"
+    }
+   }
+  }
  }
 }

@@ -313,11 +313,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 70000,
-   "weekend_min": 90000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 60000,
+   "weekend_min": 80000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k652",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -638,5 +641,261 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Stone Beach Country Club",
+    "type": "Public",
+    "address": "Chungcheongnam-do Taean-gun Geunheung-myeon Galeumi-gil 88",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Taean-gun"
+    },
+    "nearest_ic": {
+     "name": "Haemi IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes",
+    "membership_type": "Public",
+    "night_light": "Open for twilight/night rounds — the third round is KRW 70,000–90,000 (16–29 November)",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Stone Beach",
+     "nine_hole_courses": [
+      "Stone",
+      "Beach"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Round 1 KRW 80,000–110,000 (11/16–29 Mon–Thu) / Friday KRW 90,000–120,000",
+    "weekend_text": "Sat and public holidays KRW 110,000–150,000 / Sunday KRW 100,000–140,000",
+    "basis": "• Per person, 18 holes, by time slot (before 07:29, after 07:30, after 08:00)\n• 11/1–15 round 1 KRW 100,000–170,000 (higher)\n• Round 2 KRW 140,000–180,000, round 3 KRW 70,000–110,000\n• Local residents KRW 10,000 off on weekdays",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Changing from four to three players means a surcharge or joining; teams of two or fewer are not allowed (treated as a cancellation)",
+    "open_cycle": "Website online booking: standard 5 weeks before, packages 9 weeks before. By phone, the reservations office 09:00–17:00 and front desk 08:00–18:00",
+    "notes": "Closed for the third round on Tuesdays. Online booking opening dates differ for standard and package bookings",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Five weeks before"
+      },
+      {
+       "text": "Nine weeks before"
+      }
+     ],
+     "text": "Website online booking: standard 5 weeks before, packages 9 weeks before. By phone, the reservations office 09:00–17:00 and front desk 08:00–18:00"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Ask the front desk in advance if you want no caddie"
+    },
+    "two_player": {
+     "value": "Not possible (bookings cannot be made for fewer than two players)"
+    },
+    "three_player": {
+     "value": "Available (extra charge and joining apply)"
+    },
+    "locker": {
+     "value": "Modern locker room (showers and sauna)"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Practice putting green, approach practice area"
+    },
+    "food": {
+     "value": "Restaurant in the clubhouse (field and sea views), Korean and Western menus"
+    },
+    "locker_sauna": {
+     "value": "Modern locker room (showers and sauna included)"
+    },
+    "lodging": {
+     "value": "Golf tel (on-site rooms)"
+    },
+    "night": {
+     "value": "Open for twilight/night rounds — the third round is KRW 70,000–90,000 (16–29 November)"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "November green fees apply by period, 11/1–15 and 11/16–29",
+    "course_notes": "18 holes on the coast of Geunheung-myeon, Taean. Fees drop from mid-November and the third round (night) carries a large share. The Tuesday third round is closed."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ストーンビーチカントリークラブ",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Taean-gun Geunheung-myeon Galeumi-gil 88",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "泰安郡"
+    },
+    "nearest_ic": {
+     "name": "海美IC（Haemi）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール",
+    "membership_type": "パブリック",
+    "night_light": "ナイト3部を実施 — 3部は70,000〜90,000ウォン（11/16〜29）",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "ストーンビーチ",
+     "nine_hole_courses": [
+      "ストーン",
+      "ビーチ"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "1部80,000〜110,000ウォン（11/16〜29 月〜木）／金90,000〜120,000ウォン",
+    "weekend_text": "土・祝日110,000〜150,000ウォン／日100,000〜140,000ウォン",
+    "basis": "• 1人・18ホール、時間帯別（07:29以前・07:30以降・08:00以降の区分）\n• 11/1〜15 1部100,000〜170,000ウォン（高め）\n• 2部140,000〜180,000ウォン・3部70,000〜110,000ウォン\n• 地域住民は平日1万ウォン割引",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "4名→3名への変更は追加料金またはジョイン処理で、2名以下の構成は不可（予約キャンセルとみなします）",
+    "open_cycle": "ホームページのオンライン予約：一般5週間前、パッケージ9週間前に開放。電話は予約室09:00〜17:00・フロント08:00〜18:00",
+    "notes": "火曜3部休場。オンライン予約は一般・パッケージで開放日が異なります",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "5週間前"
+      },
+      {
+       "text": "9週間前"
+      }
+     ],
+     "text": "ホームページのオンライン予約：一般5週間前、パッケージ9週間前に開放。電話は予約室09:00〜17:00・フロント08:00〜18:00"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "キャディなしを希望する場合はフロントに事前に依頼"
+    },
+    "two_player": {
+     "value": "不可（2名以下では予約できません）"
+    },
+    "three_player": {
+     "value": "可能（追加料金・ジョイン処理）"
+    },
+    "locker": {
+     "value": "現代式ロッカー室（シャワー・サウナ完備）"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "パッティング練習グリーン、アプローチ練習場"
+    },
+    "food": {
+     "value": "クラブハウス内レストラン（フィールド・海の眺め）、韓国料理・洋食メニュー"
+    },
+    "locker_sauna": {
+     "value": "現代式ロッカー室（シャワー・サウナ完備）"
+    },
+    "lodging": {
+     "value": "ゴルフテル（宿泊施設）"
+    },
+    "night": {
+     "value": "ナイト3部を実施 — 3部は70,000〜90,000ウォン（11/16〜29）"
+    },
+    "proshop": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "11月のグリーンフィーは11/1〜15・11/16〜29の区間別に適用します",
+    "course_notes": "泰安・近興面の海岸18ホール。11月中旬から料金が下がり、3部（ナイト）の比率が大きいコースです。火曜の3部は休場です。"
+   }
+  }
  }
 }

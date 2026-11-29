@@ -222,9 +222,12 @@
   "market": {
    "weekday_min": 91000,
    "weekend_min": 140000,
+   "part1": null,
+   "part2": null,
    "source": "공개 예약 채널 실거래 관측(티픽)",
    "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "최근에 관측된 실거래 최저가예요. 오늘 새로 확인된 시세가 없어서 이전 관측값을 그대로 뒀어요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -493,5 +496,189 @@
   "facility": 0.2,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Golfzon County Jincheon CC",
+    "address": "783-51, Songgang-ro, Jincheon-eup, Jincheon-gun, Chungcheongbuk-do",
+    "nearest_ic": {
+     "name": "Jincheon IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Chungbuk"
+    }
+   },
+   "course": {
+    "course_names": "27 holes",
+    "kga": {
+     "nine_hole_courses": [
+      "Valley",
+      "Lake",
+      "Mountain"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "181,000 won (real-time, changes monthly)",
+    "weekend_text": "231,000 won (real-time, changes monthly)",
+    "note": "Snapshot of the public rate information checked on 2026-11-27 (weekday 181,000, weekend 231,000).",
+    "basis": "Official rates are announced in real time and monthly. Cart and caddy are separate.",
+    "cart": {
+     "text": "100,000 won per team (18 holes)"
+    },
+    "caddie": {
+     "text": "150,000 won per team"
+    },
+    "market": {
+     "source": "Observed transactions on public booking channels (Teepick)"
+    }
+   },
+   "briefing": {
+    "course_notes": "A 27-hole course in Jincheon-eup (formerly Art Valley CC, renamed Golfzon County Jincheon in March 2020). Five-player play is limited to one team a day."
+   },
+   "rental": {
+    "available": "Rental available",
+    "fee_text": "Full set 50,000 won, putter 20,000 won",
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "No store or quick-service information. Only a \"same-day delivery nationwide\" note and freight courier service.",
+       "operating_status": "Operating normally",
+       "coverage": "Conditional",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery nationwide; consultation separately).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "open_cycle": "Online bookings open every Monday at 09:00 for the Monday-to-Sunday week four weeks later, counting the opening week.",
+    "notes": "Five-player play is possible, one team a day."
+   },
+   "ops": {
+    "three_player": {
+     "value": "Three-player play is also possible."
+    },
+    "five_player": {
+     "value": "Five-player play is possible, one team a day."
+    },
+    "mat": {
+     "value": "Some holes have worn mat tee boxes."
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off."
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "You can stay at the golf tel."
+    },
+    "other": {
+     "value": "Club rental rates are posted."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ゴルフゾンカウンティ鎮川CC",
+    "address": "783-51, Songgang-ro, Jincheon-eup, Jincheon-gun, Chungcheongbuk-do",
+    "nearest_ic": {
+     "name": "ジンチョンIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "忠北"
+    }
+   },
+   "course": {
+    "course_names": "27ホール",
+    "kga": {
+     "nine_hole_courses": [
+      "バレー",
+      "レイク",
+      "マウンテン"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "181,000ウォン（リアルタイム・月別変動）",
+    "weekend_text": "231,000ウォン（リアルタイム・月別変動）",
+    "note": "2026-11-27に確認した公開料金情報（平日181,000・週末231,000）のスナップショット",
+    "basis": "公式料金がリアルタイム・月別案内の形式。カート・キャディは別途",
+    "cart": {
+     "text": "100,000ウォン／チーム（18ホール基準）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／チーム"
+    },
+    "market": {
+     "source": "公開予約チャネルの実取引観測（ティーピック）"
+    }
+   },
+   "briefing": {
+    "course_notes": "鎮川邑にある27ホールです（旧アートバレーCC、2020年3月にゴルフゾンカウンティ鎮川へ改称）。5名プレーは1日1チームのみです。"
+   },
+   "rental": {
+    "available": "レンタルできます",
+    "fee_text": "フルセット50,000ウォン、パター20,000ウォン",
+    "nearby_delivery": {
+     "region": "忠清",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」の表記と貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "coverage": "条件付き",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "同内容（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認",
+       "coverage": "条件付き"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "open_cycle": "インターネット予約は毎週月曜午前9時に、オープン週を含めて4週後の月〜日ティータイムをオープンします。",
+    "notes": "5名プレーも可能です。1日1チームのみ受け付けます。"
+   },
+   "ops": {
+    "three_player": {
+     "value": "3名プレーも可能です。"
+    },
+    "five_player": {
+     "value": "5名プレーも可能です。1日1チームのみ受け付けます。"
+    },
+    "mat": {
+     "value": "一部のホールに老朽化したマットティーボックスがあります。"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前までに到着する必要があります。"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "ゴルフテルに宿泊できます。"
+    },
+    "other": {
+     "value": "ゴルフクラブのレンタル料金を掲載しています。"
+    }
+   }
+  }
  }
 }

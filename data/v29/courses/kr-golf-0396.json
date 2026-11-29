@@ -216,9 +216,12 @@
   "market": {
    "weekday_min": 121000,
    "weekend_min": 140000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EC%A4%91%EB%AC%B8cc",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -581,5 +584,309 @@
   "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Jungmun GC",
+    "type": "Public",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Jungmungwangwang-ro 72beon-gil 60",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    },
+    "nearest_ic": {
+     "name": "Donggwang IC"
+    }
+   },
+   "course": {
+    "course_names": "Halla (OUT) 9 holes / Haean (IN) 9 holes (Par 72)",
+    "membership_type": "Public",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Jungmun",
+     "nine_hole_courses": [
+      "Halla",
+      "Haean"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 101,000",
+    "weekend_text": "KRW 138,000",
+    "basis": "Per person, 18 holes, non-member (applied 2021-08-01). 9 holes KRW 51,000/69,000, public holidays at the weekend rate",
+    "cart": {
+     "text": "KRW 80,000 per cart (18 holes), 9 holes KRW 40,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (3–4 bags), 2 bags KRW 140,000, 9 holes KRW 80,000 (paid directly to the caddie)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Cancelling by internet or phone up to 4 days before the booking date carries no disadvantage\n• 3 to 1 days before: by phone only, with a 2-month booking suspension\n• On the day or no-show: a 2-month suspension and restriction on use",
+    "open_cycle": "Bookings for the following month open on the 1st of each month (the next day if the 1st is a weekend or public holiday). Internet 09:00, phone 10:00, two teams per person per month",
+    "notes": "Green fee, cart, clubs and shoes paid upfront; only the caddie fee is paid on site",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "3 to 1 days before: by phone only, with a 2-month booking suspension"
+      }
+     ],
+     "basis_text": [
+      "Cancelling by internet or phone up to 4 days before the booking date carries no disadvantage"
+     ],
+     "penalty_text": [
+      "3 to 1 days before: by phone only, with a 2-month booking suspension"
+     ]
+    },
+    "parsed_open": {
+     "text": "Bookings for the following month open on the 1st of each month (the next day if the 1st is a weekend or public holiday). Internet 09:00, phone 10:00, two teams per person per month"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Available on weekdays (standard rates); at weekends and on public holidays, three or more"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "checkin": {
+     "value": "Enter 30 minutes before the booking time"
+    },
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Range"
+    },
+    "food": {
+     "value": "Available (leased operation)"
+    },
+    "other": {
+     "value": "Pro shop on site"
+    },
+    "shuttle": {
+     "value": "Jeju International Airport (airport limousine bus 600) to Grand Josun Jeju (about 1 hour)"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set KRW 50,000",
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The 2025–26 season operates year-round",
+    "course_notes": "Simultaneous tee-off, arriving at the teeing ground 10 minutes before. Bad-weather criteria (KMA, Yerae-dong) are 3 mm of rain per hour, snow cover, visibility of 100 m and wind speed of 14 m/s. It is Jeju's only authentic seaside course (OUT with Hallasan views, IN with coastal views) and can be reached on foot within the Jungmun tourist complex."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "中文GC",
+    "type": "パブリック",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Jungmungwangwang-ro 72beon-gil 60",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    },
+    "nearest_ic": {
+     "name": "東光IC（Donggwang）"
+    }
+   },
+   "course": {
+    "course_names": "漢拏（OUT）9ホール／海岸（IN）9ホール（パー72）",
+    "membership_type": "パブリック",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "中文",
+     "nine_hole_courses": [
+      "漢拏",
+      "海岸"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "101,000ウォン",
+    "weekend_text": "138,000ウォン",
+    "basis": "1人・18ホール・ビジター（2021-08-01適用）。9ホール51,000/69,000ウォン、祝日は週末料金",
+    "cart": {
+     "text": "80,000ウォン／台（18ホール）、9ホール40,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（3〜4バッグ）、2バッグ140,000ウォン、9ホール80,000ウォン（キャディへ直接支払い）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 予約日4日前までにインターネット・電話でキャンセルすれば不利益はありません\n• 3日〜1日前：電話のみ可能で2か月の予約停止\n• 当日・ノーショー：2か月停止と利用制限",
+    "open_cycle": "毎月1日に翌月分を開放（1日が週末・祝日の場合は翌日）。インターネット09:00、電話10:00、1人月2組",
+    "notes": "グリーンフィー・カート・クラブ・シューズは前払い、キャディフィーのみ現場で支払い",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "3〜1日前：電話のみ可能で、2か月の予約停止"
+      }
+     ],
+     "basis_text": [
+      "予約日4日前までにインターネット・電話でキャンセルすれば不利益はありません"
+     ],
+     "penalty_text": [
+      "3〜1日前：電話のみ可能で、2か月の予約停止"
+     ]
+    },
+    "parsed_open": {
+     "text": "毎月1日に翌月分を開放（1日が週末・祝日の場合は翌日）。インターネット09:00、電話10:00、1人月2組"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "平日可（正規料金）、週末・祝日は3名以上"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "checkin": {
+     "value": "予約時間30分前に入場"
+    },
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "レンジ"
+    },
+    "food": {
+     "value": "あり（賃貸運営）"
+    },
+    "other": {
+     "value": "プロショップを運営"
+    },
+    "shuttle": {
+     "value": "済州国際空港（空港リムジンバス600番）からグランド朝鮮済州下車（約1時間）"
+    },
+    "proshop": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "フルセット 50,000ウォン",
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2025-26シーズンは年中無休で運営します",
+    "course_notes": "同時ティーアップで、10分前にティーインググラウンドへ到着します。悪天候基準（気象庁・イェレ洞）は1時間3mmの雨、積雪、視程100m、風速14m/sです。済州で唯一の本格的な海岸コース（OUTは漢拏山の眺め・INは海岸の眺め）で、中文観光団地内を徒歩で移動できます。"
+   }
+  }
  }
 }

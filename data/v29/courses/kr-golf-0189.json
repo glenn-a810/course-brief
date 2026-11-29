@@ -132,13 +132,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 160000,
+   "weekday_min": 170000,
    "weekend_min": 200000,
-   "part1": null,
-   "part2": null,
+   "part1": "10만 ~ 28만",
+   "part2": "11만 ~ 28만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%89%B4%EC%8A%A4%ED%94%84%EB%A7%81%EB%B9%8C",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -487,5 +488,167 @@
   "facility": 0.2,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "New Springville Golf Course",
+    "address": "158, Sasil-ro 527beon-gil, Moga-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Nam-Icheon IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "fee": {
+    "weekend_text": "270,000–280,000 won",
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Weekdays can be cancelled up to four days before the play date and weekends up to five days before: Saturday bookings by that week's Monday, Sunday bookings by Tuesday."
+    },
+    "open_cycle": "For membership weekdays, online members who have paid the penalty deposit can book remaining times from two weeks ahead."
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Two-player play is offered, using a monorail cart."
+    },
+    "two_player": {
+     "value": "Booking as two pairs you automatically with another team."
+    },
+    "three_player": {
+     "value": "Booking as three automatically pairs you with another team."
+    },
+    "mat": {
+     "value": "Some par-3 holes tee off from mats."
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "You can stay at Hotel Maison de Ciel."
+    },
+    "closed_days": {
+     "value": "Open all year round."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ニュースプリングビルゴルフ場",
+    "address": "158, Sasil-ro 527beon-gil, Moga-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "ナムイチョンIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "fee": {
+    "weekend_text": "270,000〜280,000ウォン",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "平日はプレー日の4日前、週末は5日前までキャンセルできます。土曜の予約はその週の月曜、日曜の予約は火曜までです。"
+    },
+    "open_cycle": "会員制の平日は、違約預託金を納めたインターネット会員が2週間前から残りの枠を予約できます。"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "2名プレーを運営しています。モノレールカートを利用します。"
+    },
+    "two_player": {
+     "value": "2名で予約すると他のチームと自動的に同組になります。"
+    },
+    "three_player": {
+     "value": "3名で予約すると他のチームと自動的に同組になります。"
+    },
+    "mat": {
+     "value": "一部のパー3ホールはマットからティーショットします。"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "ホテル・メゾン・ド・シエルに宿泊できます。"
+    },
+    "closed_days": {
+     "value": "年中無休で運営しています。"
+    }
+   }
+  }
  }
 }

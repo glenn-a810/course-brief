@@ -151,13 +151,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 150000.0,
-   "weekend_min": 150000.0,
-   "part1": null,
-   "part2": null,
+   "weekday_min": 60000,
+   "weekend_min": 150000,
+   "part1": "5만 ~ 18만",
+   "part2": "5만 ~ 19만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%83%81%EB%96%BC%ED%9E%90%EC%9D%B5%EC%82%B0cc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "② 9홀 추가 이용 시 18홀의 입장료(그린피&카트피 및 보조원 봉사료 포함)의 50%를 적용합니다."
@@ -589,5 +590,171 @@
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Sante Hill CC",
+    "type": "Public course",
+    "address": "111, Muwang-ro 38-gil, Iksan-si, Jeollabuk-do",
+    "addresses": [
+     "111, Muwang-ro 38-gil, Iksan-si, Jeollabuk-do"
+    ],
+    "operators": [
+     "Iksan Tourism Development Co., Ltd. (Ahn Jeong-hyeon)"
+    ],
+    "region": {
+     "sido_name": "Jeonbuk Special Self-Governing Province",
+     "sigungu_name": "Iksan-si",
+     "sido_short": "Jeonbuk"
+    }
+   },
+   "course": {
+    "membership_type": "Public course",
+    "grass": {
+     "tee": "Kentucky bluegrass",
+     "green": "CY2"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "There is no cancellation fee if you cancel by 17:00 4 days in advance.",
+    "open_cycle": "Reservation opens Wednesday, December 6, 2023 09:00"
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "Available"
+    },
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "No store/quick information. ‘National same-day delivery’ indication and cargo delivery only.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Conditional",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery to all regions, separate consultation).",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The December usage fee table has been posted (2026-11-27).",
+    "unconfirmed": [
+     "Check-in",
+     "Round time",
+     "Closing days"
+    ]
+   },
+   "fee": {
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "サンテヒルCC",
+    "type": "大衆制（パブリック）",
+    "address": "全北特別自治道益山市武王路38ギル111",
+    "addresses": [
+     "全北特別自治道益山市武王路38ギル111"
+    ],
+    "operators": [
+     "益山観光開発㈱（安静県）"
+    ],
+    "region": {
+     "sido_name": "全北特別自治道",
+     "sigungu_name": "益山市",
+     "sido_short": "全北"
+    }
+   },
+   "course": {
+    "membership_type": "大衆制（パブリック）",
+    "grass": {
+     "tee": "ケンタッキーブルーグラス",
+     "green": "CY2"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "4日前17:00までキャンセルしなければキャンセル料はありません",
+    "open_cycle": "予約オープン2023年12月6日水曜日09:00"
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "運営しています"
+    },
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "店舗・クイック案内なし。 「全国当日配送」表記及び貨物宅配のみ",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "条件付き",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "同一（全地域配送・別途相談）",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12月の利用料金表が公開されました（2026-11-27）",
+    "unconfirmed": [
+     "チェックイン",
+     "プレー時間",
+     "休場日"
+    ]
+   },
+   "fee": {
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   }
+  }
  }
 }

@@ -416,14 +416,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 255000,
-   "weekend_min": 255000,
+   "weekday_min": 90000,
+   "weekend_min": 140000,
    "part1": "6.9만 ~ 27.5만",
    "part2": "5.9만 ~ 20.5만",
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/블루원용인",
-   "note": "공시가 아닌 최근 관측 실거래 최저가",
-   "checked_at": "2026-11-27"
+   "source": "티픽골프장(최근 실측 시간대)",
+   "url": "https://teepickgolf.com/course/%EB%B8%94%EB%A3%A8%EC%9B%90%EC%9A%A9%EC%9D%B8",
+   "note": "다가오는 날짜에 실제로 올라온 티오프 가격을 요일별로 모은 값이에요. 공시된 요금이 아니에요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green": {
@@ -854,5 +854,333 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Blue One Yongin CC",
+    "address": "40, Bogae Wonsam-ro 1534beon-gil, Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Gosam Hi-Pass IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "East, West and Central, 9 holes each",
+    "blocks": [
+     "West · Central · East"
+    ],
+    "night_light": "Night rounds available (review, Jun 2026)",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "40, Bogae Wonsam-ro 1534beon-gil, Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "East",
+      "West",
+      "Central"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "East (Out)",
+       "course_name_2": "East (In)",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "West",
+       "course_name_2": "Central",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "100,000–165,000 won",
+    "weekend_text": "120,000–195,000 won",
+    "note": "Weekday and weekend green fees are a low-to-high range by tee time and season (the lowest value is shown as the headline); rate for one 9-hole round",
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Teepick Golf (recent measured tee times)"
+    }
+   },
+   "briefing": {
+    "alert": {
+     "summary": "Winter closure 2026-12-28 to 2027-01-14, reopening 2027-01-15",
+     "detail": "No rounds during the closure."
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "Winter closure (2026.12.28–2027.1.14, reopening 1.15)"
+      },
+      {
+       "title": "2027 annual group recruitment"
+      },
+      {
+       "title": "Nam-Yongin IC opens"
+      },
+      {
+       "title": "Green aeration 9/14–16"
+      },
+      {
+       "title": "Second sale of East course tickets"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Weekend bookings must be cancelled by 17:00 on the Friday of the previous week, eight days before, to avoid a penalty."
+    },
+    "open_cycle": "• Weekdays: full members book from 40 days before the desired date, associate and weekday members from 09:00 30 days before until 17:00 the day before\n• Weekends and holidays: apply online from 09:00 on the Monday five weeks ahead until 17:00 on the Friday four weeks ahead, and are allocated"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "On the East public course, no-caddy can be chosen."
+    },
+    "two_player": {
+     "value": "Bookings start at two players. A pair may be paired with another pair, and at weekends and holidays only 18 holes are offered."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a golf practice range and a fitness room."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ブルーワン龍仁CC",
+    "address": "40, Bogae Wonsam-ro 1534beon-gil, Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "コサムハイパスIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "東・西・中 各9ホール",
+    "blocks": [
+     "西・中・東"
+    ],
+    "night_light": "ナイター営業あり（2026年6月の口コミ）",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "40, Bogae Wonsam-ro 1534beon-gil, Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "東",
+      "西",
+      "中"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "東（Out）",
+       "course_name_2": "東（In）",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "西",
+       "course_name_2": "中",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "100,000〜165,000ウォン",
+    "weekend_text": "120,000〜195,000ウォン",
+    "note": "平日／週末のグリーンフィは時間帯・シーズン別の最低〜最高範囲（最低値を代表値として記載）。9ホール1回基準の料金",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（最近の実測時間帯）"
+    }
+   },
+   "briefing": {
+    "alert": {
+     "summary": "冬季クローズ 2026-12-28〜2027-01-14、2027-01-15 再開",
+     "detail": "休場期間中はラウンドできません。"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "冬季クローズ案内（2026.12.28〜2027.1.14、再開1.15）"
+      },
+      {
+       "title": "2027年 年間団体募集"
+      },
+      {
+       "title": "南龍仁IC 開通"
+      },
+      {
+       "title": "グリーンエアレーション案内 9/14〜16"
+      },
+      {
+       "title": "東コース利用券の第2次販売"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "週末予約は8日前、前週の金曜17時までにキャンセルすれば違約金なしです。"
+    },
+    "open_cycle": "• 平日は正会員が希望日の40日前から、準会員・平日会員が30日前の9時から前日17時まで予約します\n• 週末・祝日は5週間前の月曜9時から4週間前の金曜17時までインターネットで申請し、割り当てを受けます"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "イーストパブリックコースはセルフを選べます。"
+    },
+    "two_player": {
+     "value": "2名から予約できます。2名は他の2名と同組になる場合があり、週末・祝日は18ホールのみの運営です。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ゴルフ練習場とフィットネスがあります。"
+    }
+   }
+  }
  }
 }

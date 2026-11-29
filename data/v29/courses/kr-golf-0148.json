@@ -272,13 +272,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 130000,
+   "weekend_min": 250000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EB%B8%94%EB%A3%A8%ED%97%A4%EB%9F%B0",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(예약 채널 최저가)",
+   "url": "https://inwon.kr/c/k128",
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -636,5 +637,273 @@
   "facility": 0.2,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Blue Heron GC",
+    "address": "67, Godalsa-ro, Daesin-myeon, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Seo-Yeoju IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi",
+     "sigungu_name": "Yeoju-si"
+    }
+   },
+   "course": {
+    "course_names": "West and East, 9 holes each",
+    "grass": {
+     "fairway": "Jungji zoysia",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "San 11-1, Sangu-ri, Daesin-myeon, Yeoju-gun, Gyeonggi-do",
+     "nine_hole_courses": [
+      "West",
+      "East"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "West",
+       "course_name_2": "East",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per cart for up to 18 holes (60,000 won for up to 9 holes)"
+    },
+    "caddie": {
+     "note": "Per team for up to 18 holes (80,000 won for up to 9 holes)"
+    },
+    "market": {
+     "source": "Inwon (lowest on booking channels)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The December tee-off timetable is posted (the notice is an image)\n• A notice on Yeoju city golf course coexistence vouchers is also posted",
+    "notices": {
+     "items": [
+      {
+       "title": "December tee-off notice"
+      },
+      {
+       "title": "Yeoju city golf course coexistence vouchers"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Counting the play date, cancellation by 16:00 five days before carries no penalty; after that penalties apply on both weekdays and weekends."
+    },
+    "open_cycle": "Weekday bookings for full and weekday members are taken at 09:00 on the second Thursday; weekend bookings from 09:00 to 11:00 on the third Thursday, allocated by lottery."
+   },
+   "ops": {
+    "cart_type": {
+     "value": "Five-seat electric carts are available."
+    },
+    "bagdrop": {
+     "value": "Unload golf bags at the entrance and park yourself."
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off."
+    },
+    "dress": {
+     "value": "There is a separate dress code; please check with the course before booking."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a 12-bay practice range."
+    },
+    "food": {
+     "value": "The clubhouse restaurant and a snack house are operated."
+    },
+    "parking": {
+     "value": "Unload golf bags at the entrance and park yourself."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ブルーヘロンGC",
+    "address": "67, Godalsa-ro, Daesin-myeon, Yeoju-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "ソヨジュIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿",
+     "sigungu_name": "驪州市"
+    }
+   },
+   "course": {
+    "course_names": "西・東 各9ホール",
+    "grass": {
+     "fairway": "チュンジ芝",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "San 11-1, Sangu-ri, Daesin-myeon, Yeoju-gun, Gyeonggi-do",
+     "nine_hole_courses": [
+      "西",
+      "東"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "西",
+       "course_name_2": "東",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "18ホール以下 1台（9ホール以下60,000ウォン）"
+    },
+    "caddie": {
+     "note": "18ホール以下 1チーム（9ホール以下80,000ウォン）"
+    },
+    "market": {
+     "source": "インワン（予約チャネル最安値）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12月のティーオフ時間表を案内しました（本文は画像です）。\n• 驪州市のゴルフ場共生バウチャー支給の案内も掲載しました",
+    "notices": {
+     "items": [
+      {
+       "title": "12月ティーオフ案内"
+      },
+      {
+       "title": "驪州市 ゴルフ場共生バウチャー支給案内"
+      }
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "プレー日を含めて5日前16時までのキャンセルは違約金なしです。それ以降は平日・週末とも違約が付きます。"
+    },
+    "open_cycle": "平日予約は正会員・平日会員が第2木曜9時に、週末予約は第3木曜9〜11時に受け付けて抽選します。"
+   },
+   "ops": {
+    "cart_type": {
+     "value": "5人乗り電動カートを運営しています。"
+    },
+    "bagdrop": {
+     "value": "玄関でゴルフバッグを降ろした後、自身で駐車します。"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までに到着する必要があります。"
+    },
+    "dress": {
+     "value": "ドレスコードが別にあります。予約前にゴルフ場にご確認ください。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "12打席の練習場を運営しています。"
+    },
+    "food": {
+     "value": "クラブハウスのレストランと日陰小屋を運営しています。"
+    },
+    "parking": {
+     "value": "玄関でゴルフバッグを降ろした後、自身で駐車します。"
+    }
+   }
+  }
  }
 }

@@ -258,9 +258,12 @@
   "market": {
    "weekday_min": 225000,
    "weekend_min": 215000,
+   "part1": null,
+   "part2": null,
    "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "url": "https://teepickgolf.com/course/%EB%B8%94%EB%9E%99%EB%B0%B8%EB%A6%AC",
+   "note": "오늘은 새로 올라온 티가 없어 최근에 관측된 최저가를 그대로 뒀어요. 공시가가 아니라 실제 판매가 기준이에요. 이 값은 공식 요금표보다 높게 잡혀 있어 참고로만 봐 주세요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -545,5 +548,283 @@
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Black Valley Country Club",
+    "type": "Public course",
+    "address": "307-84 Dosang-ro, Dogye-eup, Samcheok-si, Gangwon-do",
+    "types": [
+     "Public course"
+    ],
+    "addresses": [
+     "307-84 Dosang-ro, Dogye-eup, Samcheok-si, Gangwon-do"
+    ],
+    "operators": [
+     "Black Valley Country Club Co., Ltd. (Hong Yong-gi)"
+    ],
+    "region": {
+     "sido_name": "Gangwon Special Self-Governing Province",
+     "sigungu_name": "Samcheok-si",
+     "sido_short": "Gangwon"
+    }
+   },
+   "course": {
+    "course_names": "Black Course, Valley Course, 9 holes each, par 72",
+    "membership_type": "Public course",
+    "grass": {
+     "fairway": "Jangseong Stop (Korea Turf)"
+    },
+    "kga": {
+     "name": "Black Valley",
+     "nine_hole_courses": [
+      "Black",
+      "Valley"
+     ],
+     "hole_combinations": [
+      "Black+Valley"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "90,000 won",
+    "weekend_text": "150,000 won",
+    "basis": "1 person, 18 holes, non-member (2026-11-05 official rate table). Gangwon residents 10,000 won discount, Samcheok citizens 15,000 won discount",
+    "cart": {
+     "text": "90,000 won/team"
+    },
+    "caddie": {
+     "text": "150,000 won/team"
+    },
+    "market": {
+     "source": "Observed transactions on public booking channels (Teepick)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "3 days before weekdays and 4 days before weekends (based on terms of use)",
+    "open_cycle": "Regular reservations accepted from 09:00 on the 1st day of the month before the scheduled use date (if the 1st is a weekend or public holiday, the next weekday)",
+    "notes": "At least 3 people per team (caddie required)"
+   },
+   "ops": {
+    "three_player": {
+     "value": "3 to 4 people per team"
+    },
+    "checkin": {
+     "value": "Enter 30 minutes before play, board cart 10 minutes before tee-off"
+    },
+    "dress": {
+     "value": "Jeans, tracksuits, revealing clothes, metal spikes, and sandals are difficult."
+    },
+    "pace": {
+     "value": "• If play is delayed despite the cooperation and requests of the staff, you will be kicked out.\n• Warning and expulsion for violations of unreasonable delay in play due to betting golf, etc.",
+     "note": "It was based on public information compiled from official golf course information."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Black Valley Restaurant"
+    },
+    "lodging": {
+     "value": "Guest house"
+    },
+    "night": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "No store/quick information. Only 'nationwide same-day delivery' and cargo delivery (free for 2 days or more, Monday to Friday) are applicable. There is no confirmed information for each region.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Conditional",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "There is only the phrase ‘Delivery available to all areas (charges are subject to separate consultation)’. There is no confirmed information by region.",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "course_notes": "Competition for reservations is high during peak fall foliage season (September to November). Among mountain-type public properties, it is highly cost-effective. We operate a 1 night 2 day package.",
+    "unconfirmed": [
+     "Booking opening cycle",
+     "2-player play",
+     "3-player play",
+     "5-player play",
+     "No-Caddy (self-play)",
+     "Marshal caddie",
+     "Cart type",
+     "Cart access to fairway",
+     "Self bag drop",
+     "Mat tee shots",
+     "Practice green",
+     "Indoor practice range",
+     "Restaurant / breakfast",
+     "Snack bar",
+     "Locker / sauna",
+     "Other facilities",
+     "Club rental availability",
+     "Club rental fee",
+     "Left-handed clubs",
+     "Golf shoe rental",
+     "Taxes"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ブラックバレーカントリークラブ",
+    "type": "大衆制（パブリック）",
+    "address": "江原特別自治道三陵市道界邑道上路307-84",
+    "types": [
+     "大衆制（パブリック）"
+    ],
+    "addresses": [
+     "江原特別自治道三陵市道界邑道上路307-84"
+    ],
+    "operators": [
+     "ブラックバレーカントリークラブ㈱（ホン・ヨンギ）"
+    ],
+    "region": {
+     "sido_name": "江原特別自治道",
+     "sigungu_name": "三陟市",
+     "sido_short": "江原"
+    }
+   },
+   "course": {
+    "course_names": "ブラックコース・バリコース各9ホール、パー72",
+    "membership_type": "大衆制（パブリック）",
+    "grass": {
+     "fairway": "長城停止（高麗芝）"
+    },
+    "kga": {
+     "name": "ブラックバレー",
+     "nine_hole_courses": [
+      "ブラック",
+      "バレー"
+     ],
+     "hole_combinations": [
+      "ブラック+バレー"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "90,000ウォン",
+    "weekend_text": "150,000ウォン",
+    "basis": "1人・18ホール非会員（2026-11-05公式料金表）。江原道民10,000ウォン・三che市民15,000ウォン割引",
+    "cart": {
+     "text": "90,000ウォン/チーム"
+    },
+    "caddie": {
+     "text": "150,000ウォン/チーム"
+    },
+    "market": {
+     "source": "公開予約チャネルの実取引観測（ティーピック）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前まで（利用規約基準）",
+    "open_cycle": "利用予定日前月1日09時から定期予約受付（1日が週末・祝日の場合翌日平日）",
+    "notes": "1チーム最低3人以上入場原則（キャディ必須運営）"
+   },
+   "ops": {
+    "three_player": {
+     "value": "1チーム3人以上4人まで"
+    },
+    "checkin": {
+     "value": "プレイ30分前入場、ティオフ10分前カート搭乗"
+    },
+    "dress": {
+     "value": "ジーンズ・トレーニング服・露出激しい服・金具スパイク・サンダル難しいです"
+    },
+    "pace": {
+     "value": "• 進行要員の協力と要請にも、プレー遅延時の退場措置\n•賭けゴルフなどによる不当な遅延プレイ違反の場合の警告と退場措置",
+     "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "ブラックバレーのレストラン"
+    },
+    "lodging": {
+     "value": "ゲストハウス"
+    },
+    "night": {
+     "value": "運営しています"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "店舗・クイック案内なし。 「全国当日配送」表記と貨物宅配便（月～金、2日以上無料）のみ適用可能。圏域別確定案内はない。",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "条件付き",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "「全地域配送可能です（料金は別途相談）」のフレーズのみあり。圏域別確定案内なし。",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "course_notes": "秋の紅葉繁忙期（9～11月）予約競争が高い。山岳型パブリックのうちコスパ比が高い方。 1泊2日パッケージ運営します",
+    "unconfirmed": [
+     "予約受付開始サイクル",
+     "2人プレー",
+     "3人プレー",
+     "5人プレー",
+     "セルフプレー（ノーキャディ）",
+     "マーシャルキャディ",
+     "カートの種類",
+     "カートのフェアウェイ乗り入れ",
+     "セルフバッグドロップ",
+     "マットティーショット",
+     "練習グリーン",
+     "屋内練習場",
+     "レストラン・朝食",
+     "売店",
+     "ロッカー・サウナ",
+     "その他の施設",
+     "クラブレンタルかどうか",
+     "クラブレンタル料金",
+     "左利き用クラブ",
+     "ゴルフシューズレンタル",
+     "税・公課"
+    ]
+   }
+  }
  }
 }
