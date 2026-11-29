@@ -31,7 +31,7 @@ import {
   weekdayName,
 } from "./rules.js";
 import type { DayType } from "./rules.js";
-import { loadWeather, suitability, weatherFor } from "./weather.js";
+import { loadWeather, suitability, weatherFor, wxIconHTML, wxLabel } from "./weather.js";
 import type { DailyWeather } from "./weather.js";
 import { courseUrl } from "./text.js";
 import { t } from "./i18n.js";
@@ -184,18 +184,25 @@ function weatherCard(model: RoundPlanModel, round: Date, weather: DailyWeather[]
         const dt = parseISO(d.date);
         const on = d.date === iso;
         const s = suitability(d);
+        const state = wxLabel(d.code);
         return `<button type="button" class="wx-day${on ? " is-on" : ""}" data-plan-wx="${esc(d.date)}" aria-pressed="${on}">
           <span class="wx-dow">${dt ? weekdayName(dt) : ""}</span>
           <span class="wx-date">${dt ? fmtDayShort(dt).slice(0, 5) : ""}</span>
+          ${wxIconHTML(d.code)}
+          ${state ? `<span class="wx-state">${esc(state)}</span>` : ""}
           <span class="wx-pop">${d.pop != null ? `${d.pop}%` : "—"}</span>
           <span class="wx-dot ${s?.level ?? "good"}" aria-hidden="true"></span>
         </button>`;
       }).join("")}</div>`
     : "";
   const detail = w
-    ? `<div class="plan-big">
+    ? `<div class="plan-big wx-lead">
         <span class="plan-big-label">${esc(t("plan.wxForecast", { date: fmtDay(w ? parseISO(w.date) ?? round : round) }))}</span>
-        <strong class="plan-big-value">${w.tMin != null && w.tMax != null ? `${Math.round(w.tMin)}~${Math.round(w.tMax)}℃` : esc(t("plan.tempUnknown"))}</strong>
+        <div class="wx-lead-row">
+          ${wxIconHTML(w.code, "wx-ic-lg")}
+          <strong class="plan-big-value">${w.tMin != null && w.tMax != null ? `${Math.round(w.tMin)}~${Math.round(w.tMax)}℃` : esc(t("plan.tempUnknown"))}</strong>
+          ${wxLabel(w.code) ? `<span class="wx-state-lg">${esc(wxLabel(w.code))}</span>` : ""}
+        </div>
         <span class="plan-dd suit-${suit?.level ?? "good"}">${esc(suit?.label ?? "")}</span>
       </div>
       <dl class="wx-facts">
@@ -227,6 +234,16 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
   const announce = (text: string): void => {
     const node = container.querySelector<HTMLElement>(".plan-status");
     if (node) node.textContent = text;
+  };
+
+  /** 7일 스트립이 넘칠 때 선택한 날짜가 가운데 오도록 가로 위치만 맞춘다(페이지는 움직이지 않는다). */
+  const revealSelectedDay = (): void => {
+    const strip = container.querySelector<HTMLElement>(".wx-strip");
+    const active = strip?.querySelector<HTMLElement>(".wx-day.is-on");
+    if (!strip || !active || strip.scrollWidth <= strip.clientWidth) return;
+    const stripBox = strip.getBoundingClientRect();
+    const activeBox = active.getBoundingClientRect();
+    strip.scrollLeft += activeBox.left - stripBox.left - (stripBox.width - activeBox.width) / 2;
   };
 
   const draw = (): void => {
@@ -272,6 +289,7 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
       state.override = null;
       draw();
     });
+    revealSelectedDay();
   };
 
   container.addEventListener("click", (ev) => {
