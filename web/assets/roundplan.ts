@@ -52,14 +52,11 @@ export interface RoundPlanModel {
 }
 
 interface PlanState {
+  /** 라운드 예정일 — 취소 마감·예약 오픈 계산의 기준(예보 범위 밖이어도 된다) */
   date: string;
+  /** 날씨 카드가 보여 줄 날 — 예보 범위(16일) 안에서만 움직인다 */
+  wxDate: string;
   override: DayType | null;
-}
-
-function nextSaturday(): string {
-  const base = today();
-  const diff = (6 - base.getDay() + 7) % 7;
-  return isoOf(addDays(base, diff === 0 ? 7 : diff));
 }
 
 function money(n: number | null): string {
@@ -161,12 +158,20 @@ function openCard(model: RoundPlanModel, round: Date, day: DayType): string {
   </section>`;
 }
 
-function weatherCard(model: RoundPlanModel, round: Date, weather: DailyWeather[] | null, loading: boolean, failed: boolean): string {
-  const iso = isoOf(round);
-  const w = weatherFor(weather, iso);
+function weatherCard(
+  model: RoundPlanModel,
+  roundIso: string,
+  wxIso: string,
+  weather: DailyWeather[] | null,
+  loading: boolean,
+  failed: boolean,
+): string {
+  const w = weatherFor(weather, wxIso);
   const suit = suitability(w);
+  /** 선택한 라운드 날짜가 16일 예보 밖 — 취소·오픈은 그 날짜로 계산하고 날씨만 예보 안 날짜로 보여 준다 */
+  const outOfRange = !!weather && !weatherFor(weather, roundIso);
   const week = (weather ?? []).slice(0, 7);
-  const head = `<h4 class="plan-card-h">${icon("sun")}${esc(t("plan.weatherTitle"))}</h4>`;
+  const head = `<h4 class="plan-card-h" id="plan-wx-h">${icon("sun")}${esc(t("plan.weatherTitle"))}</h4>`;
   if (model.lat == null || model.lng == null) {
     return `<section class="plan-card" aria-labelledby="plan-wx-h"><h4 class="plan-card-h" id="plan-wx-h">${icon("sun")}${esc(t("plan.weatherTitle"))}</h4>
       <p class="plan-empty">${esc(t("plan.wxNoCoord"))}</p></section>`;
@@ -179,10 +184,14 @@ function weatherCard(model: RoundPlanModel, round: Date, weather: DailyWeather[]
     return `<section class="plan-card" aria-labelledby="plan-wx-h"><h4 class="plan-card-h" id="plan-wx-h">${icon("sun")}${esc(t("plan.weatherTitle"))}</h4>
       <p class="plan-empty">${esc(t("plan.wxFail"))}</p></section>`;
   }
+  const wxDay = parseISO(wxIso);
+  const rangeNote = outOfRange && w
+    ? `<p class="wx-note">${icon("info")}<span>${esc(t("plan.wxOutOfRange", { date: wxDay ? fmtDayShort(wxDay) : "" }))}</span></p>`
+    : "";
   const strip = week.length
     ? `<div class="wx-strip" role="group" aria-label="${esc(t("plan.wxStripAria"))}">${week.map((d) => {
         const dt = parseISO(d.date);
-        const on = d.date === iso;
+        const on = d.date === wxIso;
         const s = suitability(d);
         const state = wxLabel(d.code);
         return `<button type="button" class="wx-day${on ? " is-on" : ""}" data-plan-wx="${esc(d.date)}" aria-pressed="${on}">
@@ -197,7 +206,7 @@ function weatherCard(model: RoundPlanModel, round: Date, weather: DailyWeather[]
     : "";
   const detail = w
     ? `<div class="plan-big wx-lead">
-        <span class="plan-big-label">${esc(t("plan.wxForecast", { date: fmtDay(w ? parseISO(w.date) ?? round : round) }))}</span>
+        <span class="plan-big-label">${esc(t("plan.wxForecast", { date: fmtDay(parseISO(w.date) ?? today()) }))}</span>
         <div class="wx-lead-row">
           ${wxIconHTML(w.code, "wx-ic-lg")}
           <strong class="plan-big-value">${w.tMin != null && w.tMax != null ? `${Math.round(w.tMin)}~${Math.round(w.tMax)}℃` : esc(t("plan.tempUnknown"))}</strong>
@@ -217,18 +226,29 @@ function weatherCard(model: RoundPlanModel, round: Date, weather: DailyWeather[]
     ? `<details class="plan-raw"><summary>${esc(t("plan.storm"))}</summary><ul>${model.weatherSummary.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
         <p class="muted">${esc(t("plan.stormNote"))}</p></details>`
     : "";
-  return `<section class="plan-card" aria-labelledby="plan-wx-h">${head}${strip}${detail}${storm}
+  return `<section class="plan-card" aria-labelledby="plan-wx-h">${head}${rangeNote}${strip}${detail}${storm}
     <div class="plan-foot"><span class="plan-conf neutral">${esc(t("plan.forecastRef"))}</span><span class="plan-note">${esc(t("plan.forecastSrc"))}</span></div>
   </section>`;
 }
 
 export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, initialDate?: string): void {
-  const state: PlanState = { date: initialDate && parseISO(initialDate) ? initialDate : nextSaturday(), override: null };
+  const todayIso = isoOf(today());
+  const state: PlanState = {
+    date: initialDate && parseISO(initialDate) ? initialDate : todayIso,
+    wxDate: todayIso,
+    override: null,
+  };
   let weather: DailyWeather[] | null = null;
   let loading = true;
   let failed = false;
 
   const roundOf = (): Date => parseISO(state.date) ?? today();
+
+  /** 라운드 날짜를 바꾼다 — 그 날짜가 예보 범위 안이면 날씨 카드도 그 날로 따라간다 */
+  const setRoundDate = (iso: string): void => {
+    state.date = iso;
+    if (weather && weatherFor(weather, iso)) state.wxDate = iso;
+  };
   const dayOf = (d: Date): DayType => state.override ?? dayTypeOf(d);
 
   const announce = (text: string): void => {
@@ -248,6 +268,7 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
 
   const draw = (): void => {
     const round = roundOf();
+    const roundIso = isoOf(round);
     const day = dayOf(round);
     const dayLabel = day === "weekend" ? t("common.weekend") : t("common.weekday");
     const auto = state.override == null;
@@ -277,7 +298,7 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
       <div class="plan-grid">
         ${cancelCard(model, round, day)}
         ${openCard(model, round, day)}
-        ${weatherCard(model, round, weather, loading, failed)}
+        ${weatherCard(model, roundIso, state.wxDate, weather, loading, failed)}
       </div>
       <p class="plan-disclaimer">${esc(t("plan.disclaimer", { fee: model.asOf ? t("plan.feeChecked", { date: model.asOf }) : "" }))}</p>
     </div>`;
@@ -285,7 +306,7 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
     const input = container.querySelector<HTMLInputElement>("#plan-date");
     input?.addEventListener("change", () => {
       if (!input.value) return;
-      state.date = input.value;
+      setRoundDate(input.value);
       state.override = null;
       draw();
     });
@@ -316,17 +337,17 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
         d = addDays(base, diff === 0 ? 7 : diff) as Date;
         d = addDays(d, 7);
       }
-      state.date = isoOf(d);
+      setRoundDate(isoOf(d));
       state.override = d.getDay() === 0 || d.getDay() === 6 ? "weekend" : null;
       draw();
       return;
     }
+    // 7일 스트립 — 날씨로 볼 날만 바꾼다(라운드 예정일·평일/주말 기준은 건드리지 않는다)
     const wx = target.closest<HTMLElement>("[data-plan-wx]");
     if (wx) {
       const d = wx.dataset.planWx;
-      if (d) {
-        state.date = d;
-        state.override = null;
+      if (d && d !== state.wxDate) {
+        state.wxDate = d;
         draw();
       }
       return;
@@ -383,6 +404,11 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
     weather = days;
     loading = false;
     failed = !days;
+    // 첫 예보를 받으면 라운드 날짜가 예보 안일 때 그 날로, 아니면 예보 첫날(오늘)로 맞춘다
+    if (days?.length) {
+      if (weatherFor(days, state.date)) state.wxDate = state.date;
+      else if (!weatherFor(days, state.wxDate)) state.wxDate = days[0].date;
+    }
     draw();
   });
 }
