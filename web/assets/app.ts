@@ -939,7 +939,7 @@ function cardHTML(g: CourseGroup, opts: { openLine?: string } = {}): string {
     single?.slope?.value != null
       ? `<span class="stat-pill stat-slope" title="${esc(t("detail.slopeBadgeTitle"))}">${icon("gauge")}${esc(t("detail.slopeBadge", { n: single.slope.value }))}</span>`
       : "",
-    rating !== undefined ? `<span class="stat-pill"><span class="pill-star" aria-hidden="true">${icon("star")}</span>${rating.toFixed(1)}</span>` : "",
+    rating !== undefined ? `<span class="stat-pill stat-rating" title="${esc(t("detail.kpiRating"))}"><span class="pill-star" aria-hidden="true">${icon("star")}</span>${rating.toFixed(1)}<span class="pill-scale">/5</span></span>` : "",
   ].filter(Boolean).join("");
 
   const statsHTML = stats ? `<div class="card-stats">${stats}</div>` : "";
