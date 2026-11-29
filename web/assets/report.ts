@@ -11,6 +11,7 @@
 import { icon, iconTile } from "./icons.js";
 import { esc } from "./util.js";
 import { copyText } from "./text.js";
+import { t } from "./i18n.js";
 
 export interface ReportCourse {
   id: string;
@@ -27,18 +28,21 @@ export interface ReportOptions {
   initialField?: string;
 }
 
-/** 제보 항목 — 상세 화면의 영역 이름과 맞춘다 */
-export const REPORT_FIELDS = [
-  "요금·예약",
-  "코스 스펙",
-  "현장 운영",
-  "부대시설",
-  "위치·교통",
-  "공지·브리핑",
-  "클럽 렌탈",
-  "구장 기본 정보(명칭·주소·전화)",
-  "기타",
-] as const;
+/**
+ * 제보 항목 — 상세 화면의 영역 이름과 맞춘다.
+ * `value` 는 GitHub 이슈에 들어가는 한국어 원문, `key` 는 화면 표시용 다국어 키다.
+ */
+export const REPORT_FIELDS: ReadonlyArray<{ value: string; key: string }> = [
+  { value: "요금·예약", key: "report.fieldFee" },
+  { value: "코스 스펙", key: "report.fieldCourse" },
+  { value: "현장 운영", key: "report.fieldOps" },
+  { value: "부대시설", key: "report.fieldFacility" },
+  { value: "위치·교통", key: "report.fieldLoc" },
+  { value: "공지·브리핑", key: "report.fieldNotice" },
+  { value: "클럽 렌탈", key: "report.fieldRental" },
+  { value: "구장 기본 정보(명칭·주소·전화)", key: "report.fieldBasic" },
+  { value: "기타", key: "report.fieldOther" },
+];
 
 function findCourse(courses: ReportCourse[], key: string): ReportCourse | null {
   if (!key) return null;
@@ -49,28 +53,28 @@ export function renderReport(host: HTMLElement, opts: ReportOptions): void {
   const initial = findCourse(opts.courses, opts.initialId ?? "");
   const fields = [...REPORT_FIELDS];
   const fieldOptions = fields
-    .map((f) => `<option value="${esc(f)}"${opts.initialField === f ? " selected" : ""}>${esc(f)}</option>`)
+    .map((f) => `<option value="${esc(f.value)}"${opts.initialField === f.value ? " selected" : ""}>${esc(t(f.key))}</option>`)
     .join("");
 
   host.innerHTML = `<div class="page report-page">
     <header class="page-head">
       ${iconTile("bell", "yellow", "lg")}
       <div class="page-head-text">
-        <h1 class="page-title" tabindex="-1">정보 오류·누락 제보</h1>
-        <p class="page-lead">현장에서 확인한 값이 사이트와 다르면 알려주세요. 제보는 공개 저장소(GitHub)의 이슈로 접수돼요.</p>
+        <h1 class="page-title" tabindex="-1">${esc(t("report.title"))}</h1>
+        <p class="page-lead">${esc(t("report.lead"))}</p>
       </div>
     </header>
 
     <form class="report-form" id="report-form" novalidate>
       <div class="report-grid">
         <label class="field">
-          <span>골프장</span>
+          <span>${esc(t("report.course"))}</span>
           <input id="rp-course" type="text" list="rp-course-list" autocomplete="off"
-                 placeholder="골프장 이름 (예: 아난티클럽서울)" value="${esc(initial?.name ?? "")}">
-          <small>목록에 없는 이름도 그대로 적어 주세요.</small>
+                 placeholder="${esc(t("report.coursePh"))}" value="${esc(initial?.name ?? "")}">
+          <small>${esc(t("report.courseHint"))}</small>
         </label>
         <label class="field">
-          <span>항목</span>
+          <span>${esc(t("report.field"))}</span>
           <select id="rp-field">${fieldOptions}</select>
         </label>
       </div>
@@ -79,40 +83,39 @@ export function renderReport(host: HTMLElement, opts: ReportOptions): void {
       </datalist>
 
       <label class="field">
-        <span>현재 사이트에 표시된 값 <small class="muted">(선택)</small></span>
-        <input id="rp-current" type="text" autocomplete="off" placeholder="예: 주중 120,000원">
+        <span>${esc(t("report.current"))} <small class="muted">${esc(t("report.optional"))}</small></span>
+        <input id="rp-current" type="text" autocomplete="off" placeholder="${esc(t("report.currentPh"))}">
       </label>
 
       <label class="field">
-        <span>제보 내용 <b class="req">필수</b></span>
-        <textarea id="rp-body" rows="6" placeholder="예: 2026년 11월 기준 주중 그린피가 135,000원으로 인상됐어요. 카트비는 별도 100,000원이에요."></textarea>
+        <span>${esc(t("report.bodyLabel"))} <b class="req">${esc(t("report.required"))}</b></span>
+        <textarea id="rp-body" rows="6" placeholder="${esc(t("report.bodyPh"))}"></textarea>
       </label>
 
       <label class="field">
-        <span>회신용 연락처 <small class="muted">(선택)</small></span>
-        <input id="rp-contact" type="text" autocomplete="off" placeholder="이메일 또는 전화번호">
-        <small>적으면 이슈 본문에 그대로 공개돼요. 필요할 때만 적어 주세요.</small>
+        <span>${esc(t("report.contact"))} <small class="muted">${esc(t("report.optional"))}</small></span>
+        <input id="rp-contact" type="text" autocomplete="off" placeholder="${esc(t("report.contactPh"))}">
+        <small>${esc(t("report.contactHint"))}</small>
       </label>
 
       <p class="report-error" id="rp-error" role="alert" hidden></p>
 
       <div class="report-preview">
-        <span class="inline-fact-label">이슈에 들어갈 내용</span>
+        <span class="inline-fact-label">${esc(t("report.preview"))}</span>
         <pre class="pre" id="rp-preview"></pre>
       </div>
 
       <div class="report-actions">
-        <button class="btn btn-primary" type="submit" id="rp-submit">${icon("external")}GitHub에서 이슈 작성</button>
-        <button class="btn btn-ghost" type="button" id="rp-copy">${icon("copy")}내용 복사</button>
-        <button class="btn btn-ghost" type="button" id="rp-reset">초기화</button>
+        <button class="btn btn-primary" type="submit" id="rp-submit">${icon("external")}${esc(t("report.submit"))}</button>
+        <button class="btn btn-ghost" type="button" id="rp-copy">${icon("copy")}${esc(t("report.copy"))}</button>
+        <button class="btn btn-ghost" type="button" id="rp-reset">${esc(t("report.reset"))}</button>
       </div>
       <p class="report-status" id="rp-status" role="status"></p>
 
       <div class="callout">
-        <strong>${icon("info")}접수 방식</strong>
-        이슈 작성 페이지가 새 탭에서 열리고, 아래 내용이 제목·본문에 미리 채워져요. GitHub 로그인이 필요하니,
-        로그인 없이 보내려면 <b>내용 복사</b>로 복사해 원하는 경로로 전달해 주세요. 접수 여부는 저장소의 이슈에서 확인할 수 있어요.
-        <a class="link" href="${esc(opts.repoUrl)}/issues" target="_blank" rel="noopener noreferrer">열린 제보 보기</a>
+        <strong>${icon("info")}${esc(t("report.howTitle"))}</strong>
+        ${esc(t("report.howBody"))}
+        <a class="link" href="${esc(opts.repoUrl)}/issues" target="_blank" rel="noopener noreferrer">${esc(t("report.openIssues"))}</a>
       </div>
     </form>
   </div>`;
@@ -174,24 +177,24 @@ export function renderReport(host: HTMLElement, opts: ReportOptions): void {
   form.addEventListener("submit", (ev) => {
     ev.preventDefault();
     if (!bodyInput.value.trim()) {
-      showError("제보 내용을 적어 주세요. 무엇이 어떻게 다른지 한 줄이면 충분해요.");
+      showError(t("report.bodyRequired"));
       bodyInput.focus();
       return;
     }
     const { title, body } = compose();
     const url = `${opts.repoUrl}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
     window.open(url, "_blank", "noopener,noreferrer");
-    if (status) status.textContent = "이슈 작성 페이지를 새 탭에서 열었어요. GitHub 로그인이 필요해요.";
+    if (status) status.textContent = t("report.opened");
   });
   host.querySelector("#rp-copy")?.addEventListener("click", () => {
     if (!bodyInput.value.trim()) {
-      showError("제보 내용을 적어 주세요.");
+      showError(t("report.bodyRequiredShort"));
       bodyInput.focus();
       return;
     }
     const { title, body } = compose();
     void copyText(`${title}\n\n${body}`).then((ok) => {
-      if (status) status.textContent = ok ? "제보 내용을 복사했어요." : "복사하지 못했어요. 내용을 직접 선택해서 복사해 주세요.";
+      if (status) status.textContent = ok ? t("report.copied") : t("report.copyFail");
     });
   });
   host.querySelector("#rp-reset")?.addEventListener("click", () => {

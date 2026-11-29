@@ -20,6 +20,7 @@ import type {
   ExtraCourse,
   FacilityKey,
   FeeTableRow,
+  FeeMarket,
   NearbyDeliveryProvider,
   OpsKey,
   ParsedCancel,
@@ -60,6 +61,7 @@ import { initPWA } from "./pwa.js";
 import { bookingChannels, channelBlockHTML, wireBookingActions } from "./channels.js";
 import type { Channel } from "./channels.js";
 import { cleanNote, copyText } from "./text.js";
+import { localized } from "./localize.js";
 import { mountRoundPlan } from "./roundplan.js";
 import type { RoundPlanModel } from "./roundplan.js";
 import { renderPrep } from "./prep.js";
@@ -210,14 +212,14 @@ const COLLECTION_NOTE = /접속\s*차단|접속\s*불가|접속\s*실패|페이�
 /** 일반 화면에서 값으로 내보내면 안 되는 표기(미확인 + 수집 상태 메모) */
 const INTERNAL_NOTE = new RegExp(`(?:${UNKNOWN_TEXT.source})|(?:${COLLECTION_NOTE.source})`);
 
-const COVERAGE_LABELS: Array<[CoverageArea, string, string]> = [
-  ["basic", "기본·입지", "소재·규모·개장·운영사·최단 IC"],
-  ["course", "코스 스펙", "홀·파·전장·잔디·KGA 레이팅"],
-  ["fee", "요금·예약", "그린피·카트·캐디·취소 규정"],
-  ["ops", "현장 운영", "노캐디·인원·카트·체크인·복장"],
-  ["facility", "부대시설", "연습장·식음·락카·숙박·셔틀"],
-  ["briefing", "브리핑·공지", "휴장·공사·요금 변경 공지, 평가"],
-  ["rental", "클럽 렌탈", "자체 대여·권역 배송 업체"],
+const COVERAGE_LABELS: Array<[CoverageArea, () => string, () => string]> = [
+  ["basic", () => t("area.basic"), () => t("area.basicDesc")],
+  ["course", () => t("area.course"), () => t("area.courseDesc")],
+  ["fee", () => t("area.fee"), () => t("area.feeDesc")],
+  ["ops", () => t("area.ops"), () => t("area.opsDesc")],
+  ["facility", () => t("area.facility"), () => t("area.facilityDesc")],
+  ["briefing", () => t("area.briefing"), () => t("area.briefingDesc")],
+  ["rental", () => t("area.rental"), () => t("area.rentalDesc")],
 ];
 
 const SORT_KEYS = [
@@ -409,10 +411,10 @@ function showBootError(err: unknown, skeleton: string): void {
   $<HTMLElement>("#results").setAttribute("aria-busy", "false");
   $<HTMLElement>("#results").innerHTML = `<div class="state-box" role="alert">
     <span class="state-icon">${icon("alert")}</span>
-    <h2 class="state-title">골프장 목록을 불러오지 못했어요</h2>
-    <p class="state-desc">잠시 후 다시 시도해 주세요. 계속되면 네트워크 연결을 확인해 주세요.</p>
+    <h2 class="state-title">${esc(t("boot.failTitle"))}</h2>
+    <p class="state-desc">${esc(t("boot.failDesc"))}</p>
     <p class="state-meta">${esc(message)}</p>
-    <button class="btn" type="button" id="boot-retry">다시 시도</button>
+    <button class="btn" type="button" id="boot-retry">${esc(t("detail.retry"))}</button>
   </div>`;
   $<HTMLButtonElement>("#boot-retry").addEventListener("click", () => {
     $<HTMLElement>("#results").innerHTML = skeleton;
@@ -899,7 +901,8 @@ function renderActiveFilters(): void {
 }
 
 function cardHTML(g: CourseGroup, opts: { openLine?: string } = {}): string {
-  const single = g.members.length === 1 ? g.members[0] : null;
+  // 카드 이름·지역도 구장 JSON 의 번역이 있으면 화면 언어로(없으면 원본 그대로)
+  const single = g.members.length === 1 ? localized(g.members[0], getLang()) : null;
   const s = g.statuses.length === 1 ? g.statuses[0] : "operating";
   const st = statusOf(s);
   const fee = g.fee;
@@ -914,7 +917,7 @@ function cardHTML(g: CourseGroup, opts: { openLine?: string } = {}): string {
   const feeBlock = fee == null
     ? ""
     : `<span class="card-fee${stale ? " is-stale" : ""}">
-        <span class="fee-label">${stale ? t("card.lastChecked") : feeLabel}${feeStale ? ` <span class="stale-dot" title="${esc(t("card.staleFee"))}">90일+</span>` : ""}</span>
+        <span class="fee-label">${stale ? t("card.lastChecked") : feeLabel}${feeStale ? ` <span class="stale-dot" title="${esc(t("card.staleFee"))}">${esc(t("common.stale90"))}</span>` : ""}</span>
         <span class="fee-value">${won(fee)}</span><span class="fee-tilde">~</span>
       </span>`;
 
@@ -1026,25 +1029,51 @@ interface FeeView {
 /**
  * 요금 표시 규칙 한 곳 — 공식 요금표 → 관측 최저가 → 없음.
  * 상단 히어로와 요금 섹션이 같은 함수를 쓰므로 화면 안에서 값이 어긋날 수 없다(F-05).
+ *
+ * 출처(badge)는 값이 어디서 왔는지로 정한다.
+ *  - `fee.weekday_basis`/`weekend_basis` → `fee.basis` 순서로 읽고,
+ *    값이 `market`(또는 “관측·실거래” 문구)이면 공식 요금표가 아니라 **관측 최저**다.
+ *  - 새 베이스라인의 `fee.market` 은 `weekday_min`·`weekday` 둘 다 읽는다.
  */
+function isMarketBasis(basis: unknown): boolean {
+  if (typeof basis !== "string") return false;
+  const v = basis.trim().toLowerCase();
+  return v === "market" || v.includes("market") || basis.includes("관측") || basis.includes("실거래");
+}
+
+/** `fee.market` 의 주중·주말 최저가 — `*_min` 과 짧은 이름 둘 다 받는다 */
+function marketMin(market: FeeMarket | null | undefined, day: "weekday" | "weekend"): number | null {
+  if (!market) return null;
+  const long = day === "weekday" ? market.weekday_min : market.weekend_min;
+  const short = day === "weekday" ? market.weekday : market.weekend;
+  const value = long ?? short;
+  return typeof value === "number" && Number.isFinite(value) ? value : null;
+}
+
 function feeView(fee: CourseFee | null | undefined, fallback: CourseIndexItem): FeeView {
   const market = fee?.market ?? null;
   const weekdayOfficial = fee?.weekday ?? null;
   const weekendOfficial = fee?.weekend ?? null;
+  // 공식 칸에 값이 있어도 월/주말 출처가 market 이면 배지를 '관측 최저'로 단다
+  const weekdayOfficialMarket = isMarketBasis(fee?.weekday_basis ?? fee?.basis);
+  const weekendOfficialMarket = isMarketBasis(fee?.weekend_basis ?? fee?.basis);
+  const weekdayMarket = marketMin(market, "weekday");
+  const weekendMarket = marketMin(market, "weekend");
   const weekday: FeeSlot = weekdayOfficial != null
-    ? { value: weekdayOfficial, source: "official" }
-    : market?.weekday_min != null ? { value: market.weekday_min, source: "market" } : { value: null, source: null };
+    ? { value: weekdayOfficial, source: weekdayOfficialMarket ? "market" : "official" }
+    : weekdayMarket != null ? { value: weekdayMarket, source: "market" } : { value: null, source: null };
   const weekend: FeeSlot = weekendOfficial != null
-    ? { value: weekendOfficial, source: "official" }
-    : market?.weekend_min != null ? { value: market.weekend_min, source: "market" } : { value: null, source: null };
+    ? { value: weekendOfficial, source: weekendOfficialMarket ? "market" : "official" }
+    : weekendMarket != null ? { value: weekendMarket, source: "market" } : { value: null, source: null };
   // 상세가 없거나 비어 있으면 인덱스 요약(같은 규칙으로 계산된 값)을 쓴다
+  // 인덱스의 basis 가 비어 있으면 출처를 단정하지 않는다(배지 없음) — '공식'도 '관측'도 모르는 값이다
   if (weekday.value == null && fallback.green_fee?.weekday != null) {
     weekday.value = fallback.green_fee.weekday;
-    weekday.source = fallback.green_fee.basis === "official" ? "official" : "market";
+    weekday.source = fallback.green_fee.basis === "official" ? "official" : fallback.green_fee.basis === "market" ? "market" : null;
   }
   if (weekend.value == null && fallback.green_fee?.weekend != null) {
     weekend.value = fallback.green_fee.weekend;
-    weekend.source = fallback.green_fee.basis === "official" ? "official" : "market";
+    weekend.source = fallback.green_fee.basis === "official" ? "official" : fallback.green_fee.basis === "market" ? "market" : null;
   }
   return {
     weekday,
@@ -1056,8 +1085,8 @@ function feeView(fee: CourseFee | null | undefined, fallback: CourseIndexItem): 
 }
 
 function sourceTag(source: FeeSlot["source"]): string {
-  if (source === "official") return `<span class="src-tag src-official">공식 요금표</span>`;
-  if (source === "market") return `<span class="src-tag src-market">관측 최저</span>`;
+  if (source === "official") return `<span class="src-tag src-official">${esc(t("common.official"))}</span>`;
+  if (source === "market") return `<span class="src-tag src-market">${esc(t("common.market"))}</span>`;
   return "";
 }
 
@@ -1069,7 +1098,7 @@ function sourceTag(source: FeeSlot["source"]): string {
 function playerInfoOf(raw: unknown, tagYes = false): PlayerInfo {
   const text = cleanNote(textOf(raw));
   if (!text) {
-    return tagYes ? { state: "yes", text: "확인된 조건 태그: 2인 플레이" } : { state: "unknown", text: "" };
+    return tagYes ? { state: "yes", text: t("cost.tagTwoPlayer") } : { state: "unknown", text: "" };
   }
   // 먼저 나온 상태어로 판단한다 — "2인 — 어려워요"·"불가(3인 이상 가능)" 모두 불가,
   // "주중 가능(주말 불가)"는 가능. 해요체 "어려워요"도 불가와 같은 뜻으로 읽는다.
@@ -1114,26 +1143,28 @@ function buildCostModel(c: CourseIndexItem, d: CourseDetail, fees: FeeView): Cos
 
 async function renderDetail(id: string): Promise<void> {
   const index = getIndex();
-  const course = index.courses.find((c) => c.id === id);
+  const rawCourse = index.courses.find((c) => c.id === id);
   const view = $<HTMLElement>("#view-detail");
-  if (!course) {
+  if (!rawCourse) {
     renderedDetailId = null;
     view.innerHTML = `<div class="page"><div class="state-box" role="alert">
       <span class="state-icon">${icon("alert")}</span>
-      <h1 class="state-title">골프장을 찾을 수 없어요</h1>
-      <p class="state-desc">주소가 바뀌었거나 목록에서 빠진 골프장이에요.</p>
-      <a class="btn" href="${esc(state.lastListHash)}">목록으로</a>
+      <h1 class="state-title">${esc(t("detail.notFoundTitle"))}</h1>
+      <p class="state-desc">${esc(t("detail.notFoundDesc"))}</p>
+      <a class="btn" href="${esc(state.lastListHash)}">${esc(t("detail.toList"))}</a>
     </div></div>`;
-    setTitle("찾을 수 없는 골프장 — CourseBrief");
+    setTitle(t("title.notFound"));
     return;
   }
 
+  // 구장 JSON 에 i18n.en / i18n.jp 가 있으면 화면 언어로 덮어쓴 사본으로 그린다(없으면 원본 그대로)
+  const course = localized(rawCourse, getLang());
   view.innerHTML = detailSkeleton(course.name);
   let detail: CourseDetail | null = null;
   let detailError = false;
   if (course.detail) {
     try {
-      detail = await loadJSON<CourseDetail>(`courses/${id}.json`, getIndex().dataset.built_at);
+      detail = localized(await loadJSON<CourseDetail>(`courses/${id}.json`, getIndex().dataset.built_at), getLang());
     } catch (e) {
       console.warn(e);
       detailError = true;
@@ -1233,7 +1264,7 @@ async function renderDetail(id: string): Promise<void> {
         <dl class="hero-kpis">
           ${course.holes ? `<div class="kpi"><dt>${icon("golf")}${esc(t("detail.kpiHoles"))}</dt><dd><b>${course.holes}</b></dd></div>` : ""}
           ${course.par ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("detail.kpiPar"))}</dt><dd><b>${course.par}</b></dd></div>` : ""}
-          ${course.length ? `<div class="kpi"><dt>${icon("ruler")}${esc(t("detail.kpiLength"))}</dt><dd><b>${fmtNum(course.length)}</b><span>m</span></dd></div>` : ""}
+          ${course.length ? `<div class="kpi"><dt>${icon("ruler")}${esc(t("detail.kpiLength"))}</dt><dd><b>${fmtNum(course.length)}</b><span class="kpi-unit">m</span></dd></div>` : ""}
           ${typeLabel ? `<div class="kpi"><dt>${icon("building")}${esc(t("detail.kpiType"))}</dt><dd class="kpi-text">${esc(typeLabel)}</dd></div>` : ""}
           ${course.rating !== undefined ? `<div class="kpi kpi-rating"><dt>${icon("star")}${esc(t("detail.kpiRating"))}</dt><dd>${ratingBar(course.rating, course.reviews)}</dd></div>` : ""}
           ${course.slope?.value != null ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("course.kgaSlope"))}</dt><dd class="kpi-text" title="${esc(t("detail.slopeBadgeTitle"))}">${esc(String(course.slope.value))}</dd></div>` : ""}
@@ -1327,13 +1358,13 @@ async function renderDetail(id: string): Promise<void> {
 
 function detailSkeleton(name: string): string {
   return `<div class="detail">
-    <div class="detail-crumbs"><a class="back" href="${esc(state.lastListHash)}" data-back>${icon("arrow-left")} 목록</a></div>
+    <div class="detail-crumbs"><a class="back" href="${esc(state.lastListHash)}" data-back>${icon("arrow-left")} ${esc(t("detail.back"))}</a></div>
     <div class="detail-hero"><div class="detail-hero-main">
       <h1 class="detail-title">${esc(name)}</h1>
-      <p class="detail-meta"><span class="muted">불러오는 중…</span></p>
+      <p class="detail-meta"><span class="muted">${esc(t("detail.loading"))}</span></p>
       <div class="skel-line w70"></div><div class="skel-line w55"></div><div class="skel-line w40"></div>
     </div></div>
-    <p class="sr-only" role="status">상세 정보를 불러오고 있어요</p>
+    <p class="sr-only" role="status">${esc(t("detail.loadingDetail"))}</p>
   </div>`;
 }
 
@@ -1450,11 +1481,11 @@ function uniqueAliases(name: string, aliases: string[] | null | undefined): stri
 function valCell(v: unknown): string | null {
   if (isMissing(v)) return null;
   // 참·거짓은 그 자체가 확인된 값이다(예: 클럽 대여 가능 여부)
-  if (typeof v === "boolean") return v ? "가능" : "불가";
-  const t = textOf(v).trim();
-  if (!t || t === "미확인") return null;
-  if (!isAdmin() && INTERNAL_NOTE.test(t)) return null;
-  return isAdmin() ? t : publicNote(t);
+  if (typeof v === "boolean") return v ? t("common.yes") : t("common.no");
+  const text = textOf(v).trim();
+  if (!text || text === "미확인") return null;
+  if (!isAdmin() && INTERNAL_NOTE.test(text)) return null;
+  return isAdmin() ? text : publicNote(text);
 }
 
 /**
@@ -1548,7 +1579,7 @@ function publicNote(text: string): string {
   return out.replace(/[ \t]{2,}/g, " ").replace(/\(\s*\)/g, "").trim();
 }
 
-function evidenceDetails(evidence: unknown, label = "근거"): string {
+function evidenceDetails(evidence: unknown, label?: string): string {
   // 원문 근거 인용은 수집·검증 흔적이라 관리자 모드에서만 렌더링한다(DOM 에도 넣지 않는다)
   if (!isAdmin()) return "";
   const arr: unknown[] = Array.isArray(evidence) ? evidence.filter(Boolean).slice(0, 3) : [];
@@ -1618,10 +1649,10 @@ function periodText(period: AlertPeriod | string | null | undefined): string {
   if (typeof period === "string") return period;
   const { from, to, reopen } = period;
   if (from && to) return `${from} ~ ${to}`;
-  if (from && reopen) return `${from} ~ 재개 ${reopen}`;
+  if (from && reopen) return t("period.reopen", { from, date: reopen });
   if (from) return `${from} ~`;
   if (to) return `~ ${to}`;
-  if (reopen) return `재개 ${reopen}`;
+  if (reopen) return t("period.reopenOnly", { date: reopen });
   return "";
 }
 
@@ -1629,18 +1660,18 @@ function periodText(period: AlertPeriod | string | null | undefined): string {
 
 function toneOf(value: string, invert = false): { tone: "ok" | "warn" | "danger" | "info"; label: string } {
   // 휴장일처럼 '없음'이 좋은 뜻인 항목은 뒤집어 읽는다
-  if (invert && /없음|연중무휴|무휴/.test(value)) return { tone: "ok", label: "연중 운영" };
-  if (/불가|불허|미운영|금지|없음|어려|어렵/.test(value)) return { tone: "danger", label: "불가" };
-  if (/조건|문의|별도|유료|일부|한정|추가|필요|주의/.test(value)) return { tone: "warn", label: "조건부" };
-  if (/가능|운영|있음|허용|제공/.test(value)) return { tone: "ok", label: "가능" };
-  return { tone: "info", label: "안내" };
+  if (invert && /없음|연중무휴|무휴/.test(value)) return { tone: "ok", label: t("tone.allYear") };
+  if (/불가|불허|미운영|금지|없음|어려|어렵/.test(value)) return { tone: "danger", label: t("common.no") };
+  if (/조건|문의|별도|유료|일부|한정|추가|필요|주의/.test(value)) return { tone: "warn", label: t("common.conditional") };
+  if (/가능|운영|있음|허용|제공/.test(value)) return { tone: "ok", label: t("common.yes") };
+  return { tone: "info", label: t("common.info") };
 }
 
 function tile(iconName: IconName, label: string, value: string, opts: { tone?: "ok" | "warn" | "danger" | "info"; badgeText?: string } = {}): string {
   const tone = opts.tone ?? "info";
   // 값이 라벨을 그대로 되풀이하면(`연습장 → 연습장`) 타일 상태 표기로 접는다 — 데이터에서 이미 정리하지만 새 수집분도 같은 규칙으로 보이게
   const norm = (s: string): string => s.replace(/[\s·]/g, "");
-  const shown = norm(value) === norm(label) ? "운영" : value;
+  const shown = norm(value) === norm(label) ? t("common.operating") : value;
   return `<div class="tile tone-${tone}">
     <span class="tile-icon">${iconDuo(iconName)}</span>
     <div class="tile-body">
@@ -1688,18 +1719,18 @@ function cancelTimeline(text: string): string {
   const row = (label: string, days: number): string => {
     const pct = Math.max(6, Math.min(96, ((7 - days) / 7) * 100));
     return `<div class="penalty-row">
-      <span class="penalty-label">${label}</span>
-      <div class="penalty-track" role="img" aria-label="${label}은 라운드 ${days}일 전까지 무료 취소">
+      <span class="penalty-label">${esc(label)}</span>
+      <div class="penalty-track" role="img" aria-label="${esc(t("fee.cancelRowAria", { label, n: days }))}">
         <span class="penalty-free" style="width:${pct.toFixed(1)}%"></span>
         <span class="penalty-mark" style="left:${pct.toFixed(1)}%"><b>D-${days}</b></span>
       </div>
-      <span class="penalty-note">D-${days}까지 무료</span>
+      <span class="penalty-note">${esc(t("fee.cancelFreeUntil", { n: days }))}</span>
     </div>`;
   };
   return `<div class="penalty">
-    <div class="penalty-legend"><span><i class="lg-free"></i>무료 취소</span><span><i class="lg-fee"></i>위약 발생</span><span class="muted">라운드일 기준</span></div>
-    ${wdRaw ? row("주중", Number(wdRaw)) : ""}
-    ${weRaw ? row("주말", Number(weRaw)) : ""}
+    <div class="penalty-legend"><span><i class="lg-free"></i>${esc(t("fee.cancelFree"))}</span><span><i class="lg-fee"></i>${esc(t("fee.cancelPenalty"))}</span><span class="muted">${esc(t("fee.cancelBasis"))}</span></div>
+    ${wdRaw ? row(t("common.weekday"), Number(wdRaw)) : ""}
+    ${weRaw ? row(t("common.weekend"), Number(weRaw)) : ""}
   </div>`;
 }
 
@@ -1761,7 +1792,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
     if (!rows.length) return "";
     const groups: Array<{ sec: string; rows: FeeTableRow[] }> = [];
     for (const r of rows) {
-      const sec = (r.section || "요금").trim();
+      const sec = (r.section || t("fee.sectionDefault")).trim();
       let g = groups.find((x) => x.sec === sec);
       if (!g) { g = { sec, rows: [] }; groups.push(g); }
       const key = `${r.label || ""}|${r.value || ""}`;
@@ -1793,6 +1824,72 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const member = fee.member;
   const market = fee.market;
 
+  /**
+   * 관측 최저가(fee.market) — 공식 요금표와 **나란히** 비교할 수 있는 카드.
+   * 공식 값은 `fees.*.source === "official"` 일 때만 대비 문구를 만들고,
+   * 관측일은 market.checked_at → fee.checked_at → fee.as_of 순서로 고른다(같은 수집 회차).
+   */
+  const marketBlock = (() => {
+    if (!market) return "";
+    const wd = marketMin(market, "weekday");
+    const we = marketMin(market, "weekend");
+    const observedDate = fmtDate(market.checked_at ?? fee.checked_at ?? fee.as_of);
+    const meta = [
+      market.source ? t("fee.marketSourceLabel", { source: market.source }) : "",
+      observedDate ? t("fee.marketChecked", { date: observedDate }) : "",
+    ].filter(Boolean).join(" · ");
+    const url = market.url
+      ? `<p class="market-meta"><a class="link" href="${esc(market.url)}" target="_blank" rel="noopener noreferrer">${esc(shortUrl(market.url))}</a></p>`
+      : "";
+
+    // 값이 없고 사유(note)만 있는 구장(회원제·폐업 등) — 숫자 칸 없이 사유만 깔끔하게 적는다
+    if (wd == null && we == null) {
+      const reason = visibleText(market.note);
+      if (!reason) return "";
+      return `<div class="market-card is-note">
+        <div class="market-head">
+          <h3 class="market-title">${icon("chart")}${esc(t("fee.marketTitle"))}</h3>
+          <span class="src-tag src-market">${esc(t("fee.marketNoObserved"))}</span>
+        </div>
+        <p class="market-desc">${esc(reason)}</p>
+        ${meta ? `<p class="market-meta">${esc(meta)}</p>` : ""}
+        ${url}
+      </div>`;
+    }
+
+    const cell = (label: string, value: number | null, official: FeeSlot): string => {
+      if (value == null) {
+        return `<div class="market-cell is-empty">
+          <span class="market-k">${esc(label)}</span>
+          <b class="market-v">${esc(t("fee.marketNoObserved"))}</b>
+        </div>`;
+      }
+      const diff = official.value != null && official.source === "official" ? official.value - value : null;
+      const delta = diff == null ? ""
+        : diff > 0 ? t("fee.marketLower", { diff: won(diff) })
+          : diff < 0 ? t("fee.marketHigher", { diff: won(-diff) })
+            : t("fee.marketSame");
+      return `<div class="market-cell">
+        <span class="market-k">${esc(label)}</span>
+        <b class="market-v">${won(value)}</b>
+        ${delta ? `<span class="market-delta ${diff != null && diff > 0 ? "is-lower" : ""}">${esc(delta)}</span>` : ""}
+      </div>`;
+    };
+    return `<div class="market-card">
+      <div class="market-head">
+        <h3 class="market-title">${icon("chart")}${esc(t("fee.marketTitle"))}</h3>
+        <span class="src-tag src-market">${esc(t("fee.marketChannel"))}</span>
+      </div>
+      <div class="market-grid">
+        ${cell(t("common.weekday"), wd, fees.weekday)}
+        ${cell(t("common.weekendHoliday"), we, fees.weekend)}
+      </div>
+      <p class="market-desc">${esc(t("fee.marketDesc"))}</p>
+      ${meta ? `<p class="market-meta">${esc(meta)}</p>` : ""}
+      ${url}
+    </div>`;
+  })();
+
   const s1 = `<section class="section" id="s1" aria-labelledby="s1-h">
     <div class="section-head">
       <h2 id="s1-h">${iconTile("card", "blue", "sm")}${esc(t("sec.fee"))}</h2>
@@ -1801,15 +1898,11 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
     <div class="section-body">
       ${unavailable ? `<div class="callout warn"><strong>${icon("alert")}${esc(t("fee.unavailableTitle"))}</strong>${esc(t("fee.unavailableBody"))}</div>` : ""}
       ${feeCardsHTML}
+      ${marketBlock}
       ${extra.costModel ? `<div id="cost-calc" class="calc-slot"></div>` : ""}
       <div id="fee-history" class="hist-slot"></div>
       ${extra.planModel ? `<div id="round-plan" class="plan-slot"></div>` : ""}
       ${asOf ? `<p class="source-line">${isAdmin() ? esc(t("fee.asOfAdmin", { basis: fee.basis || "", date: fmtDate(asOf) })) : esc(t("fee.asOf", { date: fmtDate(asOf) }))} ${staleNote}</p>` : ""}
-      ${market && (market.weekday_min || market.weekend_min) ? `<div class="inline-fact">
-        <span class="inline-fact-label">${esc(t("fee.observedLow"))}</span>
-        <span>${market.weekday_min ? `${esc(t("common.weekday"))} ${won(market.weekday_min)}` : ""}${market.weekday_min && market.weekend_min ? " · " : ""}${market.weekend_min ? `${esc(t("common.weekend"))} ${won(market.weekend_min)}` : ""}</span>
-        ${isAdmin() && market.source ? `<span class="muted">${esc(market.source)}</span>` : ""}
-      </div>` : ""}
       ${member && (member.weekday || member.weekend) ? `<div class="inline-fact">
         <span class="inline-fact-label">${esc(t("fee.memberTitle"))}</span>
         <span>${member.weekday ? `${esc(t("common.weekday"))} ${won(member.weekday)}` : ""}${member.weekday && member.weekend ? " · " : ""}${member.weekend ? `${esc(t("common.weekend"))} ${won(member.weekend)}` : ""}</span>
@@ -1831,8 +1924,8 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
             ? `<p class="policy-text">${esc(cancelText)}</p>`
             : `<p class="policy-text muted">${esc(t("fee.cancelFallback"))}</p>`}
           ${visibleText(cancel.notes) ? `<p class="policy-text muted">${esc(visibleText(cancel.notes))}</p>` : ""}
-          ${evidenceDetails(cancel.evidence, "취소·위약 근거")}
-          ${evidenceDetails(cancel.weather_evidence, "악천후 정산 근거")}
+          ${evidenceDetails(cancel.evidence, t("ev.cancel"))}
+          ${evidenceDetails(cancel.weather_evidence, t("ev.weather"))}
         </div>
       </div>
       ${channelBlockHTML(c, extra.channels)}
@@ -1888,7 +1981,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const courseNames = co.course_names ? visibleText(textOf(co.course_names)) : "";
   // 데이터에 참·거짓으로 들어온 야간 운영 값은 '운영'으로 편다
   const rawNight: unknown = co.night_light;
-  const nightLight = rawNight === true ? "운영" : valCell(rawNight);
+  const nightLight = rawNight === true ? t("common.operating") : valCell(rawNight);
 
   const s2 = `<section class="section" id="s2" aria-labelledby="s2-h">
     <div class="section-head">
@@ -1899,7 +1992,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
       ${co.length_m ? `<div class="spec-hero">
         <div class="spec-hero-main">
           <span class="spec-label">${esc(t("course.lengthLabel"))}</span>
-          <p class="spec-value">${fmtNum(co.length_m)}<span>m</span> <small>${yard ? `${fmtNum(yard)}yd` : ""}</small></p>
+          <p class="spec-value">${fmtNum(co.length_m)}<span class="spec-unit">m</span> <small>${yard ? `${fmtNum(yard)}yd` : ""}</small></p>
         </div>
         ${gauge({
           value: co.length_m, min: 4800, max: 7800,
@@ -2050,7 +2143,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
         ${products.length ? `<details class="more-box"><summary>${esc(t("notice.products", { n: products.length }))}</summary>
           <ul class="notice-list is-product">${products.slice(0, 10).map((n) => `<li${n.date ? "" : ' class="is-undated"'}>${noticeTime(n.date)}<span class="notice-title">${noticeTitle(n.title)}</span></li>`).join("")}</ul>
         </details>` : ""}
-        ${br.collected_at ? `<p class="source-line">${isAdmin() ? `수집 ${fmtDate(br.collected_at)}` : `공지 확인 ${esc(fmtDate(br.collected_at))}`}</p>` : ""}
+        ${br.collected_at ? `<p class="source-line">${isAdmin() ? `수집 ${fmtDate(br.collected_at)}` : esc(t("notice.checked", { date: fmtDate(br.collected_at) }))}</p>` : ""}
       </div>
       ${isAdmin() && (br.unconfirmed ?? []).length ? unconfirmedBox("공지", (br.unconfirmed ?? []).slice(0, 14)) : ""}
       ${isAdmin() && (br.sources ?? []).length ? `<p class="source-line">출처: ${(br.sources ?? []).slice(0, 5).map((u) => /^https?:/.test(u) ? `<a class="link" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(shortUrl(u))}</a>` : esc(u)).join(" · ")}</p>` : ""}
@@ -2124,7 +2217,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
     </div>
     <div class="section-body">
       ${rentalTiles ? `<div class="mini-facts">${rentalTiles}</div>` : `<div class="callout"><strong>${icon("info")}${esc(t("rental.noSelf"))}</strong>${esc(t("rental.noSelfBody"))}</div>`}
-      ${evidenceDetails(rt.evidence, "대여 근거")}
+      ${evidenceDetails(rt.evidence, t("ev.rental"))}
       ${nd && (nd.providers ?? []).length ? `<div class="providers">
         <div class="providers-head"><h3 class="card-title">${esc(t("rental.regionProviders", { region: nd.region || "", n: (nd.providers ?? []).length }))}</h3>
         <a class="link" href="#/rental">${esc(t("rental.allLink"))}</a></div>
@@ -2137,7 +2230,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   /* 데이터 정보 */
   const covRows = COVERAGE_LABELS.map(([k, label]) => {
     const v = cov[k];
-    return typeof v === "number" ? coverageBar(label, v) : "";
+    return typeof v === "number" ? coverageBar(label(), v) : "";
   }).join("");
   const updated = updatedAt(d.meta?.normalized_at, d.meta?.generated_at);
   // M9 — 값마다 확인일이 다르므로 한 줄로 모아 보여 준다. 90일이 지난 값만 덧붙인다
@@ -2195,13 +2288,13 @@ function unconfirmedBox(label: string, labels: string[]): string {
 function extraCoursesHTML(list: Array<ExtraCourse | string>): string {
   return `<div class="extra-courses-list">${list.map((raw) => {
     const x: ExtraCourse = typeof raw === "string" ? { name: raw } : raw;
-    const title = [visibleText(x.name) || "추가 코스", x.holes ? `${x.holes}홀` : "", visibleText(x.type)].filter(Boolean).join(" · ");
+    const title = [visibleText(x.name) || t("course.extraName"), x.holes ? t("filter.holesValue", { n: x.holes }) : "", visibleText(x.type)].filter(Boolean).join(" · ");
     const facts = [
-      x.open_hours ? `운영 ${visibleText(x.open_hours)}` : "",
-      x.closed ? `휴장 ${visibleText(x.closed)}` : "",
-      x.tel ? `전화 ${visibleText(x.tel)}` : "",
-      x.fee ? `요금 ${visibleText(x.fee)}` : "",
-    ].map((s) => s.trim()).filter((s) => !/^(?:운영|휠장|전화|요금)$/.test(s)).join(" · ");
+      x.open_hours ? t("course.extraOpen", { v: visibleText(x.open_hours) }) : "",
+      x.closed ? t("course.extraClosed", { v: visibleText(x.closed) }) : "",
+      x.tel ? t("course.extraTel", { v: visibleText(x.tel) }) : "",
+      x.fee ? t("course.extraFee", { v: visibleText(x.fee) }) : "",
+    ].map((s) => s.trim()).filter(Boolean).join(" · ");
     return `<div class="extra-course">
       <strong>${esc(title)}</strong>
       ${facts ? `<div class="sub">${esc(facts)}</div>` : ""}
@@ -2239,7 +2332,7 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
   return {
     id: c.id,
     name: c.name,
-    sub: `${place}${c.holes ? ` · ${c.holes}홀` : ""}`,
+    sub: `${place}${c.holes ? ` · ${t("filter.holesValue", { n: c.holes })}` : ""}`,
     values: {
       weekend: fees.weekend.value != null
         ? `${won(fees.weekend.value)}${fees.weekend.source === "market" ? ` (${t("common.market")})` : ""}`
@@ -2283,11 +2376,11 @@ async function renderCompare(idsParam: string): Promise<void> {
     view.innerHTML = comparePageHTML([]);
     wireComparePage(view);
     updateCompareBar();
-    setTitle("후보 비교 — CourseBrief");
+    setTitle(t("title.compare"));
     return;
   }
 
-  view.innerHTML = `<div class="page"><p class="section-desc" role="status">비교표를 만드는 중…</p></div>`;
+  view.innerHTML = `<div class="page"><p class="section-desc" role="status">${esc(t("page.compareLoading"))}</p></div>`;
   const details = await Promise.all(items.map(async (item) => {
     if (!item.detail) return null;
     try {
@@ -2301,7 +2394,7 @@ async function renderCompare(idsParam: string): Promise<void> {
   view.innerHTML = comparePageHTML(items.map((item, i) => compareColumn(item, details[i] ?? null)));
   wireComparePage(view);
   updateCompareBar();
-  setTitle("후보 비교 — CourseBrief");
+  setTitle(t("title.compare"));
   window.scrollTo({ top: 0 });
 }
 
@@ -2333,13 +2426,13 @@ function renderRental(): void {
   const r = state.rental;
   if (!r) {
     $<HTMLElement>("#view-page").innerHTML = `<div class="page">
-      <h1 class="page-title" tabindex="-1">클럽 렌탈·딜리버리</h1>
+      <h1 class="page-title" tabindex="-1">${esc(t("rental.pageTitle"))}</h1>
       <div class="state-box" role="alert"><span class="state-icon">${icon("alert")}</span>
-      <h2 class="state-title">렌탈 데이터를 불러오지 못했어요</h2>
-      <p class="state-desc">잠시 후 다시 시도해 주세요.</p>
-      <button class="btn" type="button" id="rental-retry">다시 시도</button></div></div>`;
+      <h2 class="state-title">${esc(t("rental.failTitle"))}</h2>
+      <p class="state-desc">${esc(t("rental.failDesc"))}</p>
+      <button class="btn" type="button" id="rental-retry">${esc(t("detail.retry"))}</button></div></div>`;
     $<HTMLButtonElement>("#rental-retry")?.addEventListener("click", () => void renderRental());
-    setTitle("클럽 렌탈 — CourseBrief");
+    setTitle(t("title.rental"));
     return;
   }
   const all = r.providers ?? [];
@@ -2367,62 +2460,63 @@ function renderRental(): void {
           <h2 class="rental-name">${esc(p.name)}</h2>
           <p class="rental-regions">${(p.regions ?? []).map((rg) => `<span class="tag">${esc(rg)}</span>`).join("")}</p>
         </div>
-        <span class="badge ${bookable ? "ok" : "danger"}">${bookable ? "예약 가능" : "예약 중단"}</span>
+        <span class="badge ${bookable ? "ok" : "danger"}">${esc(bookable ? t("rental.bookable") : t("rental.stopped"))}</span>
       </div>
       <div class="rental-price">
         ${day != null
-          ? `<span class="rental-price-k">1일 기준</span><span class="rental-price-v">${won(day)}</span>`
+          ? `<span class="rental-price-k">${esc(t("rental.dayBasis"))}</span><span class="rental-price-v">${won(day)}</span>`
           : visibleText(p.price_headline ?? p.price)
-            ? `<span class="rental-price-k">요금</span><span class="rental-price-v is-text">${esc(visibleText(p.price_headline ?? p.price))}</span>`
+            ? `<span class="rental-price-k">${esc(t("rental.priceLabel"))}</span><span class="rental-price-v is-text">${esc(visibleText(p.price_headline ?? p.price))}</span>`
             : ""}
       </div>
       ${day != null && p.price ? `<p class="rental-price-raw">${esc(p.price)}</p>` : ""}
       ${day == null && visibleText(p.price_detail ?? p.price) && visibleText(p.price_headline)
         ? `<p class="rental-price-raw">${esc(visibleText(p.price_detail ?? p.price))}</p>` : ""}
       <dl class="rental-facts">
-        ${p.brands ? `<div><dt>클럽</dt><dd>${esc(p.brands)}</dd></div>` : ""}
-        ${p.delivery ? `<div><dt>배송·픽업</dt><dd>${esc(p.delivery)}</dd></div>` : ""}
-        ${p.status ? `<div><dt>상태</dt><dd>${esc(p.status)}</dd></div>` : ""}
-        ${langs.length ? `<div><dt>언어</dt><dd>${langs.map((l) => `<span class="tag">${esc(l)}</span>`).join(" ")}</dd></div>` : ""}
-        ${p.course_count ? `<div><dt>연결 구장</dt><dd>${p.course_count}곳</dd></div>` : ""}
+        ${p.brands ? `<div><dt>${esc(t("rental.club"))}</dt><dd>${esc(p.brands)}</dd></div>` : ""}
+        ${p.delivery ? `<div><dt>${esc(t("rental.deliveryTitle"))}</dt><dd>${esc(p.delivery)}</dd></div>` : ""}
+        ${p.status ? `<div><dt>${esc(t("rental.statusTitle"))}</dt><dd>${esc(p.status)}</dd></div>` : ""}
+        ${langs.length ? `<div><dt>${esc(t("rental.languages"))}</dt><dd>${langs.map((l) => `<span class="tag">${esc(l)}</span>`).join(" ")}</dd></div>` : ""}
+        ${p.course_count ? `<div><dt>${esc(t("rental.courseCount"))}</dt><dd>${esc(t("rental.countPlaces", { n: p.course_count }))}</dd></div>` : ""}
       </dl>
       ${p.caution ? `<p class="provider-caution">${esc(p.caution)}</p>` : ""}
       <div class="rental-actions">
         ${p.phone ? `<a class="btn btn-sm" href="tel:${esc(String(p.phone).replace(/[^\d+]/g, ""))}">${icon("phone")}${esc(p.phone)}</a>` : ""}
-        ${p.url ? `<a class="btn btn-ghost btn-sm" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${icon("external")}홈페이지</a>` : ""}
+        ${p.url ? `<a class="btn btn-ghost btn-sm" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${icon("external")}${esc(t("detail.homepage"))}</a>` : ""}
       </div>
     </article>`;
   }).join("");
 
   const verified = r.dataset?.verified_at ?? "";
+  const metaTail = t("rental.meta", { regions: regions.length, n: all.length });
   const meta = isAdmin()
-    ? `조사 ${esc(verified)} · ${regions.length}개 권역 · ${all.length}곳 · <a class="link" href="${REPO_URL}/blob/main/data/v29/rental_deliveries.md" target="_blank" rel="noopener noreferrer">원문 조사 노트</a>`
-    : `${verified ? `업데이트 ${esc(fmtDate(verified))} · ` : ""}${regions.length}개 권역 · ${all.length}곳`;
+    ? `조사 ${esc(verified)} · ${metaTail} · <a class="link" href="${REPO_URL}/blob/main/data/v29/rental_deliveries.md" target="_blank" rel="noopener noreferrer">원문 조사 노트</a>`
+    : `${verified ? t("rental.metaUpdated", { date: fmtDate(verified), tail: metaTail }) : metaTail}`;
 
   $<HTMLElement>("#view-page").innerHTML = `<div class="page">
     <header class="page-head">
       ${iconTile("bag", "blue", "lg")}
       <div class="page-head-text">
-        <h1 class="page-title" tabindex="-1">클럽 렌탈 · 딜리버리</h1>
-        <p class="page-lead">골프장 자체 대여와, 권역으로 배송·픽업이 가능한 업체를 한곳에 모았어요. 해외에서 오셨거나 장비 없이 라운드할 때 쓰세요.</p>
+        <h1 class="page-title" tabindex="-1">${esc(t("rental.pageTitle"))}</h1>
+        <p class="page-lead">${esc(t("rental.lead"))}</p>
       </div>
     </header>
     <div class="stat-row">
-      <div class="stat"><span class="stat-n">${all.length}</span><span class="stat-l">업체</span></div>
-      <div class="stat"><span class="stat-n">${all.length - soldOut}</span><span class="stat-l">예약 가능</span></div>
-      <div class="stat"><span class="stat-n">${soldOut}</span><span class="stat-l">예약 중단</span></div>
-      <div class="stat"><span class="stat-n">${regions.length}</span><span class="stat-l">권역</span></div>
+      <div class="stat"><span class="stat-n">${all.length}</span><span class="stat-l">${esc(t("rental.statProviders"))}</span></div>
+      <div class="stat"><span class="stat-n">${all.length - soldOut}</span><span class="stat-l">${esc(t("rental.bookable"))}</span></div>
+      <div class="stat"><span class="stat-n">${soldOut}</span><span class="stat-l">${esc(t("rental.stopped"))}</span></div>
+      <div class="stat"><span class="stat-n">${regions.length}</span><span class="stat-l">${esc(t("rental.statRegions"))}</span></div>
     </div>
-    ${r.summary ? `<div class="callout"><strong>${icon("info")}시장 구조</strong>${esc(r.summary)}</div>` : ""}
-    <div class="rental-filter" role="group" aria-label="권역 필터">
-      <button type="button" class="chip${rentalRegion === "" ? " is-on" : ""}" data-region="" aria-pressed="${rentalRegion === ""}">전체</button>
+    ${r.summary ? `<div class="callout"><strong>${icon("info")}${esc(t("rental.marketTitle"))}</strong>${esc(r.summary)}</div>` : ""}
+    <div class="rental-filter" role="group" aria-label="${esc(t("rental.filterAria"))}">
+      <button type="button" class="chip${rentalRegion === "" ? " is-on" : ""}" data-region="" aria-pressed="${rentalRegion === ""}">${esc(t("common.all"))}</button>
       ${regions.map((rg) => {
         const n = all.filter((p) => (p.regions ?? []).includes(rg)).length;
         return `<button type="button" class="chip${rentalRegion === rg ? " is-on" : ""}" data-region="${rg}" aria-pressed="${rentalRegion === rg}">${rg}<span class="chip-n">${n}</span></button>`;
       }).join("")}
     </div>
-    <div class="rental-list">${cards || `<div class="state-box"><h2 class="state-title">이 권역에 확인된 업체가 없어요</h2><p class="state-desc">전체 권역으로 다시 보세요.</p></div>`}</div>
-    <div class="callout"><strong>${icon("info")}아직 비어 있는 것</strong>다국어(영어·일본어·중국어) 온라인 예약과 거리측정기 대여 옵션 표기가 거의 없어요. 재고·개별 견적·권역별 실제 배송 가능 여부는 전화·카카오톡 상담으로만 확인돼요.</div>
+    <div class="rental-list">${cards || `<div class="state-box"><h2 class="state-title">${esc(t("rental.emptyTitle"))}</h2><p class="state-desc">${esc(t("rental.emptyBody"))}</p></div>`}</div>
+    <div class="callout"><strong>${icon("info")}${esc(t("rental.gapsTitle"))}</strong>${esc(t("rental.gapsBody"))}</div>
     <p class="source-line">${meta}</p>
   </div>`;
 
@@ -2432,7 +2526,7 @@ function renderRental(): void {
       renderRental();
     });
   }
-  setTitle("클럽 렌탈·딜리버리 — CourseBrief");
+  setTitle(t("title.rental"));
   window.scrollTo({ top: 0 });
 }
 
@@ -2446,52 +2540,52 @@ function renderAbout(): void {
   const cov = d.coverage ?? {};
   const covRows = COVERAGE_LABELS.map(([k, label, detail]) => {
     const v = cov[k];
-    return typeof v === "number" ? coverageBar(label, v, detail) : "";
+    return typeof v === "number" ? coverageBar(label(), v, detail()) : "";
   }).join("");
 
   const lead = isAdmin()
     ? "CourseBrief는 골프장 공식 홈페이지·공지·요금표를 직접 수집하고 공개 데이터와 대조해 7개 영역으로 정리해요. 모든 값에는 출처와 확인 시점이 붙어요."
-    : "CourseBrief는 전국 골프장을 7개 영역으로 정리한 참고 데이터예요. 공개 자료에서 확인된 값만 보여 주고, 값이 없는 항목은 비워 둬요.";
+    : t("about.lead");
 
-  const principles = [
-    ["공식 우선", "골프장 공식 홈페이지·공지·요금표를 1순위로 보고, 2차 사이트 값은 교차검증에만 써요."],
-    ["없음과 빈 값의 구분", "값이 없는 항목은 비워 둬요. '정보 없음'을 '없음'으로 해석하지 않아요."],
-    ["확인 시점 기록", "그린피처럼 빨리 낡는 값에는 확인 날짜를 함께 남겨요."],
-    ["전화·현장 확인 항목", "좌타 클럽, 매트 비율, 락카 요금처럼 전화로만 확인되는 항목은 비워 두고 제보로 채워요."],
+  const principles: Array<[string, string]> = [
+    [t("about.p1t"), t("about.p1b")],
+    [t("about.p2t"), t("about.p2b")],
+    [t("about.p3t"), t("about.p3b")],
+    [t("about.p4t"), t("about.p4b")],
   ];
 
   $<HTMLElement>("#view-page").innerHTML = `<div class="page">
     <header class="page-head">
       ${iconTile("chart", "grey", "lg")}
       <div class="page-head-text">
-        <h1 class="page-title" tabindex="-1">데이터</h1>
+        <h1 class="page-title" tabindex="-1">${esc(t("nav.about"))}</h1>
         <p class="page-lead">${esc(lead)}</p>
       </div>
     </header>
 
     <div class="stat-row">
-      <div class="stat"><span class="stat-n">${c.total}</span><span class="stat-l">전체 골프장</span></div>
-      <div class="stat"><span class="stat-n">${c.with_detail}</span><span class="stat-l">상세 7개 영역</span></div>
-      <div class="stat"><span class="stat-n">${c.operating}</span><span class="stat-l">영업중</span></div>
-      <div class="stat"><span class="stat-n">${c.under_construction + c.planned}</span><span class="stat-l">건설중·미착공</span></div>
-      <div class="stat"><span class="stat-n">${c.suspended + c.closed}</span><span class="stat-l">휴업·폐업</span></div>
-      <div class="stat"><span class="stat-n">${c.cancelled}</span><span class="stat-l">사업 취소</span></div>
+      <div class="stat"><span class="stat-n">${c.total}</span><span class="stat-l">${esc(t("about.statTotal"))}</span></div>
+      <div class="stat"><span class="stat-n">${c.with_detail}</span><span class="stat-l">${esc(t("about.statDetail"))}</span></div>
+      <div class="stat"><span class="stat-n">${c.operating}</span><span class="stat-l">${esc(t("status.operating"))}</span></div>
+      <div class="stat"><span class="stat-n">${c.under_construction + c.planned}</span><span class="stat-l">${esc(t("about.statBuilding"))}</span></div>
+      <div class="stat"><span class="stat-n">${c.suspended + c.closed}</span><span class="stat-l">${esc(t("about.statClosedShort"))}</span></div>
+      <div class="stat"><span class="stat-n">${c.cancelled}</span><span class="stat-l">${esc(t("status.cancelled"))}</span></div>
     </div>
 
     ${isAdmin() ? `<section class="about-block">
-      <h2 class="h2">영역별 정보 충실도</h2>
-      <p class="section-desc">7개 영역 평균이에요. 비어 있는 값은 '미확인'이고 '없음'과 달라요.</p>
-      <div class="cov-list">${covRows || `<p class="section-desc">충실도 정보를 불러오지 못했어요.</p>`}</div>
+      <h2 class="h2">${esc(t("about.coverageTitle"))}</h2>
+      <p class="section-desc">${esc(t("about.coverageDesc"))}</p>
+      <div class="cov-list">${covRows || `<p class="section-desc">${esc(t("about.coverageFail"))}</p>`}</div>
     </section>` : ""}
 
     <section class="about-block">
-      <h2 class="h2">7개 영역</h2>
+      <h2 class="h2">${esc(t("about.areas"))}</h2>
       <div class="area-grid">
         ${COVERAGE_LABELS.map(([k, label, detail], i) => {
           const v = cov[k];
           return `<div class="area-card">
             <span class="area-num">${String(i + 1).padStart(2, "0")}</span>
-            <div class="area-body"><h3 class="area-title">${esc(label)}</h3><p class="area-desc">${esc(detail)}</p></div>
+            <div class="area-body"><h3 class="area-title">${esc(label())}</h3><p class="area-desc">${esc(detail())}</p></div>
             ${isAdmin() && typeof v === "number" ? `<span class="area-cov">${Math.round(v * 100)}%</span>` : ""}
           </div>`;
         }).join("")}
@@ -2499,25 +2593,25 @@ function renderAbout(): void {
     </section>
 
     <section class="about-block">
-      <h2 class="h2">수집 원칙</h2>
+      <h2 class="h2">${esc(t("about.principles"))}</h2>
       <div class="principle-grid">
-        ${principles.map(([t, body]) => `<div class="principle"><h3>${esc(t)}</h3><p>${esc(body)}</p></div>`).join("")}
+        ${principles.map(([head, body]) => `<div class="principle"><h3>${esc(head)}</h3><p>${esc(body)}</p></div>`).join("")}
       </div>
     </section>
 
     <section class="about-block">
-      <h2 class="h2">주의</h2>
+      <h2 class="h2">${esc(t("about.warn"))}</h2>
       <div class="callout warn">
-        <strong>${icon("alert")}참고 데이터예요</strong>
-        요금·운영 정보는 수집 시점의 공개 정보이고, 골프장 정책에 따라 수시로 바뀌어요. 예약·결제 전에 공식 채널에서 최종 확인해 주세요. 이 사이트는 예약을 대행하지 않아요.
+        <strong>${icon("alert")}${esc(t("about.warnTitle"))}</strong>
+        ${esc(t("about.warnBody"))}
       </div>
     </section>
 
     <p class="source-line">${isAdmin()
       ? `${esc(d.version)} · ${esc(updated)} 기준 · <a class="link" href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub 저장소</a> · <a class="link" href="${REPO_URL}/blob/main/data/v29/schema.md" target="_blank" rel="noopener noreferrer">스키마 문서</a>`
-      : `업데이트 ${esc(updated)}`}</p>
+      : esc(t("foot.updated", { date: updated }))}</p>
   </div>`;
-  setTitle("데이터 안내 — CourseBrief");
+  setTitle(t("title.about"));
   window.scrollTo({ top: 0 });
 }
 
@@ -2553,8 +2647,12 @@ function savedRow(item: CourseIndexItem, rules: BookingRulesFile | null): string
   const od = info ? daysBetween(today(), info.date) : 0;
   // 목록 화면과 완전히 같은 카드를 쓴다 — 예약 오픈 줄만 한 줄 더 붙인다
   const openLine = info
-    ? `다음 토요일 라운드 예약 오픈 <b>${esc(fmtDay(info.date))}${info.time ? ` ${esc(info.time)}` : ""}</b> · ${od === 0 ? "오늘" : od > 0 ? `D-${od}` : `오픈 ${-od}일 지남`}`
-    : "예약 오픈 규칙을 확인하지 못했어요";
+    ? t("saved.openLine", {
+      date: fmtDay(info.date),
+      time: info.time ? ` ${info.time}` : "",
+      dday: od === 0 ? t("common.today") : od > 0 ? `D-${od}` : t("saved.openedDays", { n: -od }),
+    })
+    : t("saved.openUnknown");
   return cardHTML(soloGroup(item), { openLine });
 }
 
@@ -2582,7 +2680,7 @@ function soloGroup(item: CourseIndexItem): CourseGroup {
 async function renderSaved(): Promise<void> {
   const index = getIndex();
   const view = $<HTMLElement>("#view-page");
-  view.innerHTML = `<div class="page"><p class="section-desc" role="status">관심 골프장을 불러오는 중…</p></div>`;
+  view.innerHTML = `<div class="page"><p class="section-desc" role="status">${esc(t("page.savedLoading"))}</p></div>`;
   const rules = await loadBookingRules();
   const byId = new Map(index.courses.map((c) => [c.id, c]));
   const favs = favoriteIds().map((id) => byId.get(id)).filter((c): c is CourseIndexItem => Boolean(c));
@@ -2590,39 +2688,39 @@ async function renderSaved(): Promise<void> {
   if (!favs.length && !recents.length) {
     view.innerHTML = `<div class="page">
       <header class="page-head">${iconTile("star", "yellow", "lg")}
-        <div class="page-head-text"><h1 class="page-title" tabindex="-1">관심 골프장</h1>
-        <p class="page-lead">목록·상세의 ★ 버튼으로 저장한 구장과 최근 본 구장을 모아 봐요. 저장은 이 브라우저에만 남아요.</p></div></header>
-      <div class="state-box"><h2 class="state-title">아직 저장한 구장이 없어요</h2>
-      <p class="state-desc">골프장 카드·상세 화면의 <b>★ 저장</b>을 누르면 여기에 모여요.</p>
-      <a class="btn" href="#/">골프장 목록으로</a></div></div>`;
-    setTitle("관심 골프장 — CourseBrief");
+        <div class="page-head-text"><h1 class="page-title" tabindex="-1">${esc(t("nav.saved"))}</h1>
+        <p class="page-lead">${esc(t("saved.lead"))}</p></div></header>
+      <div class="state-box"><h2 class="state-title">${esc(t("saved.emptyTitle"))}</h2>
+      <p class="state-desc">${t("saved.emptyBody")}</p>
+      <a class="btn" href="#/">${esc(t("compare.emptyAction"))}</a></div></div>`;
+    setTitle(t("title.saved"));
     window.scrollTo({ top: 0 });
     return;
   }
   const favHTML = favs.length
-    ? `<section class="saved-section"><h2 class="saved-h">저장한 구장<span>${favs.length}</span></h2><div class="saved-grid">${favs.map((c) => savedRow(c, rules)).join("")}</div></section>`
-    : `<div class="callout">아직 저장한 구장이 없어요. 카드·상세의 ★ 버튼을 눌러 보세요.</div>`;
+    ? `<section class="saved-section"><h2 class="saved-h">${esc(t("saved.sectionSaved"))}<span>${favs.length}</span></h2><div class="saved-grid">${favs.map((c) => savedRow(c, rules)).join("")}</div></section>`
+    : `<div class="callout">${esc(t("saved.emptyCallout"))}</div>`;
   const recentHTML = recents.length
-    ? `<section class="saved-section"><h2 class="saved-h">최근 본 구장<span>${recents.length}</span></h2>
+    ? `<section class="saved-section"><h2 class="saved-h">${esc(t("saved.sectionRecent"))}<span>${recents.length}</span></h2>
         <div class="saved-list is-recent">${recents.map((c) => `<a class="recent-row" href="#/c/${esc(c.id)}">
           <span class="recent-name">${esc(c.name)}</span>
-          <span class="recent-meta">${esc([c.sido, c.sigungu].filter(Boolean).join(" "))}${c.holes ? ` · ${c.holes}홀` : ""}</span>
+          <span class="recent-meta">${esc([c.sido, c.sigungu].filter(Boolean).join(" "))}${c.holes ? ` · ${esc(t("filter.holesValue", { n: c.holes }))}` : ""}</span>
           <span class="recent-fee">${c.green_fee?.weekend != null ? won(c.green_fee.weekend) : c.green_fee?.weekday != null ? won(c.green_fee.weekday) : ""}</span>
         </a>`).join("")}</div></section>`
     : "";
   view.innerHTML = `<div class="page saved-page">
     <header class="page-head">${iconTile("star", "yellow", "lg")}
-      <div class="page-head-text"><h1 class="page-title" tabindex="-1">관심 골프장</h1>
-      <p class="page-lead">저장한 구장의 다음 토요일 라운드 예약 오픈일과 휴장 일정을 함께 봐요. 저장은 이 브라우저에만 남아요.</p></div>
+      <div class="page-head-text"><h1 class="page-title" tabindex="-1">${esc(t("nav.saved"))}</h1>
+      <p class="page-lead">${esc(t("saved.lead2"))}</p></div>
     </header>
     ${favHTML}
     ${recentHTML}
     <div class="saved-tools">
-      <button type="button" class="btn btn-ghost btn-sm" id="saved-export">${icon("copy")}목록 복사(JSON)</button>
-      <button type="button" class="btn btn-ghost btn-sm" id="saved-clear">${icon("close")}전체 삭제</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="saved-export">${icon("copy")}${esc(t("saved.export"))}</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="saved-clear">${icon("close")}${esc(t("saved.clear"))}</button>
       <span class="saved-status" role="status"></span>
     </div>
-    <p class="source-line">예약 오픈일은 규정 문구에서 자동 계산한 참고값이에요. 정확한 오픈은 골프장 공식 채널에서 확인해 주세요.</p>
+    <p class="source-line">${esc(t("saved.notesLine"))}</p>
   </div>`;
   syncFavToggles(view);
   const status = (text: string): void => {
@@ -2630,14 +2728,14 @@ async function renderSaved(): Promise<void> {
     if (node) node.textContent = text;
   };
   view.querySelector("#saved-export")?.addEventListener("click", () => {
-    void copyText(exportSaved()).then((ok) => status(ok ? "저장 목록을 JSON으로 복사했어요." : "복사하지 못했어요."));
+    void copyText(exportSaved()).then((ok) => status(ok ? t("saved.exported") : t("data.shareFailed")));
   });
   view.querySelector("#saved-clear")?.addEventListener("click", () => {
-    if (!window.confirm("저장한 구장과 최근 본 목록을 모두 지울까요? 이 브라우저에서만 지워져요.")) return;
+    if (!window.confirm(t("saved.clearConfirm"))) return;
     clearSavedAll();
     void renderSaved();
   });
-  setTitle("관심 골프장 — CourseBrief");
+  setTitle(t("title.saved"));
   window.scrollTo({ top: 0 });
 }
 
@@ -2646,18 +2744,19 @@ async function renderSaved(): Promise<void> {
 async function renderPrepPage(id: string, dateParam: string | null): Promise<void> {
   const index = getIndex();
   const view = $<HTMLElement>("#view-page");
-  const course = index.courses.find((c) => c.id === id);
-  if (!course) {
-    view.innerHTML = `<div class="page"><div class="state-box" role="alert"><h1 class="state-title">골프장을 찾을 수 없어요</h1>
-      <p class="state-desc">주소가 바뀌었거나 목록에서 빠진 골프장이에요.</p><a class="btn" href="#/">목록으로</a></div></div>`;
-    setTitle("찾을 수 없는 골프장 — CourseBrief");
+  const rawCourse = index.courses.find((c) => c.id === id);
+  if (!rawCourse) {
+    view.innerHTML = `<div class="page"><div class="state-box" role="alert"><h1 class="state-title">${esc(t("detail.notFoundTitle"))}</h1>
+      <p class="state-desc">${esc(t("detail.notFoundDesc"))}</p><a class="btn" href="#/">${esc(t("detail.toList"))}</a></div></div>`;
+    setTitle(t("title.notFound"));
     return;
   }
-  view.innerHTML = `<div class="page"><p class="section-desc" role="status">준비 카드를 만드는 중…</p></div>`;
+  const course = localized(rawCourse, getLang());
+  view.innerHTML = `<div class="page"><p class="section-desc" role="status">${esc(t("page.prepLoading"))}</p></div>`;
   let detail: CourseDetail | null = null;
   if (course.detail) {
     try {
-      detail = await loadJSON<CourseDetail>(`courses/${id}.json`, index.dataset.built_at);
+      detail = localized(await loadJSON<CourseDetail>(`courses/${id}.json`, index.dataset.built_at), getLang());
     } catch (e) {
       console.warn(e);
     }
@@ -2710,7 +2809,7 @@ async function renderPrepPage(id: string, dateParam: string | null): Promise<voi
     updated: courseUpdatedAt(detail),
   };
   renderPrep(view, model, dateParam ?? undefined);
-  setTitle(`${course.name} 라운드 준비 카드 — CourseBrief`);
+  setTitle(t("title.prep", { name: course.name }));
   window.scrollTo({ top: 0 });
 }
 
@@ -2817,7 +2916,8 @@ function wireLangMenu(): void {
   if (!details || !menu) return;
   const paint = (): void => {
     const cur = document.querySelector<HTMLElement>("#lang-current");
-    if (cur) cur.textContent = getLang().toUpperCase();
+    // 일본어는 내부 코드(ja)는 그대로 두고 화면 표기만 JP 로 쓴다
+    if (cur) cur.textContent = langOption().short;
     for (const btn of menu.querySelectorAll<HTMLButtonElement>("[data-lang-choice]")) {
       btn.setAttribute("aria-pressed", btn.dataset.langChoice === getLang() ? "true" : "false");
     }
@@ -2995,7 +3095,7 @@ async function route(): Promise<void> {
       initialId: readHashQuery().get("c") ?? "",
       initialField: readHashQuery().get("f") ?? "",
     });
-    setTitle("정보 오류·누락 제보 — CourseBrief");
+    setTitle(t("title.report"));
     if (!firstRoute) focusHeading(".page-title");
     firstRoute = false;
     return;
@@ -3035,7 +3135,7 @@ async function route(): Promise<void> {
   const targetY = state.pendingScroll;
   state.pendingScroll = null;
   await renderList({ reset: true });
-  setTitle(`전국 골프장 ${getIndex().dataset.counts.total}곳 — CourseBrief`);
+  setTitle(t("title.list", { n: getIndex().dataset.counts.total.toLocaleString(getLang() === "ko" ? "ko-KR" : "en-US") }));
   if (!firstRoute) {
     focusHeading("#hero-title");
     // h1 포커스가 스크롤을 움직이는 브라우저가 있어 위치를 한 번 더 맞춘다
@@ -3163,7 +3263,7 @@ function wire(): void {
       if (!id) return;
       const on = toggleFavorite(id);
       syncFavToggles(document);
-      announceSaved(on ? "관심 골프장에 저장했어요." : "관심 골프장에서 뺐어요.");
+      announceSaved(on ? t("saved.favAdded") : t("saved.favRemoved"));
       if (location.hash.startsWith("#/saved")) void renderSaved();
       return;
     }
@@ -3358,9 +3458,9 @@ function wireCopyButtons(): void {
     const text = target.dataset.copy ?? "";
     if (!text) return;
     ev.preventDefault();
-    const label = target.dataset.copyLabel ?? "내용";
+    const label = target.dataset.copyLabel ?? t("common.content");
     void copyText(text).then((ok) =>
-      announceSaved(ok ? `${label}를 복사했어요.` : `${label}를 복사하지 못했어요. 직접 선택해서 복사해 주세요.`),
+      announceSaved(ok ? t("common.copyDone", { label }) : t("common.copyFail", { label })),
     );
   });
 }

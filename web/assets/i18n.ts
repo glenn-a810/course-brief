@@ -19,14 +19,19 @@ export interface LangOption {
   code: Lang;
   /** 그 언어로 쓴 이름 */
   label: string;
+  /**
+   * 헤더 버튼·목록에 쓰는 짧은 표기.
+   * 일본어는 내부 코드·`lang="ja"` 를 그대로 두고 **화면 표기만 `JP`** 로 쓴다(사용자 요청).
+   */
+  short: string;
   /** `<html lang>` 값 */
   html: string;
 }
 
 export const LANGS: readonly LangOption[] = [
-  { code: "ko", label: "한국어", html: "ko" },
-  { code: "en", label: "English", html: "en" },
-  { code: "ja", label: "日本語", html: "ja" },
+  { code: "ko", label: "한국어", short: "KO", html: "ko" },
+  { code: "en", label: "English", short: "EN", html: "en" },
+  { code: "ja", label: "日本語", short: "JP", html: "ja" },
 ];
 
 const STORAGE_KEY = "coursebrief-lang";
@@ -87,6 +92,14 @@ const DICT: Record<string, Tuple> = {
   "nav.langAria": ["언어 선택", "Choose language", "言語を選択"],
   "nav.skip": ["본문으로 건너뛰기", "Skip to content", "本文へスキップ"],
   "foot.updated": ["업데이트 {date}", "Updated {date}", "更新 {date}"],
+  "foot.tagline": ["전국 골프장 실전 브리핑", "Practical briefings for Korean golf courses", "全国ゴルフ場の実戦ブリーフィング"],
+  "foot.note": [
+    "요금·운영 정보는 참고값이에요. 예약 전에 공식 채널에서 최종 확인해 주세요.",
+    "Fees and operating details are reference values — confirm with the official channel before booking.",
+    "料金・運用情報は参考値です。予約前に公式窓口で最終確認してください。",
+  ],
+  "foot.reportLink": ["정보 오류·누락 제보", "Report wrong or missing data", "情報の誤り・欠落の報告"],
+  "foot.reportTail": ["는 언제나 환영해요.", " is always welcome.", "はいつでも歓迎します。"],
   "foot.counts": ["{n}곳 (상세 {detail} / 요약 {summary})", "{n} courses ({detail} detailed / {summary} summary)", "{n}件（詳細 {detail} / 概要 {summary}）"],
   "theme.auto": ["자동", "Auto", "自動"],
   "theme.systemHint": ["시스템 설정", "System", "システム設定"],
@@ -732,6 +745,479 @@ const DICT: Record<string, Tuple> = {
     "画面の文言のみ翻訳します。ゴルフ場名・お知らせ・規定は韓国語の原文のままです。",
   ],
   "lang.changed": ["언어를 {label}(으)로 바꿨어요.", "Language set to {label}.", "言語を{label}に変更しました。"],
+  /* ---------------- 공통(2차 보강) ---------------- */
+  "common.operating": ["운영", "Available", "あり"],
+  "common.content": ["내용", "content", "内容"],
+  "common.stale90": ["90일+", "90d+", "90日+"],
+  "common.copyDone": ["{label}를 복사했어요.", "Copied {label}.", "{label}をコピーしました。"],
+  "common.copyFail": [
+    "{label}를 복사하지 못했어요. 직접 선택해서 복사해 주세요.",
+    "Could not copy {label}. Select the text and copy it.",
+    "{label}をコピーできませんでした。直接選択してコピーしてください。",
+  ],
+  "tone.allYear": ["연중 운영", "Open all year", "年中営業"],
+  "period.reopen": ["{from} ~ 재개 {date}", "{from} – resumes {date}", "{from} 〜 再開 {date}"],
+  "period.reopenOnly": ["재개 {date}", "resumes {date}", "再開 {date}"],
+
+
+  /* ---------------- 화면 제목·로딩·오류 ---------------- */
+  "title.list": ["전국 골프장 {n}곳 — CourseBrief", "{n} golf courses in Korea — CourseBrief", "全国のゴルフ場 {n}件 — CourseBrief"],
+  "title.notFound": ["찾을 수 없는 골프장 — CourseBrief", "Course not found — CourseBrief", "ゴルフ場が見つかりません — CourseBrief"],
+  "title.saved": ["관심 골프장 — CourseBrief", "My courses — CourseBrief", "マイコース — CourseBrief"],
+  "title.about": ["데이터 안내 — CourseBrief", "Data notes — CourseBrief", "データ案内 — CourseBrief"],
+  "title.rental": ["클럽 렌탈·딜리버리 — CourseBrief", "Club rental & delivery — CourseBrief", "クラブレンタル・デリバリー — CourseBrief"],
+  "title.compare": ["후보 비교 — CourseBrief", "Compare candidates — CourseBrief", "候補比較 — CourseBrief"],
+  "title.report": ["정보 오류·누락 제보 — CourseBrief", "Report wrong or missing data — CourseBrief", "情報の誤り・欠落の報告 — CourseBrief"],
+  "title.prep": ["{name} 라운드 준비 카드 — CourseBrief", "{name} round prep card — CourseBrief", "{name} ラウンド準備カード — CourseBrief"],
+  "boot.failTitle": ["골프장 목록을 불러오지 못했어요", "Could not load the course list", "ゴルフ場リストを読み込めませんでした"],
+  "boot.failDesc": [
+    "잠시 후 다시 시도해 주세요. 계속되면 네트워크 연결을 확인해 주세요.",
+    "Try again shortly. If it keeps failing, check your connection.",
+    "しばらくしてから再度お試しください。続く場合はネットワーク接続をご確認ください。",
+  ],
+  "page.compareLoading": ["비교표를 만드는 중…", "Building the comparison…", "比較表を作成中…"],
+  "page.prepLoading": ["준비 카드를 만드는 중…", "Building the round prep card…", "ラウンド準備カードを作成中…"],
+  "page.savedLoading": ["관심 골프장을 불러오는 중…", "Loading saved courses…", "保存したゴルフ場を読み込んでいます…"],
+
+  /* ---------------- 01 요금·예약(취소 그래프·관측최저가) ---------------- */
+  "fee.cancelFree": ["무료 취소", "Free cancellation", "無料キャンセル"],
+  "fee.cancelPenalty": ["위약 발생", "Penalty applies", "違約金発生"],
+  "fee.cancelBasis": ["라운드일 기준", "From the round date", "ラウンド日基準"],
+  "fee.cancelFreeUntil": ["D-{n}까지 무료", "Free until D-{n}", "D-{n}まで無料"],
+  "fee.cancelRowAria": [
+    "{label}은 라운드 {n}일 전까지 무료 취소",
+    "{label}: free cancellation until {n} days before the round",
+    "{label}はラウンド{n}日前まで無料キャンセル",
+  ],
+  "fee.sectionDefault": ["요금", "Rates", "料金"],
+  "fee.marketTitle": ["관측 최저가", "Observed lowest price", "観測最安値"],
+  "fee.marketBlockTitle": ["관측 최저가 · 부킹 채널", "Observed lowest price · booking channel", "観測最安値・予約チャネル"],
+  "fee.marketDesc": [
+    "예약 채널에서 관측된 실거래 최저가예요. 공시된 정가와 다를 수 있어요.",
+    "Lowest prices actually observed on booking channels — they can differ from published rates.",
+    "予約チャネルで観測された実取引の最安値です。公表された正規料金と異なる場合があります。",
+  ],
+  "fee.marketChannel": ["부킹 채널", "Booking channel", "予約チャネル"],
+  "fee.marketSourceLabel": ["출처 {source}", "Source: {source}", "出典 {source}"],
+  "fee.marketChecked": ["확인 {date}", "checked {date}", "確認 {date}"],
+  "fee.marketLower": [
+    "공식 요금표보다 {diff} 낮음",
+    "{diff} below the official rate card",
+    "公式料金表より{diff}安い",
+  ],
+  "fee.marketHigher": [
+    "공식 요금표보다 {diff} 높음",
+    "{diff} above the official rate card",
+    "公式料金表より{diff}高い",
+  ],
+  "fee.marketSame": ["공식 요금표와 같음", "Same as the official rate card", "公式料金表と同じ"],
+  "fee.marketNoObserved": ["관측값 없음", "No observation", "観測値なし"],
+  "fee.marketHistoryNote": [
+    "관측값은 날마다 달라질 수 있어요. 실제 결제 금액은 예약 화면에서 확인하세요.",
+    "Observed prices change daily — check the booking screen for the actual amount.",
+    "観測値は日々変わります。実際の支払金額は予約画面でご確認ください。",
+  ],
+
+  /* ---------------- 근거 상자 ---------------- */
+  "ev.basis": ["근거", "Source", "根拠"],
+  "ev.cancel": ["취소·위약 근거", "Cancellation evidence", "キャンセル・違約金の根拠"],
+  "ev.weather": ["악천후 정산 근거", "Bad-weather settlement evidence", "悪天候精算の根拠"],
+  "ev.rental": ["대여 근거", "Rental evidence", "レンタルの根拠"],
+
+  /* ---------------- 02 코스 스펙(추가 코스) ---------------- */
+  "course.extraOpen": ["운영 {v}", "Open {v}", "営業 {v}"],
+  "course.extraClosed": ["휴장 {v}", "Closed {v}", "休場 {v}"],
+  "course.extraTel": ["전화 {v}", "Phone {v}", "電話 {v}"],
+  "course.extraFee": ["요금 {v}", "Rate {v}", "料金 {v}"],
+  "course.extraName": ["추가 코스", "Extra course", "追加コース"],
+
+  /* ---------------- 데이터 영역 이름 ---------------- */
+  "area.basic": ["기본·입지", "Basics & setting", "基本・立地"],
+  "area.basicDesc": [
+    "소재·규모·개장·운영사·최단 IC",
+    "Location, size, opening, operator, nearest IC",
+    "所在地・規模・開場・運営会社・最寄りIC",
+  ],
+  "area.course": ["코스 스펙", "Course specs", "コース仕様"],
+  "area.courseDesc": ["홀·파·전장·잔디·KGA 레이팅", "Holes, par, length, turf, KGA ratings", "ホール・パー・距離・芝・KGAレーティング"],
+  "area.fee": ["요금·예약", "Fees & booking", "料金・予約"],
+  "area.feeDesc": [
+    "그린피·카트·캐디·취소 규정",
+    "Green fees, cart, caddie, cancellation",
+    "グリーンフィー・カート・キャディ・キャンセル規定",
+  ],
+  "area.ops": ["현장 운영", "On-site", "現場運用"],
+  "area.opsDesc": [
+    "노캐디·인원·카트·체크인·복장",
+    "Caddie, players, cart, check-in, dress code",
+    "キャディ・人数・カート・チェックイン・服装",
+  ],
+  "area.facility": ["부대시설", "Facilities", "施設"],
+  "area.facilityDesc": [
+    "연습장·식음·락카·숙박·셔틀",
+    "Range, dining, lockers, lodging, shuttle",
+    "練習場・食事・ロッカー・宿泊・シャトル",
+  ],
+  "area.briefing": ["브리핑·공지", "Notices & briefing", "ブリーフィング・お知らせ"],
+  "area.briefingDesc": [
+    "휴장·공사·요금 변경 공지, 평가",
+    "Closure, works and price notices, ratings",
+    "休場・工事・料金変更のお知らせ、評価",
+  ],
+  "area.rental": ["클럽 렌탈", "Club rental", "クラブレンタル"],
+  "area.rentalDesc": ["자체 대여·권역 배송 업체", "In-house rental, regional delivery", "自社レンタル・エリア配送業者"],
+
+  /* ---------------- 데이터 페이지 ---------------- */
+  "about.lead": [
+    "CourseBrief는 전국 골프장을 7개 영역으로 정리한 참고 데이터예요. 공개 자료에서 확인된 값만 보여 주고, 값이 없는 항목은 비워 둬요.",
+    "CourseBrief organises golf courses across Korea into seven areas. It shows only values verified from public sources and leaves unknown fields empty.",
+    "CourseBriefは全国のゴルフ場を7エリアに整理した参考データです。公開資料で確認できた値のみ表示し、未確認の項目は空欄にします。",
+  ],
+  "about.statTotal": ["전체 골프장", "All courses", "全ゴルフ場"],
+  "about.statDetail": ["상세 7개 영역", "7 areas detailed", "詳細7エリア"],
+  "about.statBuilding": ["건설중·미착공", "Under construction / planned", "建設中・未着工"],
+  "about.statClosedShort": ["휴업·폐업", "Suspended / closed", "休業・閉業"],
+  "about.areas": ["7개 영역", "Seven areas", "7エリア"],
+  "about.principles": ["수집 원칙", "Collection principles", "収集方針"],
+  "about.p1t": ["공식 우선", "Official first", "公式優先"],
+  "about.p1b": [
+    "골프장 공식 홈페이지·공지·요금표를 1순위로 보고, 2차 사이트 값은 교차검증에만 써요.",
+    "Course websites, notices and rate cards come first; third-party values are only used to cross-check.",
+    "ゴルフ場の公式サイト・お知らせ・料金表を最優先し、二次サイトの値は照合にのみ使います。",
+  ],
+  "about.p2t": ["없음과 빈 값의 구분", "Missing is not none", "「なし」と「未確認」の区別"],
+  "about.p2b": [
+    "값이 없는 항목은 비워 둬요. '정보 없음'을 '없음'으로 해석하지 않아요.",
+    "Fields without a verified value stay empty — 'not confirmed' is never read as 'none'.",
+    "値のない項目は空欄にします。「情報なし」を「なし」とは解釈しません。",
+  ],
+  "about.p3t": ["확인 시점 기록", "Check dates recorded", "確認時期の記録"],
+  "about.p3b": [
+    "그린피처럼 빨리 낡는 값에는 확인 날짜를 함께 남겨요.",
+    "Fast-changing values such as green fees carry the date they were checked.",
+    "グリーンフィーのように古くなりやすい値には確認日を併記します。",
+  ],
+  "about.p4t": ["전화·현장 확인 항목", "Verify by phone or on site", "電話・現場確認の項目"],
+  "about.p4b": [
+    "좌타 클럽, 매트 비율, 락카 요금처럼 전화로만 확인되는 항목은 비워 두고 제보로 채워요.",
+    "Details only confirmed by phone — left-handed clubs, mat ratio, locker fees — stay empty and are filled from reports.",
+    "左利きクラブ・マット比率・ロッカー料金など電話でのみ確認できる項目は空欄にし、報告で埋めます。",
+  ],
+  "about.warn": ["주의", "Caution", "注意"],
+  "about.warnTitle": ["참고 데이터예요", "This is reference data", "参考データです"],
+  "about.warnBody": [
+    "요금·운영 정보는 수집 시점의 공개 정보이고, 골프장 정책에 따라 수시로 바뀌어요. 예약·결제 전에 공식 채널에서 최종 확인해 주세요. 이 사이트는 예약을 대행하지 않아요.",
+    "Fees and operating details are public information as of collection and change with course policy. Confirm with the official channel before booking or paying; this site does not take bookings.",
+    "料金・運用情報は収集時点の公開情報で、ゴルフ場の方針により随時変わります。予約・決済前に公式窓口でご確認ください。当サイトは予約を代行しません。",
+  ],
+  "about.coverageTitle": ["영역별 정보 충실도", "Coverage by area", "エリア別の情報充足度"],
+  "about.coverageDesc": [
+    "7개 영역 평균이에요. 비어 있는 값은 '미확인'이고 '없음'과 달라요.",
+    "Averages across the seven areas. Empty values are 'not confirmed', which differs from 'none'.",
+    "7エリアの平均です。空欄の値は「未確認」であり「なし」とは異なります。",
+  ],
+  "about.coverageFail": [
+    "충실도 정보를 불러오지 못했어요.",
+    "Could not load coverage information.",
+    "充足度情報を読み込めませんでした。",
+  ],
+
+  /* ---------------- 클럽 렌탈 페이지 ---------------- */
+  "rental.pageTitle": ["클럽 렌탈 · 딜리버리", "Club rental & delivery", "クラブレンタル・デリバリー"],
+  "rental.lead": [
+    "골프장 자체 대여와, 권역으로 배송·픽업이 가능한 업체를 한곳에 모았어요. 해외에서 오셨거나 장비 없이 라운드할 때 쓰세요.",
+    "In-house club rental plus providers that deliver and pick up by region — for visitors, or anyone playing without clubs.",
+    "ゴルフ場の自社レンタルと、エリア配送・受け取りが可能な業者をまとめました。海外から来た方やクラブなしでラウンドするときに。",
+  ],
+  "rental.failTitle": ["렌탈 데이터를 불러오지 못했어요", "Could not load rental data", "レンタルデータを読み込めませんでした"],
+  "rental.failDesc": ["잠시 후 다시 시도해 주세요.", "Please try again shortly.", "しばらくしてから再度お試しください。"],
+  "rental.statProviders": ["업체", "Providers", "業者"],
+  "rental.statRegions": ["권역", "Areas", "エリア"],
+  "rental.marketTitle": ["시장 구조", "Market structure", "市場構造"],
+  "rental.filterAria": ["권역 필터", "Area filter", "エリアフィルター"],
+  "rental.emptyTitle": ["이 권역에 확인된 업체가 없어요", "No providers verified in this area", "このエリアに確認済みの業者がありません"],
+  "rental.emptyBody": ["전체 권역으로 다시 보세요.", "Check all areas instead.", "全エリアで見てください。"],
+  "rental.gapsTitle": ["아직 비어 있는 것", "Still missing", "まだ空いていること"],
+  "rental.gapsBody": [
+    "다국어(영어·일본어·중국어) 온라인 예약과 거리측정기 대여 옵션 표기가 거의 없어요. 재고·개별 견적·권역별 실제 배송 가능 여부는 전화·카카오톡 상담으로만 확인돼요.",
+    "Few providers list multilingual booking or range-finder rental. Stock, quotes and actual delivery coverage are confirmed by phone or KakaoTalk only.",
+    "多言語（英語・日本語・中国語）予約と距離計レンタルの表示はほとんどありません。在庫・個別見積・実際の配送可否は電話・KakaoTalkでのみ確認できます。",
+  ],
+  "rental.club": ["클럽", "Clubs", "クラブ"],
+  "rental.deliveryTitle": ["배송·픽업", "Delivery & pickup", "配送・受け取り"],
+  "rental.statusTitle": ["상태", "Status", "状態"],
+  "rental.languages": ["언어", "Languages", "言語"],
+  "rental.courseCount": ["연결 구장", "Linked courses", "提携ゴルフ場"],
+  "rental.countPlaces": ["{n}곳", "{n} courses", "{n}件"],
+  "rental.dayBasis": ["1일 기준", "per day", "1日あたり"],
+  "rental.priceLabel": ["요금", "Price", "料金"],
+  "rental.meta": ["{regions}개 권역 · {n}곳", "{regions} areas · {n} providers", "{regions}エリア・{n}社"],
+  "rental.metaUpdated": ["업데이트 {date} · {tail}", "Updated {date} · {tail}", "更新 {date}・{tail}"],
+
+  /* ---------------- 관심 골프장 ---------------- */
+  "saved.lead": [
+    "목록·상세의 ★ 버튼으로 저장한 구장과 최근 본 구장을 모아 봐요. 저장은 이 브라우저에만 남아요.",
+    "Courses you saved with ★ and ones you viewed recently. Saved data stays in this browser.",
+    "一覧・詳細の★で保存したゴルフ場と最近見たゴルフ場をまとめます。保存はこのブラウザのみです。",
+  ],
+  "saved.lead2": [
+    "저장한 구장의 다음 토요일 라운드 예약 오픈일과 휴장 일정을 함께 봐요. 저장은 이 브라우저에만 남아요.",
+    "See booking opening dates for the next Saturday round and closure dates of your saved courses. Saved data stays in this browser.",
+    "保存したゴルフ場の次の土曜ラウンドの予約開始日と休場予定をまとめて確認します。保存はこのブラウザのみです。",
+  ],
+  "saved.emptyTitle": ["아직 저장한 구장이 없어요", "No saved courses yet", "保存したゴルフ場はまだありません"],
+  "saved.emptyBody": [
+    "골프장 카드·상세 화면의 <b>★ 저장</b>을 누르면 여기에 모여요.",
+    "Press <b>★ Save</b> on a card or detail page and it appears here.",
+    "カード・詳細の<b>★ 保存</b>を押すとここに集まります。",
+  ],
+  "saved.emptyCallout": [
+    "아직 저장한 구장이 없어요. 카드·상세의 ★ 버튼을 눌러 보세요.",
+    "No saved courses yet. Press ★ on a card or detail page.",
+    "保存したゴルフ場はまだありません。カード・詳細の★を押してみてください。",
+  ],
+  "saved.sectionSaved": ["저장한 구장", "Saved courses", "保存したゴルフ場"],
+  "saved.sectionRecent": ["최근 본 구장", "Recently viewed", "最近見たゴルフ場"],
+  "saved.export": ["목록 복사(JSON)", "Copy list (JSON)", "リストをコピー(JSON)"],
+  "saved.clear": ["전체 삭제", "Delete all", "すべて削除"],
+  "saved.exported": ["저장 목록을 JSON으로 복사했어요.", "Saved list copied as JSON.", "保存リストをJSONでコピーしました。"],
+  "saved.clearConfirm": [
+    "저장한 구장과 최근 본 목록을 모두 지울까요? 이 브라우저에서만 지워져요.",
+    "Delete all saved courses and recent views? This only affects this browser.",
+    "保存したゴルフ場と最近見たリストをすべて削除しますか？このブラウザのみ削除されます。",
+  ],
+  "saved.openLine": [
+    "다음 토요일 라운드 예약 오픈 <b>{date}{time}</b> · {dday}",
+    "Next Saturday round opens <b>{date}{time}</b> · {dday}",
+    "次の土曜ラウンドの予約開始 <b>{date}{time}</b>・{dday}",
+  ],
+  "saved.openUnknown": ["예약 오픈 규칙을 확인하지 못했어요", "Booking opening rule not verified", "予約開始ルールを確認できませんでした"],
+  "saved.openedDays": ["오픈 {n}일 지남", "opened {n} days ago", "{n}日前に開始済み"],
+  "saved.notesLine": [
+    "예약 오픈일은 규정 문구에서 자동 계산한 참고값이에요. 정확한 오픈은 골프장 공식 채널에서 확인해 주세요.",
+    "Opening dates are calculated automatically from the policy text — confirm with the course's official channel.",
+    "予約開始日は規定文から自動計算した参考値です。正確な開始はゴルフ場の公式窓口でご確認ください。",
+  ],
+  "saved.favAdded": ["관심 골프장에 저장했어요.", "Saved to my courses.", "マイコースに保存しました。"],
+  "saved.favRemoved": ["관심 골프장에서 뺐어요.", "Removed from my courses.", "マイコースから外しました。"],
+
+  /* ---------------- 계산기·비교 ---------------- */
+  "cost.tagTwoPlayer": ["확인된 조건 태그: 2인 플레이", "Verified tag: 2-player play", "確認済みタグ: 2人プレー"],
+  "compare.barCount": ["곳 담김", " added", "件追加"],
+  "compare.barLimit": ["최대 {n}곳", "up to {n}", "最大{n}件"],
+
+  /* ---------------- 지도 ---------------- */
+  "map.feeUnknown": ["그린피 미확인", "Green fee not verified", "グリーンフィー未確認"],
+  "map.detailLink": ["상세 보기 →", "View details →", "詳細を見る →"],
+  "map.clusterTitle": ["구장 {n}곳", "{n} courses", "ゴルフ場 {n}件"],
+
+  /* ---------------- 평점·테마·오프라인·날씨 ---------------- */
+  "rating.aria": [
+    "라운더 평가 10점 만점에 {score}점",
+    "Golfer rating {score} out of 10",
+    "ゴルファー評価10点満点中{score}点",
+  ],
+  "rating.count": ["{n}건", "{n} reviews", "{n}件"],
+  "theme.current": ["테마: {label}", "Theme: {label}", "テーマ: {label}"],
+  "theme.currentHint": ["테마: {label} — 눌러서 변경", "Theme: {label} — press to change", "テーマ: {label} — 押して変更"],
+  "theme.status": ["테마 {label}", "Theme {label}", "テーマ {label}"],
+  "pwa.offline": [
+    "<b>오프라인 상태예요</b> 최근에 본 화면과 저장한 구장만 열려요.",
+    "<b>You are offline</b> Only recently viewed screens and saved courses are available.",
+    "<b>オフラインです</b> 最近見た画面と保存したゴルフ場のみ開けます。",
+  ],
+  "pwa.online": ["<b>다시 연결됐어요</b>", "<b>Back online</b>", "<b>再接続しました</b>"],
+  "wx.none": ["예보 없음", "No forecast", "予報なし"],
+
+  /* ---------------- 예약 규칙 계산 문구 ---------------- */
+  "rule.amountPerson": ["1인 그린피 기준", "based on the 1-player green fee", "1人グリーンフィー基準"],
+  "rule.amountTeam": ["4인 그린피 기준", "based on the 4-player green fee", "4人グリーンフィー基準"],
+  "rule.suspendMonths": ["예약정지 {n}개월", "booking suspended {n} months", "予約停止{n}か月"],
+  "rule.suspendDays": ["예약정지 {n}일", "booking suspended {n} days", "予約停止{n}日"],
+  "rule.penaltyUnknown": [
+    "위약 규정 있음(금액 미확인)",
+    "Penalty rule applies (amount not verified)",
+    "違約金規定あり（金額未確認）",
+  ],
+  "rule.openBasis": ["{before} 전 {w}요일{time}", "{before} before {w}{time}", "{before}前 {w}曜{time}"],
+  "rule.openBasisNoWeekday": ["{before} 전{time}", "{before} before{time}", "{before}前{time}"],
+  "rule.unitWeek": ["{n}주", "{n}wk", "{n}週"],
+  "rule.unitDay": ["{n}일", "{n}d", "{n}日"],
+  "rule.unitMonth": ["{n}개월", "{n}mo", "{n}か月"],
+  "rule.openNoteMember": [
+    "회원 기준 규정이에요 — 비회원은 다를 수 있어요",
+    "This is the member policy — non-member terms may differ",
+    "メンバー基準の規定です。ビジターは異なる場合があります",
+  ],
+  "rule.openNoteAmbiguous": [
+    "규칙이 여러 갈래예요 — 가장 이른 기준으로 계산했어요",
+    "Several rules apply — calculated from the earliest one",
+    "規則が複数あります。最も早い基準で計算しました",
+  ],
+  "rule.openNoteRecurring": ["정기(주 단위) 오픈 규정이에요", "This is a recurring (weekly) opening rule", "定期（週単位）の受付規定です"],
+  "rule.openNoteMonthly": [
+    "월 단위 정기 오픈 — 다음 오픈일 기준이에요",
+    "Monthly release — based on the next opening date",
+    "月単位の定期受付 — 次の受付日基準です",
+  ],
+  "rule.monthlyDay": ["매월 {d}일", "Day {d} of each month", "毎月{d}日"],
+  "rule.monthlyWeekday": ["매월 {w}요일(첫 회)", "First {w} of each month", "毎月第1{w}曜"],
+
+  /* ---------------- 라운드 준비 카드 ---------------- */
+  "prep.print": ["인쇄", "Print", "印刷"],
+  "prep.copyLink": ["링크 복사", "Copy link", "リンクをコピー"],
+  "prep.calendar": ["캘린더", "Calendar", "カレンダー"],
+  "prep.dateLabel": ["라운드 날짜", "Round date", "ラウンド日"],
+  "prep.teeLabel": ["티업 시간", "Tee time", "ティーアップ時間"],
+  "prep.dayTag": ["{w}요일 · {d} 기준", "{w} · {d} rates", "{w}曜日・{d}基準"],
+  "prep.schedule": ["일정", "Schedule", "日程"],
+  "prep.round": ["라운드", "Round", "ラウンド"],
+  "prep.tee": ["티업", "Tee time", "ティーアップ"],
+  "prep.noTee": ["미입력", "not set", "未入力"],
+  "prep.cancelDeadline": ["취소 마감", "Cancellation deadline", "キャンセル期限"],
+  "prep.people": ["인원", "Players", "人数"],
+  "prep.peopleValue": ["4인 기준 정산", "settled for 4 players", "4人基準で精算"],
+  "prep.cancelUnknown": [
+    "취소 규정이 확인되지 않았어요. 예약 전에 전화로 확인해 주세요.",
+    "The cancellation policy is not verified. Confirm by phone before booking.",
+    "キャンセル規定が未確認です。予約前に電話でご確認ください。",
+  ],
+  "prep.place": ["장소 · 연락", "Place & contact", "場所・連絡先"],
+  "prep.call": ["전화", "Call", "電話"],
+  "prep.map": ["지도", "Map", "地図"],
+  "prep.costTitle": ["비용 (4인)", "Cost (4 players)", "費用（4人）"],
+  "prep.weather": ["날씨", "Weather", "天気"],
+  "prep.tempUnknown": ["기온 미확인", "temperature not verified", "気温未確認"],
+  "prep.wxLine": [
+    "강수 {pop} · 강수량 {precip} · 풍속 {wind}",
+    "Precipitation {pop} · {precip} · wind {wind}",
+    "降水 {pop}・降水量 {precip}・風速 {wind}",
+  ],
+  "prep.sunLine": [
+    "일출 {rise} · 일몰 {set} · Open-Meteo 참고 예보",
+    "Sunrise {rise} · sunset {set} · reference forecast from Open-Meteo",
+    "日の出 {rise}・日の入り {set}・Open-Meteo参考予報",
+  ],
+  "prep.wxOut": [
+    "이 날짜는 예보 범위(16일) 밖이에요.",
+    "This date is outside the 16-day forecast.",
+    "この日付は予報範囲（16日）外です。",
+  ],
+  "prep.storm": ["악천후 정산", "Bad-weather settlement", "悪天候精算"],
+  "prep.onsite": ["현장", "On site", "現場"],
+  "prep.opsEmpty": [
+    "확인된 현장 정보가 없어요. 전화로 확인해 주세요.",
+    "No verified on-site information. Please call the course.",
+    "確認できた現場情報がありません。電話でご確認ください。",
+  ],
+  "prep.facilities": ["부대시설 · 렌탈", "Facilities & rental", "施設・レンタル"],
+  "prep.facEmpty": ["확인된 시설 정보가 없어요.", "No verified facility information.", "確認できた施設情報がありません。"],
+  "prep.clubRental": ["클럽 렌탈: {v}", "Club rental: {v}", "クラブレンタル: {v}"],
+  "prep.footCount": [
+    "확인된 항목 {n}개 · 값이 없는 항목은 '없음'이 아니라 '확인하지 못함'이에요. {date} 기준.",
+    "{n} verified items · missing values mean 'not confirmed', not 'none'. As of {date}.",
+    "確認できた項目 {n}件・値のない項目は「なし」ではなく「未確認」です。{date} 基準。",
+  ],
+  "prep.linkCopied": ["준비 카드 링크를 복사했어요.", "Prep card link copied.", "準備カードのリンクをコピーしました。"],
+  "prep.icsTitle": ["[코스브리프] {name} 라운드", "[CourseBrief] {name} round", "[CourseBrief] {name} ラウンド"],
+  "prep.costGreen4": ["그린피 4인", "Green fee ×4", "グリーンフィー4人分"],
+  "prep.costCart": ["카트(팀)", "Cart (team)", "カート（1組）"],
+  "prep.costCaddie": ["캐디피(팀)", "Caddie fee (team)", "キャディフィー（1組）"],
+  "prep.costTotal": ["4인 합계", "4-player total", "4人合計"],
+  "prep.costPer": ["1인당", "Per person", "1人あたり"],
+  "prep.costGreenUnknown": ["1인 요금 미확인", "1-player fee not verified", "1人料金未確認"],
+  "prep.costTotalNeed": ["그린피 확인 필요", "green fee needed", "グリーンフィーの確認が必要"],
+  "prep.costEmpty": ["요금 정보가 확인되지 않았어요.", "No verified fee information.", "料金情報が確認できていません。"],
+  "prep.costMissing": [
+    "{labels} 미확인 — 합계에서 빠져 있어요.",
+    "{labels} not verified — excluded from the total.",
+    "{labels} 未確認・合計から除外しています。",
+  ],
+  "prep.costNote": [
+    "1인 18홀 비회원 기준 · 카트·캐디는 팀 기준 1회",
+    "Per player, 18 holes, non-member · cart and caddie once per team",
+    "1人18ホールのビジター基準・カートとキャディは1組1回",
+  ],
+  "prep.costNoteAsOf": ["{note} · 요금 확인 {date}", "{note} · fees checked {date}", "{note}・料金確認 {date}"],
+  "prep.deadlineUnknownTime": ["(시간 미확인)", "(time not verified)", "(時間未確認)"],
+  "prep.penaltyHint": ["위약 {list}", "Penalty {list}", "違約金 {list}"],
+  "prep.suspend": ["·정지 {n}개월", "·suspended {n} mo", "・停止{n}か月"],
+  "prep.freeUnknown": ["무료 마감 미확인 · {hint}", "Free deadline not verified · {hint}", "無料期限未確認・{hint}"],
+  "prep.ruleUnknown": ["규정 확인 필요", "policy needs checking", "規定の確認が必要"],
+
+  /* ---------------- 제보 ---------------- */
+  "report.title": ["정보 오류·누락 제보", "Report wrong or missing data", "情報の誤り・欠落の報告"],
+  "report.lead": [
+    "현장에서 확인한 값이 사이트와 다르면 알려주세요. 제보는 공개 저장소(GitHub)의 이슈로 접수돼요.",
+    "Tell us when something you verified on site differs from this site. Reports are filed as issues in the public GitHub repository.",
+    "現場で確認した値がサイトと違う場合はお知らせください。報告は公開リポジトリ（GitHub）のイシューとして受け付けます。",
+  ],
+  "report.course": ["골프장", "Course", "ゴルフ場"],
+  "report.coursePh": [
+    "골프장 이름 (예: 남서울CC)",
+    "Course name (e.g. Namseoul CC)",
+    "ゴルフ場名（例: ナムソウルCC）",
+  ],
+  "report.courseHint": ["목록에 없는 이름도 그대로 적어 주세요.", "A name that is not in the list is fine.", "リストにない名前もそのまま記入してください。"],
+  "report.field": ["항목", "Field", "項目"],
+  "report.current": ["현재 사이트에 표시된 값", "Value shown on the site", "現在表示されている値"],
+  "report.optional": ["(선택)", "(optional)", "（任意）"],
+  "report.currentPh": ["예: 주중 120,000원", "e.g. weekday ₩120,000", "例: 平日 120,000ウォン"],
+  "report.bodyLabel": ["제보 내용", "Report", "報告内容"],
+  "report.required": ["필수", "required", "必須"],
+  "report.bodyPh": [
+    "예: 2026년 11월 기준 주중 그린피가 135,000원으로 인상됐어요. 카트비는 별도 100,000원이에요.",
+    "e.g. The weekday green fee rose to ₩135,000 in November 2026; the cart fee is ₩100,000 extra.",
+    "例: 2026年11月時点で平日グリーンフィーが135,000ウォンに値上がりしました。カート代は別途100,000ウォンです。",
+  ],
+  "report.contact": ["회신용 연락처", "Contact for a reply", "返信用連絡先"],
+  "report.contactPh": ["이메일 또는 전화번호", "Email or phone number", "メールまたは電話番号"],
+  "report.contactHint": [
+    "적으면 이슈 본문에 그대로 공개돼요. 필요할 때만 적어 주세요.",
+    "If filled in, it appears publicly in the issue. Add it only if needed.",
+    "記入するとイシュー本文にそのまま公開されます。必要な場合のみ記入してください。",
+  ],
+  "report.preview": ["이슈에 들어갈 내용", "What will be posted", "イシューに入る内容"],
+  "report.submit": ["GitHub에서 이슈 작성", "Open the issue on GitHub", "GitHubでイシュー作成"],
+  "report.copy": ["내용 복사", "Copy text", "内容をコピー"],
+  "report.reset": ["초기화", "Reset", "リセット"],
+  "report.howTitle": ["접수 방식", "How it is filed", "受付方法"],
+  "report.howBody": [
+    "이슈 작성 페이지가 새 탭에서 열리고, 아래 내용이 제목·본문에 미리 채워져요. GitHub 로그인이 필요하니, 로그인 없이 보내려면 내용 복사로 복사해 원하는 경로로 전달해 주세요. 접수 여부는 저장소의 이슈에서 확인할 수 있어요.",
+    "The issue page opens in a new tab with the text below prefilled. GitHub sign-in is needed; to send without signing in, use Copy text and pass it on however you like. You can check whether it was filed in the repository's issues.",
+    "イシュー作成ページが新しいタブで開き、下の内容がタイトル・本文に自動入力されます。GitHubログインが必要です。ログインせずに送る場合は内容をコピーして任意の方法でお送りください。受付状況はリポジトリのイシューで確認できます。",
+  ],
+  "report.openIssues": ["열린 제보 보기", "See open reports", "開いている報告を見る"],
+  "report.bodyRequired": [
+    "제보 내용을 적어 주세요. 무엇이 어떻게 다른지 한 줄이면 충분해요.",
+    "Please write the report — one line on what differs is enough.",
+    "報告内容を記入してください。何がどう違うかを1行で構いません。",
+  ],
+  "report.bodyRequiredShort": ["제보 내용을 적어 주세요.", "Please write the report.", "報告内容を記入してください。"],
+  "report.opened": [
+    "이슈 작성 페이지를 새 탭에서 열었어요. GitHub 로그인이 필요해요.",
+    "Opened the issue page in a new tab. GitHub sign-in is required.",
+    "イシュー作成ページを新しいタブで開きました。GitHubログインが必要です。",
+  ],
+  "report.copied": ["제보 내용을 복사했어요.", "Report copied.", "報告内容をコピーしました。"],
+  "report.copyFail": [
+    "복사하지 못했어요. 내용을 직접 선택해서 복사해 주세요.",
+    "Could not copy. Select the text and copy it.",
+    "コピーできませんでした。直接選択してコピーしてください。",
+  ],
+  "report.fieldFee": ["요금·예약", "Fees & booking", "料金・予約"],
+  "report.fieldCourse": ["코스 스펙", "Course specs", "コース仕様"],
+  "report.fieldOps": ["현장 운영", "On-site", "現場運用"],
+  "report.fieldFacility": ["부대시설", "Facilities", "施設"],
+  "report.fieldLoc": ["위치·교통", "Location & access", "アクセス"],
+  "report.fieldNotice": ["공지·브리핑", "Notices & briefing", "お知らせ・ブリーフィング"],
+  "report.fieldRental": ["클럽 렌탈", "Club rental", "クラブレンタル"],
+  "report.fieldBasic": [
+    "구장 기본 정보(명칭·주소·전화)",
+    "Basic course details (name, address, phone)",
+    "ゴルフ場基本情報（名称・住所・電話）",
+  ],
+  "report.fieldOther": ["기타", "Other", "その他"],
 };
 
 /* ------------------------------------------------------------------ */
@@ -843,6 +1329,7 @@ export function originalNote(): string {
 /**
  * index.html 의 고정 마크업을 현재 언어로 채운다.
  *  - `data-i18n="key"`        : 텍스트
+ *  - `data-i18n-vars='{"n":4}'` : 위 텍스트의 자리표시자 값(JSON)
  *  - `data-i18n-aria="key"`   : aria-label
  *  - `data-i18n-title="key"`  : title
  *  - `data-i18n-placeholder="key"` : placeholder
@@ -850,7 +1337,16 @@ export function originalNote(): string {
 export function applyStaticI18n(root: ParentNode = document): void {
   for (const el of root.querySelectorAll<HTMLElement>("[data-i18n]")) {
     const key = el.dataset.i18n;
-    if (key) el.textContent = t(key);
+    if (!key) continue;
+    let vars: Record<string, string | number> | undefined;
+    if (el.dataset.i18nVars) {
+      try {
+        vars = JSON.parse(el.dataset.i18nVars) as Record<string, string | number>;
+      } catch {
+        vars = undefined;
+      }
+    }
+    el.textContent = t(key, vars);
   }
   for (const el of root.querySelectorAll<HTMLElement>("[data-i18n-aria]")) {
     const key = el.dataset.i18nAria;

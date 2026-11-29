@@ -25,6 +25,7 @@ import {
 import { loadWeather, suitability, weatherFor } from "./weather.js";
 import type { DailyWeather } from "./weather.js";
 import { copyText, courseUrl } from "./text.js";
+import { money, t } from "./i18n.js";
 
 export interface PrepFact {
   label: string;
@@ -57,10 +58,6 @@ export interface PrepModel {
   updated: string;
 }
 
-function money(n: number | null): string {
-  return n == null ? "" : `${Math.round(n).toLocaleString("ko-KR")}원`;
-}
-
 function nextSaturday(): string {
   const base = today();
   const diff = (6 - base.getDay() + 7) % 7;
@@ -74,21 +71,21 @@ function factsHTML(facts: PrepFact[]): string {
 
 function costHTML(model: PrepModel, day: "weekday" | "weekend"): string {
   const green = day === "weekend" ? model.weekendFee : model.weekdayFee;
-  if (green == null && model.cart == null && model.caddie == null) return `<p class="prep-empty">요금 정보가 확인되지 않았어요.</p>`;
+  if (green == null && model.cart == null && model.caddie == null) return `<p class="prep-empty">${esc(t("prep.costEmpty"))}</p>`;
   const greenTotal = green != null ? green * 4 : null;
   const caddie = model.caddieNone ? 0 : model.caddie;
   const total = greenTotal == null ? null : greenTotal + (model.cart ?? 0) + (caddie ?? 0);
-  const missing = [model.cart == null ? "카트" : "", caddie == null && !model.caddieNone ? "캐디피" : ""].filter(Boolean);
+  const missing = [model.cart == null ? t("prep.costCart") : "", caddie == null && !model.caddieNone ? t("prep.costCaddie") : ""].filter(Boolean);
   const row = (label: string, value: string, cls = ""): string => `<div class="prep-cost-row${cls}"><span>${esc(label)}</span><b>${esc(value)}</b></div>`;
   return `<div class="prep-cost">
-    ${row("그린피 4인", greenTotal != null ? money(greenTotal) : "1인 요금 미확인")}
-    ${row("카트(팀)", model.cart != null ? money(model.cart) : "미확인")}
-    ${row("캐디피(팀)", model.caddieNone ? "노캐디" : model.caddie != null ? money(model.caddie) : "미확인")}
-    ${row("4인 합계", total != null ? money(total) : "그린피 확인 필요", " is-total")}
-    ${total != null ? row("1인당", money(Math.round(total / 4)), " is-sub") : ""}
+    ${row(t("prep.costGreen4"), greenTotal != null ? money(greenTotal) : t("prep.costGreenUnknown"))}
+    ${row(t("prep.costCart"), model.cart != null ? money(model.cart) : t("common.unknown"))}
+    ${row(t("prep.costCaddie"), model.caddieNone ? t("fee.noCaddie") : model.caddie != null ? money(model.caddie) : t("common.unknown"))}
+    ${row(t("prep.costTotal"), total != null ? money(total) : t("prep.costTotalNeed"), " is-total")}
+    ${total != null ? row(t("prep.costPer"), money(Math.round(total / 4)), " is-sub") : ""}
   </div>
-  ${missing.length ? `<p class="prep-note">${esc(missing.join("·"))} 미확인 — 합계에서 빠져 있어요.</p>` : ""}
-  <p class="prep-note">1인 18홀 비회원 기준 · 카트·캐디는 팀 기준 1회${model.asOf ? ` · 요금 확인 ${esc(model.asOf)}` : ""}</p>`;
+  ${missing.length ? `<p class="prep-note">${esc(t("prep.costMissing", { labels: missing.join("·") }))}</p>` : ""}
+  <p class="prep-note">${esc(model.asOf ? t("prep.costNoteAsOf", { note: t("prep.costNote"), date: model.asOf }) : t("prep.costNote"))}</p>`;
 }
 
 export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: string): void {
@@ -100,17 +97,18 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
     const round = parseISO(state.date) ?? today();
     const day = dayTypeOf(round);
     const dl = model.cancel ? freeDeadline(model.cancel, day, round) : null;
-    const penaltyHint = model.cancel?.penalty?.length
-      ? `위약 ${model.cancel.penalty
+    const penaltyList = model.cancel?.penalty?.length
+      ? model.cancel.penalty
         .slice(0, 2)
-        .map((p) => `D-${Math.max(p.from_days, p.to_days)}${p.pct != null ? ` ${p.pct}%` : ""}${p.suspend_months ? `·정지 ${p.suspend_months}개월` : ""}`)
-        .join(", ")}`
+        .map((p) => `D-${Math.max(p.from_days, p.to_days)}${p.pct != null ? ` ${p.pct}%` : ""}${p.suspend_months ? t("prep.suspend", { n: p.suspend_months }) : ""}`)
+        .join(", ")
       : "";
+    const penaltyHint = penaltyList ? t("prep.penaltyHint", { list: penaltyList }) : "";
     const deadlineText = dl
-      ? `${fmtDay(dl.date)}${dl.time ? ` ${dl.time}` : " (시간 미확인)"} · ${dl.passed ? "마감 지남" : `D-${daysBetween(today(), dl.date)}`.replace("D-0", "오늘")}`
+      ? `${fmtDay(dl.date)}${dl.time ? ` ${dl.time}` : ` ${t("prep.deadlineUnknownTime")}`} · ${dl.passed ? t("plan.passed") : `D-${daysBetween(today(), dl.date)}`.replace("D-0", t("common.today"))}`
       : penaltyHint
-        ? `무료 마감 미확인 · ${penaltyHint}`
-        : "규정 확인 필요";
+        ? t("prep.freeUnknown", { hint: penaltyHint })
+        : t("prep.ruleUnknown");
     const w = weatherFor(weather, state.date);
     const suit = suitability(w);
     const cost = costHTML(model, day);
@@ -118,84 +116,88 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
     root.innerHTML = `<div class="page prep-page" data-prep>
       <header class="prep-head">
         <div class="prep-head-main">
-          <span class="prep-eyebrow">${icon("flag")}라운드 준비 카드</span>
+          <span class="prep-eyebrow">${icon("flag")}${esc(t("plan.prep"))}</span>
           <h1 class="prep-title" tabindex="-1">${esc(model.name)}</h1>
           <p class="prep-sub">${esc([model.region, model.address].filter(Boolean).join(" · "))}</p>
         </div>
         <div class="prep-actions">
-          <button type="button" class="btn btn-sm" data-prep-act="print">${icon("copy")}인쇄</button>
-          <button type="button" class="btn btn-ghost btn-sm" data-prep-act="link">${icon("copy")}링크 복사</button>
-          <button type="button" class="btn btn-ghost btn-sm" data-prep-act="ics">${icon("calendar")}캘린더</button>
-          <a class="btn btn-ghost btn-sm" href="#/c/${esc(model.id)}">${icon("arrow-right")}상세</a>
+          <button type="button" class="btn btn-sm" data-prep-act="print">${icon("copy")}${esc(t("prep.print"))}</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-prep-act="link">${icon("copy")}${esc(t("prep.copyLink"))}</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-prep-act="ics">${icon("calendar")}${esc(t("prep.calendar"))}</button>
+          <a class="btn btn-ghost btn-sm" href="#/c/${esc(model.id)}">${icon("arrow-right")}${esc(t("common.detail"))}</a>
         </div>
       </header>
 
       <div class="prep-controls">
-        <label class="field field-inline"><span>라운드 날짜</span><input type="date" id="prep-date" value="${esc(state.date)}"></label>
-        <label class="field field-inline"><span>티업 시간</span><input type="time" id="prep-tee" value="${esc(state.tee)}"></label>
-        <span class="prep-daytag">${esc(weekdayName(round))}요일 · ${day === "weekend" ? "주말" : "주중"} 기준</span>
+        <label class="field field-inline"><span>${esc(t("prep.dateLabel"))}</span><input type="date" id="prep-date" value="${esc(state.date)}"></label>
+        <label class="field field-inline"><span>${esc(t("prep.teeLabel"))}</span><input type="time" id="prep-tee" value="${esc(state.tee)}"></label>
+        <span class="prep-daytag">${esc(t("prep.dayTag", { w: weekdayName(round), d: day === "weekend" ? t("common.weekend") : t("common.weekday") }))}</span>
       </div>
 
       <div class="prep-grid">
         <section class="prep-block">
-          <h2>${icon("calendar")}일정</h2>
+          <h2>${icon("calendar")}${esc(t("prep.schedule"))}</h2>
           <dl class="prep-facts">
-            <div><dt>라운드</dt><dd>${esc(fmtDay(round))}</dd></div>
-            <div><dt>티업</dt><dd>${state.tee ? esc(state.tee) : "미입력"}</dd></div>
-            <div><dt>취소 마감</dt><dd class="${dl?.passed ? "is-warn" : ""}">${esc(deadlineText)}</dd></div>
-            <div><dt>인원</dt><dd>4인 기준 정산</dd></div>
+            <div><dt>${esc(t("prep.round"))}</dt><dd>${esc(fmtDay(round))}</dd></div>
+            <div><dt>${esc(t("prep.tee"))}</dt><dd>${state.tee ? esc(state.tee) : esc(t("prep.noTee"))}</dd></div>
+            <div><dt>${esc(t("prep.cancelDeadline"))}</dt><dd class="${dl?.passed ? "is-warn" : ""}">${esc(deadlineText)}</dd></div>
+            <div><dt>${esc(t("prep.people"))}</dt><dd>${esc(t("prep.peopleValue"))}</dd></div>
           </dl>
-          <p class="prep-note">${esc(model.cancelRaw || "취소 규정이 확인되지 않았어요. 예약 전에 전화로 확인해 주세요.")}</p>
+          <p class="prep-note">${esc(model.cancelRaw || t("prep.cancelUnknown"))}</p>
         </section>
 
         <section class="prep-block">
-          <h2>${icon("pin")}장소 · 연락</h2>
+          <h2>${icon("pin")}${esc(t("prep.place"))}</h2>
           <dl class="prep-facts">
-            ${model.address ? `<div><dt>주소</dt><dd>${esc(model.address)}</dd></div>` : ""}
-            ${model.ic ? `<div><dt>최단 IC</dt><dd>${esc(model.ic)}</dd></div>` : ""}
-            ${model.tel ? `<div><dt>전화</dt><dd><a class="link" href="tel:${esc(model.tel.replace(/[^\d+]/g, ""))}">${esc(model.tel)}</a></dd></div>` : ""}
+            ${model.address ? `<div><dt>${esc(t("facts.address"))}</dt><dd>${esc(model.address)}</dd></div>` : ""}
+            ${model.ic ? `<div><dt>${esc(t("facts.ic"))}</dt><dd>${esc(model.ic)}</dd></div>` : ""}
+            ${model.tel ? `<div><dt>${esc(t("facts.tel"))}</dt><dd><a class="link" href="tel:${esc(model.tel.replace(/[^\d+]/g, ""))}">${esc(model.tel)}</a></dd></div>` : ""}
           </dl>
           <div class="prep-links">
-            ${model.tel ? `<a class="btn btn-ghost btn-sm" href="tel:${esc(model.tel.replace(/[^\d+]/g, ""))}">${icon("phone")}전화</a>` : ""}
-            ${model.lat != null && model.lng != null ? `<a class="btn btn-ghost btn-sm" href="https://www.google.com/maps?q=${model.lat},${model.lng}" target="_blank" rel="noopener noreferrer">${icon("pin")}지도</a>` : ""}
-            ${model.homepage ? `<a class="btn btn-ghost btn-sm" href="${esc(model.homepage)}" target="_blank" rel="noopener noreferrer">${icon("globe")}홈페이지</a>` : ""}
+            ${model.tel ? `<a class="btn btn-ghost btn-sm" href="tel:${esc(model.tel.replace(/[^\d+]/g, ""))}">${icon("phone")}${esc(t("prep.call"))}</a>` : ""}
+            ${model.lat != null && model.lng != null ? `<a class="btn btn-ghost btn-sm" href="https://www.google.com/maps?q=${model.lat},${model.lng}" target="_blank" rel="noopener noreferrer">${icon("pin")}${esc(t("prep.map"))}</a>` : ""}
+            ${model.homepage ? `<a class="btn btn-ghost btn-sm" href="${esc(model.homepage)}" target="_blank" rel="noopener noreferrer">${icon("globe")}${esc(t("detail.homepage"))}</a>` : ""}
           </div>
         </section>
 
         <section class="prep-block">
-          <h2>${icon("card")}비용 (4인)</h2>
+          <h2>${icon("card")}${esc(t("prep.costTitle"))}</h2>
           ${cost}
         </section>
 
         <section class="prep-block">
-          <h2>${icon("sun")}날씨</h2>
-          ${loading ? `<p class="prep-empty">예보를 불러오는 중…</p>`
+          <h2>${icon("sun")}${esc(t("prep.weather"))}</h2>
+          ${loading ? `<p class="prep-empty">${esc(t("plan.wxLoading"))}</p>`
             : w
               ? `<div class="prep-wx">
-                  <div><b>${w.tMin != null && w.tMax != null ? `${Math.round(w.tMin)}~${Math.round(w.tMax)}℃` : "기온 미확인"}</b>
+                  <div><b>${w.tMin != null && w.tMax != null ? `${Math.round(w.tMin)}~${Math.round(w.tMax)}℃` : esc(t("prep.tempUnknown"))}</b>
                   <span class="prep-suit suit-${suit?.level ?? "good"}">${esc(suit?.label ?? "")}</span></div>
-                  <p>강수 ${w.pop != null ? `${w.pop}%` : "미확인"} · 강수량 ${w.precip != null ? `${w.precip}mm` : "미확인"} · 풍속 ${w.wind != null ? `${Math.round(w.wind)}km/h` : "미확인"}</p>
+                  <p>${esc(t("prep.wxLine", {
+                    pop: w.pop != null ? `${w.pop}%` : t("common.unknown"),
+                    precip: w.precip != null ? `${w.precip}mm` : t("common.unknown"),
+                    wind: w.wind != null ? `${Math.round(w.wind)}km/h` : t("common.unknown"),
+                  }))}</p>
                   <p class="prep-note">${esc((suit?.reasons ?? []).join(" · "))}</p>
-                  <p class="prep-note">일출 ${w.sunrise ? esc(w.sunrise.slice(11)) : "—"} · 일몰 ${w.sunset ? esc(w.sunset.slice(11)) : "—"} · Open-Meteo 참고 예보</p>
+                  <p class="prep-note">${esc(t("prep.sunLine", { rise: w.sunrise ? w.sunrise.slice(11) : "—", set: w.sunset ? w.sunset.slice(11) : "—" }))}</p>
                 </div>`
-              : `<p class="prep-empty">이 날짜는 예보 범위(16일) 밖이에요.</p>`}
-          ${model.weatherSummary.length ? `<div class="prep-storm"><b>악천후 정산</b><ul>${model.weatherSummary.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>` : ""}
+              : `<p class="prep-empty">${esc(t("prep.wxOut"))}</p>`}
+          ${model.weatherSummary.length ? `<div class="prep-storm"><b>${esc(t("prep.storm"))}</b><ul>${model.weatherSummary.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>` : ""}
         </section>
 
         <section class="prep-block is-wide">
-          <h2>${icon("golf")}현장</h2>
-          ${model.ops.length ? factsHTML(model.ops) : `<p class="prep-empty">확인된 현장 정보가 없어요. 전화로 확인해 주세요.</p>`}
+          <h2>${icon("golf")}${esc(t("prep.onsite"))}</h2>
+          ${model.ops.length ? factsHTML(model.ops) : `<p class="prep-empty">${esc(t("prep.opsEmpty"))}</p>`}
         </section>
 
         <section class="prep-block is-wide">
-          <h2>${icon("building")}부대시설 · 렌탈</h2>
-          ${model.facilities.length ? factsHTML(model.facilities) : `<p class="prep-empty">확인된 시설 정보가 없어요.</p>`}
-          ${model.rental ? `<p class="prep-note">클럽 렌탈: ${esc(model.rental)}</p>` : ""}
+          <h2>${icon("building")}${esc(t("prep.facilities"))}</h2>
+          ${model.facilities.length ? factsHTML(model.facilities) : `<p class="prep-empty">${esc(t("prep.facEmpty"))}</p>`}
+          ${model.rental ? `<p class="prep-note">${esc(t("prep.clubRental", { v: model.rental }))}</p>` : ""}
         </section>
       </div>
 
       ${model.note ? `<p class="prep-footnote">${esc(model.note)}</p>` : ""}
-      <p class="prep-footnote">확인된 항목 ${model.ops.length + model.facilities.length + (model.address ? 1 : 0) + (model.tel ? 1 : 0) + (model.weekdayFee != null || model.weekendFee != null ? 1 : 0)}개 · 값이 없는 항목은 '없음'이 아니라 '확인하지 못함'이에요. ${esc(model.updated)} 기준.</p>
+      <p class="prep-footnote">${esc(t("prep.footCount", { n: model.ops.length + model.facilities.length + (model.address ? 1 : 0) + (model.tel ? 1 : 0) + (model.weekdayFee != null || model.weekendFee != null ? 1 : 0), date: model.updated }))}</p>
       <p class="prep-footnote">CourseBrief · 코스브리프 · ${esc(courseUrl(model.id))}</p>
     </div>`;
 
@@ -228,21 +230,21 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
       const url = `${courseUrl(model.id).replace(/#\/c\//, "#/prep/")}?d=${state.date}`;
       void copyText(url).then((ok) => {
         const box = root.querySelector<HTMLElement>("[data-prep-status]");
-        if (box) box.textContent = ok ? "준비 카드 링크를 복사했어요." : "복사하지 못했어요.";
+        if (box) box.textContent = ok ? t("prep.linkCopied") : t("data.shareFailed");
       });
       return;
     }
     if (act === "ics") {
       const round = parseISO(state.date) ?? today();
-      const title = `[코스브리프] ${model.name} 라운드`;
+      const title = t("prep.icsTitle", { name: model.name });
       downloadIcs(
-        `코스브리프-라운드-${model.name}.ics`,
+        `coursebrief-round-${model.id}.ics`,
         buildIcs({
           uid: `round-${model.id}-${isoOf(round)}`,
           title,
           date: round,
           time: state.tee || "07:30",
-          description: `${model.name} 라운드 ${fmtDay(round)}${state.tee ? ` ${state.tee}` : ""}\n${model.address}\n${courseUrl(model.id)}`,
+          description: `${model.name} · ${fmtDay(round)}${state.tee ? ` ${state.tee}` : ""}\n${model.address}\n${courseUrl(model.id)}`,
           url: courseUrl(model.id),
           alarmMinutes: 90,
         }),

@@ -76,7 +76,7 @@
       <button id="search-open" class="icon-btn" type="button" data-i18n-aria="nav.searchAria" aria-label="골프장 검색" aria-haspopup="dialog">
         <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.6"/><path d="M16 16l4.4 4.4"/></svg>
       </button>
-      <!-- L1 — 언어 전환(KO/EN/JA). 선택은 localStorage 에 남고 화면을 다시 그린다 -->
+      <!-- L1 — 언어 전환(KO/EN/JP). 선택은 localStorage 에 남고 화면을 다시 그린다. 일본어는 표기만 JP(내부 코드·lang="ja") -->
       <details class="theme-menu lang-menu" id="lang-toggle">
         <summary class="icon-btn lang-btn" data-i18n-aria="nav.langAria" data-i18n-title="lang.label" aria-label="언어 선택" title="언어">
           <span id="lang-current" aria-hidden="true">KO</span>
@@ -84,7 +84,7 @@
         <div class="menu-pop" role="group" id="lang-menu" data-i18n-aria="nav.langAria" aria-label="언어 선택">
           <button type="button" data-lang-choice="ko" aria-pressed="false"><span>한국어</span><small>KO</small></button>
           <button type="button" data-lang-choice="en" aria-pressed="false"><span>English</span><small>EN</small></button>
-          <button type="button" data-lang-choice="ja" aria-pressed="false"><span>日本語</span><small>JA</small></button>
+          <button type="button" data-lang-choice="ja" aria-pressed="false"><span>日本語</span><small>JP</small></button>
         </div>
       </details>
       <span id="lang-status" class="sr-only" role="status"></span>
@@ -272,13 +272,13 @@
     </div>
     <div id="empty" class="empty" hidden>
       <p class="empty-title" data-i18n="list.emptyTitle">조건에 맞는 골프장이 없어요</p>
-      <p id="empty-desc" class="empty-desc">검색어를 줄이거나 필터를 초기화해 보세요.</p>
+      <p id="empty-desc" class="empty-desc">다른 조건으로 다시 찾아보세요.</p>
       <div class="empty-actions">
         <button class="btn" type="button" id="empty-reset" data-i18n="common.reset">필터 초기화</button>
         <button class="btn-ghost" type="button" id="empty-status" data-i18n="list.showAllStatus">숨긴 상태 모두 보기</button>
       </div>
     </div>
-    <button id="more" class="btn-more" type="button" hidden>더 보기</button>
+    <button id="more" class="btn-more" type="button" hidden data-i18n="common.more">더 보기</button>
   </section>
 </div>
 <div id="view-detail" hidden></div>
@@ -287,9 +287,9 @@
 
 <div id="compare-bar" class="compare-bar" hidden>
   <div class="compare-bar-inner">
-    <span class="compare-bar-count"><b id="compare-n">0</b>곳 담김<span class="compare-bar-hint">최대 4곳</span></span>
+    <span class="compare-bar-count"><b id="compare-n">0</b><span id="compare-unit" data-i18n="compare.barCount">곳 담김</span><span class="compare-bar-hint" data-i18n="compare.barLimit" data-i18n-vars='{"n":4}'>최대 4곳</span></span>
     <button type="button" class="compare-bar-clear" id="compare-clear" data-i18n="compare.clear">비우기</button>
-    <a class="btn btn-sm" id="compare-go" href="#/compare">비교표 보기</a>
+    <a class="btn btn-sm" id="compare-go" href="#/compare" data-i18n="compare.go">비교표 보기</a>
   </div>
 </div>
 
@@ -321,11 +321,11 @@
     <div class="footer-brand">
       <span class="brand-mark" aria-hidden="true">C</span>
       <div>
-        <p class="footer-title"><strong>CourseBrief</strong> · 전국 골프장 실전 브리핑</p>
+        <p class="footer-title"><strong>CourseBrief</strong> · <span data-i18n="foot.tagline">전국 골프장 실전 브리핑</span></p>
         <p class="footer-meta" id="footer-meta"></p>
       </div>
     </div>
-    <p class="footer-note">요금·운영 정보는 참고값이에요. 예약 전에 공식 채널에서 최종 확인해 주세요. <a class="link" href="#/report">정보 오류·누락 제보</a>는 언제나 환영해요.</p>
+    <p class="footer-note"><span data-i18n="foot.note">요금·운영 정보는 참고값이에요. 예약 전에 공식 채널에서 최종 확인해 주세요.</span> <a class="link" href="#/report" data-i18n="foot.reportLink">정보 오류·누락 제보</a><span data-i18n="foot.reportTail">는 언제나 환영해요.</span></p>
     <p class="footer-admin">
       <button id="admin-open" class="admin-open" type="button">관리자</button>
       <span id="admin-badge" class="admin-badge" hidden>관리자 모드<a class="admin-qa" href="#/admin-qa">QA 대시보드</a><button id="admin-exit" class="admin-exit" type="button">해제</button></span>
