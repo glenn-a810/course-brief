@@ -279,7 +279,7 @@ interface CourseGroup {
   total: number | null;
   /** KGA 대표 슬로프 레이팅(L3). 값이 없는 구장은 null → 정렬에서 뒤로 밀고 배지를 그리지 않는다 */
   slope: number | null;
-  /** 라운더 평가(10점) — 그룹에서 가장 높은 값 */
+  /** 라운더 평가(5점 만점) — 그룹에서 가장 높은 값 */
   rating: number | null;
   feeKind: FeeKind | null;
   /** 이 요약값이 부킹 채널 관측 최저가인가(공식 요금표 값이 아님) — 카드에 '관측 최저'로 적는다 */
@@ -1247,7 +1247,7 @@ async function renderDetail(id: string): Promise<void> {
   const hasCostFee = fees.weekday.value != null || fees.weekend.value != null
     || fees.marketWeekday != null || fees.marketWeekend != null;
   const costModel = detail && !detailError && hasCostFee ? buildCostModel(course, detail, fees) : null;
-  const channels: Channel[] = bookingChannels(course, detail?.fee?.market?.url ?? null);
+  const channels: Channel[] = bookingChannels(course);
   const cmpOn = isCompared(course.id);
   const favOn = isFavorite(course.id);
   // H2·H3·M1 — 취소 마감·예약 오픈·날씨 계산에 쓰는 값만 추린다(원문은 sections 가 다시 보여 준다)
@@ -2155,6 +2155,14 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const noticeSummaryBody = br.recent_notice_text ? briefBodyHTML(visibleText(br.recent_notice_text)) : "";
   const courseNotesBody = br.course_notes ? briefBodyHTML(visibleText(br.course_notes)) : "";
   const review = br.review;
+  // 평점은 5점 만점으로 통일 — 이전 10점 필드(score_10)는 남은 데이터를 위해 절반값으로 읽는다.
+  const reviewScore = review
+    ? typeof review.score_5 === "number"
+      ? review.score_5
+      : typeof review.score_10 === "number"
+        ? (review.score_10 as number) / 2
+        : null
+    : null;
   const s5 = `<section class="section" id="s5" aria-labelledby="s5-h">
     <div class="section-head">
       <h2 id="s5-h">${iconTile("bell", "yellow", "sm")}${esc(t("sec.notice"))}</h2>
@@ -2167,10 +2175,11 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
         ${period && !periodAlreadyIn(alert.period, `${alertSummary} ${alertDetail}`) ? `<div class="sub">${esc(t("notice.periodPrefix", { period }))}</div>` : ""}
         ${isAdmin() && alert.source_url ? `<div class="sub"><a class="link" href="${esc(alert.source_url)}" target="_blank" rel="noopener noreferrer">근거 보기</a></div>` : ""}
       </div>` : ""}
-      ${review && review.score_10 != null ? `<div class="review-card">
+      ${review && reviewScore != null ? `<div class="review-card">
         <div class="review-head"><h3 class="card-title">${icon("star")}${esc(t("notice.review"))}</h3>${review.count ? `<span class="muted">${esc(t("notice.reviewCount", { n: fmtNum(review.count) }))}</span>` : ""}</div>
-        ${ratingBar(review.score_10)}
+        ${ratingBar(reviewScore)}
         ${review.note && visibleText(review.note) ? `<p class="source-line">${esc(visibleText(review.note))}</p>` : ""}
+        ${isAdmin() && review.source ? `<p class="source-line">출처: ${review.url ? `<a class="link" href="${esc(review.url)}" target="_blank" rel="noopener noreferrer">${esc(review.source)}</a>` : esc(review.source)}${review.collected_at ? ` · 수집 ${esc(review.collected_at)}` : ""}</p>` : ""}
       </div>` : ""}
       ${noticeSummaryBody ? `<div class="brief-block">
         <span class="inline-fact-label">${esc(t("notice.summary"))}</span>
@@ -2398,7 +2407,7 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
       cancel: cancelText ? clip(cancelText, 120) : "",
       open: d?.cancel?.open_cycle ? clip(visibleText(d.cancel.open_cycle), 80) : "",
       holes: [c.holes ? t("filter.holesValue", { n: c.holes }) : "", c.type && !UNKNOWN_TEXT.test(c.type) ? membership(c.type) : ""].filter(Boolean).join(" · "),
-      rating: c.rating != null ? `${c.rating.toFixed(1)} / 10${c.reviews ? ` (${c.reviews})` : ""}` : "",
+      rating: c.rating != null ? `${c.rating.toFixed(1)} / 5${c.reviews ? ` (${c.reviews})` : ""}` : "",
       slope: c.slope?.value != null ? (c.slope.tee === "median" ? `${c.slope.value}` : `${c.slope.value} (${c.slope.tee})`) : "",
       place: `${place}${ic}`,
       rental: val(d?.rental?.available),

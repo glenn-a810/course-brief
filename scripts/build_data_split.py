@@ -249,7 +249,11 @@ def summary_fields(course: dict) -> dict:
         out["tags"] = "".join(codes)
 
     review = br.get("review") or {}
-    score = _num(review.get("score_10"))
+    # 평점은 5점 만점(구글맵 평점). 옛 10점 필드만 있으면 절반값으로 읽는다.
+    score = _num(review.get("score_5"))
+    if score is None:
+        legacy = _num(review.get("score_10"))
+        score = legacy / 2 if legacy is not None else None
     if score is not None:
         out["rating"] = round(score, 1)
         count = _num(review.get("count"))
@@ -557,7 +561,7 @@ def build(src: str, out_root: str) -> dict:
                 "par / length": "파 · 전장(m, 18홀 기준 정규화)",
                 "cart / caddie": "카트·캐디피(원, 팀 기준) — 상세 요금 값이 있을 때만",
                 "tags": "카드 배지 코드. n=노캐디 2=2인 y=야간 s=사우나 l=숙박 h=셔틀 p=연습장 f=식당",
-                "rating / reviews": "라운더 평가(10점) · 집계 건수",
+                "rating / reviews": "라운더 평가(5점 만점, 구글맵 평점) · 집계 건수",
                 "notice": "최근 운영 공지 날짜(YYYY-MM-DD). 상품·게시판 머리글 항목은 제외",
                 "alert": "true면 확인이 필요한 운영 알림(휴장·공사 등) 존재",
                 "cov": "7개 영역 평균 정보 충실도(0~100)",

@@ -2,10 +2,8 @@
  * H6. 예약 채널 딥링크
  *
  * 상세의 연락 액션(전화·홈페이지) 옆에, 실제 예약이 이뤄지는 채널로 가는 길을 붙인다.
- * - 공식 홈페이지·전화는 데이터에 있는 값 그대로.
- * - 예약 플랫폼(카카오골프예약·골프존 티스캐너·스마트스코어)은 각 채널의 공식 주소로 보내고,
- *   구장별 페이지 주소는 채널이 공개하지 않아 '채널에서 구장명으로 검색'임을 행마다 밝힌다.
- * - 구장별 페이지가 데이터에 있는 경우(티픽)는 그 URL 을 그대로 쓴다.
+ * - 공식 홈페이지·네이버 검색·전화 세 가지만 둔다(2026-11-29 정리).
+ *   외부 부킹 플랫폼(카카오골프예약·골프존 티스캐너·스마트스코어·티픽)은 목록에서 뺐다.
  * - 예약을 대행하지 않는다는 원칙은 문구로 고정한다.
  */
 import type { CourseIndexItem } from "../../shared/types";
@@ -24,16 +22,12 @@ export interface Channel {
   iconName: IconName;
 }
 
-const KAKAO = "https://www.kakao.golf/";
-const TEESCANNER = "https://www.teescanner.com/";
-const SMARTSCORE = "https://www.smartscore.io/";
-
 function telHref(tel: string): string {
   return `tel:${tel.replace(/[^\d+]/g, "")}`;
 }
 
-/** 이 구장에 쓸 수 있는 채널 목록 — 값이 없는 채널은 만들지 않는다 */
-export function bookingChannels(c: CourseIndexItem, teepickUrl?: string | null): Channel[] {
+/** 이 구장에 쓸 수 있는 채널 목록 — 공식 홈페이지·네이버 검색·전화 세 가지뿐이다 */
+export function bookingChannels(c: CourseIndexItem): Channel[] {
   const out: Channel[] = [];
   if (c.homepage) {
     out.push({
@@ -42,36 +36,6 @@ export function bookingChannels(c: CourseIndexItem, teepickUrl?: string | null):
       note: t("ch.officialNote"),
       url: c.homepage,
       iconName: "globe",
-    });
-  }
-  out.push({
-    key: "kakao",
-    label: t("ch.kakao"),
-    note: t("ch.searchOn"),
-    url: KAKAO,
-    iconName: "golf",
-  });
-  out.push({
-    key: "teescanner",
-    label: t("ch.teescanner"),
-    note: t("ch.searchOn"),
-    url: TEESCANNER,
-    iconName: "golf",
-  });
-  out.push({
-    key: "smartscore",
-    label: t("ch.smartscore"),
-    note: t("ch.searchOn"),
-    url: SMARTSCORE,
-    iconName: "golf",
-  });
-  if (teepickUrl && /teepickgolf\.com/.test(teepickUrl)) {
-    out.push({
-      key: "teepick",
-      label: t("ch.teepick"),
-      note: t("ch.teepickNote"),
-      url: teepickUrl,
-      iconName: "golf",
     });
   }
   out.push({

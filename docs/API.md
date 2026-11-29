@@ -66,7 +66,7 @@ curl -s https://coursebrief.pages.dev/api/v1/courses/kr-golf-0002.json
 | `green_fee` | object? | `{ weekday, weekend, basis, as_of }` — 1인 18홀 비회원 기준 |
 | `cart` / `caddie` | number? | 카트·캐디피(원, **팀 기준**) |
 | `tags` | string? | 배지 코드 `n`노캐디 `2`2인 `y`야간 `s`사우나 `l`숙박 `h`셔틀 `p`연습장 `f`식당 |
-| `rating` / `reviews` | number? | 라운더 평가(10점) · 집계 건수 |
+| `rating` / `reviews` | number? | 라운더 평가(5점 만점, 구글맵 평점) · 집계 건수 |
 | `notice` | string? | 최근 운영 공지 날짜(`YYYY-MM-DD`) |
 | `alert` | boolean? | 확인이 필요한 운영 알림 존재 |
 | `cov` | number? | 7개 영역 평균 정보 충실도(0~100) |

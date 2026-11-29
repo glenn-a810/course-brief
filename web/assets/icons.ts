@@ -336,13 +336,13 @@ export function gauge(opts: {
   </div>`;
 }
 
-/** 0~10 평점 막대. 숫자는 항상 함께 적어 색만으로 판단하지 않게 한다. */
+/** 0~5 평점 막대. 숫자는 항상 함께 적어 색만으로 판단하지 않게 한다. */
 export function ratingBar(score: number, count?: number | null): string {
-  const pct = Math.max(0, Math.min(100, (score / 10) * 100));
-  const fill = score >= 8 ? "is-good" : score >= 6.5 ? "is-mid" : "is-low";
+  const pct = Math.max(0, Math.min(100, (score / 5) * 100));
+  const fill = score >= 4 ? "is-good" : score >= 3.2 ? "is-mid" : "is-low";
   return `<div class="rating">
     <span class="rating-num">${score.toFixed(1)}</span>
-    <span class="rating-scale">/10</span>
+    <span class="rating-scale">/5</span>
     <div class="rating-track" role="img" aria-label="${esc(t("rating.aria", { score: score.toFixed(1) }))}">
       <span class="rating-fill ${fill}" style="width:${pct.toFixed(1)}%"></span>
     </div>
