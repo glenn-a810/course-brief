@@ -474,7 +474,56 @@
   "open_cycle": "라운드일 3주 전 같은 요일 오전 9시부터 예약해요. 정회원이 먼저고, 17일 전에 2차 접수를 받아요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "개인팀 예약은 라운드 4일 전 오후 5시까지 취소할 수 있어요."
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전"
+    },
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 17,
+     "weekday": null,
+     "time": null,
+     "member": "정회원",
+     "text": "17일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "라운드일 3주 전 같은 요일 오전 9시부터 예약해요. 정회원이 먼저고, 17일 전에 2차 접수를 받아요."
+  }
  },
  "ops": {
   "nocaddie": {

@@ -171,7 +171,90 @@
   "open_cycle": "4주 전 오전 9시에 신청을 받고, 월~일 주 단위로 오픈해요. 인터넷과 모바일웹으로 예약해요.",
   "notes": "1인 1일 1팀까지이고 4인 내장이 필수예요. 비수기인 1·2·7·8·12월은 예외예요. 5인은 예약실에, 3팀 이상 단체는 전화로 문의해요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 5,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": 4,
+     "suspend_days": null,
+     "text": "1일 전 4개월과 20%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "2일 전 3개월과 10%"
+    },
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": 10.0,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "3일 전 2개월과 10%"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "4일 전 1개월"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "예약일을 빼고 5일 전 17시까지는 정상 취소할 수 있어요. 한 달에 3회 취소하면 6개월 예약정지예요."
+   ],
+   "penalty_text": [
+    "4일 전 1개월",
+    "3일 전 2개월과 10%",
+    "2일 전 3개월과 10%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "4주 전 오전 9시에 신청을 받고, 월~일 주 단위로 오픈해요. 인터넷과 모바일웹으로 예약해요."
+  }
  },
  "ops": {
   "nocaddie": {

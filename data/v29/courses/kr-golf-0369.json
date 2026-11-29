@@ -177,7 +177,73 @@
    "https://www.dongwonroyalcc.co.kr/pagesite/use/reservation.asp",
    "https://wondergolf.co.kr/courses/kr-kakao-679550616"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주중: 예약일 3일 전 17시까지 취소하면 위약이 없어요"
+    },
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말: 4일 전 17시까지 취소하면 위약이 없어요"
+    },
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "단체예약: 7일 전 17시까지 취소·변경하면 위약이 없어요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주중: 예약일 3일 전 17시까지 취소하면 위약이 없어요",
+    "주말: 4일 전 17시까지 취소하면 위약이 없어요",
+    "단체예약: 7일 전 17시까지 취소·변경하면 위약이 없어요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "2주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "월",
+    "time": "09:00"
+   },
+   "method": "fcfs",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "평일/주말·공휴일: 2주 전 매주 월요일 9시 오픈(월~일분), 인터넷·모바일·전화, 선착순 실시간 배정"
+  }
  },
  "ops": {
   "nocaddie": {

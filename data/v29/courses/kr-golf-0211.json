@@ -455,7 +455,53 @@
   "evidence": [
    "공식 안내상 위약 없이 취소하려면 주중 3일 전, 주말·공휴일 4일 전 오후 6시까지 취소해야 합니다."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말·공휴일 4일 전 18시까지 취소하면 위약금이 없어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말·공휴일 4일 전 18시까지 취소하면 위약금이 없어요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "3주 후 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "화",
+    "time": "10:00"
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "포천은 매주 화요일 오전 10시에 3주 후 월~일 1주일분을 오픈해요. 회원 가입 뒤 예치금을 내야 예약할 수 있어요."
+  }
  },
  "ops": {
   "nocaddie": {

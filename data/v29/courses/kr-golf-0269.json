@@ -199,7 +199,111 @@
   "open_cycle": "매주 월요일 11시에 4주 후 월~일 1주일분을 오픈해요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 14,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 14,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 0.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전부터 당일 취소나 노쇼는 100% 위약금이에요"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 80.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "2일 전 80% 위약금이 붙어요"
+    },
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": 60.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "3일 전 60%"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": 40.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "4일 전 40%"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 5,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "5일 전 20%"
+    },
+    {
+     "day": null,
+     "from_days": 6,
+     "to_days": 6,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "그 뒤에는 4인 그린피를 기준으로 6일 전 10%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "주중·주말 모두 14일 전 17시까지는 정상 취소할 수 있어요."
+   ],
+   "penalty_text": [
+    "그 뒤에는 4인 그린피를 기준으로 6일 전 10%",
+    "5일 전 20%",
+    "4일 전 40%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "4주 후 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "월",
+    "time": "11:00"
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "매주 월요일 11시에 4주 후 월~일 1주일분을 오픈해요."
+  }
  },
  "ops": {
   "nocaddie": {

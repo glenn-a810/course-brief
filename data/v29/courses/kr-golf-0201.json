@@ -273,7 +273,50 @@
   "open_cycle": "인터넷 홈페이지·모바일 앱·전화(9~17시 30분)로 예약해요. 3주 전부터 가능하고 자정 0시에 오픈해요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 4,
+     "time": "17:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "4일 전 17시까지 인터넷으로 취소할 수 있고",
+    "변경은 4일 전 17시까지 한 번 할 수 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "00:00",
+     "member": null,
+     "text": "3주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "인터넷 홈페이지·모바일 앱·전화(9~17시 30분)로 예약해요. 3주 전부터 가능하고 자정 0시에 오픈해요."
+  }
  },
  "ops": {
   "nocaddie": {

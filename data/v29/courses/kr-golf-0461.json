@@ -401,7 +401,28 @@
   "open_cycle": null,
   "notes": "2인은 주중 회원 동반 시에만 가능, 주말·공휴일 제한(별도 요금). 3·4인 기본",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 10,
+     "to_days": 10,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이용 10일 전 16:00 이전까지 취소·변경 가능해요 . 취소율 누적에 따른 위약 별도."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "이용 10일 전 16:00 이전까지 취소·변경 가능해요 . 취소율 누적에 따른 위약 별도."
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -409,7 +430,7 @@
    "evidence": []
   },
   "two_player": {
-   "value": "주중 2인 가능(무기명 요금 170,000원 적용) / 주말·공휴일 2인 제한(별도 요금)",
+   "value": "주중 2인 가능(무기명 요금 170,000원 적용) · 주말·공휴일 2인 제한(별도 요금)",
    "evidence": []
   },
   "three_player": {
@@ -581,7 +602,7 @@
  "rental": {
   "available": "가능해요",
   "full_set": 50000,
-  "fee_text": "대여채 50,000원 / 대여화 15,000원",
+  "fee_text": "대여채 50,000원 · 대여화 15,000원",
   "brand": null,
   "left_handed": null,
   "shoes": 15000,

@@ -574,6 +574,70 @@
   ],
   "weather_evidence": [
    "강설, 폭우, 안개 등 천재지변으로 임시휴장 시 예약금 환불"
+  ],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이용예정일 7일 전까지 취소하면 예약금을 전액 돌려받아요. 그 뒤 취소나 무단결장은 위약금이나 예약정지가 적용돼요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "이용예정일 7일 전까지 취소하면 예약금을 전액 돌려받아요. 그 뒤 취소나 무단결장은 위약금이나 예약정지가 적용돼요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": null,
+     "member": "회원",
+     "text": "4주 전"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "목",
+     "time": null,
+     "member": "정회원",
+     "text": "4주 전 목요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "08:00",
+     "member": "회원",
+     "text": "3주 전 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "lottery",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "회원제 정회원·평일회원은 4주 전에 추첨 신청하고 수요일 12시 이전에 배정돼요. 남은 타임은 정회원이 4주 전 목요일, 사이버회원이 등급별로 3주 전 월·수·목 8시부터 예약해요."
+  },
+  "weather_summary": [
+   "강설, 폭우, 안개 등 천재지변으로 임시휴장 시 예약금 환불"
   ]
  },
  "ops": {

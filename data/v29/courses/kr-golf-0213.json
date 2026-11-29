@@ -254,7 +254,47 @@
   "open_cycle": null,
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 7
+    }
+   },
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 5,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일 위약은 5~6일 전 21일"
+    },
+    {
+     "day": "weekend",
+     "from_days": 6,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말 위약은 6일 전 21일"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "라운드 7일 전까지 인터넷이나 전화로 취소할 수 있어요."
+   ],
+   "penalty_text": [
+    "평일 위약은 5~6일 전 21일",
+    "주말 위약은 6일 전 21일"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {

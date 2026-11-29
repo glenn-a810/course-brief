@@ -241,7 +241,102 @@
   "evidence": [
    "https://www.grandgolf.co.kr/html/member/terms.asp"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "그 뒤에는 주말 3~2일 전과 평일 2일 전 10%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전까지 취소하면 예약금을 전액 돌려받아요."
+   ],
+   "penalty_text": [
+    "그 뒤에는 주말 3~2일 전과 평일 2일 전 10%",
+    "1일 전 20%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": null,
+     "member": "정회원",
+     "text": "3주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "금",
+     "time": null,
+     "member": "정회원",
+     "text": "2주 전 금요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 1,
+     "weekday": "월",
+     "time": "17:00",
+     "member": null,
+     "text": "1주 전 월요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 1,
+     "weekday": "화",
+     "time": "12:00",
+     "member": null,
+     "text": "1주 전 화요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 1,
+     "weekday": "화",
+     "time": "14:00",
+     "member": "정회원",
+     "text": "1주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "• 정회원 평일은 3주 전부터 인터넷 실시간 선착순이고, 전날 17시에 마감해요\n• 정회원 주말은 2주 전 금요일부터 1주 전 월요일 17시까지 신청하고 1주 전 화요일 12시 이후 배정을 확인해요\n• 사이버회원은…"
+  }
  },
  "ops": {
   "nocaddie": {

@@ -178,7 +178,60 @@
   "open_cycle": "3주 전(21일 전)에 날짜별로 9시에 오픈해요.",
   "notes": "리무진 카트를 쓰려면 캐디가 꼭 배정돼야 해요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 3
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전은 20%"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "3일 전까지는 무료로 취소할 수 있어요. 2일 전은 팀 이용요금의 10%",
+    "3일 전까지는 무료로 취소할 수 있어요. 2일 전은 팀 이용요금의 10%"
+   ],
+   "penalty_text": [
+    "1일 전은 20%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "3주 전(21일 전)에 날짜별로 9시에 오픈해요."
+  }
  },
  "ops": {
   "nocaddie": {

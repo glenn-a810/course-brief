@@ -187,7 +187,50 @@
   "open_cycle": "평일·휴일 모두 31일 전에 오픈해요.",
   "notes": "할인 요금은 한 팀 4인이 조건이고, 3인은 4인 요금을 내요. 2인 플레이는 안 돼요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말·공휴일 4일 전까지 취소하면 위약금이 없어요. 그 뒤에는 시점별로 위약금이 붙어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말·공휴일 4일 전까지 취소하면 위약금이 없어요. 그 뒤에는 시점별로 위약금이 붙어요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 31,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "31일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "평일·휴일 모두 31일 전에 오픈해요."
+  }
  },
  "ops": {
   "nocaddie": {

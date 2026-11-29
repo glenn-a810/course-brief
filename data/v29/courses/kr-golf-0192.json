@@ -323,7 +323,48 @@
   "open_cycle": null,
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "그 뒤에는 주말 3~2일 전과 평일 2일 전 10%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주말·공휴일 4일 전과 평일 3일 전까지는 위약금 없이 취소할 수 있어요.",
+    "주말·공휴일 4일 전과 평일 3일 전까지는 위약금 없이 취소할 수 있어요."
+   ],
+   "penalty_text": [
+    "그 뒤에는 주말 3~2일 전과 평일 2일 전 10%",
+    "1일 전 20%"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {

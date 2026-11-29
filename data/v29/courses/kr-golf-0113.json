@@ -255,7 +255,54 @@
    "알림 확인 확인 취소 확인",
    "알림 확인 확인 취소 확인"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말·공휴일은 4일 전까지 취소 수수료가 없어요. 평일은 2일 전 10%"
+    },
+    {
+     "day": "weekend",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말·공휴일은 3일 전부터 2일 전까지 10%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일은 이용일 3일 전까지"
+   ],
+   "penalty_text": [
+    "주말·공휴일은 4일 전까지 취소 수수료가 없어요. 평일은 2일 전 10%",
+    "1일 전 20%",
+    "주말·공휴일은 3일 전부터 2일 전까지 10%"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {

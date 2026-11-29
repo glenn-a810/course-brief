@@ -166,7 +166,65 @@
   "evidence": [
    "주중·주말 모두 7일 전까지 무위약 취소가 가능하며 이후에는 공식 위약 규정이 적용됩니다."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 7
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주중·주말 모두 7일 전까지는 위약금 없이 취소할 수 있고"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": "정회원",
+     "text": "4주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "화",
+     "time": null,
+     "member": "정회원",
+     "text": "4주 전 화요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "09:00",
+     "member": "회원",
+     "text": "3주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 정회원 주중은 4주 전 해당 요일 9시에 실시간 예약해요\n• 정회원 주말·공휴일은 4주 전 화요일 9~17시에 온라인으로 신청하고 수요일 15시에 확정돼요\n• 온라인회원은 3주 전 해당 요일 9시에 실시간 예약…"
+  }
  },
  "ops": {
   "nocaddie": {
