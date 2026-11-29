@@ -265,14 +265,14 @@ export function wxIcon(kind: WxKind, extraClass = ""): string {
         extraClass,
         grad(`${id}-snow`, [["0", "#bae6fd"], ["1", "#38bdf8"]]) + cloudGrad(id),
         `${cloud(id, "translate(1.2,-4) scale(.9)")}
-         ${flake(id, 9.6, 23.6, 3.1)}${flake(id, 16.4, 21.6, 3.5)}${flake(id, 23.4, 23.6, 3)}`,
+         ${flake(id, 11.4, 22.8, 3.4)}${flake(id, 20.6, 22.8, 3.4)}<circle cx="16" cy="26.4" r="1.5" fill="url(#${id}-snow)"/>`,
       );
     case "thunder":
       return wxSvg(
         extraClass,
         cloudGrad(id) + grad(`${id}-bolt`, [["0", "#fcd34d"], ["1", "#f59e0b"]], ["11", "16", "22", "30"]),
         `${cloud(id, "translate(1.2,-3.8) scale(.9)")}
-         <path d="M19.4 18.2h-9.2l5.2 6h-3.8l7 9-2-6.9 4.4-.4z" fill="url(#${id}-bolt)" stroke="#f59e0b" stroke-width=".7" stroke-linejoin="round"/>`,
+         <path d="M19.8 15.8h-8.4l5 6.8h-3.8l5.2 8.2-1.6-6 4-.4z" fill="url(#${id}-bolt)" stroke="#f59e0b" stroke-width=".7" stroke-linejoin="round"/>`,
       );
   }
 }
