@@ -137,7 +137,14 @@ npm run data:build   # data/v29/* 재생성 (Python 3)
 npm run data:rules   # 취소·예약 오픈 문장 파싱 → parsed_cancel·parsed_open, alerts.json·booking_rules.json
 npm run data:slope   # 코스 스펙의 KGA 슬로프를 index.json 에 경량 반영
 npm run data:check   # 12키·개수·금지 문자열·인덱스 300KB 검증
+npm run data:snapshot # 그린피 스냅샷 → data/v29/price_history.json (값이 바뀐 날만)
+npm run data:weather # 일일 날씨 이력 → data/v29/weather_history/YYYY-MM.json (어제 관측 + 오늘 예보, 539곳)
+npm run data:market  # 일일 관측최저가 이력 → data/v29/market_price_history/YYYY-MM.json
 ```
+
+`data:weather`·`data:market` 은 **날씨 × 가격 변동 분석용 원장**입니다. 두 파일은 `days[날짜][구장 id]`
+구조가 같아 그대로 조인합니다. 매일 한 번 돌려 쌓고, 배포본(`dist/`)에는 복사하지 않습니다.
+자세한 필드·규칙은 `data/v29/schema.md` 8·9절.
 
 일일 패치는 `scripts/apply_daily_patch.py` 로 병합합니다. 패치로 기록이 바뀐 구장의
 `meta.normalized_at`(상세의 `데이터 기준`·`수집 {날짜}`)을 그 회차 날짜로 함께 올리고,
