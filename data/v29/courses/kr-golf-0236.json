@@ -551,23 +551,31 @@
    "rental": {
     "nearby_delivery": {
      "region": "Chungcheong",
-     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "note_code": "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
      "providers": [
       {
        "name": "The B",
-       "basis": "No store or quick-service information. Only a \"same-day delivery nationwide\" note and freight courier service.",
-       "operating_status": "Operating normally",
        "coverage": "Conditional",
-       "price_headline": "From 90,000 won for 12 hours"
+       "basis": "No store or quick-delivery information. Only \"same-day delivery nationwide\" and freight courier service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
       },
       {
        "name": "Gangnam Golf Club Rental",
-       "basis": "Same (delivery nationwide; consultation separately).",
-       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
-       "delivery": "Unconfirmed",
-       "coverage": "Conditional"
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest post on their blog 2026-04-28)",
+       "delivery": "Not verified"
       }
-     ]
+     ],
+     "sido": "Chungcheongbuk-do",
+     "legend": {
+      "O": "Confirmed available in this area by the operator's official notice",
+      "X": "The official notice does not cover this area (e.g. it only lists \"all of Jeju\")",
+      "조건부": "Available per the official notice, but with conditions (method, price, currently suspended, etc.). Conditions are listed in basis/detail.",
+      "미확인": "No mention of this item in the operator's public notice (not guessed)"
+     },
+     "not_verified": "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\"."
     }
    },
    "cancel": {
@@ -631,23 +639,31 @@
    "rental": {
     "nearby_delivery": {
      "region": "忠清",
-     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。",
      "providers": [
       {
-       "name": "ザ・B",
-       "basis": "店舗・クイック便の案内なし。「全国当日配送」の表記と貨物宅配のみ該当。",
-       "operating_status": "正常営業",
+       "name": "The B（ザ・ビー）",
        "coverage": "条件付き",
-       "price_headline": "12時間で90,000ウォンから"
+       "basis": "店舗・迅速配送の案内はなし。「全国当日配送」の表記と貨物宅配のみ。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準90,000ウォンから"
       },
       {
-       "name": "カンナムゴルフクラブレンタル",
-       "basis": "同内容（全国配送・別途相談）。",
-       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
-       "delivery": "未確認",
-       "coverage": "条件付き"
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同様（全地域配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログの最新投稿 2026-04-28）",
+       "delivery": "未確認"
       }
-     ]
+     ],
+     "sido": "忠清北道",
+     "legend": {
+      "O": "公式案内で当該エリアの利用が確認済み",
+      "X": "公式案内上、当該エリアのサービスはありません（例：「済州全地域」専用の案内のみ）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・販売停止中など）が付きます。条件はbasis/detailに記載。",
+      "미확인": "公式の公開案内に当該項目の記載が見つかりません（推測しません）"
+     },
+     "not_verified": "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。"
     }
    },
    "cancel": {

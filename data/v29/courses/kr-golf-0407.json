@@ -714,62 +714,56 @@
     "fee_text": "Full set 50,000 won / 1EA 10,000 won",
     "shoes": "10,000 won",
     "nearby_delivery": {
-     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
-     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "not_verified": "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\".",
+     "note_code": "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
      "legend": {
-      "O": "Coverage confirmed by official information",
-      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
-      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
-      "미확인": "No mention of this item in public official information (not assumed)"
+      "O": "Confirmed available in this area by the operator's official notice",
+      "X": "The official notice does not cover this area (e.g. it only lists \"all of Jeju\")",
+      "조건부": "Available per the official notice, but with conditions (method, price, currently suspended, etc.). Conditions are listed in basis/detail.",
+      "미확인": "No mention of this item in the operator's public notice (not guessed)"
      },
      "providers": [
       {
-       "name": "Derby (The B)",
-       "basis": "24-hour unmanned pickup at Jeju branch + ‘Delivery available throughout Jeju, free delivery for 2 or more items’ (delivery included in rental fee).",
+       "name": "The B",
+       "basis": "The Jeju store offers 24-hour unmanned pickup plus \"delivery anywhere in Jeju, free for two sets or more\" (delivery included in the rental fee).",
        "operating_status": "Operating normally",
-       "price_headline": "Starting from 90,000 won for 12 hours",
-       "coverage": "Available",
-       "delivery": "Available"
+       "price_headline": "From KRW 90,000 for 12 hours"
       },
       {
        "name": "RENT ZONE",
-       "basis": "‘Delivery to all areas of Jeju/Direct delivery/collection from golf courses’ is specified on the homepage homepage and in the customer center FAQ.",
-       "operating_status": "Operating normally",
-       "coverage": "Available",
-       "delivery": "Available"
+       "basis": "Their home page and support FAQ state \"delivery anywhere in Jeju, direct delivery to and pickup from courses\".",
+       "operating_status": "Operating normally"
       },
       {
        "name": "Cygolf",
-       "basis": "Instructions for using rental service: 'Select one of 29 golf courses in Jeju Island and make a reservation, delivered 30 minutes before tee-off.'",
-       "operating_status": "Web access is normal, but catalogs and notices have been updated out of date (the most recent notice was 2017) — phone confirmation is required before making a reservation.",
-       "caution": "Catalog and notice updates stagnant (latest notice in 2017) — Telephone confirmation required before reservation",
-       "coverage": "Available",
-       "delivery": "Available"
+       "basis": "Rental guide: \"choose from 29 courses in Jeju when booking; delivered 30 minutes before tee-off\".",
+       "operating_status": "The site is reachable, but the catalogue and notices are long out of date (latest notice 2017) — confirm by phone before booking",
+       "caution": "Catalogue and notices not updated (latest notice 2017) — confirm by phone before booking"
       },
       {
-       "name": "Sky Golf (Jeju Sky Golf / SKY GOLF)",
-       "basis": "‘Free delivery/collection to all golf courses in Jeju’ is specified (par 3, driving range, public, and hotel not allowed).",
-       "operating_status": "Operating normally",
-       "coverage": "Available",
-       "delivery": "Available"
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "States \"free delivery and pickup to courses across Jeju\" (not for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
       },
       {
        "name": "Easy Jeju",
-       "basis": "Direct delivery to the golf course and free delivery structure have been confirmed, but reservations are currently not possible due to the end of the sales period for all products.",
-       "operating_status": "Reservation not possible — All products ‘Awaiting sale/Sale period closed’",
-       "caution": "Sale period for all products closed — currently unavailable for reservations",
-       "bookable_reason": "Sale period for all products closed — currently unavailable for reservations",
        "coverage": "Conditional",
-       "delivery": "Conditional"
+       "basis": "Direct delivery to courses with free shipping is confirmed, but all products' sales periods have ended, so booking is unavailable now.",
+       "operating_status": "Not bookable — all products \"on hold / sales period ended\"",
+       "delivery": "Conditional",
+       "caution": "All products' sales period has ended — not bookable now",
+       "bookable_reason": "All products' sales period has ended — not bookable now"
       },
       {
        "name": "Jeju Golf Rental",
-       "basis": "Check for direct pickup at the store (connected to Jeju City). I couldn't confirm the delivery service as there was no public information.",
-       "operating_status": "Operating normally (8 hours prior to last band activity)",
        "coverage": "Conditional",
-       "delivery": "Not confirmed"
+       "basis": "In-store pickup is confirmed (Yeondong, Jeju City). No public notice covers delivery, so we could not verify it.",
+       "operating_status": "Operating normally (last activity on their Band 8 hours ago)",
+       "delivery": "Not verified"
       }
-     ]
+     ],
+     "region": "Jeju",
+     "sido": "Jeju Special Self-Governing Province"
     }
    },
    "briefing": {
@@ -898,62 +892,56 @@
     "fee_text": "フルセット50,000ウォン/ 1EA 10,000ウォン",
     "shoes": "10,000ウォン",
     "nearby_delivery": {
-     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
-     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "not_verified": "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。",
      "legend": {
-      "O": "公式案内で当該地域の利用を確認",
-      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
-      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
-      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+      "O": "公式案内で当該エリアの利用が確認済み",
+      "X": "公式案内上、当該エリアのサービスはありません（例：「済州全地域」専用の案内のみ）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・販売停止中など）が付きます。条件はbasis/detailに記載。",
+      "미확인": "公式の公開案内に当該項目の記載が見つかりません（推測しません）"
      },
      "providers": [
       {
-       "name": "ダービー (The B)",
-       "basis": "済州店24時間無人ピックアップ+「済州全地域デリバリー可能、2個以上無料配送」(レンタル料金に配送料含む)。",
-       "operating_status": "通常営業中",
-       "price_headline": "12時間基準90,000ウォンから",
-       "coverage": "対応可",
-       "delivery": "対応可"
+       "name": "The B（ザ・ビー）",
+       "basis": "済州店は24時間無人受取＋「済州全地域へ配送可能、2セット以上は無料配送」（レンタル料に配送費込み）。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準90,000ウォンから"
       },
       {
        "name": "レントゾーン（RENT ZONE）",
-       "basis": "「済州全地域配送・ゴルフ場直接配送・収集」をホームページ初画面とお客様センターのFAQで明示。",
-       "operating_status": "通常営業中",
-       "coverage": "対応可",
-       "delivery": "対応可"
+       "basis": "ホームページのトップとカスタマーセンターFAQに「済州全地域へ配送・ゴルフ場へ直接配送・回収」と明記。",
+       "operating_status": "正常営業"
       },
       {
-       "name": "サイゴルフ (Cygolf)",
-       "basis": "レンタルサービス利用案内：「済州島内ゴルフ場29店の中から選択して予約、ティオフ30分前まで配送」。",
-       "operating_status": "Web正常接続、ただしカタログ・お知らせ更新が古くなった（お知らせ最新2017年） — 予約前に電話確認が必要",
-       "caution": "カタログ・お知らせ更新渋滞（お知らせ最新2017年） — 予約前に電話確認が必要",
-       "coverage": "対応可",
-       "delivery": "対応可"
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービスの案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」。",
+       "operating_status": "サイトには正常に接続できますが、カタログ・お知らせの更新が古い（最新2017年）— 予約前に電話でご確認ください",
+       "caution": "カタログ・お知らせの更新が停滞（最新2017年）— 予約前に電話でご確認ください"
       },
       {
-       "name": "スカイゴルフ（済州スカイゴルフ/ SKY GOLF）",
-       "basis": "「済州全地域ゴルフ場で送料無料/収集」を明示（パー3・練習場・パブリック・ホテル不可）。",
-       "operating_status": "通常営業中",
-       "coverage": "対応可",
-       "delivery": "対応可"
+       "name": "スカイゴルフ（済州スカイゴルフ）",
+       "basis": "「済州全地域のゴルフ場へ無料配送・回収」と明記（パー3・練習場・パブリック・ホテルは不可）。",
+       "operating_status": "正常営業"
       },
       {
        "name": "イージー済州",
-       "basis": "ゴルフ場の直接配送・配送無料の構造は確認されるが、全商品の販売期間の締め切りで現在予約不可。",
-       "operating_status": "予約不可 — 全商品「販売待機/販売期間締切」",
-       "caution": "全商品の販売期間の締切",
-       "bookable_reason": "全商品の販売期間の締切",
        "coverage": "条件付き",
-       "delivery": "条件付き"
+       "basis": "ゴルフ場への直接配送・送料無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可。",
+       "operating_status": "予約不可 — 全商品「販売待ち／販売期間終了」",
+       "delivery": "条件付き",
+       "caution": "全商品の販売期間終了 — 現在予約不可",
+       "bookable_reason": "全商品の販売期間終了 — 現在予約不可"
       },
       {
        "name": "済州ゴルフレンタル",
-       "basis": "店舗直接受領は確認（済州市連動）。配送サービスは公開案内がないので確認できませんでした。",
-       "operating_status": "正常営業（バンド最近の活動8時間前）",
        "coverage": "条件付き",
+       "basis": "店頭受け取りは確認済み（済州市連洞）。配送サービスは公開案内がなく確認できませんでした。",
+       "operating_status": "正常営業（バンドの最新活動は8時間前）",
        "delivery": "未確認"
       }
-     ]
+     ],
+     "region": "済州",
+     "sido": "済州特別自治道"
     }
    },
    "briefing": {
