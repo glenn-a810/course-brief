@@ -1157,11 +1157,20 @@ async function renderDetail(id: string): Promise<void> {
   const feeCheapest = feeLine.length ? Math.min(...feeLine) : null;
   const feeKindLabel = fees.weekend.value != null && feeCheapest === fees.weekend.value ? t("common.weekend") : t("common.weekday");
 
-  // 요금은 값이 있는 항목만 보인다 — 하나도 없으면 한 줄 안내로 끝낸다
-  const feePairs = [
-    fees.weekday.value != null ? { label: t("common.weekday"), slot: fees.weekday } : null,
-    fees.weekend.value != null ? { label: t("common.weekendHoliday"), slot: fees.weekend } : null,
-  ].filter((x): x is { label: string; slot: FeeSlot } => x !== null);
+  // 주중·주말 비교가 이 카드의 핵심이라, 한쪽만 확인됐을 때 반대쪽 칸을 지우지 않고
+  // '별도 문의'로 남긴다(주중 가격만 덩그러니 남는 문제). 둘 다 없으면 칸을 만들지 않는다.
+  const feeSlots = [
+    { label: t("common.weekday"), slot: fees.weekday },
+    { label: t("common.weekendHoliday"), slot: fees.weekend },
+  ];
+  const feeKnownCount = feeSlots.filter((p) => p.slot.value != null).length;
+  const feePairs = feeKnownCount === 0
+    ? []
+    : feeSlots.filter((p) => p.slot.value != null || feeKnownCount === 1);
+  /** 한쪽 요금만 확인됐을 때 — 비어 있는 칸 아래에 그 이유를 한 줄로 남긴다 */
+  const feeAskText = fees.weekday.value != null && fees.weekend.value == null
+    ? visibleText(detail?.fee?.weekend_text) || t("fee.askCourseNote")
+    : fees.weekend.value != null && fees.weekday.value == null ? t("fee.askCourseNote") : "";
   const feeExtras: string[] = [];
   if (fees.cart != null) feeExtras.push(`${t("fee.cart")} ${won(fees.cart)}`);
   if (fees.caddieNone) feeExtras.push(t("fee.noCaddie"));
@@ -1255,8 +1264,11 @@ async function renderDetail(id: string): Promise<void> {
           ? `${feeCheapest != null
               ? `<p class="fee-hero-value"><span class="fee-hero-from">${esc(t("detail.feeLow", { day: feeKindLabel }))}</span>${won(feeCheapest)}</p>
             <div class="fee-hero-pair${feePairs.length === 1 ? " is-single" : ""}">
-              ${feePairs.map(({ label, slot }) => `<div><span class="pair-label">${esc(label)}</span><span class="pair-value">${won(slot.value)}</span>${sourceTag(slot.source)}</div>`).join("")}
-            </div>`
+              ${feePairs.map(({ label, slot }) => slot.value != null
+                ? `<div><span class="pair-label">${esc(label)}</span><span class="pair-value">${won(slot.value)}</span>${sourceTag(slot.source)}</div>`
+                : `<div><span class="pair-label">${esc(label)}</span><span class="pair-value is-ask">${esc(t("fee.askCourse"))}</span></div>`).join("")}
+            </div>
+            ${feeAskText ? `<p class="fee-hero-note">${esc(feeAskText)}</p>` : ""}`
               : `<p class="fee-hero-none">${esc(t("detail.feePreparing"))}</p>`}
             ${feeExtras.length ? `<p class="fee-hero-note">${esc(feeExtras.join(" · "))} <span class="muted">(${esc(t("common.perTeam"))})</span></p>` : ""}
             <p class="fee-hero-asof">${esc(t("common.updated"))} ${esc(courseUpdatedAt(detail) || "—")}</p>`
@@ -1712,11 +1724,11 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const cancelPolicy = cancel.cancel_policy;
   const cancelText = visibleText(typeof cancelPolicy === "string" ? cancelPolicy : cancelPolicy ? textOf(cancelPolicy) : "");
   const timeline = cancelText ? cancelTimeline(cancelText) : "";
-  const feeCard = (label: string, slot: FeeSlot, note: string): string => {
-    if (slot.value == null) return "";
-    return `<div class="fee-card">
+  const feeCard = (label: string, slot: FeeSlot, note: string, ask = false): string => {
+    if (slot.value == null && !ask) return "";
+    return `<div class="fee-card${slot.value == null ? " is-ask" : ""}">
       <div class="fee-card-top"><span class="fee-card-label">${esc(label)}</span>${sourceTag(slot.source)}</div>
-      <div class="fee-card-value">${won(slot.value)}</div>
+      <div class="fee-card-value${slot.value == null ? " is-ask" : ""}">${slot.value == null ? esc(t("fee.askCourse")) : won(slot.value)}</div>
       <div class="fee-card-note">${esc(note)}</div>
     </div>`;
   };
@@ -1730,9 +1742,13 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
       <div class="fee-card-value">${fees.caddieNone ? esc(t("fee.noCaddie")) : won(fees.caddie)}</div>
       <div class="fee-card-note">${esc(visibleText(fee.caddie?.note) || t("fee.caddieNote"))}</div>
     </div>`;
+  // 한쪽 요금만 확인됐을 때는 반대쪽 카드도 '별도 문의'로 남긴다 — 주중·주말 비교 틀 유지
+  const weekendAsk = fees.weekday.value != null && fees.weekend.value == null;
+  const weekdayAsk = fees.weekend.value != null && fees.weekday.value == null;
+  const weekendAskNote = visibleText(fee.weekend_text) || t("fee.askCourseNote");
   const feeCardList = [
-    feeCard(t("common.weekday"), fees.weekday, t("fee.weekdayNote")),
-    feeCard(t("common.weekendHoliday"), fees.weekend, t("fee.weekendNote")),
+    feeCard(t("common.weekday"), fees.weekday, weekdayAsk ? t("fee.askCourseNote") : t("fee.weekdayNote"), weekdayAsk),
+    feeCard(t("common.weekendHoliday"), fees.weekend, weekendAsk ? weekendAskNote : t("fee.weekendNote"), weekendAsk),
     cartCard,
     caddieCard,
   ].filter(Boolean);

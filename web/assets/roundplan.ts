@@ -96,7 +96,9 @@ function cancelCard(model: RoundPlanModel, round: Date, day: DayType): string {
         <strong class="plan-big-value">${esc(fmtDayShort(dl.date))}${dl.time ? ` ${esc(dl.time)}` : ` <span class="plan-unknown">${esc(t("plan.timeUnknown"))}</span>`}</strong>
         <span class="plan-dd ${dl.passed ? "is-past" : ""}">${dl.passed ? esc(t("plan.passed")) : ddayText(dl.date)}</span>
       </div>
-      <p class="plan-sub">${esc(t("plan.deadlineSub", { days: `${dl.daysBefore}${dl.time ? ` ${dl.time}` : ""}` }))}${
+      <p class="plan-sub">${esc(dl.time
+        ? t("plan.deadlineSubTime", { days: dl.daysBefore, time: dl.time })
+        : t("plan.deadlineSub", { days: dl.daysBefore }))}${
         dl.borrowed ? esc(t("plan.borrowed", { d: dayLabel, other: day === "weekend" ? t("common.weekday") : t("common.weekend") })) : ""}</p>`
     : `<p class="plan-empty">${esc(t("plan.cancelEmpty"))}</p>`;
 
