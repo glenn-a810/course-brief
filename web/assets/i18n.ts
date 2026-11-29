@@ -299,6 +299,8 @@ const DICT: Record<string, Tuple> = {
   "fee.noCaddie": ["노캐디", "No caddie", "キャディなし"],
   "fee.askCourse": ["별도 문의", "Ask the course", "別途お問い合わせ"],
   "fee.askCourseNote": ["공식 요금표에 없어요 · 예약 전 골프장에 확인", "Not on the official rate card · confirm with the course", "公式料金表にありません・予約前にゴルフ場へ確認"],
+  "fee.officialMissing": ["공식 요금표 미공개 · 별도 문의", "No published rate card · ask the course", "公式料金表 未公開・別途お問い合わせ"],
+  "fee.officialMissingNote": ["공식 요금표는 공개되지 않았어요 · 아래 관측 최저가를 참고하세요", "No official rate card is published — see the observed lowest price below", "公式料金表は未公開です・下の観測最安値をご参照ください"],
   "fee.openTitle": ["예약 오픈", "Booking opens", "予約開始"],
   "fee.cancelTitle": ["취소 · 위약", "Cancellation", "キャンセル・違約金"],
   "fee.openFallback": ["예약 오픈 일정은 골프장에 전화로 확인하세요.", "Ask the course by phone when booking opens.", "予約開始日はゴルフ場に電話でご確認ください。"],

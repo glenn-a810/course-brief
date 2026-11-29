@@ -78,9 +78,9 @@ function costHTML(model: PrepModel, day: "weekday" | "weekend"): string {
   const missing = [model.cart == null ? t("prep.costCart") : "", caddie == null && !model.caddieNone ? t("prep.costCaddie") : ""].filter(Boolean);
   const row = (label: string, value: string, cls = ""): string => `<div class="prep-cost-row${cls}"><span>${esc(label)}</span><b>${esc(value)}</b></div>`;
   return `<div class="prep-cost">
-    ${row(t("prep.costGreen4"), greenTotal != null ? money(greenTotal) : t("prep.costGreenUnknown"))}
-    ${row(t("prep.costCart"), model.cart != null ? money(model.cart) : t("common.unknown"))}
-    ${row(t("prep.costCaddie"), model.caddieNone ? t("fee.noCaddie") : model.caddie != null ? money(model.caddie) : t("common.unknown"))}
+    ${row(t("prep.costGreen4"), greenTotal != null ? money(greenTotal) : t("fee.askCourse"))}
+    ${row(t("prep.costCart"), model.cart != null ? money(model.cart) : t("fee.askCourse"))}
+    ${row(t("prep.costCaddie"), model.caddieNone ? t("fee.noCaddie") : model.caddie != null ? money(model.caddie) : t("fee.askCourse"))}
     ${row(t("prep.costTotal"), total != null ? money(total) : t("prep.costTotalNeed"), " is-total")}
     ${total != null ? row(t("prep.costPer"), money(Math.round(total / 4)), " is-sub") : ""}
   </div>

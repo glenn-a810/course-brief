@@ -1279,6 +1279,13 @@ tbody tr:last-child td { border-bottom: 0; }
 .seg-btn:disabled { cursor: default; background: var(--inset); border-color: transparent; color: var(--text-3); }
 .seg-btn:disabled .seg-sub { color: var(--text-3); }
 .seg-btn.is-unknown .seg-sub { color: var(--text-3); }
+/* 옵션이 하나뿐인 줄 — 버튼 대신 고정 표시(인원 4인·홀수 18홀처럼 바꿀 것이 없는 값) */
+.calc-fixed {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; min-height: 46px;
+  padding: 11px 14px; border-radius: 12px; background: var(--inset);
+}
+.calc-fixed b { font-size: 14px; font-weight: 700; }
+.calc-fixed-sub { font-size: 11.5px; color: var(--text-3); font-variant-numeric: tabular-nums; }
 .calc-hint {
   font-size: 12px; line-height: 1.55; color: var(--text-2);
   background: var(--surface); border-radius: 10px; padding: 9px 11px;
