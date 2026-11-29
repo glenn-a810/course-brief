@@ -189,7 +189,57 @@
   "open_cycle": "평일은 4주 전 같은 요일 9시, 주말은 4주 전 금요일 9시에 금·토·일을 함께 오픈해요. 공휴일은 평일과 같아요.",
   "notes": "2팀 이상 단체는 예약실에 문의해요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주말·공휴일 4일 전",
+    "평일 3일 전까지는 정상 취소할 수 있어요. 그 뒤에는 주말 3·2일 전과 평일 2일 전에 정상요금의 10%를 내요."
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "금",
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전 금요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "평일은 4주 전 같은 요일 9시, 주말은 4주 전 금요일 9시에 금·토·일을 함께 오픈해요. 공휴일은 평일과 같아요."
+  }
  },
  "ops": {
   "nocaddie": {

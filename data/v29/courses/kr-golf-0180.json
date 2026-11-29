@@ -174,6 +174,52 @@
   "weather_evidence": [
    "※4인 내장 및 예약자본인 내장 필수 → 사전 클럽 유선승인 후 정회원 월1회 비회원 위임가능(비회원가 적용) 예약변경 및 취소기한 구분 주중 주말 정회원 예약일 기준 1주일(7일)전 17:00까지 주중회원 인터넷회원 ※ 비,눈 등 날씨로 인한 취소는 기상예보만으로 사전취소는불가하며, 티업시간 2시간전 현장날씨 기준으로 결정됩니다.",
    "(기상악화로 인한 임의취소 시 이용횟수 차감처리 됩니다.) ※ 예약 변경/취소의 경우 7일전 17시까지 가능하며, 17시 이후에는 페널티가 발생됩니다."
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 7
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "이용예정일 7일 전까지 취소하면 예약금을 전액 돌려받아요. 날씨로 인한 취소는 예보만으로 안 되고"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "3주 후 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "월",
+    "time": "09:00"
+   },
+   "method": "online",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 주중은 매주 월요일 9시에 3주 후 월~금 1주분을 예약해요\n• 정회원 주말은 매월 첫째 화요일 9~17시에 다음 달 1개월분을 인터넷으로 접수하고, 다음 주 금요일 10시에 배정 결과를 문자로 받아요"
+  },
+  "weather_summary": [
+   "(기상악화로 인한 임의취소 시 이용횟수 차감처리 돼요.) 예약 변경/취소의 경우 7일전 17시까지 가능하며, 17시 이후에는 페널티가 발생돼요."
   ]
  },
  "ops": {

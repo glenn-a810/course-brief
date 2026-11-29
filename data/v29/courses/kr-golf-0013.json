@@ -150,7 +150,50 @@
    "· 매월 1일(09:00) : 해당월의 16일 ~ 말일",
    "· 매월 15일(09:00) : 익월의 1일 ~ 15일"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": "09:00",
+     "scope": "both"
+    },
+    {
+     "day": 15,
+     "weekday": null,
+     "time": "09:00",
+     "scope": "both"
+    }
+   ],
+   "weekly": null,
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "매월 1일 오전 9시에 다음 달 16일부터 말일까지, 매월 15일 오전 9시에 다음 달 1일부터 15일까지 예약을 열어요"
+  }
  },
  "ops": {
   "nocaddie": {

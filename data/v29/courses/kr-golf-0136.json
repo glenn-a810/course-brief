@@ -296,7 +296,66 @@
   "evidence": [
    "포웰CC안성(구.루나힐스안성) | 주중 03일 전 17:00 | 주말 04일 전 17:00 | 2일전 취소 : 팀별요금의 10% + 예약/내장 정지 5개월 … 당일 취소 및 노쇼 : 팀별요금의 30% + 예약/내장 영구정지"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": 6,
+     "suspend_days": null,
+     "text": "1일 전 20%와 6개월"
+    },
+    {
+     "day": "weekday",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": 5,
+     "suspend_days": null,
+     "text": "평일은 2일 전 팀 요금 10%와 5개월 정지"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": 5,
+     "suspend_days": null,
+     "text": "2일 전 10%와 5개월"
+    },
+    {
+     "day": "weekend",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": 10.0,
+     "suspend_months": 4,
+     "suspend_days": null,
+     "text": "주말은 3일 전 10%와 4개월"
+    },
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말 4일 전 17시까지 취소하면 위약금이 없어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말 4일 전 17시까지 취소하면 위약금이 없어요.",
+    "평일은 2일 전 팀 요금 10%와 5개월 정지",
+    "1일 전 20%와 6개월"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {

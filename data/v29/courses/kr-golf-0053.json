@@ -209,7 +209,48 @@
   "open_cycle": "2주 전 월요일 9시에 열어요(월~일요일분). 인터넷·모바일로 예약하고, 예약실은 09:00~18:00이에요",
   "notes": "• 정기 휴장일은 없어요\n• 레이디스데이(월)·시니어데이를 운영해요\n• KPGA/KLPGA 프로 요금은 별도인데 확인하지 못했어요\n• 3부 라이트 긴급 복구 시 예약취소·휴장될 수 있다고 안내하고 있어요",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요 . 위약규정안내는 별도로 게시돼 있어요",
+    "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요 . 위약규정안내는 별도로 게시돼 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "2주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "2주 전 월요일 9시에 열어요(월~일요일분). 인터넷·모바일로 예약하고, 예약실은 09:00~18:00이에요"
+  }
  },
  "ops": {
   "nocaddie": {

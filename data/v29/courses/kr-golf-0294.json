@@ -254,7 +254,48 @@
   "open_cycle": "주중·주말·공휴일 모두 4주 전 같은 요일 07:00에 예약을 열어요",
   "notes": "정기 휴장일은 없어요. 18홀 4시간·9홀 2시간이고, 티오프 7분 간격은 확인하지 못했어요(공식 오픈 주기가 게시돼 있지 않아 홈페이지 실시간예약으로 확인해요)",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지",
+    "평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "07:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "주중·주말·공휴일 모두 4주 전 같은 요일 07:00에 예약을 열어요"
+  }
  },
  "ops": {
   "nocaddie": {

@@ -148,7 +148,36 @@
   "open_cycle": "• 주말·공휴일과 회원의 날은 8주 전 월요일 오전 9시에 오픈해요\n• 평일은 매월 1일과 16일 오전 9시에 다음 달 보름치씩 오픈하고, 5일·20일에 2차 재예약을 받아요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 8,
+     "weekday": "월",
+     "time": "09:00",
+     "member": "회원",
+     "text": "8주 전 월요일"
+    }
+   ],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": null,
+     "scope": "weekday"
+    }
+   ],
+   "weekly": null,
+   "method": null,
+   "recurring": true,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 주말·공휴일과 회원의 날은 8주 전 월요일 오전 9시에 오픈해요\n• 평일은 매월 1일과 16일 오전 9시에 다음 달 보름치씩 오픈하고, 5일·20일에 2차 재예약을 받아요"
+  }
  },
  "ops": {
   "nocaddie": {

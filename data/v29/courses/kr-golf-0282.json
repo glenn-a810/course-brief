@@ -248,7 +248,50 @@
   "open_cycle": "경기일 해당 주 기준 4주 전 월요일 오전 10시(월~일 일괄 오픈)",
   "notes": "1팀 4인이 원칙이고 5인은 어려워요",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1·2팀 예약은 경기일을 제외하고 3일 전 17:30까지 취소하면 위약이 없어요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "1·2팀 예약은 경기일을 제외하고 3일 전 17:30까지 취소하면 위약이 없어요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": "10:00",
+     "member": null,
+     "text": "4주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "경기일 해당 주 기준 4주 전 월요일 오전 10시(월~일 일괄 오픈)"
+  }
  },
  "ops": {
   "nocaddie": {

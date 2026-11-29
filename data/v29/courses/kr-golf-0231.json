@@ -210,7 +210,70 @@
   "evidence": [
    "https://www.daehocc.co.kr/pagesite/use/penalty.asp"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "그 뒤에는 팀 이용요금 기준으로 주말 3~2일 전과 평일 2일 전 10%"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주말·공휴일 4일 전과 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요.",
+    "주말·공휴일 4일 전과 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요."
+   ],
+   "penalty_text": [
+    "그 뒤에는 팀 이용요금 기준으로 주말 3~2일 전과 평일 2일 전 10%",
+    "1일 전 20%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 5,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "5주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "이용예정일 5주 전 9시부터 티오프 3시간 전까지 예약할 수 있어요."
+  }
  },
  "ops": {
   "nocaddie": {

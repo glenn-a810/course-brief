@@ -413,6 +413,52 @@
   ],
   "weather_evidence": [
    "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같다."
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 3
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "방문 예정일 3일 전까지 취소할 수 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "4주 뒤 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "월",
+    "time": "09:00"
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "매주 월요일 오전 9시에 오픈 주를 포함한 4주 뒤 월~일요일 티타임을 열어요"
+  },
+  "weather_summary": [
+   "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같아요."
   ]
  },
  "ops": {
@@ -595,7 +641,7 @@
  "rental": {
   "available": "가능",
   "full_set": 50000,
-  "fee_text": "풀세트 50,000원 / 퍼터 20,000원",
+  "fee_text": "풀세트 50,000원, 퍼터 20,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,

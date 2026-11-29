@@ -171,7 +171,56 @@
    "위약금은 예약보증금에서 차감되며, 보유한 예약보증금이 500,000 원 이하인 경우 회원제 골프장 예약이 제한됩니다.",
    "※ 평일 : 2일전~이용일 당일, 주말 및 공휴일: 3일전~이용일 당일 취소 시 예약금은 환불되지 않습니다."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 2
+    }
+   },
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말·공휴일은 3일 전부터 당일까지 취소하면 예약금을 돌려받지 못해요. 위약금은 예약보증금에서 빼요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일은 2일 전부터 이용일 당일까지"
+   ],
+   "penalty_text": [
+    "주말·공휴일은 3일 전부터 당일까지 취소하면 예약금을 돌려받지 못해요. 위약금은 예약보증금에서 빼요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "예약일 4주 전 월요일 오전 9시부터 선착순으로 예약해요. 원더클럽 통합회원 기준이에요."
+  }
  },
  "ops": {
   "nocaddie": {
