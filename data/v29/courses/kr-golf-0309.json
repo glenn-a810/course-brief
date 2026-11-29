@@ -186,15 +186,6 @@
    }
   ],
   "checked_at": "2026-11-29",
-  "market": {
-   "weekday_min": null,
-   "weekend_min": null,
-   "part1": null,
-   "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%95%88%EA%B0%95%EB%A0%88%EC%A0%84%EB%93%9CGC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
-  },
   "official_browser": {
    "green": {
     "weekday": null,
@@ -633,5 +624,255 @@
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gyeongju Legend CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Gyeongju-si Angang-eup Naksan-gil 85",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gyeongju-si"
+    },
+    "nearest_ic": {
+     "name": "Angang IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "KRW 65,000–100,000 (December special: round 1 KRW 65,000, round 2 KRW 80,000, round 3 KRW 50,000 and Friday round 3 KRW 55,000)",
+    "weekend_text": "• KRW 50,000–100,000\n• December special: round 1 KRW 85,000, round 2 KRW 100,000\n• Round 3 Sat and public holidays KRW 55,000, Sun KRW 50,000",
+    "basis": "• Per person, 18 holes, following the December special green fee notice (applied 2026-11-25)\n• Regular round 1: weekday KRW 110,000, weekend KRW 160,000\n• Regular round 2: weekday KRW 130,000, weekend KRW 170,000\n• Regular round 3: weekday KRW 100,000 (Fri KRW 110,000), weekend KRW 120,000 (Sun KRW 110,000)\n• Special rates are KRW 25,000–55,000 below the regular rates\n• The end date of the special rates has not been announced",
+    "cart": {
+     "text": "KRW 100,000 per team (three players KRW 34,000 each, two players KRW 33,000 each)"
+    },
+    "caddie": {
+     "text": "House caddie KRW 140,000 per team, driving (marshal) caddie rounds 1 and 2 KRW 90,000 and round 3 KRW 100,000"
+    },
+    "note": "• 18 holes opened 2026-10-02\n• With three players, round 1 (weekday) and round 3 (weekday and weekend) do not apply the four-player rate (notice of 10/23)\n• Bookings open three weeks ahead at 14:00"
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays (internet or phone; confirmation of the cancellation SMS is required)\n• Penalty (team fee = green fee + cart fee): 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+    },
+    "open_cycle": "Opens 14:00 three weeks before the intended date",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Penalty: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Penalty: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Penalty: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays",
+      "Normal cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays"
+     ],
+     "penalty_text": [
+      "Penalty: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show",
+      "Penalty: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show",
+      "Penalty: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3 weeks ahead"
+      }
+     ],
+     "text": "Opens 14:00 three weeks before the intended date"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Rounds possible"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "The last round of November, the first round of December"
+      },
+      {
+       "title": "Three-player play"
+      },
+      {
+       "title": "Local resident discount"
+      },
+      {
+       "title": "Fees from 1 December"
+      },
+      {
+       "title": "Limousine cart"
+      }
+     ]
+    },
+    "course_notes": "18 holes opened on 2026-10-02. With three players, round 1 (weekdays) and round 3 (weekdays and weekends) do not apply the four-player rate. Bookings open three weeks ahead at 14:00.",
+    "alert": {
+     "summary": "Normal operation in December too — special green fees and a first-round event run",
+     "detail": "No winter closure; December special green fees and a first-round event in December operate. No-caddie (self) play was suspended temporarily in the past because of expansion work and icing risk, so please confirm no-caddie availability when booking."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "慶州レジェンドCC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Gyeongju-si Angang-eup Naksan-gil 85",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "慶州市"
+    },
+    "nearest_ic": {
+     "name": "安康IC（Angang）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "65,000〜100,000ウォン（12月特価：1部65,000・2部80,000・3部50,000、金3部55,000）",
+    "weekend_text": "• 50,000〜100,000ウォン\n• 12月特価：1部85,000・2部100,000\n• 3部 土・祝日55,000・日50,000",
+    "basis": "• 1人・18ホール、12月の特別グリーンフィー告知（2026-11-25適用）に準拠\n• 正規1部：平日110,000ウォン・週末160,000ウォン\n• 正規2部：平日130,000ウォン・週末170,000ウォン\n• 正規3部：平日100,000ウォン（金110,000）・週末120,000ウォン（日110,000）\n• 特価は正規より25,000〜55,000ウォン低い\n• 特価の終了日はまだ告知されていません",
+    "cart": {
+     "text": "100,000ウォン／組（3名は1人34,000ウォン、2名は1人33,000ウォン）"
+    },
+    "caddie": {
+     "text": "ハウスキャディ140,000ウォン／組、ドライビング（マーシャル）キャディ1・2部90,000ウォン・3部100,000ウォン"
+    },
+    "note": "• 2026-10-02に18ホール開場\n• 3人プレーの場合、1部（平日）・3部（平日・週末）は4人料金を適用しない（10/23の告知）\n• 予約開放は3週間前14:00"
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：平日3日前・週末・祝日4日前まで（インターネット・電話、キャンセルSMSの受信確認が必須）\n• 違約（組利用料金＝グリーンフィー＋カート代基準）：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%"
+    },
+    "open_cycle": "利用予定日の3週間前14:00に開放",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "違約：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "違約：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "違約：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：平日3日前まで・週末・祝日4日前まで",
+      "通常キャンセル：平日3日前まで・週末・祝日4日前まで"
+     ],
+     "penalty_text": [
+      "違約：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%",
+      "違約：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%",
+      "違約：3日前の週末10%・2日前10%・1日前20%・当日・ノーショー30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前"
+      }
+     ],
+     "text": "利用予定日の3週間前14:00に開放"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "ラウンドできます"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "11月最後、12月最初のラウンド"
+      },
+      {
+       "title": "3人プレー"
+      },
+      {
+       "title": "地域住民割引"
+      },
+      {
+       "title": "12月1日〜の料金案内"
+      },
+      {
+       "title": "リムジンカート"
+      }
+     ]
+    },
+    "course_notes": "2026-10-02に18ホールを開場しました。3人プレーの場合、1部（平日）・3部（平日・週末）は4人料金を適用しません。予約は3週間前14:00に開放します。",
+    "alert": {
+     "summary": "12月も通常営業です — 特別グリーンフィーと初回ラウンドイベントを実施します",
+     "detail": "冬季休場なしで、12月の特別グリーンフィーと12月の初回ラウンドイベントを実施しています。過去に増設工事・結氷の危険でキャディなし（セルフ）の運営を一時中止したことがあるため、キャディなしの利用可否は予約時にご確認ください。"
+    }
+   }
+  }
  }
 }

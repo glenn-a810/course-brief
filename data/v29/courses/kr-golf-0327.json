@@ -251,13 +251,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 71000.0,
-   "weekend_min": 121000.0,
+   "weekday_min": 70000,
+   "weekend_min": 96000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%95%88%EB%8F%99%EB%A6%AC%EB%B2%84%ED%9E%90",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k266",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -526,5 +527,165 @@
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Andong River Hill CC",
+    "type": "Members only",
+    "address": "Gyeongsangbuk-do Andong-si Pungcheon-myeon Pungil-ro 1572",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Andong-si"
+    },
+    "nearest_ic": {
+     "name": "Nam-Andong IC"
+    }
+   },
+   "course": {
+    "membership_type": "Members only"
+   },
+   "fee": {
+    "weekday_text": "KRW 90,000 to 160,000 (official fee table)",
+    "weekend_text": "KRW 140,000 to 200,000 (official fee table)",
+    "basis": "Official fee table",
+    "cart": {
+     "note": "Per team (one cart for 4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancelling 3–2 days before incurs a penalty (weekdays KRW 300,000, weekends KRW 400,000) plus a 1-month booking suspension, and one day before a 2-month suspension"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before means a 2-month suspension"
+      },
+      {
+       "text": "Cancelling 3–2 days before incurs a penalty and a 1-month booking suspension on weekdays"
+      }
+     ],
+     "penalty_text": [
+      "Cancelling 3–2 days before incurs a penalty and a 1-month booking suspension on weekdays",
+      "One day before means a 2-month suspension"
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Discount events cannot be combined\n• The third round (night) may be closed with fewer than the required number of teams",
+    "course_notes": "An 18-hole members-only course in Andong, Gyeongbuk. The nearest IC is Nam-Andong IC, about 4.4 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "安東リバーヒルCC",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangbuk-do Andong-si Pungcheon-myeon Pungil-ro 1572",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "安東市"
+    },
+    "nearest_ic": {
+     "name": "南安東IC（Nam-Andong）"
+    }
+   },
+   "course": {
+    "membership_type": "メンバーシップ"
+   },
+   "fee": {
+    "weekday_text": "90,000〜160,000ウォン（公式料金表）",
+    "weekend_text": "140,000〜200,000ウォン（公式料金表）",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "組あたり（4名1台）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "3〜2日前のキャンセルは違約金（平日30万・週末40万）＋1か月の予約停止、1日前は2か月停止"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前は2か月停止"
+      },
+      {
+       "text": "3〜2日前のキャンセルは違約金と平日＋1か月の予約停止"
+      }
+     ],
+     "penalty_text": [
+      "3〜2日前のキャンセルは違約金と平日＋1か月の予約停止",
+      "1日前は2か月停止"
+     ]
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "割引イベントは重複適用できません\n• 3部（ナイト）は適正組数未満の場合休場となることがあります",
+    "course_notes": "慶北安東市にあるメンバー制18ホールのゴルフ場です。最寄りICは南安東ICで距離は約4.4kmです。"
+   }
+  }
  }
 }

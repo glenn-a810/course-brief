@@ -163,11 +163,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 85000,
-   "weekend_min": null,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 61000,
+   "weekend_min": 80000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k436",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -427,5 +430,213 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Leaders Country Club",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Milyang-si Hwalseong-ro 455",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Miryang-si"
+    },
+    "nearest_ic": {
+     "name": "Miryang IC"
+    }
+   },
+   "course": {
+    "course_names": "HILL, LAKE and PINE 9 holes each",
+    "membership_type": "Public",
+    "night_light": "Third-round (twilight/night) play available",
+    "kga": {
+     "name": "Leaders",
+     "nine_hole_courses": [
+      "Lake",
+      "Pine",
+      "Hill"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 188,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 247,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Standard bookings: cancellation without penalty until midnight three days before on weekdays and four days before on holidays\n• Group bookings: until midnight ten days before\n• Group bookings made three weeks before cannot be cancelled (only reduced in size)",
+    "open_cycle": "Opens every Monday (weekdays) and Tuesday (weekends) at 10:00, with bookings available for two weeks from the opening day",
+    "notes": "Register online or on mobile and book; four-player team bookings. Group bookings three weeks before are first come, first served (about three groups a day)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Standard bookings: cancellation without penalty until midnight three days before on weekdays and four days before on holidays",
+      "Standard bookings: cancellation without penalty until midnight three days before on weekdays and four days before on holidays"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Self rounds available"
+    },
+    "two_player": {
+     "value": "Not possible (teams of four by reservation)"
+    },
+    "three_player": {
+     "value": "Not possible (teams of four by reservation)"
+    },
+    "five_player": {
+     "value": "Five-player rounds available (with a consent form via the Kakao channel)"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant and menu information (official club introduction)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The Pine course third round is temporarily closed (2026-11-17–19, 22, 23–27, 29)\n• Only the Hill and Lake courses operate\n• The third round runs until 11/29",
+    "course_notes": "The club says the overall course length and the fairway and green areas per hole exceed international standards. On the Hill and Lake courses the steeply downhill holes have about 270 m of actual distance to the hazard"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "リーダースカントリークラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Milyang-si Hwalseong-ro 455",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "密陽市"
+    },
+    "nearest_ic": {
+     "name": "密陽IC（Miryang）"
+    }
+   },
+   "course": {
+    "course_names": "HILL・LAKE・PINE 各9ホール",
+    "membership_type": "パブリック",
+    "night_light": "3部（薄暮・ナイト）ラウンドを実施",
+    "kga": {
+     "name": "リーダース",
+     "nine_hole_courses": [
+      "レイク",
+      "パイン",
+      "ヒル"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "188,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "247,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "cart": {
+     "text": "100,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 正規予約：平日3日前・休日4日前の深夜0時まで違約なくキャンセル\n• 団体予約：10日前の深夜0時まで\n• 3週間前の団体予約はキャンセルできません（組の縮小のみ可能）",
+    "open_cycle": "毎週月曜（平日）・火曜（週末）10:00に開放、開放日基準で2週間分の予約が可能です",
+    "notes": "インターネット・モバイル会員登録後に予約、4名組予約制。3週間前の団体予約は先着順（1日3グループ前後）",
+    "parsed_cancel": {
+     "basis_text": [
+      "正規予約：平日3日前・休日4日前の深夜0時まで違約なくキャンセル",
+      "正規予約：平日3日前・休日4日前の深夜0時まで違約なくキャンセル"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフラウンドが可能"
+    },
+    "two_player": {
+     "value": "不可（4名1組の予約制）"
+    },
+    "three_player": {
+     "value": "不可（4名1組の予約制）"
+    },
+    "five_player": {
+     "value": "5人プレーが可能（カカオチャンネルで同意書を作成する場合）"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン／メニュー案内（公式クラブ紹介）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "パインコースの3部を臨時に休場します（2026-11-17〜19・22・23〜27・29）\n• ヒル↔レイクコースのみ運営します\n• 3部は11/29まで運営します",
+    "course_notes": "コース全体の長さとホールあたりのフェアウェイ・グリーン面積が国際規格以上だと紹介しています。ヒル・レイクコースの急な下りホールはハザードまでの実距離が270m前後です"
+   }
+  }
  }
 }

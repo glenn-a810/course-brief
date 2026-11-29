@@ -157,7 +157,17 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 315000,
+   "weekend_min": 360000,
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%ED%83%80%EB%8B%88cc",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요. 성수기·비회원 조건으로 관측된 값이라 공식 요금보다 높아요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "예약일 기준 5일 전 17:00까지 정상 취소, 이후 예약통제·위약금 규정 적용(당일 취소·미내장 시 3개월 예약정지 등)",
@@ -482,5 +492,303 @@
   "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Seogyeong Tani CC",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Sacheon-si Gonyang-myeon Heunglil-ro 210",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Sacheon-si"
+    },
+    "nearest_ic": {
+     "name": "Chukdong IC"
+    }
+   },
+   "course": {
+    "course_names": "Cheongnyong, Hyeonmu, Jujak and Baekho 9 holes each, 36 holes par 144, 12,650 m",
+    "membership_type": "Public",
+    "night_light": "Open for night rounds",
+    "grass": {
+     "fairway": "Cool-season grass",
+     "green": {
+      "value": "Single green per hole (36 single greens)"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 110,000–135,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 175,000–180,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member, lowest to highest by time slot and season (official fee table of 2026-11-01). Weekday minimum up KRW 10,000 and weekend minimum up KRW 5,000 on the October check",
+    "cart": {
+     "text": "KRW 100,000 per team (18 holes), 27 holes KRW 150,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (18 holes), 27 holes KRW 230,000"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Normal cancellation by 17:00 five days before the booking date; afterwards booking controls and penalty rules apply (for example a 3-month booking suspension for same-day cancellation or non-entry)",
+    "open_cycle": "• Weekdays and weekday public holidays: 21 days before the play date (09:00 three weeks earlier on the same day)\n• Saturday: Monday 09:00, 19 days before the play date\n• Sunday: Monday 09:00, 20 days before the play date\n• Confirmed in real time",
+    "notes": "Two- and five-player rounds are difficult (only three or four players). If you hole out, the regular green fee applies and discounts or events do not",
+    "parsed_cancel": {
+     "basis_text": [
+      "Normal cancellation by 17:00 five days before the booking date"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "21 days before"
+      },
+      {
+       "text": "Monday 19 days before"
+      },
+      {
+       "text": "Monday 20 days before"
+      }
+     ],
+     "text": "• Weekdays and weekday public holidays: 21 days before the play date (09:00 three weeks earlier on the same day)\n• Saturday: Monday 09:00, 19 days before the play date\n• Sunday: Monday 09:00, 20 days before the play date\n• Confirmed in real time"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "five_player": {
+     "value": "Not possible"
+    },
+    "cart_type": {
+     "value": "Only the caddie drives the cart"
+    },
+    "checkin": {
+     "value": "Everyone must be at the designated cart 10 minutes before tee-off"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    },
+    "dress": {
+     "value": "Smart clothing such as a jacket is required, and there are rules on prohibited clothing"
+    },
+    "pace": {
+     "value": "18 holes in 4 hours 20 minutes"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Practice putting green"
+    },
+    "food": {
+     "value": "Restaurant and BBQ (5% off with partner lodging)"
+    },
+    "lodging": {
+     "value": "Partner lodging available"
+    },
+    "other": {
+     "value": "Practice putting green"
+    },
+    "night": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December round-segment operation notice"
+      },
+      {
+       "title": "December 08:00 and 10:00 slot 27-hole discount notice"
+      }
+     ]
+    },
+    "recent_notice_text": "December round-segment operation and 27-hole discounts for the 08:00 and 10:00 slots",
+    "course_notes": "36 holes (4 courses, par 144) blending natural forest and river views. A layout that considers both balance and asymmetry"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "西京タニCC",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Sacheon-si Gonyang-myeon Heunglil-ro 210",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "泗川市"
+    },
+    "nearest_ic": {
+     "name": "丑洞IC（Chukdong）"
+    }
+   },
+   "course": {
+    "course_names": "青龍・玄武・朱雀・白虎 各9ホール、36ホールパー144、12,650m",
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施",
+    "grass": {
+     "fairway": "洋芝",
+     "green": {
+      "value": "ワングリーン（36面のシングルグリーン）"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "110,000〜135,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "175,000〜180,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター、時間帯・シーズン別の最低〜最高（2026-11-01公式料金表）。10月確認分より平日最低10,000ウォン・週末最低5,000ウォン値上げ",
+    "cart": {
+     "text": "100,000ウォン／組（18ホール）、27ホール150,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（18ホール）、27ホール230,000ウォン"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "予約日基準で5日前17:00まで通常キャンセル、以降は予約統制・違約金規定を適用（当日キャンセル・未入場時は3か月の予約停止など）",
+    "open_cycle": "• 平日・平日祝日：プレー日の21日前（該当日の3週間前午前9時）\n• 土曜：プレー日の19日前の月曜午前9時\n• 日曜：プレー日の20日前の月曜午前9時\n• リアルタイム確定",
+    "notes": "2名・5名のプレーは難しいです（3・4名のみ可能）。ホール終了時は正規グリーンフィーを適用し、割引・イベントは適用しません",
+    "parsed_cancel": {
+     "basis_text": [
+      "予約日基準で5日前17:00まで通常キャンセル"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "21日前"
+      },
+      {
+       "text": "19日前の月曜日"
+      },
+      {
+       "text": "20日前の月曜日"
+      }
+     ],
+     "text": "• 平日・平日祝日：プレー日の21日前（該当日の3週間前午前9時）\n• 土曜：プレー日の19日前の月曜午前9時\n• 日曜：プレー日の20日前の月曜午前9時\n• リアルタイム確定"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "five_player": {
+     "value": "不可"
+    },
+    "cart_type": {
+     "value": "カートの運転はキャディが専任"
+    },
+    "checkin": {
+     "value": "ティーオフ10分前までに全員が指定カートの前へ到着"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    },
+    "dress": {
+     "value": "スーツなどの上品な服装を着用する必要があり、禁止服装規定があります"
+    },
+    "pace": {
+     "value": "18ホール4時間20分"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "パッティング練習グリーン"
+    },
+    "food": {
+     "value": "レストラン・BBQ（提携宿泊利用時5%割引）"
+    },
+    "lodging": {
+     "value": "提携（連携）宿泊施設を運営"
+    },
+    "other": {
+     "value": "パッティング練習グリーン"
+    },
+    "night": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月部制運営のご案内"
+      },
+      {
+       "title": "12月8時台・10時台27ホール割引のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "12月の部制運営と8時台・10時台の27ホール割引をご案内します",
+    "course_notes": "自然林と川の眺望が調和した36ホール（4コース、パー144）。均衡と非対称の両方を考慮した配置です"
+   }
+  }
  }
 }

@@ -155,11 +155,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 290000,
-   "weekend_min": 390000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 30000,
+   "weekend_min": 45000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k305",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요. 체험·특가성 상품이 섞인 최저가라 18홀 정상 요금과는 차이가 커요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -470,5 +473,289 @@
   "facility": 0.6,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Geoje View Country Club",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Geoje-si Geoje-myeon Dudong-ro 259-80",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Geoje-si"
+    },
+    "nearest_ic": {
+     "name": "Tongyeong IC"
+    }
+   },
+   "course": {
+    "course_names": "Haeneom 9 holes + Haedot 9 holes (par 36 each)",
+    "membership_type": "Public",
+    "night_light": "Open for twilight/night rounds — in December the third round runs 17:20–19:33 and is not operated with fewer than 5 teams",
+    "grass": {
+     "green": {
+      "value": "Bentgrass"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 125,000 (December weekday rounds 1 and 2, non-member 18 holes)",
+    "weekend_text": "KRW 150,000 (December Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member, per 'GEOJE VIEW CC December opening hours and fees' (official notice of 2026-11-12). Rates are posted monthly, and 25 December (Christmas) is charged at the public holiday rate",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (five players: cart KRW 150,000 and caddie KRW 200,000)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Five-player rounds: cancellable up to 7 days before\n• Rain: a little rain or a forecast alone does not allow cancellation\n• The team may cancel 1–2 hours before play at its discretion (events and discount tees are refunded at the regular rate)\n• If play stops for snow, heavy rain (over 30 minutes or over 10 mm), fog or other natural causes, settlement is by hole",
+    "open_cycle": "One week opens at 10:00 on Monday two weeks before the booking date",
+    "notes": "• Open year-round\n• The Monday and Tuesday women's preferential green fee is KRW 10,000 off (rounds 1 and 2, excluding round 3)\n• Three players allowed for one team only, Monday to Thursday\n• Golf tel packages (36 holes + overnight + breakfast) are KRW 290,000–345,000 per person",
+    "parsed_cancel": {
+     "basis_text": [
+      "Five-player rounds: cancellable up to 7 days before"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday two weeks before"
+      }
+     ],
+     "text": "One week opens at 10:00 on Monday two weeks before the booking date"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Two- or three-player rounds on weekdays are charged the three-player green fee plus one cart per cart; at weekends (Friday to Sunday) two or three players pay the four-player green fee plus one cart per cart. For five players, ask at the front desk."
+    },
+    "three_player": {
+     "value": "Monday to Thursday allows one team of three (11 players or more)"
+    },
+    "five_player": {
+     "value": "Available (ask at the front desk. Cart KRW 150,000, caddie KRW 200,000, cancel 7 days ahead)"
+    },
+    "cart_type": {
+     "value": "Electric cart"
+    },
+    "cart_entry": {
+     "value": "Carts that may not enter the fairway are prohibited from the fairway"
+    },
+    "checkin": {
+     "value": "The whole team arrives 40 minutes before play and moves to the course 15 minutes before tee-off"
+    },
+    "dress": {
+     "value": "Avoid tops that reveal underwear, shorts, short skirts, offensive clothing and sandals"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant (facilities and menu listed on the official website)"
+    },
+    "locker_sauna": {
+     "value": "Locker and shower room"
+    },
+    "lodging": {
+     "value": "Golf tel on site (36-hole + lodging + breakfast packages)"
+    },
+    "other": {
+     "value": "Third-round start house closed as of 2026-11-24"
+    },
+    "night": {
+     "value": "Open for twilight/night rounds — in December the third round runs 17:20–19:33 and is not operated with fewer than 5 teams"
+    },
+    "closed_days": {
+     "value": "Open year-round"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December club event notice"
+      },
+      {
+       "title": "Third-round start house closing notice"
+      }
+     ]
+    },
+    "recent_notice_text": "December club events and the end of third-round start house operations\n• December opening hours and fees and December third-round green fees\n• 2027 consecutive-group recruitment",
+    "course_notes": "Rated as suitable for walking golf because of the flat terrain. 18 holes with pines on every hole and a preserved cypress forest, with course ratings that consider beginners to advanced players"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "巨済ビューカントリークラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Geoje-si Geoje-myeon Dudong-ro 259-80",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "巨済市"
+    },
+    "nearest_ic": {
+     "name": "統営IC（Tongyeong）"
+    }
+   },
+   "course": {
+    "course_names": "日の入り9ホール＋日の出9ホール（各パー36）",
+    "membership_type": "パブリック",
+    "night_light": "ナイト3部を実施 — 12月の3部は17:20〜19:33、5組未満では実施しません",
+    "grass": {
+     "green": {
+      "value": "ベントグラス"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "125,000ウォン（12月平日1・2部、ビジター18ホール）",
+    "weekend_text": "150,000ウォン（12月の土・日・祝日）",
+    "basis": "1人・18ホールのビジター、「GEOJE VIEW CC 12月の営業時間および利用料金のご案内」（2026-11-12公式告知）基準。料金は毎月の告知で掲載し、12/25（クリスマス）は祝日料金",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（5名はカート150,000ウォン・キャディ200,000ウォン）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 5人プレー：7日前までキャンセルできます\n• 雨天：少量の雨や予報だけではキャンセルできません\n• プレー1〜2時間前に組の判断でキャンセル可能（イベント・割引ティーは正規料金基準で返金）\n• 降雪・豪雨（30分以上・10mm以上）・霧など天災で中断した場合はホール別に精算",
+    "open_cycle": "予約日の2週間前の月曜10:00に1週間分を開放",
+    "notes": "• 年中無休で運営\n• 月・火の女性優待グリーンフィーは1万ウォン割引（1・2部、3部除く）\n• 3名は月〜木に1組のみ可能\n• ゴルフテルパッケージ（36ホール＋1泊＋朝食）は1人290,000〜345,000ウォン",
+    "parsed_cancel": {
+     "basis_text": [
+      "5人プレー：7日前までキャンセルできます"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前の月曜日"
+      }
+     ],
+     "text": "予約日の2週間前の月曜10:00に1週間分を開放"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "平日に2〜3名でラウンドする場合は3人グリーンフィー＋1台あたりのカート代、週末（金〜日）の2〜3名は4人グリーンフィー＋1台あたりのカート代です。5名はフロントにお問い合わせください"
+    },
+    "three_player": {
+     "value": "月〜木は1組のみ3名で可能（11名以上）"
+    },
+    "five_player": {
+     "value": "可能（フロントにお問い合わせください。カート150,000ウォン・キャディ200,000ウォン、7日前キャンセルです）"
+    },
+    "cart_type": {
+     "value": "電動カート"
+    },
+    "cart_entry": {
+     "value": "フェアウェイ進入不可のカートはフェアウェイ内進入禁止"
+    },
+    "checkin": {
+     "value": "チーム全員がプレー40分前に到着し、ティーアップ15分前にコースへ移動"
+    },
+    "dress": {
+     "value": "下着が透けるトップス・短パン・短いスカート・不快感を与える服装・サンダルは控えてください"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン（公式ホームページに施設・メニュー案内）"
+    },
+    "locker_sauna": {
+     "value": "ロッカー・シャワー室"
+    },
+    "lodging": {
+     "value": "ゴルフテルあり（36ホール＋宿泊＋朝食のパッケージを運営）"
+    },
+    "other": {
+     "value": "3部スタートハウスは2026-11-24で営業終了"
+    },
+    "night": {
+     "value": "ナイト3部を実施 — 12月の3部は17:20〜19:33、5組未満では実施しません"
+    },
+    "closed_days": {
+     "value": "年中無休"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月クラブ行事のご案内"
+      },
+      {
+       "title": "3部スタートハウス営業終了のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のクラブ行事と3部スタートハウスの営業終了をご案内します\n• 12月の営業時間・利用料金と12月の3部グリーンフィー\n• 2027連続団体募集",
+    "course_notes": "平坦な地形でウォーキングゴルフに適しているという評価です。ホールごとに松を配置し桧の森を生かした18ホールで、初級者から上級者まで考慮したコースレーティングです"
+   }
+  }
  }
 }

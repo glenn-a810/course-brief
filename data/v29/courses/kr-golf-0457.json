@@ -369,9 +369,12 @@
   "market": {
    "weekday_min": 40000,
    "weekend_min": 70000,
+   "part1": null,
+   "part2": null,
    "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "url": "https://teepickgolf.com/course/%EC%95%8C%ED%8E%9C%EC%8B%9C%EC%95%84(%EB%AA%85%EB%AC%B8%EC%BD%94%EC%8A%A4)",
+   "note": "오늘은 새로 올라온 티가 없어 최근에 관측된 최저가를 그대로 뒀어요. 공시가가 아니라 실제 판매가 기준이에요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -710,5 +713,355 @@
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Alpensia Country Club",
+    "type": "Membership course",
+    "address": "325 Solbong-ro, Daegwallyeong-myeon, Pyeongchang-gun, Gangwon-do",
+    "types": [
+     "Membership course"
+    ],
+    "addresses": [
+     "325 Solbong-ro, Daegwallyeong-myeon, Pyeongchang-gun, Gangwon-do"
+    ],
+    "operators": [
+     "Leisure Plus Co., Ltd. (Banyoungsam)"
+    ],
+    "region": {
+     "sido_name": "Gangwon Special Self-Governing Province",
+     "sigungu_name": "Pyeongchang-gun",
+     "sido_short": "Gangwon"
+    }
+   },
+   "course": {
+    "course_names": "Alps Course, Asia Course",
+    "membership_type": "Membership course",
+    "kga": {
+     "name": "Alpensia",
+     "nine_hole_courses": [
+      "Meadow",
+      "Forest",
+      "Lake"
+     ],
+     "hole_combinations": [
+      "Meadow+Forest",
+      "Forest + Lake",
+      "Lake + Meadows"
+     ]
+    },
+    "blocks": [
+     "Forest",
+     "Lake",
+     "Meadow"
+    ]
+   },
+   "fee": {
+    "weekday_text": "251,500 won (230,000 won on weekdays from 11/1 to 12/13 in winter)",
+    "weekend_text": "321,500 won (300,000 won on winter weekends)",
+    "basis": "1 person, 18 holes, non-member (2026-11-05 official rate table). Play with 3 people, pay for 1 person (regular price) — actually pay for 4 people",
+    "tax_included": "Green fee plus tax of 21,500 won (including individual consumption tax for membership)",
+    "note": "Winter off-season (2026-11-01~12-13) 230,000/300,000 + tax 21,500 won = 251,500/321,500. When playing with 3 people, the 4-person rate applies.",
+    "cart": {
+     "text": "120,000 won/team (5 passengers required, official notice 2026-10-12)"
+    },
+    "caddie": {
+     "text": "150,000 won/team"
+    },
+    "market": {
+     "source": "Observed transactions on public booking channels (Teepick)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Up to 10 days prior to the reservation date (excluding the reservation date)",
+    "notes": "Arrive 1 hour before tee off, start 15 minutes before and wait for cart"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "A caddy is required (no caddies are allowed).",
+     "note": "It was based on public information compiled from official golf course information."
+    },
+    "two_player": {
+     "value": "Not available (full price for 4 people or golf course permission)"
+    },
+    "three_player": {
+     "value": "Charge for 1 person (actually 4 people)"
+    },
+    "cart_type": {
+     "value": "5-seater remote control cart"
+    },
+    "cart_entry": {
+     "value": "No cart access to fairway"
+    },
+    "checkin": {
+     "value": "Arrive 1 hour before tee off, start 15 minutes before and wait for cart",
+     "note": "It was based on public information compiled from official golf course information."
+    },
+    "sauna": {
+     "value": "Available"
+    },
+    "dress": {
+     "value": "Round tees and V-necks are not allowed, shorts must be worn with long socks, and it is difficult to enter the clubhouse with slippers or hiking shoes.",
+     "note": "It was based on public information compiled from official golf course information."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range, putting green, start house",
+     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+    },
+    "food": {
+     "value": "Heidi Restaurant — Korean/Western menu, Mont Blanc Restaurant buffet (adult 39,000 won)",
+     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+    },
+    "locker_sauna": {
+     "value": "There is a sauna (locker & sauna room)"
+    },
+    "lodging": {
+     "value": "Holiday Inn Resort + InterContinental Hotel",
+     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+    },
+    "other": {
+     "value": "Cafe · Lounge"
+    },
+    "shuttle": {
+     "value": "There is a free shuttle bus between KTX Jinbu Station and Alpensia twice a day (11:00·14:10 departure from Jinbu Station, 10:30·13:40 departure from Alpensia). Seating is on a first-come, first-served basis and no standing room is allowed.\n• From Hoenggye Intercity Bus Terminal, it takes about 15 minutes by taxi (approximately 10,000 won) or take the Hoenggye city loop bus."
+    },
+    "proshop": {
+     "value": "Available",
+     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Golf clubs (full set) 50,000 won",
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "No store/quick information. Only 'nationwide same-day delivery' and cargo delivery (free for 2 days or more, Monday to Friday) are applicable. There is no confirmed information for each region.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Conditional",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "There is only the phrase ‘Delivery available to all areas (charges are subject to separate consultation)’. There is no confirmed information by region.",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "course_notes": "27 holes membership system.",
+    "unconfirmed": [
+     "Night lighting",
+     "Turf (tee)",
+     "Turf (fairway)",
+     "Turf (green)",
+     "Booking opening cycle",
+     "5-player play",
+     "No-Caddy (self-play)",
+     "Marshal caddie",
+     "Self bag drop",
+     "Mat tee shots",
+     "Practice green",
+     "Indoor practice range",
+     "Restaurant / breakfast",
+     "Snack bar",
+     "Accommodation",
+     "Left-handed clubs",
+     "Golf shoe rental",
+     "Course layout",
+     "Taxes"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "アルペンシアカントリークラブ",
+    "type": "会員制",
+    "address": "江原特別自治道平昌郡大関嶺面ソルボンロ325",
+    "types": [
+     "会員制"
+    ],
+    "addresses": [
+     "江原特別自治道平昌郡大関嶺面ソルボンロ325"
+    ],
+    "operators": [
+     "㈱レジャープラス（反射三）"
+    ],
+    "region": {
+     "sido_name": "江原特別自治道",
+     "sigungu_name": "平昌郡",
+     "sido_short": "江原"
+    }
+   },
+   "course": {
+    "course_names": "Alpsコース・アジアコース",
+    "membership_type": "会員制",
+    "kga": {
+     "name": "アルペンシア",
+     "nine_hole_courses": [
+      "メドウ",
+      "フォレスト",
+      "レイク"
+     ],
+     "hole_combinations": [
+      "メドウ+フォレスト",
+      "フォレスト+レイク",
+      "レイク+メドウ"
+     ]
+    },
+    "blocks": [
+     "フォレスト",
+     "レイク",
+     "メドウ"
+    ]
+   },
+   "fee": {
+    "weekday_text": "251,500ウォン（冬11/1～12/13平日230,000ウォン）",
+    "weekend_text": "321,500ウォン（冬の週末300,000ウォン）",
+    "basis": "1人・18ホール非会員（2026-11-05公式料金表）。 3人プレイ 1人課金（通常価格） — 事実上4人料金",
+    "tax_included": "グリーンフィーに税21,500ウォン別途（会員制個別消費税込み）",
+    "note": "冬シーズン（2026-11-01〜12-13）230,000/300,000 +税21,500ウォン= 251,500/321,500。 3人プレイ時4人料金適用。",
+    "cart": {
+     "text": "120,000ウォン/チーム(5人乗り必須、公式お知らせ 2026-10-12)"
+    },
+    "caddie": {
+     "text": "150,000ウォン/チーム"
+    },
+    "market": {
+     "source": "公開予約チャネルの実取引観測（ティーピック）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "予約日基準の10日前まで（予約日を除く）",
+    "notes": "ティオフ1時間前到着、15分前スタート・カート待機"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "キャディ付必須です（ノーキャディ不可）",
+     "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    },
+    "two_player": {
+     "value": "難しいです（4人料金全額またはゴルフ場許可）"
+    },
+    "three_player": {
+     "value": "1人課金（事実上4人料金）"
+    },
+    "cart_type": {
+     "value": "5人乗りリモコンカート"
+    },
+    "cart_entry": {
+     "value": "フェアウェイ乗り入れ不可"
+    },
+    "checkin": {
+     "value": "ティオフ1時間前到着、15分前スタート・カート待機",
+     "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    },
+    "sauna": {
+     "value": "運営しています"
+    },
+    "dress": {
+     "value": "ラウンドティー・Vネック不可、ショートパンツは長い靴下と一緒に、スリッパ・登酸化でクラブハウス入場しにくいです",
+     "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ、パッティンググリーン、スタートハウス",
+     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+    },
+    "food": {
+     "value": "ハイジレストラン - 韓国料理・洋食メニュー、モンブランレストランビュッフェ（大人39,000ウォン）",
+     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+    },
+    "locker_sauna": {
+     "value": "サウナがあります（ロッカー＆サウナルーム）"
+    },
+    "lodging": {
+     "value": "ホリデイインリゾート+インターコンチネンタルホテル",
+     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+    },
+    "other": {
+     "value": "カフェ・ラウンジ"
+    },
+    "shuttle": {
+     "value": "KTX鎮部駅とアルペンシア行きの無料シャトルバスが1日2回あります（金武駅出発11:00・14:10、アルペンシア出発10:30・13:40）。座席は先着順で、入席はできません。\n•横計市外バスターミナルではタクシーで約15分（約10,000ウォン）または横計市内循環バスに乗ります。"
+    },
+    "proshop": {
+     "value": "運営しています",
+     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+    }
+   },
+   "rental": {
+    "available": "利用可能です",
+    "fee_text": "ゴルフクラブ（フルセット）50,000ウォン",
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "店舗・クイック案内なし。 「全国当日配送」表記と貨物宅配便（月～金、2日以上無料）のみ適用可能。圏域別確定案内はない。",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "条件付き",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "「全地域配送可能です（料金は別途相談）」のフレーズのみあり。圏域別確定案内なし。",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "course_notes": "27ホール会員制",
+    "unconfirmed": [
+     "ナイトライト",
+     "芝（ティー）",
+     "芝（フェアウェイ）",
+     "芝（グリーン）",
+     "予約受付開始サイクル",
+     "5人プレー",
+     "セルフプレー（ノーキャディ）",
+     "マーシャルキャディ",
+     "セルフバッグドロップ",
+     "マットティーショット",
+     "練習グリーン",
+     "屋内練習場",
+     "レストラン・朝食",
+     "売店",
+     "宿泊",
+     "左利き用クラブ",
+     "ゴルフシューズレンタル",
+     "コース構成",
+     "税・公課"
+    ]
+   }
+  }
  }
 }

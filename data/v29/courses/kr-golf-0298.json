@@ -588,13 +588,14 @@
   "official_green_evidence": [],
   "official_rental": null,
   "market": {
-   "weekday_min": null,
-   "weekend_min": 151000.0,
+   "weekday_min": 90000,
+   "weekend_min": 128000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%95%B4%EB%82%B4%EB%8B%A4CC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k247",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -949,5 +950,281 @@
   "facility": 0.5,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Haenaeda CC",
+    "type": "Members only",
+    "address": "Gyeongsangbuk-do Gyeongsan-si Pyeongsan-dong Samseonglyeol-ro 614-26",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gyeongsan-si"
+    },
+    "nearest_ic": {
+     "name": "Cheongdo IC"
+    }
+   },
+   "course": {
+    "membership_type": "Members only",
+    "night_light": "Third-round (twilight/night) play available",
+    "blocks": [
+     "Sky Mountain Valley"
+    ],
+    "kga": {
+     "nine_hole_courses": [
+      "Valley",
+      "Sky",
+      "Mountain"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Valley",
+       "course_name_2": "Sky"
+      },
+      {
+       "course_name_1": "Sky",
+       "course_name_2": "Mountain"
+      },
+      {
+       "course_name_1": "Mountain",
+       "course_name_2": "Valley"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "note": "Cart and caddie fees total KRW 240,000 per team in the fee table",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Cancellation up to 5 days before\n• Two-player rounds are difficult as a rule"
+    },
+    "open_cycle": "Non-members open for remaining times from 10:00 on the Wednesday of the previous week via a booking delegated by a full member",
+    "parsed_cancel": {
+     "basis_text": [
+      "Free cancellation up to 5 days before"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Wednesday of the previous week"
+      }
+     ],
+     "text": "Non-members open for remaining times from 10:00 on the Wednesday of the previous week via a booking delegated by a full member"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible as a rule"
+    },
+    "marshal_caddie": {
+     "value": "Caddies and play marshals are assigned"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off; ready at the start and cart 10 minutes before"
+    },
+    "locker": {
+     "value": "A changing room is available, and you can change into shorts in the locker for play"
+    },
+    "dress": {
+     "value": "The clubhouse recommends a jacket; shorts and slippers are not allowed indoors. You may change into shorts in the locker room for play (long socks required)."
+    },
+    "pace": {
+     "value": "Delays are handled by skipping holes equal to the time over; beginners scoring 60 or more on the front nine and holding up play are removed from the back nine · 18 holes in 5 hours"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Clubhouse restaurant (The Prior) and a start house; meals can be ordered before tee-off"
+    },
+    "snack_bar": {
+     "value": "Start house on site"
+    },
+    "lodging": {
+     "value": "Lodging on site"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "Open year-round"
+    }
+   },
+   "rental": {
+    "fee_text": "KRW 40,000 · 18 holes",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Caddie fees rose to KRW 150,000 from 10/1\n• For no-caddie play, book on the app and confirm with the reservations office (1544-4222)\n• The cart fee is KRW 100,000 with a caddie and KRW 120,000 without",
+    "course_notes": "A 27-hole members-only course in Gyeongsan, Gyeongbuk. The nearest IC is Cheongdo IC, about 15.9 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ヘネダCC",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangbuk-do Gyeongsan-si Pyeongsan-dong Samseonglyeol-ro 614-26",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "慶山市"
+    },
+    "nearest_ic": {
+     "name": "清道IC（Cheongdo）"
+    }
+   },
+   "course": {
+    "membership_type": "メンバーシップ",
+    "night_light": "3部（薄暮・ナイト）ラウンドを実施",
+    "blocks": [
+     "スカイマウンテンバレー"
+    ],
+    "kga": {
+     "nine_hole_courses": [
+      "バレー",
+      "スカイ",
+      "マウンテン"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "バレー",
+       "course_name_2": "スカイ"
+      },
+      {
+       "course_name_1": "スカイ",
+       "course_name_2": "マウンテン"
+      },
+      {
+       "course_name_1": "マウンテン",
+       "course_name_2": "バレー"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "note": "料金表上の組あたりカート代・キャディフィー合計240,000ウォン",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 5日前までキャンセルできます\n• 2人プレーは原則として難しいです"
+    },
+    "open_cycle": "ビジターは正会員の委任予約で前週水曜10:00から残り時間を開放",
+    "parsed_cancel": {
+     "basis_text": [
+      "5日前までキャンセルできます"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "前週の水曜日"
+      }
+     ],
+     "text": "ビジターは正会員の委任予約で前週水曜10:00から残り時間を開放"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "原則として不可"
+    },
+    "marshal_caddie": {
+     "value": "キャディ・進行案内員を配置"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前到着、10分前にスタート・カート待機"
+    },
+    "locker": {
+     "value": "更衣室を運営しており、ロッカーで短パンに着替えてラウンドできます"
+    },
+    "dress": {
+     "value": "クラブハウスはジャケット着用を推奨し、短パン・スリッパでは入場できません。ロッカーで短パンに着替えてラウンドできます（長いソックス必須）。"
+    },
+    "pace": {
+     "value": "進行遅延時はオーバーした所要時間分のホールパス措置；ビギナーが前半60打以上で進行に支障をきたす場合は後半コース退場・18ホール5時間"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "クラブハウスレストラン（The Prior）とスタートハウスを運営、ティーオフ前に食事を注文できます"
+    },
+    "snack_bar": {
+     "value": "スタートハウスを運営"
+    },
+    "lodging": {
+     "value": "宿泊施設を運営"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "年中無休"
+    }
+   },
+   "rental": {
+    "fee_text": "40,000ウォン・18ホール",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "キャディフィーは10/1から15万ウォンに値上がりしました\n• キャディなしはアプリで予約した後に予約室（1544-4222）で確認します\n• カート代はキャディ同行10万ウォン・キャディなし12万ウォンです",
+    "course_notes": "慶北慶山市にあるメンバー制27ホールのゴルフ場です。最寄りICは清道ICで距離は約15.9kmです。"
+   }
+  }
  }
 }

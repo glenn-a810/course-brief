@@ -170,11 +170,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 138000,
-   "weekend_min": 181000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 120000,
+   "weekend_min": 190000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k289",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -518,5 +521,291 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gaya Country Club",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Gimhae-si Inje-ro 495",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Gimhae-si"
+    },
+    "nearest_ic": {
+     "name": "Gwangjae IC"
+    }
+   },
+   "course": {
+    "course_names": "Members-only 45 holes (Garak, Gimhae, Nakdong, Suro and Sineo 9 holes each) + 9 public holes",
+    "membership_type": "Members only (45 holes) + public (9 holes)",
+    "night_light": "Gaya Public operates twilight/night rounds",
+    "grass": {
+     "fairway": "Korean zoysia"
+    },
+    "kga": {
+     "name": "Gaya",
+     "nine_hole_courses": [
+      "Nakdong",
+      "Sineo",
+      "Garak",
+      "Gimhae",
+      "Suro"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 210,000 (members-only 18 holes non-member, Monday to Friday)",
+    "weekend_text": "KRW 250,000 (Saturday, Sunday and public holidays)",
+    "basis": "• Per person, 18 holes, non-member (official fee table of 2026-11-01)\n• Public 9-hole rates could not be confirmed\n• Other information sites list weekdays KRW 180,000 and weekends KRW 215,000",
+    "cart": {
+     "text": "KRW 100,000 per team (5-seat). Limousine cart KRW 200,000 per team (first three teams per day, phone request to the reservations office)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Regular course (members-only) cancellation: online by 12:00 four days before the play date (weekdays and weekends alike)\n• Later cancellation penalties (weekday/weekend)\n• Three days before 17:00 KRW 206,000 / 249,000\n• Two days before KRW 274,000 / 332,000\n• One day before KRW 343,000 / 416,000\n• Failure to enter on the day KRW 412,000 / 499,000\n• Unpaid penalties mean an indefinite booking suspension"
+    },
+    "open_cycle": "• Members-only: preferential and full members 15 days before the play date at 08:30 · weekday members 14 days before at 08:30\n• Non-members: weekdays 13 days before and weekends 14 days before from 08:30 to 24:00 the day before, online",
+    "notes": "Limousine carts are requested by phone with the reservations office, first three teams per day. The members-only course and 9 public holes operate in the same complex (Injero)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Regular course cancellation: online by 12:00 four days before the play date on weekdays"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "13 days before"
+      },
+      {
+       "text": "One day before"
+      }
+     ],
+     "text": "• Members-only: preferential and full members 15 days before the play date at 08:30 · weekday members 14 days before at 08:30\n• Non-members: weekdays 13 days before and weekends 14 days before from 08:30 to 24:00 the day before, online"
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "5-seat electric cart; limousine cart separate"
+    },
+    "mat": {
+     "value": "Not possible — the tee boxes are mat-free (members-only course, as of spring 2026)"
+    },
+    "checkin": {
+     "value": "Please arrive 30 minutes before tee-off"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December non-member discount rate notice (12/14–31)"
+      },
+      {
+       "title": "Rules on penalties for irregular bookings"
+      },
+      {
+       "title": "2027 members-only fixed circle (new) registration notice"
+      },
+      {
+       "title": "Tender for three snack bars on commercial facility land at Gaya CC"
+      },
+      {
+       "title": "December non-member discount rate notice (12/1–13)"
+      },
+      {
+       "title": "2027 members-only fixed circle (existing) registration notice"
+      },
+      {
+       "title": "2027 public circle recruitment"
+      }
+     ]
+    },
+    "recent_notice_text": "December non-member discount rates (12/14–31): round 1 Monday before 08:00 KRW 130,000, by 09:00 KRW 140,000, by 11:00 KRW 180,000 and round 2 KRW 210,000 (Tuesday and Friday the same); light 1 KRW 140,000 and light 2 KRW 120,000; Saturday and public holidays before 08:00 KRW 210,000\n• December discount rates (12/1–13)\n• 2027 circle recruitment\n• Rules on penalties for irregular bookings",
+    "course_notes": "Opened in June 1988 (starting with the Sineo and Nakdong 18 holes). A complex of 45 members-only holes plus 9 public holes close to central Gimhae. 54 holes in total"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "伽倻カントリークラブ",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Gimhae-si Inje-ro 495",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "金海市"
+    },
+    "nearest_ic": {
+     "name": "光在IC（Gwangjae）"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップ45ホール（駕洛・金海・洛東・水路・新魚 各9ホール）＋パブリック9ホール",
+    "membership_type": "メンバーシップ（45ホール）＋パブリック（9ホール）",
+    "night_light": "伽倻パブリックはナイト3部を実施",
+    "grass": {
+     "fairway": "コウライ芝"
+    },
+    "kga": {
+     "name": "伽耶",
+     "nine_hole_courses": [
+      "洛東",
+      "新魚",
+      "駕洛",
+      "金海",
+      "水路"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "210,000ウォン（メンバー制18ホールのビジター、月〜金）",
+    "weekend_text": "250,000ウォン（土・日・祝日）",
+    "basis": "• 1人・18ホールのビジター基準（2026-11-01公式料金表）\n• パブリック9ホールの公開料金は確認できませんでした\n• 他の情報サイトには平日180,000・週末215,000ウォンと記載されています",
+    "cart": {
+     "text": "100,000ウォン／組（5人乗り）。リムジンカート200,000ウォン／組（1日3組先着、予約室へ電話申請）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 正規ホール（メンバー制）の予約キャンセル：プレー日4日前12時までインターネット（平日・週末同様）\n• 以降のキャンセル違約（平日／週末）\n• 3日前17時 20.6万・24.9万ウォン\n• 2日前 27.4万・33.2万ウォン\n• 1日前 34.3万・41.6万ウォン\n• 当日未入場 41.2万・49.9万ウォン\n• 未納時は無期限の予約停止"
+    },
+    "open_cycle": "• メンバー制：優待会員／正会員はプレー日15日前08:30・平日会員は14日前08:30\n• ビジター：平日13日前・週末14日前08:30〜1日前24:00、インターネット",
+    "notes": "リムジンカートは予約室へ電話申請し、1日3組先着順です。メンバー制とパブリック9ホールが同じ団地（インジェロ）で運営されています",
+    "parsed_cancel": {
+     "basis_text": [
+      "正規ホール予約キャンセル：プレー日4日前12時までインターネット（平日）"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "13日前"
+      },
+      {
+       "text": "1日前"
+      }
+     ],
+     "text": "• メンバー制：優待会員／正会員はプレー日15日前08:30・平日会員は14日前08:30\n• ビジター：平日13日前・週末14日前08:30〜1日前24:00、インターネット"
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "5人乗り電動カート、リムジンカートは別途"
+    },
+    "mat": {
+     "value": "不可 — マットのないティーボックスです（メンバー制コース、2026年春基準）"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までにお越しください"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月ビジター割引料金案内（12/14〜31）"
+      },
+      {
+       "title": "不正予約に対する懲戒規定のご案内"
+      },
+      {
+       "title": "2027年度メンバー制固定サークル（新規）登録のご案内"
+      },
+      {
+       "title": "伽倻CC内の営業用施設用地の売店3か所の貸付公告"
+      },
+      {
+       "title": "12月ビジター割引料金案内（12/1〜13）"
+      },
+      {
+       "title": "2027年度メンバー制固定サークル（既存）登録のご案内"
+      },
+      {
+       "title": "2027年度パブリックサークル募集"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のビジター割引料金（12/14〜31）：1部 月曜08:00以前13万・09:00まで14万・11:00まで18万・2部21万ウォン（火・金同様）、ライト1 14万・ライト2 12万ウォン、土・祝日08:00以前21万ウォン\n• 12月割引料金（12/1〜13）の案内\n• 2027年サークル募集\n• 不正予約の懲戒規定",
+    "course_notes": "1988年6月開場（新魚・洛東コース18ホールでスタート）。金海都心に近い45ホールのメンバー制に9ホールのパブリックを加えた団地です。計54ホール"
+   }
+  }
  }
 }

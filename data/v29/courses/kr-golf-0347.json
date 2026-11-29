@@ -193,11 +193,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 405000,
+   "weekday_min": 130000,
    "weekend_min": 235000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k234",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -471,5 +474,259 @@
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Geoje de Beach Golf Club",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Geoje-si Jangmong-myeon Geojenung-ro 1573",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Geoje-si"
+    },
+    "nearest_ic": {
+     "name": "Jinhae IC"
+    }
+   },
+   "course": {
+    "course_names": "OUT 9 holes + IN 9 holes, par 72, 7,442 yd (G/T)",
+    "membership_type": "Members only (non-members may book)",
+    "grass": {
+     "fairway": "Korean zoysia (zoysia) — all 18 holes replaced from Kentucky bluegrass in 2023",
+     "green": "Bentgrass (per press reports)"
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 210,000 (Monday to Friday, non-member 18 holes)",
+    "weekend_text": "KRW 260,000 (Saturday, Sunday and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01). Green fees are posted monthly in the November and December notices; taxes and dues separate",
+    "tax_included": "Separate (the official guide lists a separate 'green fee taxes and dues' item)",
+    "cart": {
+     "text": "KRW 100,000 per team (one 5-seat electric cart, 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (4 players)"
+    },
+    "note": "The official heading is '1. Green fee taxes and dues', so whether tax is included cannot be settled from that wording (confirm when booking). If play stops in heavy rain or snow, 9 holes are settled (cart KRW 50,000, caddie KRW 80,000).",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "If the round is cancelled for customer reasons the green fee, cart fee and caddie fee are all payable. Changes and cancellations go through the booking confirmation and cancellation menu or by phone with the reservations office.",
+    "open_cycle": "• Weekday full members 2 weeks before at 09:00 · designated members 10 days before at 09:00 · non-members by phone from 7 days before for remaining tees\n• Weekend full members the Wednesday of the previous week at 10:00 · designated members 5 days before · non-members by phone from 5 days before (Tuesday)",
+    "notes": "Two- and five-player rounds are difficult. Whether consecutive-group recruitment operates on weekdays could not be confirmed (the official website runs live and waiting-list booking, but the opening cycle is not published)",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "7 days before"
+      },
+      {
+       "text": "Five days before"
+      }
+     ],
+     "text": "• Weekday full members 2 weeks before at 09:00 · designated members 10 days before at 09:00 · non-members by phone from 7 days before for remaining tees\n• Weekend full members the Wednesday of the previous week at 10:00 · designated members 5 days before · non-members by phone from 5 days before (Tuesday)"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible"
+    },
+    "five_player": {
+     "value": "Not possible"
+    },
+    "cart_type": {
+     "value": "A 5-seat electric cart (premium limousine carts are operated separately)"
+    },
+    "mat": {
+     "value": "Not possible — all holes have grass tee boxes (no mats)"
+    },
+    "checkin": {
+     "value": "Arrive and register at the front desk 40 minutes before tee-off; ready at the start and cart 15 minutes before"
+    },
+    "locker": {
+     "value": "Sauna and locker room (bath)"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    },
+    "dress": {
+     "value": "No jeans, collarless tops or very revealing clothing in the club, and rubber-spike golf shoes are mandatory"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant and menu information"
+    },
+    "locker_sauna": {
+     "value": "Available · locker room also on site (with bath)"
+    },
+    "other": {
+     "value": "Clubhouse and pro shop; linked with sister courses (A1 CC, Adonis)"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Rental clubs: Callaway EDGE Steel KRW 80,000, WARBIRD KRW 90,000, Callaway and Mizuno KRW 50,000, golf shoes KRW 10,000",
+    "shoes": "KRW 10,000 (men and women)",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "December green fees\n• Premium limousine carts operate",
+    "course_notes": "A seaside links surrounded by sea on three sides (designed by Song Ho), with sea views from 12 of the 18 holes and a strong coastal wind. In January–March 2023 holes 1, 3, 7, 14 and 15 were renovated, the fairways fully replaced with zoysia and a beach bunker built on the out nine's 9th hole."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "巨済ドビーチゴルフクラブ",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Geoje-si Jangmong-myeon Geojenung-ro 1573",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "巨済市"
+    },
+    "nearest_ic": {
+     "name": "鎮海IC（Jinhae）"
+    }
+   },
+   "course": {
+    "course_names": "OUT 9ホール＋IN 9ホール、パー72、7,442yd（G/T）",
+    "membership_type": "メンバーシップ（ビジター予約可）",
+    "grass": {
+     "fairway": "コウライ芝（中芝）— 2023年にケンタッキーブルーグラスから18ホール全面張り替え",
+     "green": "ベントグラス（報道ベース）"
+    }
+   },
+   "fee": {
+    "weekday_text": "210,000ウォン（月〜金、ビジター18ホール）",
+    "weekend_text": "260,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター基準（2026-11-01公式料金表）。グリーンフィーは11月・12月の告知で月別に掲載、諸税別途",
+    "tax_included": "別途（公式利用案内に「グリーンフィー諸税」項目を別途表記）",
+    "cart": {
+     "text": "100,000ウォン／組（5人乗り電動カート1台、4名基準）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（4名基準）"
+    },
+    "note": "公式見出しが「1. グリーンフィー諸税」のため、税込かどうかを文言から確定できません（予約時に確認）。豪雨・大雪で中断時は9ホール精算（カート50,000・キャディ80,000）。",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "お客様都合でプレーをキャンセルした場合はグリーンフィー・カート代・キャディフィーを全額ご負担いただきます。変更・キャンセルは予約確認／キャンセルメニューまたは予約室への電話で行います。",
+    "open_cycle": "• 平日 正会員2週間前09:00・指定会員10日前09:00・ビジターは残りティーを7日前から電話\n• 週末 正会員は前週水曜10:00・指定会員5日前・ビジターは5日前（火）から電話",
+    "notes": "2名・5名のラウンドは難しいです。平日の連続団体募集は別途確認できませんでした（公式ホームページでリアルタイム予約・待機予約を運営していますが、開放周期は掲載されていません）",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "7日前"
+      },
+      {
+       "text": "5日前"
+      }
+     ],
+     "text": "• 平日 正会員2週間前09:00・指定会員10日前09:00・ビジターは残りティーを7日前から電話\n• 週末 正会員は前週水曜10:00・指定会員5日前・ビジターは5日前（火）から電話"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可"
+    },
+    "five_player": {
+     "value": "不可"
+    },
+    "cart_type": {
+     "value": "5人乗り電動カートです（プレミアムリムジンカートは別に運営）"
+    },
+    "mat": {
+     "value": "不可 — 全ホールが芝のティーボックスです（マットなし）"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前到着・フロント登録、15分前にスタート・カート待機"
+    },
+    "locker": {
+     "value": "サウナ・ロッカー室（浴場）"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    },
+    "dress": {
+     "value": "ジーンズ・襟なしシャツ・露出の多い服装ではクラブに入場できず、ゴム鋲ゴルフシューズが必須です"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン・メニュー案内を運営"
+    },
+    "locker_sauna": {
+     "value": "あり・ロッカー室もある（浴場）"
+    },
+    "other": {
+     "value": "クラブハウス・プロショップ、姉妹ゴルフ場（A1 CC・アダニス）と提携"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "レンタルクラブ：Callaway EDGE スチール 80,000・WARBIRD 90,000・Callaway・Mizuno 50,000、ゴルフシューズ 10,000",
+    "shoes": "10,000ウォン（男女）",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12月のグリーンフィーをご案内します\n• プレミアムリムジンカートを運営しています",
+    "course_notes": "三方を海に囲まれたシーサイドリンクス（設計：宋虎）で、18ホールのうち12ホールから海を望み、海岸の風の影響が大きいです。2023年1〜3月に1・3・7・14・15番ホールをリノベーションし、フェアウェイの中芝を全面張り替え、アウト9番ホールにビーチバンカーを造成しました。"
+   }
+  }
  }
 }

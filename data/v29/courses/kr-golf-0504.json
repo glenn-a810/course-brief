@@ -263,13 +263,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 110000.0,
-   "weekend_min": null,
-   "part1": null,
-   "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "weekday_min": 90000,
+   "weekend_min": 130000,
+   "part1": "6.1만 ~ 17.6만",
+   "part2": "5.1만 ~ 18.6만",
+   "source": "티픽골프장·카카오골프(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%83%9C%EC%9D%B8",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시가가 아니라 오늘 티픽골프장과 카카오골프예약에 올라온 실제 최저가예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "그린피와 카트이용료는 선불정산, 기타부대시설 이용요금은 후불정산 입니다."
@@ -742,5 +743,211 @@
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Taein CC",
+    "type": "Public course",
+    "address": "28 Sangjeung-gil, Taein-myeon, Jeongeup-si, Jeonbuk Special Self-Governing Province",
+    "addresses": [
+     "28 Sangjeung-gil, Taein-myeon, Jeongeup-si, Jeonbuk Special Self-Governing Province"
+    ],
+    "operators": [
+     "Woojin Tourism Development Co., Ltd. (Go Hwan-seung)"
+    ],
+    "region": {
+     "sido_name": "Jeonbuk Special Self-Governing Province",
+     "sigungu_name": "Jeongeup-si",
+     "sido_short": "Jeonbuk"
+    }
+   },
+   "course": {
+    "membership_type": "Public course",
+    "holes_note": "Registration (Ministry of Culture, Sports and Tourism) 27 holes, collection 18 holes — This is the difference between the registration standards and the notation of the collection agency (T-pick/survey). The 27 registered holes are used as the original, and master.holes is used for tallying. It has not been confirmed whether the complex will be combined.",
+    "kga": {
+     "kga_name": "Taein",
+     "region_short": "Jeonbuk",
+     "address": "Jeungsanrisan 3, Taein-myeon, Jeongeup-si, Jeollabuk-do",
+     "match_method": "Exact",
+     "match_confidence": "High",
+     "nine_hole_courses": [
+      "Lake",
+      "Mountain"
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "market": {
+     "source": "Teepick Golf · Kakao Golf (observed transactions)"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Available — No Caddy Self Round"
+    },
+    "two_player": {
+     "value": "Play with 3-4 people per team, difficult to play with 2 or 5 people"
+    },
+    "cart_type": {
+     "value": "Caddy drives (the club is not responsible for accidents that occur while driving a customer’s cart)"
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee off"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "Available"
+    },
+    "locker_sauna": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "50,000 won",
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "No store/quick information. ‘National same-day delivery’ indication and cargo delivery only.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Conditional",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery to all regions, separate consultation).",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "December event fee information has been posted.\n• December event fee information (2026-11-24)\n• November event fee information (2026-10-15)\n• The monthly event fee is applied when a reservation holder enters, and the regular rate is applied when the person does not enter.",
+    "unconfirmed": [
+     "Round time",
+     "Closing days"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "テインCC",
+    "type": "大衆制（パブリック）",
+    "address": "全北特別自治道井邑市テインミョンサンジュギル28",
+    "addresses": [
+     "全北特別自治道井邑市テインミョンサンジュギル28"
+    ],
+    "operators": [
+     "ウジン観光開発(株)"
+    ],
+    "region": {
+     "sido_name": "全北特別自治道",
+     "sigungu_name": "井邑市",
+     "sido_short": "全北"
+    }
+   },
+   "course": {
+    "membership_type": "大衆制（パブリック）",
+    "holes_note": "登録（文化体育観光部） 27ホール・収集 18ホール — 登録基準と収集先（ティピック・調査）表記の違いである。登録27ホールを正本に置き、集計にはmaster.holesを使う。複合団地を合算するかどうかは未確定。",
+    "kga": {
+     "kga_name": "テイン",
+     "region_short": "全北",
+     "address": "全北チョン邑市太麺増山利山3",
+     "match_method": "exact",
+     "match_confidence": "high",
+     "nine_hole_courses": [
+      "レイク",
+      "マウンテン"
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "market": {
+     "source": "ティーピックゴルフ・カカオゴルフ（実取引の観測）"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "可能 — ノーキャディセルフラウンド"
+    },
+    "two_player": {
+     "value": "1チームあたり3～4人プレイ、2人・5人プレイは難しい"
+    },
+    "cart_type": {
+     "value": "キャディが運転（顧客カート運転時発生事故はクラブが責任を負わない）"
+    },
+    "checkin": {
+     "value": "ティオフの30分前に到着"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "運営しています"
+    },
+    "locker_sauna": {
+     "value": "運営しています"
+    }
+   },
+   "rental": {
+    "available": "利用可能です",
+    "fee_text": "50,000ウォン",
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "店舗・クイック案内なし。 「全国当日配送」表記及び貨物宅配のみ",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "条件付き",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "同一（全地域配送・別途相談）",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12月のイベント料金案内が上がっています。\n•12月イベント料金案内（2026-11-24）\n•11月イベント料金案内（2026-10-15）\n• 予約者入場時に月別イベント料金が適用され、未入場時に通常料金が適用されます。",
+    "unconfirmed": [
+     "プレー時間",
+     "休場日"
+    ]
+   }
+  }
  }
 }

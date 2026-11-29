@@ -160,11 +160,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 50000,
-   "weekend_min": 65000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 44000,
+   "weekend_min": 60000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k403",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -459,5 +462,267 @@
   "facility": 0.4,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Club D Geochang",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Geochang-gun Sinwon-myeon Deoklal-ri San 13beonji",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Geochang-gun"
+    },
+    "nearest_ic": {
+     "name": "Geochang IC"
+    }
+   },
+   "course": {
+    "course_names": "EAST, WEST and SOUTH 9 holes each, par 108, about 9,588 m",
+    "membership_type": "Public",
+    "kga": {
+     "name": "Club D Geochang",
+     "nine_hole_courses": [
+      "West",
+      "South",
+      "East"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 169,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 189,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-10-06). The booked player count is charged even if fewer arrive",
+    "cart": {
+     "text": "KRW 90,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancelling by 18:00 three days before on weekdays and four days before at weekends carries no penalty, and penalty rules apply afterwards",
+    "open_cycle": "Live booking on the official website (prices listed by course and time)",
+    "notes": "There is no snack bar on the course — drinks must be bought when using the restaurant and food or drink cannot be delivered. Lockers are paid after use",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Cancelling by 18:00 three days before on weekdays and four days before at weekends carries no penalty"
+      },
+      {
+       "text": "Cancelling by 18:00 three days before on weekdays and four days before at weekends carries no penalty"
+      }
+     ],
+     "penalty_text": [
+      "Cancelling by 18:00 three days before on weekdays and four days before at weekends carries no penalty",
+      "Cancelling by 18:00 three days before on weekdays and four days before at weekends carries no penalty"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Partly — operated as no-caddie self rounds in designated periods such as weekdays in November"
+    },
+    "two_player": {
+     "value": "Not possible — only teams of three or more can play"
+    },
+    "three_player": {
+     "value": "Teams of three or more may play"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before the booking time"
+    },
+    "locker": {
+     "value": "Available (pay after use)"
+    },
+    "dress": {
+     "value": "No entry in jeans, collarless tops, very revealing clothing, tracksuits or slippers"
+    },
+    "pace": {
+     "value": "A 3-month booking suspension for intentional slow play"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant (no snack bar on the course)"
+    },
+    "snack_bar": {
+     "value": "No snack bar"
+    },
+    "locker_sauna": {
+     "value": "Available (pay after use)"
+    },
+    "other": {
+     "value": "Pro shop, café and lounge; Club D G-Plus member benefits"
+    },
+    "parking": {
+     "value": "Self-parking"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "All 27 holes total about 9,588 m and there are no blind holes. Although the terrain is mountainous, the club says the elevation change per hole is not large. There are sections where the fairway narrows and some contoured greens."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "クラブディ居昌",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Geochang-gun Sinwon-myeon Deoklal-ri San 13beonji",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "居昌郡"
+    },
+    "nearest_ic": {
+     "name": "居昌IC（Geochang）"
+    }
+   },
+   "course": {
+    "course_names": "EAST・WEST・SOUTH各9ホール、パー108、約9,588m",
+    "membership_type": "パブリック",
+    "kga": {
+     "name": "クラブディ居昌",
+     "nine_hole_courses": [
+      "西",
+      "南",
+      "東"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "169,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "189,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター基準（2026-10-06公式料金表）。入場人数が不足しても予約人数分の料金を適用",
+    "cart": {
+     "text": "90,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前18:00までにキャンセルすれば違約がなく、以降は違約規定を適用します",
+    "open_cycle": "公式ホームページのリアルタイム予約（コース・時間別の価格案内）",
+    "notes": "コース内の売店は運営していません — レストラン利用時に飲み物を購入する必要があり、料理・飲み物の配達はできません。ロッカーは後払いで決済します",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "平日3日前・週末4日前18:00までにキャンセルすれば違約はなく"
+      },
+      {
+       "text": "平日3日前・週末4日前18:00までにキャンセルすれば違約はなく"
+      }
+     ],
+     "penalty_text": [
+      "平日3日前・週末4日前18:00までにキャンセルすれば違約はなく",
+      "平日3日前・週末4日前18:00までにキャンセルすれば違約はなく"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "一部 — 11月の平日など指定期間にキャディなしのセルフラウンドで運営"
+    },
+    "two_player": {
+     "value": "不可 — 1組3名以上のみプレーできます"
+    },
+    "three_player": {
+     "value": "1組3名以上ならプレーできます"
+    },
+    "checkin": {
+     "value": "予約時間40分前到着"
+    },
+    "locker": {
+     "value": "あり（後払い決済）"
+    },
+    "dress": {
+     "value": "ジーンズ・襟なしシャツ・露出の多い服装・トレーニングウェア・スリッパではクラブに入場できません"
+    },
+    "pace": {
+     "value": "故意の遅いプレー時は3か月の予約停止"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン（コース内の売店はなし）"
+    },
+    "snack_bar": {
+     "value": "売店は運営していません"
+    },
+    "locker_sauna": {
+     "value": "あり（後払い決済）"
+    },
+    "other": {
+     "value": "プロショップ・カフェ・ラウンジ、クラブD G-Plus会員特典"
+    },
+    "parking": {
+     "value": "セルフ駐車"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "27ホール全体で約9,588mでブラインドホールはありません。山岳地形ですがホールごとの高低差は大きくないと紹介しています。フェアウェイが狭くなる区間と起伏のあるグリーンがあります。"
+   }
+  }
  }
 }

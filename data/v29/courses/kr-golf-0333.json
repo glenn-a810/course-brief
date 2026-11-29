@@ -359,13 +359,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 70000,
+   "weekend_min": 100000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%95%9C%EB%A7%A5%20C.C%20%26%20%EB%85%B8%EB%B8%94%EB%A6%AC%EC%95%84",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k259",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 150000,
@@ -1043,5 +1044,429 @@
   "facility": 0.6,
   "briefing": 1.0,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Hanmaek CC & Noblia",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Yecheon-gun Homyeong-myeon Hanmaekgolpeujang-gil 72",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Yecheon-gun"
+    },
+    "nearest_ic": {
+     "name": "Yecheon IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "night_light": "Open for night rounds",
+    "grass": {
+     "fairway": {
+      "value": "Cool-season grass fairways"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 70,000–150,000 (November, by time slot)",
+    "weekend_text": "KRW 80,000–190,000 (November Sat, Sun and public holidays)",
+    "basis": "• Per person, 18 holes, November notice\n• Weekday round 1 KRW 90,000–110,000, round 2 Mon–Thu KRW 140,000 and Fri KRW 150,000\n• Weekday round 3 KRW 70,000–80,000\n• Weekends and public holidays: rounds 1 and 2 KRW 190,000, round 3 Sat KRW 90,000 and Sun KRW 80,000\n• Standard fee table (usage guide): green fee weekdays KRW 150,000 and weekends KRW 190,000 plus a base fee of KRW 30,000\n• Three-player rounds +KRW 10,000 on weekdays, +KRW 20,000 at weekends",
+    "cart": {
+     "text": "KRW 100,000 per team (self cart KRW 120,000 plus KRW 20,000 set-up)",
+     "note": "Team cart fee KRW 100,000 (self cart KRW 120,000 plus KRW 20,000 set-up). The 'base (minimum) fee KRW 50,000' in the official table is per person."
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team",
+     "note": "Team caddie fee KRW 150,000. The 'base (minimum) KRW 30,000 (locker included)' in the official table is per person."
+    },
+    "note": "The only cool-season grass 18-hole course (7,317 yd) in northern Gyeongbuk. Many events in November–December 2026 (groups, families with many children, veterans, teachers, Yecheon residents and women).",
+    "official_table": {
+     "rows": [
+      {
+       "section": "Green fee (entry fee)",
+       "label": "Weekday / weekend and public holidays / green fee (entry fee)"
+      },
+      {
+       "section": "Green fee (entry fee)",
+       "label": "Weekends and public holidays / green fee (entry fee) / 150,000"
+      },
+      {
+       "section": "Green fee (entry fee)",
+       "label": "150,000 / 190,000 / base fee"
+      },
+      {
+       "section": "Green fee (entry fee)",
+       "label": "190,000 / base fee / 30,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "KRW 150,000 per team / fee in bad weather / fee in bad weather",
+       "value": "The base (minimum) fee is KRW 30,000 (locker use included, VAT included)"
+      },
+      {
+       "section": "Cart fee in bad weather",
+       "label": "2–18 holes / (usage fee − base fee) × (holes played / total holes) / cart fee in bad weather",
+       "value": "The base (minimum) fee is KRW 50,000 (VAT included)"
+      },
+      {
+       "section": "Caddie fee in bad weather",
+       "label": "Holes 10–18 / 100,000 / caddie fee in bad weather",
+       "value": "The base (minimum) fee is KRW 40,000."
+      }
+     ]
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancellation without penalty: up to 3 days before on weekdays and 4 days before at weekends (per the terms of use)"
+    },
+    "open_cycle": "Weekdays by phone first come, first served from 09:00 on the Monday two weeks before; weekends and public holidays from 09:00 on the Tuesday of the previous week (remaining times open online afterwards)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation without penalty: up to 3 days before on weekdays and 4 days before at weekends",
+      "Cancellation without penalty: up to 3 days before on weekdays and 4 days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday of the week before last"
+      },
+      {
+       "text": "Tuesday of the previous week"
+      }
+     ],
+     "text": "Weekdays by phone first come, first served from 09:00 on the Monday two weeks before; weekends and public holidays from 09:00 on the Tuesday of the previous week (remaining times open online afterwards)"
+    }
+   },
+   "ops": {
+    "checkin": {
+     "value": "Register at the front desk by 30 minutes before tee-off"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    },
+    "pace": {
+     "value": "Gambling-style bets, delays or conduct that damages decorum means immediate removal"
+    }
+   },
+   "facilities": {
+    "indoor_range": {
+     "value": "Indoor practice range on site"
+    },
+    "food": {
+     "value": "Café and lounge"
+    },
+    "locker_sauna": {
+     "value": "Available · lockers and spa also on site"
+    },
+    "lodging": {
+     "value": "MihOan · golf tel"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "night": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "[Notice] Warm round benefits for the cold winter"
+      },
+      {
+       "title": "[MihOan] NAVER booking open! Winter season lodging special rates"
+      },
+      {
+       "title": "[December] Two- and five-player round event"
+      },
+      {
+       "title": "[MihOan] NAVER booking open! Winter season lodging special rates"
+      },
+      {
+       "title": "Hanmaek CC × Green Jacket caddie fee card payment OPEN!"
+      },
+      {
+       "title": "2027 consecutive-group recruitment notice"
+      },
+      {
+       "title": "[Nov–Dec] Consecutive-group secretary event"
+      },
+      {
+       "title": "[Nov–Dec] Multi-child discount"
+      },
+      {
+       "title": "[Nov–Dec] Veterans event"
+      },
+      {
+       "title": "Special sale of remaining residential plots in Hanmaek Country Club's rural village"
+      },
+      {
+       "title": "[Nov–Dec] Teachers event"
+      },
+      {
+       "title": "No-caddie self round notice"
+      },
+      {
+       "title": "[Nov–Dec] Green fee notice"
+      },
+      {
+       "title": "[Nov–Dec] Yecheon residents & women event"
+      }
+     ]
+    },
+    "recent_notice_text": "Caddie fee card payment introduced\n• Operated as no-caddie (self) rounds\n• Recruiting 2027 consecutive groups",
+    "course_notes": "The only cool-season grass 18-hole course in northern Gyeongbuk (7,317 yd). Consecutive groups, families with many children, veterans, teachers, Yecheon residents and women's discounts operate.",
+    "alert": {
+     "summary": "All-season cool-season grass course — December two- and five-player event",
+     "detail": "No winter closure notice, and the all-season cool-season grass course operates through winter. December two- and five-player round events and MihOan winter lodging specials also run."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ハンメクCC＆ノブリア",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Yecheon-gun Homyeong-myeon Hanmaekgolpeujang-gil 72",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "醴泉郡"
+    },
+    "nearest_ic": {
+     "name": "醴泉IC（Yecheon）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施",
+    "grass": {
+     "fairway": {
+      "value": "フェアウェイは洋芝"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "70,000〜150,000ウォン（11月、時間帯別）",
+    "weekend_text": "80,000〜190,000ウォン（11月の土・日・祝日）",
+    "basis": "• 1人・18ホール、11月の告知\n• 平日1部90,000〜110,000ウォン・2部 月〜木140,000ウォン・金150,000ウォン\n• 平日3部70,000〜80,000ウォン\n• 週末・祝日 1・2部190,000ウォン・3部 土90,000ウォン・日80,000ウォン\n• 標準料金表（利用案内）：グリーンフィー平日150,000・週末190,000ウォン＋基本料金30,000ウォンの構成\n• 3人ラウンドは平日＋10,000ウォン・週末＋20,000ウォン",
+    "cart": {
+     "text": "100,000ウォン／組（セルフカート120,000ウォン＋セッティング料20,000ウォン）",
+     "note": "組カート代100,000ウォン（セルフカート120,000ウォン＋セッティング料20,000ウォン）。公式料金表の「基本（最低）料金50,000ウォン」は1人基準です。"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組",
+     "note": "組キャディフィー150,000ウォン。公式料金表の「基本（最低）30,000ウォン（ロッカー利用料込み）」は1人基準です。"
+    },
+    "note": "慶北北部で唯一の洋芝18ホール（7,317yd）。2026年11〜12月に多数のイベント（連続団体・多子家庭・報国報勲・教員・醴泉郡民＆女性）。",
+    "official_table": {
+     "rows": [
+      {
+       "section": "グリーンフィー（入場料）",
+       "label": "平日／週末・祝日／グリーンフィー（入場料）"
+      },
+      {
+       "section": "グリーンフィー（入場料）",
+       "label": "週末・祝日／グリーンフィー（入場料）／150,000"
+      },
+      {
+       "section": "グリーンフィー（入場料）",
+       "label": "150,000／190,000／基本料金"
+      },
+      {
+       "section": "グリーンフィー（入場料）",
+       "label": "190,000／基本料金／30,000"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "1組あたり150,000／悪天候時の利用料金／悪天候時の利用料金",
+       "value": "基本（最低）料金は30,000ウォンです（ロッカー利用料込み、V.A.T込み）"
+      },
+      {
+       "section": "悪天候時のカート代",
+       "label": "2〜18ホール／（利用料金−基本料金）×（利用済みホール数／全ホール数）／悪天候時のカート代",
+       "value": "基本（最低）料金は50,000ウォンです（V.A.T込み）"
+      },
+      {
+       "section": "悪天候時のキャディフィー",
+       "label": "10〜18ホール／100,000／悪天候時のキャディフィー",
+       "value": "基本（最低）料金は40,000ウォンです。"
+      }
+     ]
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "違約なしのキャンセル：平日3日前・週末4日前まで（利用規約基準）"
+    },
+    "open_cycle": "平日は前々週の月曜9時から、週末・祝日は前週火曜9時から電話先着順で受付（受付後の残り時間をインターネットで開放）",
+    "parsed_cancel": {
+     "basis_text": [
+      "違約なしのキャンセル：平日3日前・週末4日前まで",
+      "違約なしのキャンセル：平日3日前・週末4日前まで"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "前々週の月曜日"
+      },
+      {
+       "text": "前週の火曜日"
+      }
+     ],
+     "text": "平日は前々週の月曜9時から、週末・祝日は前週火曜9時から電話先着順で受付（受付後の残り時間をインターネットで開放）"
+    }
+   },
+   "ops": {
+    "checkin": {
+     "value": "ティーオフ30分前までにフロント登録"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    },
+    "pace": {
+     "value": "賭け事、進行遅延、品位を損なう場合は即時退場措置"
+    }
+   },
+   "facilities": {
+    "indoor_range": {
+     "value": "屋内練習場を運営"
+    },
+    "food": {
+     "value": "カフェ・ラウンジ"
+    },
+    "locker_sauna": {
+     "value": "あり・ロッカーとスパもあり"
+    },
+    "lodging": {
+     "value": "ミホアン・ゴルフテル"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "night": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "[お知らせ] 寒い冬、暖かいラウンド特典のご案内"
+      },
+      {
+       "title": "[ミホアン] NAVER予約オープン！冬シーズン宿泊特別価格"
+      },
+      {
+       "title": "[12月] 2名＆5名プレーイベント"
+      },
+      {
+       "title": "[ミホアン] NAVER予約オープン！冬シーズン宿泊特別価格"
+      },
+      {
+       "title": "ハンメクCC×グリーンジャケット キャディフィーカード決済OPEN！"
+      },
+      {
+       "title": "2027年度連続団体募集のご案内"
+      },
+      {
+       "title": "[11〜12月] 連続団体総務イベント"
+      },
+      {
+       "title": "[11〜12月] 多子割引"
+      },
+      {
+       "title": "[11〜12月] 報国報勲イベント"
+      },
+      {
+       "title": "ハンメクカントリークラブの田園村の残余宅地特別分譲"
+      },
+      {
+       "title": "[11〜12月] 教員イベント"
+      },
+      {
+       "title": "キャディなしセルフラウンドのご案内"
+      },
+      {
+       "title": "[11〜12月] グリーンフィー案内"
+      },
+      {
+       "title": "[11〜12月] 醴泉郡民＆女性イベント"
+      }
+     ]
+    },
+    "recent_notice_text": "キャディフィーのカード決済を導入しました\n• キャディなし（セルフ）ラウンドで運営します\n• 2027年の連続団体を募集しています",
+    "course_notes": "慶北北部で唯一の洋芝18ホール（7,317yd）です。連続団体・多子家庭・報国報勲・教員・醴泉郡民・女性の割引を運営しています。",
+    "alert": {
+     "summary": "四季を通じた洋芝コース — 12月の2名・5名イベント",
+     "detail": "冬季休場の告知なく、四季を通じた洋芝コースで冬も運営しています。12月の2名・5名プレーイベントとミホアンの冬シーズン宿泊特価も実施しています。"
+    }
+   }
+  }
  }
 }

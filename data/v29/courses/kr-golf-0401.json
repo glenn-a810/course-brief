@@ -319,7 +319,17 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 65000,
+   "weekend_min": 175000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k377",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "주말·공휴일 4일 전·평일 3일 전까지는 위약이 없고, 3~2일 전(평일 2일 전) 10%, 1일 전 20%, 당일 30%예요",
@@ -741,5 +751,355 @@
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Golfzon County Ora",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Jeju-si Oranam-ro 130-16",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Jeju-si"
+    }
+   },
+   "course": {
+    "course_names": "Members-only 18 holes (South course) + public 18 holes (East and West courses). Four courses",
+    "membership_type": "Members only + public",
+    "grass": {
+     "fairway": "Bermudagrass",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Golfzon County Ora",
+     "nine_hole_courses": [
+      "West",
+      "East",
+      "South"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Public KRW 180,000 / members-only KRW 200,000",
+    "weekend_text": "Public KRW 230,000 / members-only KRW 250,000",
+    "basis": "• Per person, 18 holes, non-member; the official fee table lists only member green fees\n• Non-member rates are based on public booking and membership material (public KRW 180,000/230,000, members-only KRW 200,000/250,000)\n• Individual consumption tax separate on the members-only course; public from KRW 135,000 in December",
+    "tax_included": "Members-only separate",
+    "cart": {
+     "text": "KRW 100,000 per team (5-seat), 9 holes KRW 50,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "There is no penalty up to 4 days before at weekends and on public holidays and 3 days before on weekdays; then 10% 3–2 days before (2 days before on weekdays), 20% one day before and 30% on the day",
+    "open_cycle": "• Members: 09:00 on the 15th of each month, one month's worth from 45 days ahead\n• Online: 09:00 on the 20th of each month, up to the end of the month after next\n• Phone 09:00–18:00",
+    "notes": "There is no regular closing. If play is interrupted, settlement is by hole, and caddie fees are KRW 30,000–150,000 by hole",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "20% one day before"
+      },
+      {
+       "text": "3–2 days before on weekdays 10%"
+      },
+      {
+       "text": "There is no penalty up to four days before at weekends and public holidays and three days before on weekdays"
+      },
+      {
+       "text": "There is no penalty up to four days before at weekends and public holidays and three days before on weekdays"
+      }
+     ],
+     "penalty_text": [
+      "There is no penalty up to four days before at weekends and public holidays and three days before on weekdays",
+      "There is no penalty up to four days before at weekends and public holidays and three days before on weekdays",
+      "3–2 days before on weekdays 10%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "After 45 days"
+      }
+     ],
+     "text": "• Members: 09:00 on the 15th of each month, one month's worth from 45 days ahead\n• Online: 09:00 on the 20th of each month, up to the end of the month after next\n• Phone 09:00–18:00"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible (weekdays and weekends alike)"
+    },
+    "three_player": {
+     "value": "Booking for four then entering with three incurs a four-player penalty"
+    },
+    "cart_type": {
+     "value": "5-seat"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Locker room + sauna (separate for men and women)"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range + putting practice green"
+    },
+    "food": {
+     "value": "Korean and Western restaurant (large clubhouse)"
+    },
+    "locker_sauna": {
+     "value": "Locker room + sauna (separate for men and women)"
+    },
+    "lodging": {
+     "value": "Partner hotels nearby"
+    },
+    "other": {
+     "value": "Members' Day: the last Sunday of each month"
+    },
+    "closed_days": {
+     "value": "None"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "S-grade KRW 60,000 (TaylorMade), rental shoes KRW 8,000 (PUMA)",
+    "shoes": "KRW 8,000",
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Winter rate cut 12/21–31 (public KRW 135,000, members-only KRW 145,000)",
+    "course_notes": "A leading Jeju course opened in 1979 and converted to public. Excellent access, 7.7 km from Jeju Airport."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ゴルフゾンカウンティオラ",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Jeju-si Oranam-ro 130-16",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "済州市"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップ18ホール（南コース）＋パブリック18ホール（東・西コース）。4コース",
+    "membership_type": "メンバーシップ＋パブリック",
+    "grass": {
+     "fairway": "バミューダグラス",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "ゴルフゾンカウンティオラ",
+     "nine_hole_courses": [
+      "西",
+      "東",
+      "南"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "パブリック180,000ウォン／メンバーシップ200,000ウォン",
+    "weekend_text": "パブリック230,000ウォン／メンバーシップ250,000ウォン",
+    "basis": "• 1人・18ホール・ビジター、公式料金表にはメンバーグリーンフィーのみ掲載\n• ビジターは公開予約・会員権資料基準（パブリック180,000/230,000ウォン、メンバーシップ200,000/250,000ウォン）\n• メンバー制コースは個別消費税別途、12月のパブリックは135,000ウォンから",
+    "tax_included": "メンバーシップ別途",
+    "cart": {
+     "text": "100,000ウォン／組（5人乗り）、9ホール50,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "週末・祝日4日前・平日3日前までは違約がなく、3〜2日前（平日2日前）10%、1日前20%、当日30%です",
+    "open_cycle": "• 会員：毎月15日09:00、45日以降の1か月分\n• インターネット：毎月20日09:00、翌々月末日まで\n• 電話09:00〜18:00",
+    "notes": "定期休場はありません。プレーが中断した場合はホール別に精算し、キャディフィーはホール別30,000〜150,000ウォンです",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前20%"
+      },
+      {
+       "text": "3〜2日前の平日10%"
+      },
+      {
+       "text": "週末・祝日4日前・平日3日前までは違約がなく"
+      },
+      {
+       "text": "週末・祝日4日前・平日3日前までは違約がなく"
+      }
+     ],
+     "penalty_text": [
+      "週末・祝日4日前・平日3日前までは違約がなく",
+      "週末・祝日4日前・平日3日前までは違約がなく",
+      "3〜2日前の平日10%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "45日以降"
+      }
+     ],
+     "text": "• 会員：毎月15日09:00、45日以降の1か月分\n• インターネット：毎月20日09:00、翌々月末日まで\n• 電話09:00〜18:00"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可（平日・週末とも）"
+    },
+    "three_player": {
+     "value": "4名で予約後に3名で入場すると4名分のペナルティ"
+    },
+    "cart_type": {
+     "value": "5人乗り"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前到着"
+    },
+    "locker": {
+     "value": "ロッカールーム＋サウナ（男女別）"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ＋パッティング練習場"
+    },
+    "food": {
+     "value": "韓国料理・洋食レストラン（大型クラブハウス）"
+    },
+    "locker_sauna": {
+     "value": "ロッカールーム＋サウナ（男女別）"
+    },
+    "lodging": {
+     "value": "近隣ホテルと提携"
+    },
+    "other": {
+     "value": "会員の日：毎月最終日曜日"
+    },
+    "closed_days": {
+     "value": "なし"
+    },
+    "proshop": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "S級 60,000ウォン（TaylorMade）、レンタルシューズ 8,000ウォン（PUMA）",
+    "shoes": "8,000ウォン",
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "12/21〜31の冬季料金値下げ（パブリック135,000ウォン・メンバー制145,000ウォン）",
+    "course_notes": "1979年開場した済州を代表するパブリック転換ゴルフ場。済州空港から7.7kmでアクセス抜群です。"
+   }
+  }
  }
 }

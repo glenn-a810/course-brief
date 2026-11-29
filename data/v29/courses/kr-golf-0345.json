@@ -212,13 +212,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 103000.0,
-   "weekend_min": 163000.0,
+   "weekday_min": 40000,
+   "weekend_min": 140000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%8F%AC%ED%95%AD",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k279",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_days": {
    "weekend": {
@@ -786,5 +787,425 @@
   "facility": 0.2,
   "briefing": 1.0,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Pohang CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Pohang-si Songra-myeon Donghae-daero 2751beon-gil 123",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Pohang-si"
+    },
+    "nearest_ic": {
+     "name": "Nam-Yeongdeok Hi-Pass IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "Round 1 KRW 100,000, round 2 KRW 120,000, round 3 Mon–Thu KRW 80,000 and Fri KRW 90,000",
+    "cart": {
+     "text": "KRW 90,000"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "Category",
+       "label": "Monday–Thursday",
+       "value": "Monday–Thursday 110,000"
+      },
+      {
+       "section": "Category",
+       "label": "Monday–Thursday",
+       "value": "Monday–Thursday 110,000"
+      },
+      {
+       "section": "Category",
+       "label": "Monday–Thursday",
+       "value": "Monday–Thursday 110,000"
+      },
+      {
+       "section": "Category",
+       "label": "Monday–Thursday",
+       "value": "Monday–Thursday 90,000"
+      },
+      {
+       "section": "Category",
+       "label": "Friday",
+       "value": "Friday 110,000"
+      },
+      {
+       "section": "Category",
+       "label": "Saturday and public holidays",
+       "value": "Saturday and public holidays 150,000"
+      },
+      {
+       "section": "Category",
+       "label": "Saturday and public holidays",
+       "value": "Saturday and public holidays 160,000"
+      },
+      {
+       "section": "Category",
+       "label": "Saturday and public holidays",
+       "value": "Saturday and public holidays 110,000"
+      },
+      {
+       "section": "Category",
+       "label": "Sunday",
+       "value": "Sunday 100,000"
+      },
+      {
+       "section": "Category",
+       "label": "Club set",
+       "value": "Club set 50,000"
+      },
+      {
+       "section": "Single club rental",
+       "label": "Single club rental",
+       "value": "Single club rental 10,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Settlement by hole",
+       "value": "Settlement by hole 45,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Settlement by hole",
+       "value": "Settlement by hole 70,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Holes 10–18",
+       "value": "Holes 10–18 90,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Holes 10–18",
+       "value": "Holes 10–18 140,000"
+      }
+     ]
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: by 17:00 four days before the round\n• Weekends and public holidays 3–2 days before: 10% with a 2-month suspension\n• One day before: 20% and a 3-month suspension · on the day or no-show: 30%\n• Weekdays 10% two days before · 20% one day before"
+    },
+    "open_cycle": "Bookings can be made up to 21 days before the day of use (per the terms)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before: 20% and a 3-month suspension · on the day or no-show: 30%"
+      },
+      {
+       "text": "Weekdays 10% two days before · 20% one day before"
+      },
+      {
+       "text": "Weekdays 10% two days before · 20% one day before"
+      },
+      {
+       "text": "Weekends and public holidays 3–2 days before: 10% with a 2-month suspension"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: by 17:00 four days before the round"
+     ],
+     "penalty_text": [
+      "Weekends and public holidays 3–2 days before: 10% with a 2-month suspension",
+      "One day before: 20% and a 3-month suspension · on the day or no-show: 30%",
+      "Weekdays 10% two days before · 20% one day before"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "21 days before"
+      }
+     ],
+     "text": "Bookings can be made up to 21 days before the day of use (per the terms)"
+    }
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "Marshals and course helpers give guidance"
+    },
+    "checkin": {
+     "value": "Check in at the front desk 30 minutes before tee-off; ready at the start and cart 10 minutes before"
+    },
+    "dress": {
+     "value": "Please follow the golf dress code"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "Golf tel (on-site rooms)"
+    },
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Club set KRW 50,000",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "2027 consecutive-group recruitment announcement"
+      },
+      {
+       "title": "December green fee notice"
+      },
+      {
+       "title": "Notice prohibiting trial-round events"
+      }
+     ]
+    },
+    "recent_notice_text": "December green fee notice\n• Trial-round events prohibited\n• Caddie fee increase\n• 2027 consecutive-group recruitment",
+    "course_notes": "A public 18-hole course in Pohang, Gyeongbuk. The nearest IC is Nam-Yeongdeok Hi-Pass IC, about 4.3 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "浦項CC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Pohang-si Songra-myeon Donghae-daero 2751beon-gil 123",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "浦項市"
+    },
+    "nearest_ic": {
+     "name": "南盈徳ハイパスIC（Nam-Yeongdeok）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "1部100,000ウォン・2部120,000ウォン・3部 月〜木80,000ウォン・金90,000ウォン",
+    "cart": {
+     "text": "90,000ウォン"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "区分",
+       "label": "月〜木曜日",
+       "value": "月〜木曜日 110,000"
+      },
+      {
+       "section": "区分",
+       "label": "月〜木曜日",
+       "value": "月〜木曜日 110,000"
+      },
+      {
+       "section": "区分",
+       "label": "月〜木曜日",
+       "value": "月〜木曜日 110,000"
+      },
+      {
+       "section": "区分",
+       "label": "月〜木曜日",
+       "value": "月〜木曜日 90,000"
+      },
+      {
+       "section": "区分",
+       "label": "金曜日",
+       "value": "金曜日 110,000"
+      },
+      {
+       "section": "区分",
+       "label": "土曜・祝日",
+       "value": "土曜・祝日 150,000"
+      },
+      {
+       "section": "区分",
+       "label": "土曜・祝日",
+       "value": "土曜・祝日 160,000"
+      },
+      {
+       "section": "区分",
+       "label": "土曜・祝日",
+       "value": "土曜・祝日 110,000"
+      },
+      {
+       "section": "区分",
+       "label": "日曜日",
+       "value": "日曜日 100,000"
+      },
+      {
+       "section": "区分",
+       "label": "クラブセット",
+       "value": "クラブセット 50,000"
+      },
+      {
+       "section": "クラブ単品レンタル",
+       "label": "クラブ単品レンタル",
+       "value": "クラブ単品レンタル 10,000"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "ホール別精算",
+       "value": "ホール別精算 45,000"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "ホール別精算",
+       "value": "ホール別精算 70,000"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "10〜18ホール",
+       "value": "10〜18ホール 90,000"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "10〜18ホール",
+       "value": "10〜18ホール 140,000"
+      }
+     ]
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：ラウンド4日前17:00まで\n• 週末・祝日3〜2日前：10%・2か月停止\n• 1日前：20%・3か月停止・当日・ノーショー：30%\n• 平日2日前10%・1日前20%"
+    },
+    "open_cycle": "利用日の21日前まで予約できます（規約基準）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前：20%・3か月停止・当日・ノーショー：30%"
+      },
+      {
+       "text": "平日2日前10%・1日前20%"
+      },
+      {
+       "text": "平日2日前10%・1日前20%"
+      },
+      {
+       "text": "週末・祝日3〜2日前：10%・2か月停止"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：ラウンド4日前17:00まで"
+     ],
+     "penalty_text": [
+      "週末・祝日3〜2日前：10%・2か月停止",
+      "1日前：20%・3か月停止・当日・ノーショー：30%",
+      "平日2日前10%・1日前20%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "21日前"
+      }
+     ],
+     "text": "利用日の21日前まで予約できます（規約基準）"
+    }
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "進行係・コース補助員が案内します"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前フロント受付、10分前にスタート・カート待機"
+    },
+    "dress": {
+     "value": "ゴルフウェアの服装を守ってください"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "ゴルフテル（宿泊施設）"
+    },
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブセット 50,000",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "2027連続団体募集の公告"
+      },
+      {
+       "title": "12月のグリーンフィー案内"
+      },
+      {
+       "title": "試打行事禁止のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のグリーンフィー案内\n• 試打行事禁止\n• キャディフィー値上げ\n• 2027連続団体募集",
+    "course_notes": "慶北浦項市にあるパブリック18ホールのゴルフ場です。最寄りICは南盈徳ハイパスICで距離は約4.3kmです。"
+   }
+  }
  }
 }

@@ -1180,7 +1180,12 @@ async function renderDetail(id: string): Promise<void> {
 
   const st = statusOf(course.status);
   // 이명은 이름과 같은 것을 공백만 달리해 반복해 넣는다 — 중복은 접어서 보여 준다
-  const aliasList = uniqueAliases(course.name, course.aliases);
+  // EN/JP 화면에서는 한국어 이명(검색 보조용)을 그대로 두면 제목 밑이 한국어로 섞여 보인다.
+  // 번역이 없는 이명은 라틴 문자만 남긴다 — 검색은 한국어 원본 인덱스로 하므로 영향이 없다.
+  const aliasSource = getLang() === "ko"
+    ? course.aliases
+    : (course.aliases ?? []).filter((a) => !/[가-힣]/.test(a));
+  const aliasList = uniqueAliases(course.name, aliasSource);
   // 데이터 원본의 '미확인'은 이용형태 값이 아니다 — 배지·지표에서 뺀다
   const typeLabel = course.type && !UNKNOWN_TEXT.test(course.type) ? membership(course.type) : "";
   const fees = feeView(detail?.fee, course);

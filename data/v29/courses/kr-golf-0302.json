@@ -347,13 +347,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 76000,
+   "weekend_min": 126000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EA%B3%A8%ED%94%84%EC%A1%B4%EC%B9%B4%EC%9A%B4%ED%8B%B0%20%EA%B0%90%ED%8F%AC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k660",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 20000,
@@ -814,5 +815,333 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Golfzon County Gampo",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Gyeongju-si Gampo-eup Donghaelal-ro 1819-59",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gyeongju-si"
+    },
+    "nearest_ic": {
+     "name": "Wangsin IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "night_light": "Open for night rounds",
+    "grass": {
+     "tee": "Kentucky bluegrass",
+     "fairway": {
+      "value": "Jangseong zoysia"
+     }
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "Cart use fee",
+       "label": "Cancellation and no-show rules / usage guide table / cart use fee",
+       "value": "KRW 100,000 per team"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Caddie fee",
+       "value": "KRW 150,000 per team"
+      },
+      {
+       "section": "Club rental fee",
+       "label": "Club rental fee",
+       "value": "Full set KRW 50,000 / putter KRW 20,000"
+      },
+      {
+       "section": "Club rental fee",
+       "label": "Facility fee",
+       "value": "KRW 20,000"
+      },
+      {
+       "section": "Facility fee + {(green fee − facility fee) × 75%} + cart fee",
+       "label": "If a round cannot be completed, fees are charged as follows. / Start of round to fewer than 1 hole completed",
+       "value": "Facility fee KRW 20,000"
+      },
+      {
+       "section": "Suspension guide by hole (caddie fee)",
+       "label": "Suspension guide by hole (caddie fee) / Start of round to completion of 1 hole",
+       "value": "KRW 30,000"
+      },
+      {
+       "section": "Suspension guide by hole (caddie fee)",
+       "label": "Start of 2nd hole to completion of 9 holes",
+       "value": "KRW 80,000"
+      },
+      {
+       "section": "Suspension guide by hole (caddie fee)",
+       "label": "Start of 10th hole to completion of 18 holes",
+       "value": "KRW 150,000"
+      },
+      {
+       "section": "Suspension guide by hole (caddie fee)",
+       "label": "Start of 19th hole to completion of 27 holes",
+       "value": "KRW 230,000"
+      },
+      {
+       "section": "Suspension guide by hole (caddie fee)",
+       "label": "Round stopped for personal reasons",
+       "value": "Based on 18 holes: KRW 150,000"
+      },
+      {
+       "section": "Suspension guide by hole (caddie fee)",
+       "value": "Based on 27 holes: KRW 230,000"
+      }
+     ]
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Bookings open every Monday at 09:00 for Monday to Sunday four weeks after the opening week",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday four weeks later"
+      }
+     ],
+     "text": "Bookings open every Monday at 09:00 for Monday to Sunday four weeks after the opening week"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Can be chosen"
+    },
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range"
+    },
+    "food": {
+     "value": "Clubhouse and snack bar food and drinks (American coffee KRW 7,000; canned beer KRW 8,000)"
+    },
+    "lodging": {
+     "value": "Golf tel (on-site rooms)"
+    },
+    "other": {
+     "value": "Driving range"
+    },
+    "night": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set KRW 50,000 / putter KRW 20,000",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Customer services such as course booking (directly operated courses and the TeeScanner service)"
+      }
+     ]
+    },
+    "course_notes": "An 18-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 26.0 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ゴルフゾンカウンティ甘浦",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Gyeongju-si Gampo-eup Donghaelal-ro 1819-59",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "慶州市"
+    },
+    "nearest_ic": {
+     "name": "王信IC（Wangsin）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施",
+    "grass": {
+     "tee": "ケンタッキーブルーグラス",
+     "fairway": {
+      "value": "長城中芝"
+     }
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "カート使用料",
+       "label": "キャンセル・違約規定／利用案内表／カート使用料",
+       "value": "100,000ウォン／組"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "キャディフィー",
+       "value": "150,000ウォン／組"
+      },
+      {
+       "section": "クラブレンタル料",
+       "label": "クラブレンタル料",
+       "value": "フルセット 50,000ウォン／パター 20,000ウォン"
+      },
+      {
+       "section": "クラブレンタル料",
+       "label": "施設利用料",
+       "value": "20,000ウォン"
+      },
+      {
+       "section": "施設利用料＋｛（グリーンフィー−施設利用料）×75%｝＋カート代",
+       "label": "プレーを完了できなかった場合、次のとおり利用料金を申し受けます。／ラウンド開始〜1ホール未完了",
+       "value": "施設利用料 20,000ウォン"
+      },
+      {
+       "section": "途中中止のホール別案内（キャディフィー）",
+       "label": "途中中止のホール別案内（キャディフィー）／ラウンド開始〜1ホール終了",
+       "value": "30,000ウォン"
+      },
+      {
+       "section": "途中中止のホール別案内（キャディフィー）",
+       "label": "2ホール開始〜9ホール終了",
+       "value": "80,000ウォン"
+      },
+      {
+       "section": "途中中止のホール別案内（キャディフィー）",
+       "label": "10ホール開始〜18ホール終了",
+       "value": "150,000ウォン"
+      },
+      {
+       "section": "途中中止のホール別案内（キャディフィー）",
+       "label": "19ホール開始〜27ホール終了",
+       "value": "230,000ウォン"
+      },
+      {
+       "section": "途中中止のホール別案内（キャディフィー）",
+       "label": "個人都合によるプレー中断",
+       "value": "18ホール基準：150,000ウォン"
+      },
+      {
+       "section": "途中中止のホール別案内（キャディフィー）",
+       "value": "27ホール基準：230,000ウォン"
+      }
+     ]
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "open_cycle": "毎週月曜09:00に開放、開放週を含む4週間後の月〜日曜分",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "4週間後の月曜"
+      }
+     ],
+     "text": "毎週月曜09:00に開放、開放週を含む4週間後の月〜日曜分"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "選択可能"
+    },
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ"
+    },
+    "food": {
+     "value": "クラブハウス・売店の飲食販売（アメリカーノ7,000ウォン、缶ビール8,000ウォン）"
+    },
+    "lodging": {
+     "value": "ゴルフテル（宿泊施設）"
+    },
+    "other": {
+     "value": "ドライビングレンジ"
+    },
+    "night": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "フルセット 50,000ウォン／パター 20,000ウォン",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "ゴルフ場予約・ブッキングなどの対顧客サービス（直営ゴルフ場およびティースキャナーサービス）"
+      }
+     ]
+    },
+    "course_notes": "慶北慶州市にあるパブリック18ホールのゴルフ場です。最寄りICは王信ICで距離は約26.0kmです。"
+   }
+  }
  }
 }

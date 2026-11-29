@@ -162,11 +162,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 96000,
-   "weekend_min": 141000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 60000,
+   "weekend_min": 90000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k235",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -505,5 +508,303 @@
   "facility": 0.5,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Yangsan Dongwon Royal CC",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Yangsan-si Eosil-ro 380-45",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Yangsan-si"
+    },
+    "nearest_ic": {
+     "name": "Yangsan IC"
+    }
+   },
+   "course": {
+    "course_names": "DUKE 9 holes + VISTA 9 holes, longest 7,262 yd",
+    "membership_type": "Public",
+    "night_light": "Open for night rounds (also operating in October 2026)",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": {
+      "value": "Bentgrass"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 170,000 (non-member, 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 200,000 (Saturday, Sunday and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "cart": {
+     "text": "KRW 90,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 140,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Weekdays: cancelling by 17:00 three days before the booking date (excluding the day) carries no penalty\n• Weekends: cancelling by 17:00 four days before carries no penalty\n• Group bookings: cancellation or change by 17:00 seven days before carries no penalty",
+    "open_cycle": "Weekdays and weekends and public holidays: all open at 09:00 every Monday two weeks before (Monday to Sunday), internet, mobile and phone, first come, first served in real time",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Weekdays: cancelling by 17:00 three days before the booking date carries no penalty"
+      },
+      {
+       "text": "Weekends: cancelling by 17:00 four days before carries no penalty"
+      },
+      {
+       "text": "Group bookings: cancellation or change by 17:00 seven days before carries no penalty"
+      }
+     ],
+     "penalty_text": [
+      "Weekdays: cancelling by 17:00 three days before the booking date carries no penalty",
+      "Weekends: cancelling by 17:00 four days before carries no penalty",
+      "Group bookings: cancellation or change by 17:00 seven days before carries no penalty"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2 weeks ahead"
+      }
+     ],
+     "text": "Weekdays and weekends and public holidays: all open at 09:00 every Monday two weeks before (Monday to Sunday), internet, mobile and phone, first come, first served in real time"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Available"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "cart_type": {
+     "value": "Only the caddie may drive"
+    },
+    "mat": {
+     "value": "Available — some holes have mat tee boxes"
+    },
+    "checkin": {
+     "value": "Arrive in good time and be at the start area 10 minutes before tee-off (late groups jump to the relevant hole)"
+    },
+    "locker": {
+     "value": "Locker room and sauna on site"
+    },
+    "sauna": {
+     "value": "Available · locker room and sauna also on site"
+    },
+    "dress": {
+     "value": "Enter after changing into the required dress"
+    },
+    "pace": {
+     "value": "If more than one hole behind the group ahead, a request to catch up; if not corrected after three requests, removal (3-month booking suspension on removal)"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Practice putting green"
+    },
+    "food": {
+     "value": "Restaurant"
+    },
+    "locker_sauna": {
+     "value": "Locker room and sauna"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "night": {
+     "value": "Available (also operating in October 2026)"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set of clubs KRW 50,000 · 18 holes",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "A mountainous 18 holes opened in June 2018. At the IP point the fairways are over 60 m wide and the greens over 800 m², with 12 ponds and a stream waterfall. Local resident discounts are available"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "梁山東遠ロイヤルCC",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Yangsan-si Eosil-ro 380-45",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "梁山市"
+    },
+    "nearest_ic": {
+     "name": "梁山IC（Yangsan）"
+    }
+   },
+   "course": {
+    "course_names": "DUKE 9ホール＋VISTA 9ホール、最長7,262yd",
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施（2026年10月も営業）",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": {
+      "value": "ベントグラス"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "170,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "200,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "cart": {
+     "text": "90,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "140,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 平日：予約日（当日を除く）3日前17時までにキャンセルすれば違約なし\n• 週末：4日前17時までにキャンセルすれば違約なし\n• 団体予約：7日前17時までにキャンセル・変更すれば違約なし",
+    "open_cycle": "平日／週末・祝日：2週間前の毎週月曜9時に開放（月〜日分）、インターネット・モバイル・電話、先着順のリアルタイム割当",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "平日：予約日の3日前17時までにキャンセルすれば違約はありません"
+      },
+      {
+       "text": "週末：4日前17時までにキャンセルすれば違約はありません"
+      },
+      {
+       "text": "団体予約：7日前17時までにキャンセル・変更すれば違約なし"
+      }
+     ],
+     "penalty_text": [
+      "平日：予約日の3日前17時までにキャンセルすれば違約はありません",
+      "週末：4日前17時までにキャンセルすれば違約はありません",
+      "団体予約：7日前17時までにキャンセル・変更すれば違約なし"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前"
+      }
+     ],
+     "text": "平日／週末・祝日：2週間前の毎週月曜9時に開放（月〜日分）、インターネット・モバイル・電話、先着順のリアルタイム割当"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "可能"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "cart_type": {
+     "value": "キャディのみ運転できます"
+    },
+    "mat": {
+     "value": "あり — 一部ホールがマットティーボックスです"
+    },
+    "checkin": {
+     "value": "余裕をもって到着し、ティーオフ10分前までにスタートエリアに到着（遅れた場合は該当ホールへジャンプ）"
+    },
+    "locker": {
+     "value": "ロッカールームとサウナを運営"
+    },
+    "sauna": {
+     "value": "あり・ロッカールームとサウナもあり"
+    },
+    "dress": {
+     "value": "規定の服装に着替えてから入場"
+    },
+    "pace": {
+     "value": "前組と1ホール以上離れた場合は是正要求、3回の要求でも是正されない場合は退場（退場処理時は3か月の予約停止）"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "パッティング練習グリーン"
+    },
+    "food": {
+     "value": "レストラン"
+    },
+    "locker_sauna": {
+     "value": "ロッカールーム・サウナ"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "night": {
+     "value": "あり（2026年10月も営業）"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ（フルセット）50,000ウォン・18ホール",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "2018年6月に開場した山岳地形の18ホールです。IP地点はフェアウェイ幅60m以上、グリーン800㎡以上と広く、池12か所と渓流の滝があります。地域住民割引もあります"
+   }
+  }
  }
 }

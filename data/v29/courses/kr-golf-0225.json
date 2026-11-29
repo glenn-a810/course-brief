@@ -126,13 +126,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 40000,
+   "weekend_min": 45000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EB%9D%BC%EB%B9%84%EB%8F%8CCC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(예약 채널 최저가)",
+   "url": "https://inwon.kr/c/k510",
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [
    "배차간격 45분 위치 : 수원역 AK플라자 앞 (03-022) 노선 : 수원역 AK플라자 → 기안동 입구 → 기안중 → 수원대학교 → 그린피아호텔 → 남산공단입구 → 수원과학대학 병점역 병점역 35-1번 (오산시 부광운수 마을버스) ·",
@@ -457,5 +458,181 @@
   "facility": 0.5,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "La Vie d'Or Country Club",
+    "address": "286, Seja-ro, Jeongnam-myeon, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Jeongnam IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "grass": {
+     "fairway": "Native grass",
+     "green": "Pentagrass"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Booking as two or three may mean being paired on site (refusing means the four-player rate)\n• Player numbers cannot be changed on site\n• Event offers apply only after completing 18 holes"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "You can choose a self-round or a cart round."
+    },
+    "three_player": {
+     "value": "Four-player play is the rule and joining cannot be refused.\n• Joining bookings are accepted from two players\n• A three-player booking may be joined by one more player\n• A single player can book by phone on the day"
+    },
+    "mat": {
+     "value": "Every hole has mat tee boxes."
+    },
+    "sauna": {
+     "value": "La Vie d'Or hotel facilities include a pool, spa, jjimjilbang, fitness centre, sauna, indoor pool and gym."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a 40-bay practice range."
+    },
+    "food": {
+     "value": "A restaurant is operated."
+    },
+    "lodging": {
+     "value": "You can stay at La Vie d'Or Hotel."
+    },
+    "other": {
+     "value": "There is a fitness room, pool, spa and jjimjilbang."
+    },
+    "shuttle": {
+     "value": "A shuttle bus runs."
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "Inwon (lowest on booking channels)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ラビドールカントリークラブ",
+    "address": "286, Seja-ro, Jeongnam-myeon, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "チョンナムIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "grass": {
+     "fairway": "在来芝",
+     "green": "ペンタグラス"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2〜3名で予約すると現地で同組になる場合があります（同組を拒否すると4名料金）。\n• 予約した人数は現地で変更できません\n• イベント商品は18ホールを終えないと適用されません"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフラウンドかカートラウンドかを選べます。"
+    },
+    "three_player": {
+     "value": "4名プレーが原則で同組を拒否できません。\n• 同組予約は2名から受け付けます\n• 3名予約の場合は1名の同組が可能です\n• 1名は当日電話で予約できます"
+    },
+    "mat": {
+     "value": "全ホールにマットティーボックスを運営しています。"
+    },
+    "sauna": {
+     "value": "ラビドールホテルの施設としてプール・スパ・チムジルバン・フィットネス・サウナ・室内プール・ジムが利用できます。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "40打席の練習場を運営しています。"
+    },
+    "food": {
+     "value": "食堂を運営しています。"
+    },
+    "lodging": {
+     "value": "ラビドールホテルに宿泊できます。"
+    },
+    "other": {
+     "value": "フィットネス、プール、スパ・チムジルバン施設があります。"
+    },
+    "shuttle": {
+     "value": "シャトルバスを運行しています。"
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "インワン（予約チャネル最安値）"
+    }
+   }
+  }
  }
 }

@@ -219,11 +219,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 121000,
-   "weekend_min": 171000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 60000,
+   "weekend_min": 70000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k239",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -539,5 +542,279 @@
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Jinhae Sinhang CC",
+    "type": "Non-member",
+    "address": "Gyeongsangnam-do Jinhae-gu, Changwon-si Suje-ro 36",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Jinhae-gu, Changwon-si"
+    },
+    "nearest_ic": {
+     "name": "Jinhae IC"
+    }
+   },
+   "course": {
+    "course_names": "Jinhae course 18 holes + Sinhang course 18 holes",
+    "membership_type": "Public (public course run directly by Gyeongnam Development Corporation)",
+    "night_light": "Open for twilight/night rounds — in November the third round is KRW 70,000–120,000, from KRW 70,000 after 18:00",
+    "grass": {
+     "fairway": "Korean zoysia"
+    },
+    "kga": {
+     "name": "Jinhae Sinhang",
+     "nine_hole_courses": [
+      "Sinhang",
+      "Jinhae"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 100,000–150,000 (standard 18 holes rounds 1 and 2, facility fee included, October 2026)",
+    "weekend_text": "KRW 150,000–170,000 (Sat and public holidays)",
+    "basis": "Per person, 18 holes, non-member, the rate applied in October 2026 collected by Wondergolf from the official fee table (the lower end of the range is entered as the value)",
+    "tax_included": "Included (VAT 10%, facility fee KRW 10,000 included)",
+    "cart": {
+     "text": "KRW 90,000 per team (rounds 1 and 2, 2–4 players), round 3 KRW 22,500 per person"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (rounds 1, 2 and 3, 2–4 players), paid directly to the caddie"
+    },
+    "note": "• November 2026 green fees\n• December rates are cut in two periods, 1–13 and 14–31 (third round KRW 60,000–110,000)\n• Gyeongnam residents KRW 20,000 off and Busan residents KRW 10,000 off (on completing 18 holes, physical ID required)",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Stop for personal reasons: 50% before play · 75% up to 9 holes · 100% after 10 holes (facility fee separate)\n• Stop for natural causes: green fee waived if one hole is not completed and caddie fee KRW 30,000\n• Stop up to nine holes: pro rata by hole and caddie fee KRW 80,000",
+    "open_cycle": "Weekdays and weekends open at 09:00 on the same weekday three weeks before. Live booking on the website (PC and mobile), phone 055-548-9999",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3 weeks ahead"
+      }
+     ],
+     "text": "Weekdays and weekends open at 09:00 on the same weekday three weeks before. Live booking on the website (PC and mobile), phone 055-548-9999"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Two- to four-player rounds in rounds 1 and 2 (three or four in the third round)"
+    },
+    "three_player": {
+     "value": "Rounds 1 and 2 allow two to four players; the third round allows three or four"
+    },
+    "five_player": {
+     "value": "Available — operated as five-player rounds (no online booking; phone enquiry and an extra charge per team)"
+    },
+    "mat": {
+     "value": "Available — many tee boxes are mats or artificial turf"
+    },
+    "locker": {
+     "value": "Locker room and sauna on site"
+    },
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Main dining room and start house"
+    },
+    "locker_sauna": {
+     "value": "Locker room and sauna"
+    },
+    "other": {
+     "value": "Ourhome Green Lounge dining (renovated 2026); lockers and showers (facility fee KRW 10,000 included)"
+    },
+    "night": {
+     "value": "Open for twilight/night rounds — in November the third round is KRW 70,000–120,000, from KRW 70,000 after 18:00"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set of clubs KRW 50,000 (men's Maruman carbon and Mizuno lightweight steel, women's FILA graphite), putter KRW 10,000",
+    "shoes": "KRW 10,000 (men's 255, 265, 275 mm; women's 230, 240, 245 mm)",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "November green fees apply 2026-11-01 to 11-30 / December green fees are posted separately for 2026-12-01 to 12-13 and 12-14 to 12-31"
+      },
+      {
+       "title": "Name changed to Jinhae Sinhang CC and direct operation by Gyeongnam Development Corporation from 2026-04-01"
+      }
+     ]
+    },
+    "recent_notice_text": "November green fees apply for 11/1–30\n• December green fees apply by period, 12/1–13 and 12/14–31\n• On 2026-04-01 the name changed to 'Jinhae Sinhang CC' and it became directly operated by Gyeongnam Development Corporation",
+    "course_notes": "A links-style 36 holes beside the sea. From the clubhouse, the 18 holes on the left are the Jinhae course and the 18 on the right the Sinhang course. Fairways are 60–70 m wide and more than 20 of the 36 holes tee off towards the sea. Play is affected by wind"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "鎮海新港CC",
+    "type": "ビジター",
+    "address": "Gyeongsangnam-do Jinhae-gu, Changwon-si Suje-ro 36",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "昌原市鎮海区"
+    },
+    "nearest_ic": {
+     "name": "鎮海IC（Jinhae）"
+    }
+   },
+   "course": {
+    "course_names": "鎮海コース18ホール＋新港コース18ホール",
+    "membership_type": "パブリック（慶南開発公社が直営する公設ゴルフ場）",
+    "night_light": "ナイト3部を実施 — 11月の3部は70,000〜120,000ウォン、18:00以降は70,000ウォンから",
+    "grass": {
+     "fairway": "コウライ芝"
+    },
+    "kga": {
+     "name": "鎮海新港",
+     "nine_hole_courses": [
+      "新港",
+      "鎮海"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "100,000〜150,000ウォン（一般18ホール1・2部、施設利用料込み、2026年10月）",
+    "weekend_text": "150,000〜170,000ウォン（土・祝日）",
+    "basis": "1人・18ホールのビジター、公式料金表からワンダーゴルフが収集した2026年10月適用価格（範囲の下限を値として記載）",
+    "tax_included": "込み（VAT 10%、施設利用料10,000ウォン込み）",
+    "cart": {
+     "text": "90,000ウォン／組（1・2部、2〜4名）、3部は1人22,500ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（1・2部・3部、2〜4名）、キャディへ直接支払い"
+    },
+    "note": "• 2026年11月のグリーンフィー\n• 12月は1〜13日・14〜31日に分けて値下げ（3部60,000〜110,000）\n• 慶南道民2万ウォン・釜山市民1万ウォン割引（18ホール終了基準、身分証原本）",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 個人都合による中断：プレー前50%・9ホールまで75%・10ホール以降100%を申し受け（施設利用料別途）\n• 天災による中断：1ホール未完了でグリーンフィー免除・キャディフィー30,000ウォン\n• 9ホールまでの中断はホール按分・キャディフィー80,000ウォン",
+    "open_cycle": "平日・週末とも3週間前の該当曜日9時に開放。ホームページのリアルタイム予約（PC・モバイル）、電話055-548-9999",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前"
+      }
+     ],
+     "text": "平日・週末とも3週間前の該当曜日9時に開放。ホームページのリアルタイム予約（PC・モバイル）、電話055-548-9999"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "1・2部は2〜4名プレーが可能（3部は3〜4名）"
+    },
+    "three_player": {
+     "value": "1・2部は2〜4名、3部は3〜4名でプレーできます"
+    },
+    "five_player": {
+     "value": "可能 — 5人プレーで運営（インターネット予約不可、電話での問い合わせ・1組あたり追加料金）"
+    },
+    "mat": {
+     "value": "あり — ティーボックスの多くがマット・人工芝です"
+    },
+    "locker": {
+     "value": "ロッカールームとサウナ室を運営"
+    },
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "大食堂とスタートハウスを運営"
+    },
+    "locker_sauna": {
+     "value": "ロッカールーム・サウナ室"
+    },
+    "other": {
+     "value": "アワーホーム・グリーンラウンジの食事（2026年リニューアル）、ロッカー・シャワー室（施設利用料10,000ウォン込み）"
+    },
+    "night": {
+     "value": "ナイト3部を実施 — 11月の3部は70,000〜120,000ウォン、18:00以降は70,000ウォンから"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ（フルセット）50,000ウォン（男性マルマンカーボン・Mizuno軽量スチール、女性FILAグラファイト）、パター 10,000ウォン",
+    "shoes": "10,000ウォン（男性255・265・275mm、女性230・240・245mm）",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "11月のグリーンフィー適用は2026-11-01〜11-30／12月のグリーンフィーは2026-12-01〜12-13、12-14〜12-31を別途掲載"
+      },
+      {
+       "title": "2026-04-01に鎮海新港CCへ名称変更・慶南開発公社の直営に転換"
+      }
+     ]
+    },
+    "recent_notice_text": "11月のグリーンフィーは11/1〜30基準です\n• 12月のグリーンフィーは12/1〜13・12/14〜31の区間別に適用します\n• 2026-04-01に「鎮海新港CC」に名称を変更し、慶南開発公社の直営に転換しました",
+    "course_notes": "海に面したリンクス型36ホールです。クラブハウス基準で左側18ホールが鎮海コース、右側18ホールが新港コースです。フェアウェイ幅は60〜70mと広く、36ホールのうち20ホール以上が海に向かってティーショットします。風の影響を受けます"
+   }
+  }
  }
 }

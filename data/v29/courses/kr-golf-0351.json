@@ -160,7 +160,17 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 120000,
+   "weekend_min": 165000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k311",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "평일 5일 전·주말 7일 전 17:00까지 위약 없이 취소",
@@ -451,5 +461,287 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Goseong Nobel Country Club",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Goseong-gun Hoehwa-myeon Hoelil-ro 567",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Goseong-gun"
+    },
+    "nearest_ic": {
+     "name": "Jinseong IC"
+    }
+   },
+   "course": {
+    "course_names": "Gaya, Gongnyong and Chungmu 9 holes each, par 108",
+    "membership_type": "Members only (non-members may book)",
+    "night_light": "Open for twilight/night rounds (reviews say the lighting is dim, 2026)",
+    "grass": {
+     "fairway": "Korean zoysia"
+    },
+    "kga": {
+     "name": "Goseong Nobel",
+     "nine_hole_courses": [
+      "Gaya",
+      "Gongnyong",
+      "Chungmu"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 150,000–175,000 (Monday to Friday, non-member 18 holes)",
+    "weekend_text": "KRW 205,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01). Only 18 of the 27 holes can be booked",
+    "cart": {
+     "text": "KRW 100,000 per team (five players KRW 125,000)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (five players KRW 210,000)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation without penalty by 17:00 five days before on weekdays and seven days before at weekends",
+    "open_cycle": "• Weekdays: full members 4 weeks before (10:00) · family members 4 weeks before (14:00) · non-members 3 weeks before (10:00)\n• Weekends and public holidays: full members Wednesday 14:00 three weeks before (live) · family members Wednesday 16:00 three weeks before · non-members 2 weeks before (10:00)\n• Internet and phone",
+    "notes": "27 holes cannot be booked (only 18 holes are accepted). Three to five players may play, and five players should contact the reservations office",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation without penalty by 17:00 five days before on weekdays and seven days before at weekends",
+      "Cancellation without penalty by 17:00 five days before on weekdays and seven days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3 weeks ahead"
+      },
+      {
+       "text": "2 weeks ahead"
+      }
+     ],
+     "text": "• Weekdays: full members 4 weeks before (10:00) · family members 4 weeks before (14:00) · non-members 3 weeks before (10:00)\n• Weekends and public holidays: full members Wednesday 14:00 three weeks before (live) · family members Wednesday 16:00 three weeks before · non-members…"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Self rounds available with KRW 10,000 extra per team"
+    },
+    "two_player": {
+     "value": "Available (three- to five-player rounds)"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "five_player": {
+     "value": "Available (contact the reservations office)"
+    },
+    "cart_entry": {
+     "value": "Carts may not leave the cart path for the fairway, and driving the wrong way on the course is prohibited"
+    },
+    "mat": {
+     "value": "Available — every hole has mat tee boxes"
+    },
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Practice putting green · approach practice · short-game area · driving range"
+    },
+    "food": {
+     "value": "Restaurant"
+    },
+    "lodging": {
+     "value": "Golf tel (on-site rooms)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "Winter closure: regular winter shutdown (schedule announced separately)"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set of clubs KRW 50,000 · 18 holes",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Regular winter closure (schedule announced separately)",
+    "course_notes": "The sea is 300 m to the south, so every hole has a sea view. The whole course faces south and the surrounding mountains are low, so it gets plenty of sun. The design makes use of the natural terrain"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "固城ノーベルカントリークラブ",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Goseong-gun Hoehwa-myeon Hoelil-ro 567",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "固城郡"
+    },
+    "nearest_ic": {
+     "name": "真城IC（Jinseong）"
+    }
+   },
+   "course": {
+    "course_names": "伽倻・恐竜・忠武 各9ホール、パー108",
+    "membership_type": "メンバーシップ（ビジター予約可）",
+    "night_light": "ナイト3部を実施（照明が暗いとのレビュー、2026年）",
+    "grass": {
+     "fairway": "コウライ芝"
+    },
+    "kga": {
+     "name": "固城ノーベル",
+     "nine_hole_courses": [
+      "伽倻",
+      "恐竜",
+      "忠武"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "150,000〜175,000ウォン（月〜金、ビジター18ホール）",
+    "weekend_text": "205,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）。27ホールのうち18ホールのみ予約受付",
+    "cart": {
+     "text": "100,000ウォン／組（5名125,000ウォン）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（5名210,000ウォン）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日5日前・週末7日前17:00まで違約なしでキャンセル",
+    "open_cycle": "• 平日：正会員4週間前（午前10時）・家族会員4週間前（午後14時）・ビジター3週間前（午前10時）\n• 週末・祝日：正会員3週間前の水曜14時（リアルタイム）・家族会員3週間前の水曜16時・ビジター2週間前（午前10時）\n• インターネット／電話",
+    "notes": "27ホールは予約できません（18ホールのみ受付）。3〜5名がプレーでき、5名は予約室にお問い合わせください",
+    "parsed_cancel": {
+     "basis_text": [
+      "平日5日前・週末7日前17:00まで違約なしでキャンセル",
+      "平日5日前・週末7日前17:00まで違約なしでキャンセル"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前"
+      },
+      {
+       "text": "2週間前"
+      }
+     ],
+     "text": "• 平日：正会員4週間前（午前10時）・家族会員4週間前（午後14時）・ビジター3週間前（午前10時）\n• 週末・祝日：正会員3週間前の水曜14時（リアルタイム）・家族会員3週間前の水曜16時・ビジター…"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフラウンドが可能で、1組につき10,000ウォン追加"
+    },
+    "two_player": {
+     "value": "可能（3〜5人プレー案内）"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "five_player": {
+     "value": "可能（予約室にお問い合わせください）"
+    },
+    "cart_entry": {
+     "value": "カートはカート道を外れてフェアウェイに進入できず、コース内の逆走も禁止"
+    },
+    "mat": {
+     "value": "あり — 全ホールがマットティーボックスです"
+    },
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "パッティング練習グリーン・アプローチ練習・ショートゲーム練習場・ドライビングレンジ"
+    },
+    "food": {
+     "value": "レストラン"
+    },
+    "lodging": {
+     "value": "ゴルフテル（宿泊施設）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "冬季クローズ：冬季の定期休場（日程は別途お知らせ）"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ（フルセット）50,000ウォン・18ホール",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "冬季定期休場（日程は別途告知）",
+    "course_notes": "海が南へ300mの距離にあり、全ホールから海が見えます。コース全体が南向きで周囲の山が低いため日照が多いです。自然地形を生かした設計です"
+   }
+  }
  }
 }

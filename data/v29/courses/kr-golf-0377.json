@@ -155,11 +155,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 105000,
-   "weekend_min": 210000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 70000,
+   "weekend_min": 145000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k304",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -471,5 +474,231 @@
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Bugok Country Club",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Changnyeong-gun Bugong-myeon Onleol-ro 445",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Changnyeong-gun"
+    },
+    "nearest_ic": {
+     "name": "Changnyeong IC"
+    }
+   },
+   "course": {
+    "course_names": "West course 9 holes + East course 9 holes",
+    "membership_type": "Members only (non-members may book)",
+    "night_light": "Open for twilight/night rounds (back-nine lighting, review of November 2026)",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": {
+      "value": "Penneagle bentgrass, two greens per hole"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 160,000 (non-member, 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 200,000 (Saturday, Sunday and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01). Information sites list weekdays KRW 150,000 and weekends KRW 180,000 (different timing)",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 140,000"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation without penalty by 17:00 six days before (excluding the booking date)",
+    "open_cycle": "Non-member weekend bookings may be made at the regular rate for remaining times from 09:00 on the Wednesday of the previous week",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation without penalty by 17:00 six days before"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Wednesday of the previous week"
+      }
+     ],
+     "text": "Non-member weekend bookings may be made at the regular rate for remaining times from 09:00 on the Wednesday of the previous week"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No-caddie play by enquiry, experienced players only"
+    },
+    "two_player": {
+     "value": "Not possible — two-player rounds are not allowed; from three players"
+    },
+    "mat": {
+     "value": "Partly — mat tee boxes on par 3 holes"
+    },
+    "checkin": {
+     "value": "Arrive and register at the front desk by 25 minutes before; be at the tee box 10 minutes before tee-off (no entry that day if late)"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "Course-side snack bar on site"
+    },
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "Opened on 20 January 1991. The East course is short but has narrow fairways and many bunkers, so tee-shot direction matters. The West course mixes flat sections with ups and downs, the last fairway is narrow and bunkers cluster around the green"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "釜谷カントリークラブ",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Changnyeong-gun Bugong-myeon Onleol-ro 445",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "昌寧郡"
+    },
+    "nearest_ic": {
+     "name": "昌寧IC（Changnyeong）"
+    }
+   },
+   "course": {
+    "course_names": "西コース9ホール＋東コース9ホール",
+    "membership_type": "メンバーシップ（ビジター予約可）",
+    "night_light": "ナイト3部を実施（後半に照明、2026年11月のレビュー）",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": {
+      "value": "ペンイーグル（Penneagle）ベントグラス、2グリーン"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "160,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "200,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）。情報サイトは平日150,000・週末180,000ウォンと表記（時点の違い）",
+    "cart": {
+     "text": "100,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "140,000ウォン"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "6日前17:00まで違約なくキャンセル（予約日除く）",
+    "open_cycle": "ビジターの週末予約は前週水曜09:00から残り時間に限り正規料金で可能",
+    "parsed_cancel": {
+     "basis_text": [
+      "6日前17:00まで違約なくキャンセル"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "前週の水曜日"
+      }
+     ],
+     "text": "ビジターの週末予約は前週水曜09:00から残り時間に限り正規料金で可能"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "キャディなしは経験者のみお問い合わせください"
+    },
+    "two_player": {
+     "value": "不可 — 2人プレーはできず3名からです"
+    },
+    "mat": {
+     "value": "一部 — パー3ホールのティーボックスがマット"
+    },
+    "checkin": {
+     "value": "フロントに25分前までに到着・登録、ティーボックスにティーオフ10分前到着（違反時は当日入場停止）"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "コース内の売店（スナックバー）を運営"
+    },
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "1991年1月20日に開場しました。東コースは距離が短いもののフェアウェイが狭くバンカーが多く、ティーショットの方向が重要です。西コースは平坦部とアップダウンが混在し、最終ホールのフェアウェイが狭く、グリーン周りにバンカーが集まっています"
+   }
+  }
  }
 }

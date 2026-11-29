@@ -149,15 +149,6 @@
    }
   ],
   "checked_at": "2026-11-29",
-  "market": {
-   "weekday_min": null,
-   "weekend_min": null,
-   "part1": null,
-   "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%9D%B4%EC%8A%A4%ED%8A%B8%ED%9E%90%20CC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
-  },
   "official_browser": {
    "green": {
     "weekday": 110000,
@@ -509,5 +500,217 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "East Hill CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Gyeongju-si Yangnam-myeon Oenam-ro 1377",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gyeongju-si"
+    },
+    "nearest_ic": {
+     "name": "Wangsin IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "grass": {
+     "green": {
+      "value": "Bentgrass"
+     }
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Cancellation or change: by 18:00 three days before tee-off (internet, mobile)\n• Two days before: 10% of the regular rate (48,000/64,000) plus a 1-month suspension\n• One day before: 20% (96,000/128,000) plus a 3-month suspension\n• On the day: 30% (144,000/192,000) plus a 3-month suspension"
+    },
+    "open_cycle": "09:00 Monday 14 days before, first come first served for one week Monday to Sunday",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "One day before: 20% plus a 3-month suspension"
+      },
+      {
+       "text": "Two days before: 10% of the regular rate plus a 1-month suspension"
+      }
+     ],
+     "basis_text": [
+      "Cancellation or change: by 18:00 three days before tee-off"
+     ],
+     "penalty_text": [
+      "Two days before: 10% of the regular rate plus a 1-month suspension",
+      "One day before: 20% plus a 3-month suspension"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday 14 days before"
+      }
+     ],
+     "text": "09:00 Monday 14 days before, first come first served for one week Monday to Sunday"
+    }
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "Caddies and play marshals on site"
+    },
+    "locker": {
+     "value": "Locker room and bathhouse on site"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Notice of no-caddie time changes following winter round-segment operation"
+      }
+     ]
+    },
+    "recent_notice_text": "No-caddie time changes following winter round-segment operation",
+    "course_notes": "An 18-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 26.4 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "イーストヒルCC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Gyeongju-si Yangnam-myeon Oenam-ro 1377",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "慶州市"
+    },
+    "nearest_ic": {
+     "name": "王信IC（Wangsin）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "grass": {
+     "green": {
+      "value": "ベントグラス"
+     }
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• キャンセル・変更：ティーアップ3日前18:00まで（インターネット・モバイル）\n• 2日前：正規料金10%（48,000/64,000）＋1か月停止\n• 1日前：20%（96,000/128,000）＋3か月停止\n• 当日：30%（144,000/192,000）＋3か月停止"
+    },
+    "open_cycle": "14日前の月曜09:00、月〜日1週間分を先着順",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前：20%＋3か月停止"
+      },
+      {
+       "text": "2日前：正規料金10%＋1か月停止"
+      }
+     ],
+     "basis_text": [
+      "キャンセル・変更：ティーアップ3日前18:00まで"
+     ],
+     "penalty_text": [
+      "2日前：正規料金10%＋1か月停止",
+      "1日前：20%＋3か月停止"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "14日前の月曜日"
+      }
+     ],
+     "text": "14日前の月曜09:00、月〜日1週間分を先着順"
+    }
+   },
+   "ops": {
+    "marshal_caddie": {
+     "value": "キャディ・進行案内員を運営"
+    },
+    "locker": {
+     "value": "ロッカー室と浴場を運営"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "冬季部制運営に伴うキャディなし時間帯変更のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "冬季部制運営に伴うキャディなし時間帯変更",
+    "course_notes": "慶北慶州市にあるパブリック18ホールのゴルフ場です。最寄りICは王信ICで距離は約26.4kmです。"
+   }
+  }
  }
 }

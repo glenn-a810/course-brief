@@ -253,11 +253,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 60000,
+   "weekday_min": 55000,
    "weekend_min": 100000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%ED%81%B4%EB%9F%BD%EB%94%94%EB%B3%B4%EC%9D%80",
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 11월 24일 기준 시세예요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -597,5 +600,207 @@
   "facility": 0.2,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Club D Boeun",
+    "address": "386, Jangsokjungcho-ro, Boeun-eup, Boeun-gun, Chungcheongbuk-do",
+    "nearest_ic": {
+     "name": "Boeun IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Chungbuk"
+    }
+   },
+   "course": {
+    "course_names": "18 holes (par 72)",
+    "grass": {
+     "green": "Korean turf (zoysia)"
+    },
+    "kga": {
+     "nine_hole_courses": [
+      "East",
+      "West"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "180,000 won (October, weekday)",
+    "weekend_text": "200,000 won (October, weekend)",
+    "basis": "Per the official October rate sheet, per player, 18 holes (year not stated). Not the confirmed amount for a specific date.",
+    "cart": {
+     "text": "100,000 won per cart"
+    },
+    "caddie": {
+     "text": "150,000 won per team"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "course_notes": "An 18-hole public course in Boeun-eup (Club D brand). Bookings open at 09:00 on the Monday five weeks ahead."
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "No store or quick-service information. Only a \"same-day delivery nationwide\" note and freight courier service.",
+       "operating_status": "Operating normally",
+       "coverage": "Conditional",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Same (delivery nationwide; consultation separately).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancelling up to three days before on weekdays or four days before at weekends carries no penalty.",
+    "open_cycle": "Online bookings open every Monday at 09:00 for tee times five weeks ahead, closing at 23:59 the day before.",
+    "notes": "Online booking is one team per player per day, playing four to a team. For groups or same-day bookings contact the reservations desk."
+   },
+   "ops": {
+    "three_player": {
+     "value": "Playing as three is charged the four-player green fee."
+    },
+    "cart_type": {
+     "value": "Limousine carts are available at 150,000 won per cart."
+    },
+    "checkin": {
+     "value": "Arrive at least 40 minutes before your booked time and be on the cart 10 minutes before tee-off."
+    },
+    "dress": {
+     "value": "Jeans, collarless tops, revealing clothing, tracksuits and slippers are not allowed."
+    },
+    "pace": {
+     "value": "Deliberate slow play brings a three-month booking suspension."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "There is a restaurant."
+    },
+    "snack_bar": {
+     "value": "No snack house is operated on the course."
+    },
+    "proshop": {
+     "value": "There is a starter house and a pro shop."
+    },
+    "parking": {
+     "value": "Self-parking."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "クラブD報恩",
+    "address": "386, Jangsokjungcho-ro, Boeun-eup, Boeun-gun, Chungcheongbuk-do",
+    "nearest_ic": {
+     "name": "ポウンIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "忠北"
+    }
+   },
+   "course": {
+    "course_names": "18ホール（パー72）",
+    "grass": {
+     "green": "韓国芝（ゾイシア）"
+    },
+    "kga": {
+     "nine_hole_courses": [
+      "東",
+      "西"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "180,000ウォン（10月平日）",
+    "weekend_text": "200,000ウォン（10月週末）",
+    "basis": "公式10月料金表による1名・18ホール（適用年は未表記）。日付ごとの予約確定金額ではありません",
+    "cart": {
+     "text": "100,000ウォン／台"
+    },
+    "caddie": {
+     "text": "150,000ウォン／チーム"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "course_notes": "報恩邑にある18ホールの大衆制（クラブDブランド）です。5週間前の月曜09:00に予約がオープンします。"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」の表記と貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "coverage": "条件付き",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "同内容（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認",
+       "coverage": "条件付き"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前、週末4日前までのキャンセルは違約金なしです。",
+    "open_cycle": "インターネット予約は毎週月曜9時に5週間前のティータイムをオープンします。締切は該当日の前日23時59分です。",
+    "notes": "インターネットで1名につき1日1チームまで、1チーム4名でプレーします。団体や当日予約は予約室にお問い合わせください。"
+   },
+   "ops": {
+    "three_player": {
+     "value": "3名でラウンドすると4名分のグリーンフィを支払います。"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営しています。1台150,000ウォンです。"
+    },
+    "checkin": {
+     "value": "予約時刻の40分前までに到着し、ティーオフ10分前にカートに乗る必要があります。"
+    },
+    "dress": {
+     "value": "ジーンズ・襟なしの上着・露出の多い服装・トレーニングウェア・スリッパでは入場できません。"
+    },
+    "pace": {
+     "value": "故意に遅延すると3か月の予約停止です。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランがあります。"
+    },
+    "snack_bar": {
+     "value": "コース内の日陰小屋は運営していません。"
+    },
+    "proshop": {
+     "value": "スタートハウスとプロショップがあります。"
+    },
+    "parking": {
+     "value": "セルフ駐車。"
+    }
+   }
+  }
  }
 }

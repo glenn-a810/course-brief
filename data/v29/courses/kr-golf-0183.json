@@ -398,13 +398,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 209000,
-   "weekend_min": 209000,
-   "part1": null,
-   "part2": null,
+   "weekday_min": null,
+   "weekend_min": 199000,
+   "part1": "3.9만 ~ 30.9만",
+   "part2": "6.5만 ~ 29만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%BD%94%EB%A6%AC%EC%95%84cc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -821,5 +822,357 @@
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Korea Country Club",
+    "address": "579, Giheungdanji-ro, Idong-eup, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Dongtan IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "Lake, Challenge and Creek, 9 holes each",
+    "night_light": "Available",
+    "grass": {
+     "fairway": "Native grass, bentgrass",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "address": "784-7, Seo-ri, Idong-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Lake",
+      "Challenge",
+      "Creek"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Lake",
+       "course_name_2": "Challenge",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Challenge",
+       "course_name_2": "Creek",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      },
+      {
+       "course_name_1": "Creek",
+       "course_name_2": "Lake",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "caddie": {
+     "note": "Night green fee: Mon–Thu and Sun 75,000 won · Fri, Sat and holidays 95,000 won (no caddy at night) · night rounds under floodlights, no caddy at night"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Two-player play is not possible\n• Special and event offers apply only after an 18-hole round\n• Local resident discounts cannot be combined"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Bookings can be cancelled up to three days before; online and phone cancellations until 17:00.\n• If fewer than four players are registered, the four-player green fee is charged"
+    },
+    "open_cycle": "Bookings are accepted from three weeks before the play date."
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Night rounds run no-caddy."
+    },
+    "two_player": {
+     "value": "Two-player play is not allowed."
+    },
+    "five_player": {
+     "value": "Five-player play is also possible."
+    },
+    "cart_type": {
+     "value": "Limousine carts are available; personal carts cannot be used on no-caddy rounds, only electric carts."
+    },
+    "mat": {
+     "value": "Some tee boxes are matted."
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before tee-off."
+    },
+    "locker": {
+     "value": "Lockers are available."
+    },
+    "sauna": {
+     "value": "A sauna is available."
+    },
+    "dress": {
+     "value": "There is a separate dress code; please check with the course before booking."
+    },
+    "pace": {
+     "value": "Deliberate slow play means removal and a permanent ban on booking and entry."
+    },
+    "cart_limousine": {
+     "value": "The VIP cart is 120,000 won and the limousine cart 200,000 won."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "A restaurant and a snack house are operated."
+    },
+    "lodging": {
+     "value": "You can stay at the affiliated Gold Family Condo, which has 30 and 40 type rooms."
+    },
+    "night": {
+     "value": "Night rounds are offered."
+    },
+    "proshop": {
+     "value": "A pro shop is operated."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "コリアカントリークラブ",
+    "address": "579, Giheungdanji-ro, Idong-eup, Cheoin-gu, Yongin-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "トンタンIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "レイク・チャレンジ・クリーク 各9ホール",
+    "night_light": "営業中",
+    "grass": {
+     "fairway": "在来芝、ベントグラス",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "address": "784-7, Seo-ri, Idong-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "レイク",
+      "チャレンジ",
+      "クリーク"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "レイク",
+       "course_name_2": "チャレンジ",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "チャレンジ",
+       "course_name_2": "クリーク",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      },
+      {
+       "course_name_1": "クリーク",
+       "course_name_2": "レイク",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "fee": {
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "caddie": {
+     "note": "夜間グリーンフィ：月〜木・日75,000ウォン・金・土・祝日95,000ウォン（夜間はセルフ）・夜間ライト競技、夜間はセルフ"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2名で登録するとラウンドできません。\n• 特価・イベント商品は18ホールのラウンドを終えないと適用されません\n• 地域住民割引は併用できません"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "予約は3日前までキャンセルできます。インターネットと電話のキャンセルは17時までです。\n• 4名1チームで全員が登録されない場合は4名分のグリーンフィを支払います"
+    },
+    "open_cycle": "利用日の3週間前から予約できます。"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "夜間はセルフで運営します。"
+    },
+    "two_player": {
+     "value": "2名プレーはできません。"
+    },
+    "five_player": {
+     "value": "5名プレーも可能です。"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営しています。セルフラウンドでは個人カートは使えず、電動カートのみ利用します。"
+    },
+    "mat": {
+     "value": "一部のティーボックスをマットで運営します。"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前までに到着する必要があります。"
+    },
+    "locker": {
+     "value": "ロッカーを運営しています。"
+    },
+    "sauna": {
+     "value": "サウナを運営しています。"
+    },
+    "dress": {
+     "value": "ドレスコードが別にあります。予約前にゴルフ場にご確認ください。"
+    },
+    "pace": {
+     "value": "故意に遅延すると退場となり、予約・入場が永久停止されます。"
+    },
+    "cart_limousine": {
+     "value": "VIPカートは120,000ウォン、リムジンカートは200,000ウォンです。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "食堂と日陰小屋を運営しています。"
+    },
+    "lodging": {
+     "value": "系列のゴールドファミリーコンドに宿泊できます。30・40タイプの客室があります。"
+    },
+    "night": {
+     "value": "ナイターラウンドを運営しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
+    }
+   }
+  }
  }
 }

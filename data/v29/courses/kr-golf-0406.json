@@ -280,7 +280,17 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 220000,
+   "weekend_min": 280000,
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EC%A0%9C%EC%A3%BC%20%EB%B8%94%EB%9E%99%EC%8A%A4%ED%86%A4",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "1주 전까지 무료, 6일~1일 전 예약 1개월 정지, 당일·노쇼 2개월 정지. 예약실 064-795-2121(평일 9~17시)",
@@ -659,5 +669,325 @@
   "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Blackstone Jeju",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Jeju-si Hanchang-ro 925-122",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Jeju-si"
+    }
+   },
+   "course": {
+    "course_names": "Members-only North and South 18 holes + public East 9 holes",
+    "membership_type": "Members only + public",
+    "grass": {
+     "fairway": "Bentgrass",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Blackstone Jeju",
+     "nine_hole_courses": [
+      "North",
+      "South",
+      "East"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Members-only KRW 228,880 (Mon–Fri round 1) / public 9 holes KRW 98,500",
+    "weekend_text": "Members-only KRW 308,880 (Sun and public holidays), Friday round 2 KRW 268,880 / public 9 holes KRW 129,000",
+    "basis": "• Per person, taxes and dues of KRW 21,120 separate (KRW 250,000/290,000/330,000 including tax)\n• Members-only 9 holes KRW 130,380 (round 1 Mon–Fri) and KRW 179,880 (Sun and public holidays)\n• Posted 2026-09-11 to 12-13: weekdays KRW 215,000–231,000, weekends KRW 275,000–299,000",
+    "tax_included": "Separate (taxes and dues KRW 21,120)",
+    "cart": {
+     "text": "KRW 100,000 per cart (9 holes KRW 50,000), five players two carts KRW 200,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (two caddies for five players)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Free up to 1 week before, a 1-month booking suspension for cancellations 6 days to 1 day before and a 2-month suspension on the day or for a no-show. Reservations office 064-795-2121 (weekdays 9–17)",
+    "open_cycle": "Bookings from eight weeks before the day of use",
+    "notes": "Designated caddies abolished (assigned by rotation from 2021-08-01). Five-player rounds within 2 hours for 9 holes",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Cancellation 6 days to 1 day before means a 1-month suspension"
+      }
+     ],
+     "penalty_text": [
+      "Cancellation 6 days to 1 day before means a 1-month suspension"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8 weeks before"
+      }
+     ],
+     "text": "Bookings from eight weeks before the day of use"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Two players are possible on weekdays when accompanied by a full member's family"
+    },
+    "five_player": {
+     "value": "Available (with a full member, two caddies and two carts)"
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off; ready at the start and cart 15 minutes before"
+    },
+    "locker": {
+     "value": "Premium locker room + large sauna"
+    },
+    "dress": {
+     "value": "No separate dress code; neat clothing in keeping with the club's atmosphere is recommended"
+    },
+    "pace": {
+     "value": "Removal where delay or non-cooperation seriously obstructs the following team's play"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range + putting practice green + approach practice area"
+    },
+    "food": {
+     "value": "Korean and Western restaurant (in the members-only clubhouse)"
+    },
+    "locker_sauna": {
+     "value": "Premium locker room + large sauna"
+    },
+    "lodging": {
+     "value": "Golf tel (55-pyeong rooms discounted); villas 182 m² KRW 1,000,000 and 264 m² KRW 1,500,000"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "KRW 80,000 for 18 holes / KRW 50,000 for 9 holes",
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Last season's winter closure was 1/26–1/29",
+    "course_notes": "Gently sloping Gotjawal mid-mountain terrain at an average elevation of 250 m, so little risk of fog or wind. The forecast for Jeju-si may differ from actual weather. When Chinese players enter, two caddies and two carts per team are mandatory."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ブラックストーン済州",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Jeju-si Hanchang-ro 925-122",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "済州市"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップNorth・South 18ホール＋パブリックEast 9ホール",
+    "membership_type": "メンバーシップ＋パブリック",
+    "grass": {
+     "fairway": "ベントグラス",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "ブラックストーン済州",
+     "nine_hole_courses": [
+      "北",
+      "南",
+      "東"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "メンバーシップ228,880ウォン（月〜金1部）／パブリック9ホール98,500ウォン",
+    "weekend_text": "メンバーシップ308,880ウォン（日・祝日）、金2部268,880ウォン／パブリック9ホール129,000ウォン",
+    "basis": "• 1人基準、諸税21,120ウォン別途（税込の場合250,000／290,000／330,000ウォン）\n• メンバーシップ9ホール130,380ウォン（月〜金1部）・179,880ウォン（日・祝日）\n• 2026-09-11〜12-13の掲載は平日215,000〜231,000ウォン・週末275,000〜299,000ウォン",
+    "tax_included": "別途（諸税21,120ウォン）",
+    "cart": {
+     "text": "1台100,000ウォン（9ホール50,000ウォン）、5名2台200,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（5名はキャディ2名）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "1週間前まで無料、6日〜1日前の予約キャンセルは1か月停止、当日・ノーショーは2か月停止。予約室064-795-2121（平日9〜17時）",
+    "open_cycle": "利用日の8週間前から予約",
+    "notes": "キャディ指定廃止（2021-08-01〜順番配置）。5人プレーは9ホール2時間以内",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "6日〜1日前の予約キャンセルは1か月停止"
+      }
+     ],
+     "penalty_text": [
+      "6日〜1日前の予約キャンセルは1か月停止"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8週間前"
+      }
+     ],
+     "text": "利用日の8週間前から予約"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "正会員の家族と同伴すれば平日は2名も可能"
+    },
+    "five_player": {
+     "value": "可能（正会員同伴、キャディ2名・カート2台）"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前到着、15分前にスタート・カート待機"
+    },
+    "locker": {
+     "value": "プレミアムロッカールーム＋大型サウナ"
+    },
+    "dress": {
+     "value": "別途のドレスコードはなく、クラブの雰囲気に合った端正な服装を推奨します"
+    },
+    "pace": {
+     "value": "進行遅延や非協力で後続組のプレーに大きな支障をきたす場合は退場措置"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ＋パッティング練習場＋アプローチ練習場"
+    },
+    "food": {
+     "value": "韓国料理・洋食レストラン（メンバー制クラブハウス内）"
+    },
+    "locker_sauna": {
+     "value": "プレミアムロッカー室＋大型サウナ"
+    },
+    "lodging": {
+     "value": "ゴルフテル（55坪型割引）、ヴィラ182㎡1,000,000ウォン・264㎡1,500,000ウォン"
+    },
+    "proshop": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "18ホール 80,000ウォン／9ホール 50,000ウォン",
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "前シーズンの冬季休場は1/26〜1/29",
+    "course_notes": "平均標高250mの中山間ゴツァワル地帯の緩やかな地形で、霧・風のリスクが少ないです。済州市の予報と実際の気象が異なる場合があります。中国人入場時は1組に2キャディ・2カートが義務です。"
+   }
+  }
  }
 }

@@ -206,9 +206,12 @@
   "market": {
    "weekday_min": 70000,
    "weekend_min": 85000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EB%B0%80%EC%96%91%EC%97%90%EC%8A%A4%ED%8C%8C%ED%81%AC",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
+   "checked_at": "2026-11-29"
   },
   "checked_at": "2026-11-29"
  },
@@ -507,5 +510,195 @@
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Miryang S Park Golf Resort",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Milyang-si Danjang-myeon Milol-ri 889",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Miryang-si"
+    },
+    "nearest_ic": {
+     "name": "Miryang IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes (par 72)",
+    "membership_type": "Public",
+    "grass": {
+     "fairway": "Korean zoysia"
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 140,000–190,000 (November, including the 06:00 round 1 discount)",
+    "weekend_text": "KRW 210,000–240,000 (November Sat, Sun and public holidays)",
+    "basis": "• Per person, 18 holes, per the November notice: base rate weekdays KRW 190,000 and weekends KRW 240,000\n• With the early round 1 discount (06:00 slot) weekdays from KRW 140,000\n• Four players as a rule (the four-player rate applies even with fewer)",
+    "cart": {
+     "text": "KRW 100,000 per team (electric cart, 4 players)"
+    },
+    "caddie": {
+     "text": "4 bags KRW 150,000 / 5 bags KRW 200,000 (per team)"
+    },
+    "note": "• Mountain and valley 18-hole resort in Danjang-myeon\n• Some introduction pages list it as a 'park golf course', but it is a regular 18-hole course (S Park CC)\n• Settlement by hole if rain stops play",
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Opens 09:00 Monday two weeks before (Monday to Friday) and 09:00 Tuesday two weeks before (Saturday to Sunday)",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday two weeks before"
+      },
+      {
+       "text": "Tuesday two weeks before"
+      }
+     ],
+     "text": "Opens 09:00 Monday two weeks before (Monday to Friday) and 09:00 Tuesday two weeks before (Saturday to Sunday)"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Four players as a rule, and the four-player rate applies even with fewer"
+    },
+    "five_player": {
+     "value": "Available — for five-player rounds two caddies are assigned (KRW 200,000 per team for five bags)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "November green fees KRW 140,000–190,000 on weekdays and KRW 210,000–240,000 at weekends",
+    "course_notes": "Close to flat, so little elevation burden and easy walking. Fairways are wide but the rough is long, and each hole divides by bunkers and hazards. Some tee boxes are mats.",
+    "alert": {
+     "summary": "Normal operation in January too — temporary closure when it snows",
+     "detail": "From March to April, during turf growth, some courses operate on rotation, and the course closes temporarily when it snows."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "密陽エスパークゴルフリゾート",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Milyang-si Danjang-myeon Milol-ri 889",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "密陽市"
+    },
+    "nearest_ic": {
+     "name": "密陽IC（Miryang）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール（パー72）",
+    "membership_type": "パブリック",
+    "grass": {
+     "fairway": "コウライ芝"
+    }
+   },
+   "fee": {
+    "weekday_text": "140,000〜190,000ウォン（11月、06時台1部割引込み）",
+    "weekend_text": "210,000〜240,000ウォン（11月の土・日・祝日）",
+    "basis": "• 1人・18ホール、11月の告知基準 基準料金 平日190,000ウォン・週末240,000ウォン\n• 早朝1部（06時台）割引適用時 平日140,000ウォン台\n• 4人プレー原則（不足時も4人料金）",
+    "cart": {
+     "text": "100,000ウォン／組（電動カート4名基準）"
+    },
+    "caddie": {
+     "text": "4バッグ150,000ウォン／5バッグ200,000ウォン（組あたり）"
+    },
+    "note": "• 丹場面の山岳・渓谷型18ホールリゾート\n• 一部の紹介ページは「パークゴルフ場」と表記していますが、実際は正規18ホールのゴルフ場（エスパークCC）\n• 雨天でホールアウトできない場合はホール別精算",
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "open_cycle": "2週間前の月曜午前9時に開放（月〜金曜）、2週間前の火曜午前9時に開放（土〜日曜）",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前の月曜日"
+      },
+      {
+       "text": "2週間前の火曜日"
+      }
+     ],
+     "text": "2週間前の月曜午前9時に開放（月〜金曜）、2週間前の火曜午前9時に開放（土〜日曜）"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "4名が原則で、人数が足りなくても4人料金を適用"
+    },
+    "five_player": {
+     "value": "可能 — 5人プレーならキャディ2名を配置（5バッグ200,000ウォン／組）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "11月のグリーンフィーは平日140,000〜190,000ウォン・週末210,000〜240,000ウォン",
+    "course_notes": "平地型に近く高低差の負担が少なく歩きやすいです。フェアウェイは広いですがラフが長く、ホールごとにバンカー・ハザードで攻め方が分かれます。一部ホールのティーボックスはマットで運営しています。",
+    "alert": {
+     "summary": "1月も通常営業です — 降雪時は臨時休場します",
+     "detail": "3〜4月の芝生育期には一部コースをローテーション運営し、降雪時は臨時休場します。"
+    }
+   }
+  }
  }
 }

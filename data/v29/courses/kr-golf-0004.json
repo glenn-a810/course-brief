@@ -279,13 +279,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 100000.0,
+   "weekday_min": 90000,
    "weekend_min": null,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%A5%B4%EC%98%A4%EB%84%A4%EB%9C%A8cc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "주중은 티픽골프장이 집계한 최근 관측 최저가이고, 주말은 아직 올라온 티가 없어요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 145000,
@@ -733,5 +734,225 @@
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Le Honneur CC",
+    "type": "Public course",
+    "address": "819-126, Osan-ro, Osan-myeon, Gokseong-gun, Jeonnam-Gwangju Integrated Special City",
+    "region": {
+     "sido_name": "Jeonnam-Gwangju Integrated Special City",
+     "sigungu_name": "Gokseong-gun",
+     "sido_short": "Jeonnam"
+    },
+    "nearest_ic": {
+     "name": "Okgwa IC"
+    },
+    "holes_note": "Registered (ministry) 9 holes, collected 18 holes — a difference in labelling between the register and the collection sources (Teepick, surveys). The registered 9 holes are treated as authoritative and master.holes is used for counts. Whether a complex site is combined is undecided."
+   },
+   "course": {
+    "membership_type": "Public course",
+    "holes_note": "Registered (ministry) 9 holes, collected 18 holes — a difference in labelling between the register and the collection sources (Teepick, surveys). The registered 9 holes are treated as authoritative and master.holes is used for counts. Whether a complex site is combined is undecided.",
+    "kga": {
+     "nine_hole_courses": [
+      "Out",
+      "In"
+     ]
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "Green fee (per player)",
+       "value": "KRW 145,000"
+      },
+      {
+       "section": "Green fee (per player)",
+       "value": "KRW 185,000"
+      },
+      {
+       "section": "Standard cart",
+       "value": "KRW 100,000"
+      },
+      {
+       "section": "Limousine cart",
+       "value": "KRW 200,000"
+      },
+      {
+       "section": "Caddie fee",
+       "value": "KRW 150,000"
+      },
+      {
+       "section": "Category",
+       "value": "KRW 300,000"
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick booking · Teepick Golf"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Opens daily from 09:00 four weeks before the booking date, one date at a time (first come, first served; one team per person per day)",
+    "cancel_policy": {
+     "value": "• Free cancellation: by 17:00 on weekdays 5 days ahead and weekends 7 days ahead\n• After that a booking suspension applies: from 4 days ahead on weekdays, 1 month to 1 year\n• Penalties after that: 10% two days ahead, 20% one day ahead, 30% on the day"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "20% one day ahead"
+      },
+      {
+       "text": "Penalties after that: 10% two days ahead"
+      },
+      {
+       "text": "After that a booking suspension applies: weekdays from 4 days ahead, 1 month to 1 year"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "Book on a four-player basis"
+    },
+    "cart_type": {
+     "value": "Limousine carts offered"
+    },
+    "dress": {
+     "value": "Dress code applies"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Dining available"
+    },
+    "locker_sauna": {
+     "value": "Sauna available"
+    },
+    "lodging": {
+     "value": "Accommodation available"
+    }
+   },
+   "briefing": {
+    "unconfirmed": [
+     "Cancellation and penalty rules",
+     "Check-in",
+     "Pace of play",
+     "Restaurant",
+     "Closure days"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ルオネッCC",
+    "type": "大衆制",
+    "address": "全南光州統合特別市 Gokseong-gun Osan-myeon Osan-ro 819-126",
+    "region": {
+     "sido_name": "全南光州統合特別市",
+     "sigungu_name": "谷城郡",
+     "sido_short": "全南"
+    },
+    "nearest_ic": {
+     "name": "Okgwa IC"
+    },
+    "holes_note": "登録（文化体育観光部）9ホール・収集18ホール — 登録基準と収集先（ティーピック・調査）の表記の違いです。登録9ホールを正本とし、集計にはmaster.holesを使用。複合団地の合算可否は未確定。"
+   },
+   "course": {
+    "membership_type": "大衆制",
+    "holes_note": "登録（文化体育観光部）9ホール・収集18ホール — 登録基準と収集先（ティーピック・調査）の表記の違いです。登録9ホールを正本とし、集計にはmaster.holesを使用。複合団地の合算可否は未確定。",
+    "kga": {
+     "nine_hole_courses": [
+      "Out",
+      "In"
+     ]
+    }
+   },
+   "fee": {
+    "official_table": {
+     "rows": [
+      {
+       "section": "グリーンフィ（1名）",
+       "value": "145,000ウォン"
+      },
+      {
+       "section": "グリーンフィ（1名）",
+       "value": "185,000ウォン"
+      },
+      {
+       "section": "一般カート",
+       "value": "100,000ウォン"
+      },
+      {
+       "section": "リムジンカート",
+       "value": "200,000ウォン"
+      },
+      {
+       "section": "キャディフィ",
+       "value": "150,000ウォン"
+      },
+      {
+       "section": "区分",
+       "value": "300,000ウォン"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピック予約・ティーピックゴルフ"
+    }
+   },
+   "cancel": {
+    "open_cycle": "予約日基準4週前の午前09:00から毎日1日ずつオープン（先着順、1人1日1チームまで）",
+    "cancel_policy": {
+     "value": "• 違約なしでキャンセル可能：平日5日前・週末7日前の17時まで\n• それ以降は予約停止：平日4日前から1か月〜1年\n• その後の違約金：2日前10％、1日前20％、当日30％"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前20％"
+      },
+      {
+       "text": "その後の違約金：2日前10％"
+      },
+      {
+       "text": "それ以降は予約停止です：平日4日前から1か月〜1年"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "4名を基準に予約"
+    },
+    "cart_type": {
+     "value": "リムジンカートを運営"
+    },
+    "dress": {
+     "value": "服装規定があります"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "食堂あり"
+    },
+    "locker_sauna": {
+     "value": "サウナあり"
+    },
+    "lodging": {
+     "value": "宿泊施設あり"
+    }
+   },
+   "briefing": {
+    "unconfirmed": [
+     "キャンセル・違約規程",
+     "チェックイン",
+     "進行時間",
+     "食堂",
+     "休場日"
+    ]
+   }
+  }
  }
 }

@@ -188,9 +188,12 @@
   "market": {
    "weekday_min": 210000,
    "weekend_min": 280000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k388",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -510,5 +513,323 @@
   "facility": 0.7,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Teddy Valley",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Hanchang-ro 365",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    },
+    "nearest_ic": {
+     "name": "Donggwang IC"
+    }
+   },
+   "course": {
+    "membership_type": "Members only",
+    "night_light": "Back-nine lights operate in the summer season (third round, July–August)",
+    "grass": {
+     "fairway": "Bermudagrass + ryegrass",
+     "green": "Bermudagrass + ryegrass"
+    },
+    "kga": {
+     "name": "Teddy Valley",
+     "nine_hole_courses": [
+      "Teddy",
+      "Valley"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 220,000 (Monday to Friday round 1)",
+    "weekend_text": "KRW 290,000 (Friday round 2 to Sunday and statutory public holidays)",
+    "basis": "Per person, 18 holes, non-member, year-round rate. For the 2026-09 to 12 season KRW 205,000/275,000 (by time slot)",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (third round varies July–August)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Up to 4 days before (members) and 7 days before (non-members) the intended date",
+    "open_cycle": "Phone 064-793-1201~02, fax 064-793-1108~09",
+    "notes": "Two-round system (round 1 07:00–09:00 / 11:30–13:30, changing with sunrise and sunset), 7-minute intervals, open year-round",
+    "parsed_cancel": {
+     "basis_text": [
+      "Up to 4 days before and up to 7 days before the intended date",
+      "Up to 4 days before and up to 7 days before the intended date"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Not possible"
+    },
+    "two_player": {
+     "value": "Not possible"
+    },
+    "three_player": {
+     "value": "Not possible (every day, Sunday to Saturday)"
+    },
+    "five_player": {
+     "value": "Not possible"
+    },
+    "cart_entry": {
+     "value": "Available"
+    },
+    "sauna": {
+     "value": "Available (for golf guests after 11:00 only)"
+    },
+    "dress": {
+     "value": "Not available in jeans, collarless tops or very revealing clothing"
+    }
+   },
+   "facilities": {
+    "indoor_range": {
+     "value": "Indoor practice range on site"
+    },
+    "food": {
+     "value": "Restaurant on site"
+    },
+    "snack_bar": {
+     "value": "Start house and snack bar"
+    },
+    "lodging": {
+     "value": "Teddy Valley Hotel (deluxe twin and more)"
+    },
+    "other": {
+     "value": "Pro shop, seminar room and water play facilities; dress code prohibits jeans, collarless tops and excessive exposure"
+    },
+    "night": {
+     "value": "Back-nine lights in the summer season (third round, July–August)"
+    },
+    "closed_days": {
+     "value": "Open year-round (except advance closures in bad weather)"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set KRW 50,000",
+    "shoes": "None (no rental shoes)",
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The 2025–26 season operates year-round",
+    "course_notes": "The course is 5,999 m long on Gotjawal forest terrain. Bad-weather settlement is: holes 1–2 green fee with cart free and caddie KRW 40,000, holes 3–9 cart KRW 50,000 and caddie KRW 80,000, holes 10–18 KRW 100,000 and KRW 150,000. At an average elevation of 190 m there is little fog, wind or rain, so it can be played in all seasons. It sits on Pyeonghwa-ro, 30 minutes from the airport and 7 minutes from Jungmun."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "テディバレー",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Hanchang-ro 365",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    },
+    "nearest_ic": {
+     "name": "東光IC（Donggwang）"
+    }
+   },
+   "course": {
+    "membership_type": "メンバーシップ",
+    "night_light": "夏季シーズンに後半9ホールのライトを実施（3部、7〜8月）",
+    "grass": {
+     "fairway": "バミューダグラス＋ライグラス",
+     "green": "バミューダグラス＋ライグラス"
+    },
+    "kga": {
+     "name": "テディバレー",
+     "nine_hole_courses": [
+      "テディ",
+      "バレー"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "220,000ウォン（月〜金1部）",
+    "weekend_text": "290,000ウォン（金2部〜日・法定祝日）",
+    "basis": "1人・18ホール・ビジターの通年料金。2026年9〜12月シーズンは205,000/275,000ウォン（時間帯別）",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（3部は7〜8月に変動）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "利用予定日4日前（会員）・7日前（ビジター）まで",
+    "open_cycle": "電話064-793-1201〜02、FAX 064-793-1108〜09",
+    "notes": "2部制（1部07:00〜09:00／11:30〜13:30、日の出・日の入りにより変更）、7分間隔、年中無休",
+    "parsed_cancel": {
+     "basis_text": [
+      "利用予定日4日前・7日前まで",
+      "利用予定日4日前・7日前まで"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "不可"
+    },
+    "two_player": {
+     "value": "不可"
+    },
+    "three_player": {
+     "value": "不可（日〜土の全日）"
+    },
+    "five_player": {
+     "value": "不可"
+    },
+    "cart_entry": {
+     "value": "可能"
+    },
+    "sauna": {
+     "value": "あり（11時以降のゴルフ利用客に限り利用）"
+    },
+    "dress": {
+     "value": "ジーンズ・襟なしシャツ・露出の多い服装では利用できません"
+    }
+   },
+   "facilities": {
+    "indoor_range": {
+     "value": "屋内練習場を運営"
+    },
+    "food": {
+     "value": "レストランを運営"
+    },
+    "snack_bar": {
+     "value": "スタートハウス・売店"
+    },
+    "lodging": {
+     "value": "テディバレーホテル（デラックスツインなど）"
+    },
+    "other": {
+     "value": "プロショップ・セミナー室・水遊び施設があり、ジーンズ・襟なしシャツ・過度な露出は不可というドレスコードがあります"
+    },
+    "night": {
+     "value": "夏季シーズンに後半9ホールのライトを実施（3部、7〜8月）"
+    },
+    "closed_days": {
+     "value": "年中無休（悪天候時の事前休場を除く）"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "フルセット 50,000ウォン",
+    "shoes": "なし（レンタルシューズ未実施）",
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2025-26シーズンは年中無休で運営します",
+    "course_notes": "全長は5,999mでゴツァワル（ゴッチャワル）の森の地形です。悪天候時の精算は1〜2ホールがグリーンフィー・カート無料／キャディ40,000ウォン、3〜9ホールがカート50,000ウォン・キャディ80,000ウォン、10〜18ホールが100,000ウォン・150,000ウォンです。平均標高190mの低い位置にあり霧・風・雨の影響が少なく、四季を通じてラウンドできます。平和路沿いで空港まで30分・中文まで7分です。"
+   }
+  }
  }
 }

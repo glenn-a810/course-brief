@@ -155,7 +155,17 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 70000,
+   "weekend_min": 90000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k404",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": "주중 3일 전·주말 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요",
@@ -501,5 +511,269 @@
   "facility": 0.4,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Miryang Nobel Country Club",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Milyang-si Danjang-myeon Danjang-ro 946",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Miryang-si"
+    },
+    "nearest_ic": {
+     "name": "Miryang IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes, par 72",
+    "membership_type": "Public",
+    "night_light": "Open for night rounds",
+    "kga": {
+     "name": "Miryang Nobel"
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 170,000 (non-member, 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 210,000 (Sat, Sun and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancelling by internet or phone by 17:00 three days before on weekdays and four days before at weekends carries no penalty",
+    "open_cycle": "Weekdays from 10:00 three weeks before on Monday, weekends and public holidays from 10:00 two weeks before on Tuesday (internet 10:00, phone 14:00)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Cancelling by internet or phone by 17:00 three days before on weekdays and four days before at weekends carries no penalty"
+      },
+      {
+       "text": "Cancelling by internet or phone by 17:00 three days before on weekdays and four days before at weekends carries no penalty"
+      }
+     ],
+     "penalty_text": [
+      "Cancelling by internet or phone by 17:00 three days before on weekdays and four days before at weekends carries no penalty",
+      "Cancelling by internet or phone by 17:00 three days before on weekdays and four days before at weekends carries no penalty"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday three weeks before"
+      },
+      {
+       "text": "Tuesday two weeks before"
+      }
+     ],
+     "text": "Weekdays from 10:00 three weeks before on Monday, weekends and public holidays from 10:00 two weeks before on Tuesday (internet 10:00, phone 14:00)"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No caddie at certain times and on certain courses — third round"
+    },
+    "two_player": {
+     "value": "No caddie (self round) two-player play allowed"
+    },
+    "three_player": {
+     "value": "No caddie (self round) three-player play allowed"
+    },
+    "five_player": {
+     "value": "Five-player rounds are difficult under the third-round no-caddie conditions"
+    },
+    "sauna": {
+     "value": "Available · sauna also on site (no separate service charge to staff)"
+    },
+    "pace": {
+     "value": "If more than one hole behind the group ahead, two requests to catch up; if it continues, jump behind the group ahead (hole jump if play is obstructed with 60+ on nine holes)"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant on site (meals and drinks served)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "night": {
+     "value": "Available"
+    },
+    "closed_days": {
+     "value": "Winter closure: regular winter shutdown (schedule announced separately)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Closed in winter (schedule announced separately)",
+    "course_notes": "18 mountainous holes arranged in terraces; reviews say the fairways are narrow and the course is short, so accuracy matters"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "密陽ノーベルカントリークラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Milyang-si Danjang-myeon Danjang-ro 946",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "密陽市"
+    },
+    "nearest_ic": {
+     "name": "密陽IC（Miryang）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール、パー72",
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドを実施",
+    "kga": {
+     "name": "密陽ノーベル"
+    }
+   },
+   "fee": {
+    "weekday_text": "170,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "210,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "cart": {
+     "text": "100,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前17:00までにインターネット・電話でキャンセルすれば違約はありません",
+    "open_cycle": "平日は3週間前の月曜10:00、週末・祝日は2週間前の火曜10:00から（インターネット10:00・電話14:00）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "平日3日前・週末4日前17:00までにインターネット・電話でキャンセルすれば違約はありません"
+      },
+      {
+       "text": "平日3日前・週末4日前17:00までにインターネット・電話でキャンセルすれば違約はありません"
+      }
+     ],
+     "penalty_text": [
+      "平日3日前・週末4日前17:00までにインターネット・電話でキャンセルすれば違約はありません",
+      "平日3日前・週末4日前17:00までにインターネット・電話でキャンセルすれば違約はありません"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前の月曜日"
+      },
+      {
+       "text": "2週間前の火曜日"
+      }
+     ],
+     "text": "平日は3週間前の月曜10:00、週末・祝日は2週間前の火曜10:00から（インターネット10:00・電話14:00）"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "一部の時間・コースのみキャディなし — 3部"
+    },
+    "two_player": {
+     "value": "キャディなし（セルフラウンド）2人プレー可"
+    },
+    "three_player": {
+     "value": "キャディなし（セルフラウンド）3人プレー可"
+    },
+    "five_player": {
+     "value": "3部のキャディなし条件では5人プレーは難しいです"
+    },
+    "sauna": {
+     "value": "あり・サウナもあり（スタッフへの別途サービス料はありません）"
+    },
+    "pace": {
+     "value": "前組と1ホール以上差がついた場合は2回の是正要求、改善されない場合は前組の後ろへジャンプ（9ホール60打以上で進行を妨げる場合はホールジャンプ）"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランを運営（食事・飲み物を提供）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "night": {
+     "value": "あり"
+    },
+    "closed_days": {
+     "value": "冬季クローズ：冬季の定期休場（日程は別途お知らせ）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "冬季は休場します（日程は別途告知）",
+    "course_notes": "階段状に配置された山岳型18ホールで、フェアウェイが狭く全長が短いため正確性が重要という評価です"
+   }
+  }
  }
 }

@@ -156,11 +156,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 309000,
-   "weekend_min": 329000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 85000,
+   "weekend_min": 105000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k244",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -459,5 +462,239 @@
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Adelscott Country Club",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Hapcheon-gun Gaya-myeon Gajogaya-ro 1916-35",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Hapcheon-gun"
+    },
+    "nearest_ic": {
+     "name": "Gajo IC"
+    }
+   },
+   "course": {
+    "course_names": "Mountain, Hill and Lake 9 holes each (par 108)",
+    "membership_type": "Public",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": {
+      "value": "Bentgrass"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 150,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 180,000 (Saturday, Sunday and public holidays)",
+    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "cart": {
+     "text": "KRW 80,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (4 players)"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Online bookings all open every Monday at 10:00 for Monday to Sunday three weeks later. Phone bookings from Monday 11:00",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday three weeks later"
+      }
+     ],
+     "text": "Online bookings all open every Monday at 10:00 for Monday to Sunday three weeks later. Phone bookings from Monday 11:00"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Self rounds available"
+    },
+    "two_player": {
+     "value": "Available — operated as rounds of three or fewer (two or three players)"
+    },
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "Pro shop"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Hot winter challenge"
+      },
+      {
+       "title": "December green fee notice"
+      },
+      {
+       "title": "Autumn leaf photo contest"
+      },
+      {
+       "title": "2027 consecutive-group recruitment"
+      },
+      {
+       "title": "November green fee notice"
+      }
+     ]
+    },
+    "recent_notice_text": "The winter challenge event (12/14–2/28) offers two-day 36-hole packages at KRW 220,000 Sunday to Thursday, KRW 240,000 Friday to Saturday and KRW 260,000 Saturday to Sunday, with 45 holes at KRW 280,000–320,000 and 54 holes at KRW 340,000–380,000 (green fee, cart fee, lodging and breakfast included)\n• Stays of two days or more include free breakfast, and no-caddie and two-player rounds are available. Discounts cannot be combined\n• December green fee notice\n• 2027 consecutive-group recruitment",
+    "course_notes": "Opened in September 2007. The height differences between tee, fairway and green are designed at eye level, and the whole course looks down from the clubhouse in the centre. There are no blind greens, so players can choose an approach route suited to their ability"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "アデルスコットカントリークラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Hapcheon-gun Gaya-myeon Gajogaya-ro 1916-35",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "陜川郡"
+    },
+    "nearest_ic": {
+     "name": "加祚IC（Gajo）"
+    }
+   },
+   "course": {
+    "course_names": "マウンテン・ヒル・レイク 各9ホール（パー108）",
+    "membership_type": "パブリック",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": {
+      "value": "ベントグラス"
+     }
+    }
+   },
+   "fee": {
+    "weekday_text": "150,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "180,000ウォン（土・日・祝日）",
+    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "cart": {
+     "text": "80,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（4名基準）"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "open_cycle": "毎週月曜10時にインターネット予約を一括開放、3週間後の月曜〜日曜の予約受付。電話予約は月曜11時から",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間後の月曜日"
+      }
+     ],
+     "text": "毎週月曜10時にインターネット予約を一括開放、3週間後の月曜〜日曜の予約受付。電話予約は月曜11時から"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフラウンドが可能"
+    },
+    "two_player": {
+     "value": "可能 — 3名以下（2〜3名）のラウンドで運営"
+    },
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "プロショップ"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "ホットな冬季チャレンジ"
+      },
+      {
+       "title": "12月のグリーンフィー案内"
+      },
+      {
+       "title": "紅葉写真コンテスト"
+      },
+      {
+       "title": "2027連続団体募集"
+      },
+      {
+       "title": "11月のグリーンフィー案内"
+      }
+     ]
+    },
+    "recent_notice_text": "冬季チャレンジイベント（12/14〜2/28）は1泊2日36ホールパッケージが日〜木22万・金〜土24万・土〜日26万ウォン、45ホール28万〜32万・54ホール34万〜38万ウォンです（グリーンフィー・カート代・宿泊・朝食込み）\n• 2日以上なら朝食が無料で、キャディなし・2人プレーも可能です。割引の重複はできません\n• 12月のグリーンフィー案内\n• 2027連続団体募集",
+    "course_notes": "2007年9月開場。ティ・フェアウェイ・グリーンの高低差を目の高さに合わせて設計し、コース中央のクラブハウスから全景を見下ろせます。ブラインドグリーンがなく、技量に応じて攻めのルートを選べるように造成されています"
+   }
+  }
  }
 }

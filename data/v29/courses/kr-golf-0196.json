@@ -299,13 +299,14 @@
   "sources": [],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 120000,
+   "weekend_min": 230000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EC%82%AC%EC%9A%B0%EC%8A%A4%EC%8A%A4%ED%94%84%EB%A7%81%EC%8A%A4",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(예약 채널 최저가)",
+   "url": "https://inwon.kr/c/k2",
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -673,5 +674,217 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "South Springs CC",
+    "address": "64, Gongwon-ro, Moga-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Icheon IC"
+    },
+    "type": "Public course",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "Lake and Mountain, 9 holes each",
+    "kga": {
+     "address": "64, Gongwon-ro, Moga-myeon, Icheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "Lake",
+      "Mountain"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Lake",
+       "course_name_2": "Mountain",
+       "tees": [
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        },
+        {
+         "gender": "Men"
+        },
+        {
+         "gender": "Women"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Rates at every tee time require course membership (without it the on-site regular rate applies)\n• Please wait in the plaza 15 minutes before tee-off\n• Outside food and alcohol cannot be brought in"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Excluding the play date, cancellation is accepted until 17:00 four days before on weekdays and seven days before at weekends; after 17:00 it counts as a one-day-before cancellation.\n• Weekday penalties: three days before, one month; two days, two months (10%); one day, three months (20%)\n• Weekends: four to six days before, one month; two to three days, three months (10%); one day, six months (20%); same day or no-show, permanent suspension (30%)"
+    },
+    "open_cycle": "Bookings open at 09:00 on the Monday four weeks before the play date and close at 17:00 the day before."
+   },
+   "ops": {
+    "three_player": {
+     "value": "Three-player play is also possible."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "There is a restaurant."
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "Inwon (lowest on booking channels)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "サウススプリングスCC",
+    "address": "64, Gongwon-ro, Moga-myeon, Icheon-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "イチョンIC"
+    },
+    "type": "パブリック",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "レイク・マウンテン 各9ホール",
+    "kga": {
+     "address": "64, Gongwon-ro, Moga-myeon, Icheon-si, Gyeonggi-do",
+     "nine_hole_courses": [
+      "レイク",
+      "マウンテン"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "レイク",
+       "course_name_2": "マウンテン",
+       "tees": [
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        },
+        {
+         "gender": "男性"
+        },
+        {
+         "gender": "女性"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "全時間帯でゴルフ場の会員登録が条件の料金です（未登録は現地の通常料金）。\n• ティーオフ15分前まで広場でお待ちください\n• 外部の飲食物・酒類は持ち込めません"
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "プレー日を除いて平日は4日前17時まで、週末は7日前17時までキャンセルできます。17時を過ぎると1日前のキャンセルとして扱います。\n• 平日の違約は3日前1か月、2日前2か月（10%）、1日前3か月（20%）です\n• 週末は4〜6日前1か月、2〜3日前3か月（10%）、1日前6か月（20%）、当日・ノーショーは永久停止（30%）です"
+    },
+    "open_cycle": "利用日の4週間前の月曜午前9時に予約をオープンし、締切は利用日の前日17時です。"
+   },
+   "ops": {
+    "three_player": {
+     "value": "3名プレーも可能です。"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストランがあります。"
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "インワン（予約チャネル最安値）"
+    }
+   }
+  }
  }
 }

@@ -258,13 +258,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 230000.0,
+   "weekday_min": 230000,
    "weekend_min": null,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%82%A8%EC%84%9C%EC%9A%B8",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "note": "주중은 티픽골프장이 집계한 최근 관측 최저가이고, 주말은 아직 올라온 티가 없어요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -654,5 +655,183 @@
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Namseoul Country Club",
+    "type": "Membership",
+    "address": "161, Pangyo-baekhyeon-ro, Bundang-gu, Seongnam-si, Gyeonggi-do",
+    "region": {
+     "sido_name": "Gyeonggi-do",
+     "sigungu_name": "Seongnam-si Bundang-gu",
+     "sido_short": "Gyeonggi"
+    },
+    "nearest_ic": {
+     "name": "Seopangyo IC"
+    }
+   },
+   "course": {
+    "course_names": "OUT, IN 9 holes each",
+    "membership_type": "Membership",
+    "grass": {
+     "fairway": "Zoysia japonica",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "nine_hole_courses": [
+      "OUT",
+      "IN"
+     ]
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "Teepick Golf"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Free cancellation by 16:00 five days ahead on weekdays and weekends alike\n• Weekdays: 4 days ahead a 1-month suspension and no accompanying rounds; 3 and 2 days 2 months and no accompanying rounds; 1 day ahead or same-day no-show 3 months and no accompanying rounds\n• Weekends: 4 days ahead a 1-month suspension and no accompanying rounds; 3 and 2 days 2 months and no accompanying rounds; 1 day ahead or same-day no-show 3 months and no accompanying rounds"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1 day ahead or same-day no-show: 3-month suspension and no accompanying rounds"
+      },
+      {
+       "text": "3 and 2 days ahead: 2-month suspension and no accompanying rounds"
+      },
+      {
+       "text": "Weekdays: 4 days ahead a 1-month suspension and no accompanying rounds"
+      },
+      {
+       "text": "Weekends: 4 days ahead a 1-month suspension and no accompanying rounds"
+      },
+      {
+       "text": "Free cancellation by 16:00 five days ahead on weekdays and weekends alike"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "Five-seat"
+    },
+    "dress": {
+     "value": "Shorts, jeans, collarless shirts and revealing clothing breach the dress code"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range"
+    },
+    "food": {
+     "value": "Café"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "fee_text": "KRW 100,000 · 18 holes"
+   },
+   "briefing": {
+    "recent_notice_text": "Recent notices include:\n• Prepaid products refunded 100% if bad weather prevents the round (per-hole settlement at standard rates)\n• To change the booking card, cancel and rebook (the tee time may be taken)\n• Booking and entry suspended if the booker does not enter or transfers the booking\n• Refunds are difficult for four-player products when the headcount changes",
+    "unconfirmed": [
+     "Cancellation and penalty rules not confirmed",
+     "Booking opening cycle not confirmed",
+     "Night (third-round) operation not confirmed"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "南ソウルカントリークラブ",
+    "type": "会員制",
+    "address": "京畿道 城南市 盆唐区 Pangyo-baekhyeon-ro 161",
+    "region": {
+     "sido_name": "京畿道",
+     "sigungu_name": "城南市 盆唐区",
+     "sido_short": "京畿"
+    },
+    "nearest_ic": {
+     "name": "Seopangyo IC"
+    }
+   },
+   "course": {
+    "course_names": "OUT, IN 各9ホール",
+    "membership_type": "会員制",
+    "grass": {
+     "fairway": "シバ（Zoysia japonica）",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "nine_hole_courses": [
+      "OUT",
+      "IN"
+     ]
+    }
+   },
+   "fee": {
+    "market": {
+     "source": "ティーピックゴルフ"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "平日・週末とも5日前16:00までのキャンセルは違約なし\n• 平日：4日前は1か月停止および同伴ラウンド不可、3日前・2日前は2か月停止および同伴ラウンド不可、1日前・当日未来場は3か月停止および同伴ラウンド不可\n• 週末：4日前は1か月停止および同伴ラウンド不可、3日前・2日前は2か月停止および同伴ラウンド不可、1日前・当日未来場は3か月停止および同伴ラウンド不可"
+    },
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "1日前・当日未来場：3か月停止および同伴ラウンド不可"
+      },
+      {
+       "text": "3日前・2日前：2か月停止および同伴ラウンド不可"
+      },
+      {
+       "text": "平日：4日前は1か月停止および同伴ラウンド不可"
+      },
+      {
+       "text": "週末：4日前は1か月停止および同伴ラウンド不可"
+      },
+      {
+       "text": "平日・週末とも5日前16:00までのキャンセルは違約なし"
+      }
+     ]
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "5人乗り"
+    },
+    "dress": {
+     "value": "ショートパンツ・ジーンズ・襟なしシャツ・露出の多い服装は服装規定違反"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ"
+    },
+    "food": {
+     "value": "カフェ"
+    },
+    "proshop": {
+     "value": "運営あり"
+    }
+   },
+   "rental": {
+    "fee_text": "100,000ウォン · 18ホール"
+   },
+   "briefing": {
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 前払い商品は悪天候でラウンド不可の場合100％返金（ホール精算は通常料金基準）\n• 予約カードの変更はキャンセル後に再予約（ティータイムが埋まる可能性あり）\n• 予約者未来場・予約譲渡時は予約・利用停止\n• 4名決済商品は人数変更時の返金が難しいです",
+    "unconfirmed": [
+     "キャンセル・違約規程未確認",
+     "予約オープン周期未確認",
+     "ナイター（3部）運営の有無未確認"
+    ]
+   }
+  }
  }
 }

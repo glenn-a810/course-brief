@@ -169,13 +169,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 37000,
+   "weekend_min": 47000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%8E%9C%ED%83%80%EB%B7%B0GC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k472",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green": {
@@ -571,5 +572,247 @@
   "facility": 0.1,
   "briefing": 1.0,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Penta View Golf Club",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Cheongdo-gun Geumcheon-myeon Geumleol-ro 709",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Cheongdo-gun"
+    },
+    "nearest_ic": {
+     "name": "Cheongdo IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "KRW 40,000–90,000 (November special discount, base KRW 110,000)",
+    "weekend_text": "KRW 60,000–120,000 (November special discount, base KRW 140,000)",
+    "basis": "• Per person, by time slot (per the November special discount notice)\n• With the winter discount: weekday round 1 KRW 40,000 and round 2 KRW 45,000\n• Weekend round 1 KRW 45,000 and round 2 from KRW 55,000 (official winter discount information)\n• Cheongdo residents and women KRW 5,000 off",
+    "cart": {
+     "text": "KRW 90,000 per team (18 holes) / KRW 45,000 (9 holes) — no-caddie play adds cart KRW 90,000 plus cleaning and operating KRW 20,000"
+    },
+    "caddie": {
+     "text": "KRW 140,000 per team (all times) — settlement by hole: 1 hole KRW 30,000, holes 2–9 KRW 70,000, holes 10–18 KRW 140,000"
+    },
+    "note": "No-caddie play may be requested by members who have played three or more times, provided at least one player per team qualifies (advance pledge, cart safety briefing, arrive 40 minutes before). Three-player rounds allowed (cart fee per team).",
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Bad-weather cancellation can only be made on the day (please contact the front desk on 1644-8053 before departure)\n• If rain of 5 mm or more per hour is forecast for three hours or more with a 70% or higher probability, cancellation by phone is possible\n• If 20 mm or more is forecast to accumulate within the five-hour round, refunds are made by hole"
+    },
+    "open_cycle": "Bookings can be made from two weeks before the intended date",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2 weeks ahead"
+      }
+     ],
+     "text": "Bookings can be made from two weeks before the intended date"
+    }
+   },
+   "ops": {
+    "dress": {
+     "value": "Golf wear, hat and outdoor golf shoes; shorts with long socks or tights"
+    }
+   },
+   "facilities": {
+    "closed_days": {
+     "value": "Every Monday"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December green fee notice"
+      },
+      {
+       "title": "November green fee notice"
+      },
+      {
+       "title": "No-caddie phone booking"
+      },
+      {
+       "title": "Two/five-player or no-caddie (self round) booking notice"
+      },
+      {
+       "title": "October green fee notice"
+      },
+      {
+       "title": "No-caddie lost property notice"
+      },
+      {
+       "title": "September green fee notice"
+      },
+      {
+       "title": "Weekday 2–5 players and no-caddie option open"
+      }
+     ]
+    },
+    "recent_notice_text": "For two-player, five-player and no-caddie (self) bookings please contact the reservations office (1644-8053)\n• Coupons and discount events cannot be combined\n• The prepaid four-player product costs the four-player rate even with three players",
+    "course_notes": "No-caddie play may be requested by members who have played three or more times, provided at least one player per team qualifies (advance pledge, cart safety briefing, arrive 40 minutes before). Three-player rounds allowed (cart fee per team).",
+    "alert": {
+     "summary": "Winter season discount green fees — December bookings normal",
+     "detail": "Winter-season discount green fees apply with no winter closure (tee times on 1–3 December are in the KRW 37,000–47,000 range). Public data lists it as open year-round."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ペンタビューゴルフクラブ",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Cheongdo-gun Geumcheon-myeon Geumleol-ro 709",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "清道郡"
+    },
+    "nearest_ic": {
+     "name": "清道IC（Cheongdo）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "40,000〜90,000ウォン（11月特別割引、基準価格110,000ウォン）",
+    "weekend_text": "60,000〜120,000ウォン（11月特別割引、基準価格140,000ウォン）",
+    "basis": "• 1人基準、時間帯別（11月の特別割引料金告知基準）\n• 冬季シーズン割引適用時 平日1部40,000ウォン・2部45,000ウォン\n• 週末1部45,000ウォン・2部55,000ウォン台（公式冬季割引案内）\n• 清道郡民・女性5,000ウォン割引",
+    "cart": {
+     "text": "90,000ウォン／組（18ホール）／45,000ウォン（9ホール）— キャディなし利用時はカート90,000ウォン＋清掃・運営費20,000ウォン"
+    },
+    "caddie": {
+     "text": "140,000ウォン／組（全時間帯）— ホール別精算 1ホール30,000・2〜9ホール70,000・10〜18ホール140,000ウォン"
+    },
+    "note": "キャディなしは3回以上利用した会員が1組1名以上の条件で申請可能（事前誓約・カート安全教育、40分前到着）。3人プレー可（カート代は組あたり）。",
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 悪天候キャンセルは当日のみ可能（当日出発前にフロント1644-8053へお問い合わせください）\n• 当日70%以上の確率で1時間5mm以上の降水が3時間以上予報された場合、電話でキャンセル可能\n• ラウンド5時間内に累計20mm以上の予報がある場合はホール別に返金"
+    },
+    "open_cycle": "利用予定日の2週間前から予約できます",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間前"
+      }
+     ],
+     "text": "利用予定日の2週間前から予約できます"
+    }
+   },
+   "ops": {
+    "dress": {
+     "value": "ゴルフウェア・帽子・屋外ゴルフシューズ着用、短パンは長いソックス・タイツと一緒に"
+    }
+   },
+   "facilities": {
+    "closed_days": {
+     "value": "毎週月曜日"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "12月のグリーンフィー案内"
+      },
+      {
+       "title": "11月のグリーンフィー案内"
+      },
+      {
+       "title": "キャディなし電話予約"
+      },
+      {
+       "title": "2名/5名またはキャディなし（セルフラウンド）予約案内"
+      },
+      {
+       "title": "10月のグリーンフィー案内"
+      },
+      {
+       "title": "キャディなし落とし物のご案内"
+      },
+      {
+       "title": "9月のグリーンフィー案内"
+      },
+      {
+       "title": "平日2〜5名＆キャディなし選択オープン"
+      }
+     ]
+    },
+    "recent_notice_text": "2・5名・キャディなし（セルフ）の予約は予約室（1644-8053）にお問い合わせください\n• クーポン・割引イベントは重複適用できません\n• 前払いの4名商品は3名入場でも4人料金です",
+    "course_notes": "キャディなしは3回以上利用した会員が1組1名以上の条件で申請可能です（事前誓約・カート安全教育、40分前到着）。3人プレー可（カート代は組あたり）。",
+    "alert": {
+     "summary": "冬季シーズン割引グリーンフィー — 12月は通常予約",
+     "detail": "冬季休場なしで冬季シーズン割引グリーンフィーを適用しています（12月1〜3日のティータイムは37,000〜47,000ウォン台）。公共データでは年中無休と表記されています。"
+    }
+   }
+  }
  }
 }

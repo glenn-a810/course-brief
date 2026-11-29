@@ -199,11 +199,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 130000,
-   "weekend_min": 180000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 90000,
+   "weekend_min": 170000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k194",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -500,5 +503,225 @@
   "facility": 0.1,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Seosan Su Golf & Resort",
+    "type": "Public",
+    "address": "Chungcheongnam-do Seosan-si Daesan-eup Samgilpo7ro 8",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Seosan-si"
+    },
+    "nearest_ic": {
+     "name": "Seosan IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes",
+    "membership_type": "Public",
+    "kga": {
+     "name": "Seosan Su Golf & Resort",
+     "nine_hole_courses": [
+      "Seosan",
+      "Sansu"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "• Based on round 1, October 2026 notice\n• Before 07:00 KRW 140,000, before 07:30 KRW 150,000\n• Before 08:00 KRW 160,000, thereafter KRW 170,000",
+    "weekend_text": "Round 2 Mon–Thu KRW 180,000 and Fri KRW 200,000 (per the October 2026 notice, now expired)",
+    "basis": "Per person per the notice for 2026-10-01 to 10-31. Notices from November onward are separate, and the October notice has expired.",
+    "cart": {
+     "text": "KRW 100,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000"
+    },
+    "note": "• The official fee table has no cart or caddie fee, so they were filled from public fee information as cross-checked values (November 2026)\n• Green fees are per the official fee table",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: by 17:00 six days before on weekdays and 17:00 six days before at weekends\n• Thereafter: weekdays KRW 480,000 and weekends KRW 630,000\n• Cancellation four days before: booking suspension\n• Cancellation three days before: one green fee\n• Cancellation two days before: two green fees\n• Cancellation one day before or on the day: three green fees"
+    },
+    "open_cycle": "• Weekdays and weekends alike, applications by internet or phone from 09:00 four weeks before on Tuesday\n• The reservations office is closed on Sundays\n• Packages by phone from 09:00 four weeks before on Tuesday",
+    "notes": "Golf plus room packages are per team of four; a team of three adds KRW 37,000–57,000 (October 2026 notice)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Normal cancellation: by 17:00 six days before on weekdays and 17:00 six days before at weekends",
+      "Normal cancellation: by 17:00 six days before on weekdays and 17:00 six days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Tuesday four weeks before"
+      }
+     ],
+     "text": "• Weekdays and weekends alike, applications by internet or phone from 09:00 four weeks before on Tuesday\n• The reservations office is closed on Sundays\n• Packages by phone from 09:00 four weeks before on Tuesday"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Two-player rounds available"
+    },
+    "three_player": {
+     "value": "Available (extra charge for a third player in the package)"
+    },
+    "five_player": {
+     "value": "Five-player rounds available"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "Resort (package)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "18 public holes on the coast of Daesan-eup, Seosan (near Samgilpo). A time-slot pricing system where earlier round 1 tee times are cheaper."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "西山スゴルフ＆リゾート",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Seosan-si Daesan-eup Samgilpo7ro 8",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "瑞山市"
+    },
+    "nearest_ic": {
+     "name": "瑞山IC（Seosan）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール",
+    "membership_type": "パブリック",
+    "kga": {
+     "name": "西山スゴルフ＆リゾート",
+     "nine_hole_courses": [
+      "西山",
+      "山水"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "• 1部基準、2026年10月の告知\n• 07時以前140,000ウォン・07:30以前150,000ウォン\n• 08時以前160,000ウォン・以降170,000ウォン",
+    "weekend_text": "2部 月〜木180,000ウォン・金200,000ウォン（2026年10月の告知基準、適用期間終了）",
+    "basis": "2026-10-01〜31の告知基準の1人料金。11月以降の告知は別途で、10月の告知は適用期間が終了しています",
+    "cart": {
+     "text": "100,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン"
+    },
+    "note": "• 公式料金表にカート代・キャディフィーがないため、公開料金情報の照合値で補完（2026年11月）\n• グリーンフィーは公式料金表基準",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：平日6日前17:00・週末6日前17:00まで\n• 以降の違約：平日48万ウォン・週末63万ウォン\n• 4日前キャンセル：予約停止\n• 3日前キャンセル：1人分グリーンフィー\n• 2日前キャンセル：2人分グリーンフィー\n• 1日前または当日キャンセル：3人分グリーンフィー"
+    },
+    "open_cycle": "• 平日・週末とも4週間前の火曜09:00からインターネット・電話受付\n• 日曜は予約室休業\n• パッケージは4週間前の火曜09:00に電話予約",
+    "notes": "ゴルフ＋客室パッケージは4名1組基準で、3名1組は3万7千〜5万7千ウォン追加（2026-10告知）",
+    "parsed_cancel": {
+     "basis_text": [
+      "通常キャンセル：平日6日前17:00・週末6日前17:00まで",
+      "通常キャンセル：平日6日前17:00・週末6日前17:00まで"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "4週間前の火曜日"
+      }
+     ],
+     "text": "• 平日・週末とも4週間前の火曜09:00からインターネット・電話受付\n• 日曜は予約室休業\n• パッケージは4週間前の火曜09:00に電話予約"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "2人プレーが可能"
+    },
+    "three_player": {
+     "value": "可能（パッケージ3人追加料金）"
+    },
+    "five_player": {
+     "value": "5人プレーが可能"
+    }
+   },
+   "facilities": {
+    "lodging": {
+     "value": "リゾート（パッケージ）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "瑞山・大山邑の海岸（三吉浦）に隣接する18ホールパブリック。1部のティーオフが早いほど安い時間帯料金制です。"
+   }
+  }
  }
 }

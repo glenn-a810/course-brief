@@ -234,11 +234,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 75000,
-   "weekend_min": 145000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 70000,
+   "weekend_min": 130000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k192",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -549,5 +552,301 @@
   "facility": 0.7,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Lotte Hotel Skyhill Buyeo CC",
+    "type": "Public",
+    "address": "Chungcheongnam-do Buyeo-gun Gyuam-myeon Baekjelul-ro 470",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Buyeo-gun"
+    },
+    "nearest_ic": {
+     "name": "Buyeo IC"
+    }
+   },
+   "course": {
+    "course_names": "18 holes",
+    "membership_type": "Public",
+    "grass": {
+     "green": {
+      "value": "Bentgrass"
+     }
+    },
+    "kga": {
+     "name": "Lotte Skyhill Buyeo CC",
+     "nine_hole_courses": [
+      "Sky",
+      "Hill"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Monday to Thursday KRW 190,000 / Friday KRW 199,000",
+    "weekend_text": "Weekends KRW 250,000",
+    "basis": "Published regular rates per person, 18 holes, for October and November 2026. Promotion discounts carry separate conditions by booking method and time slot",
+    "cart": {
+     "text": "KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Cancellation: by 17:00 three days before on weekdays and four days before at weekends\n• Change of team count: up to 10 days before\n• Cancellation of all teams: up to 21 days before\n• For cancellations after the deadline please contact the reservations office. Penalties are based on the regular three-player green fee",
+    "open_cycle": "Internet and phone both open at 10:00 on the Tuesday four weeks before the week of the play date, week by week (Monday to Sunday). One booking per day, first come first served",
+    "notes": "• Rounds of three or four players only (please enquire separately for two or five players)\n• Nine-hole self-round times add KRW 10,000 per team\n• Groups of three teams or more apply 10 weeks before the desired date",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation: by 17:00 three days before on weekdays and four days before at weekends",
+      "Cancellation: by 17:00 three days before on weekdays and four days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Tuesday four weeks before"
+      }
+     ],
+     "text": "Internet and phone both open at 10:00 on the Tuesday four weeks before the week of the play date, week by week (Monday to Sunday). One booking per day, first come first served"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Only at certain times (9-hole self play), with KRW 10,000 extra per team"
+    },
+    "two_player": {
+     "value": "Please enquire separately"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "five_player": {
+     "value": "Please enquire separately"
+    },
+    "cart_type": {
+     "value": "Standard cart and limousine cart (five-player promotion)"
+    },
+    "cart_entry": {
+     "value": "Carts may enter the fairway"
+    },
+    "checkin": {
+     "value": "Register at the front desk 30 minutes before tee-off (request entry up to an hour before); ready at the start and cart 15 minutes before"
+    },
+    "locker": {
+     "value": "Locker room on site"
+    },
+    "pace": {
+     "value": "18 holes in 5 hours"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range and approach practice area"
+    },
+    "food": {
+     "value": "Restaurant on site (local speciality menu)"
+    },
+    "snack_bar": {
+     "value": "Snack bar on site"
+    },
+    "lodging": {
+     "value": "Lotte Resort Buyeo"
+    },
+    "other": {
+     "value": "Pro shop, café and lounge"
+    },
+    "closed_days": {
+     "value": "Open year-round"
+    },
+    "shuttle": {
+     "value": "Shuttle bus runs (usage information available)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "18 public holes on Baekjemun-ro, Gyuam-myeon, Buyeo. Limousine carts and a five-player round promotion operate. An 18-hole round is set at 5 hours, with front desk registration 30 minutes before tee-off."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ロッテホテルスカイヒル扶余CC",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Buyeo-gun Gyuam-myeon Baekjelul-ro 470",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "扶余郡"
+    },
+    "nearest_ic": {
+     "name": "扶余IC（Buyeo）"
+    }
+   },
+   "course": {
+    "course_names": "18ホール",
+    "membership_type": "パブリック",
+    "grass": {
+     "green": {
+      "value": "ベント"
+     }
+    },
+    "kga": {
+     "name": "ロッテスカイヒル扶余CC",
+     "nine_hole_courses": [
+      "スカイ",
+      "ヒル"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "月〜木190,000ウォン／金曜199,000ウォン",
+    "weekend_text": "週末250,000ウォン",
+    "basis": "1人・18ホール 2026年10・11月の公示正規料金。プロモーション割引は予約方法・時間帯別に別条件",
+    "cart": {
+     "text": "100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• キャンセル：平日3日前・週末4日前17時まで\n• 予約組数の変更：10日前まで\n• 全組キャンセル：21日前まで\n• 期間経過後のキャンセルは予約室にお問い合わせください。違約は3人正規グリーンフィー基準",
+    "open_cycle": "インターネット・電話ともプレー日該当週の4週間前火曜10時、週単位（月〜日）で開放。1日1回先着順",
+    "notes": "• 3〜4名のみラウンドできます（2名・5名は別途お問い合わせください）\n• 9ホールセルフラウンドの時間帯は組あたり10,000ウォン追加\n• 3組以上の団体は希望日の10週間前に受付",
+    "parsed_cancel": {
+     "basis_text": [
+      "キャンセル：平日3日前・週末4日前17時までです",
+      "キャンセル：平日3日前・週末4日前17時までです"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "4週間前の火曜日"
+      }
+     ],
+     "text": "インターネット・電話ともプレー日該当週の4週間前火曜10時、週単位（月〜日）で開放。1日1回先着順"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "一部の時間（9ホールセルフ）のみ可能（1組につき10,000ウォン追加）"
+    },
+    "two_player": {
+     "value": "別途お問い合わせください"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "five_player": {
+     "value": "別途お問い合わせください"
+    },
+    "cart_type": {
+     "value": "一般カート・リムジンカート（5人ラウンドプロモーション）"
+    },
+    "cart_entry": {
+     "value": "カートがフェアウェイに進入できます"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前にフロント登録（1時間前までに入場を依頼）、15分前にスタート・カート待機"
+    },
+    "locker": {
+     "value": "ロッカーを運営"
+    },
+    "pace": {
+     "value": "18ホール5時間"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ・アプローチ練習場を運営"
+    },
+    "food": {
+     "value": "レストランを運営（地域特産品メニュー）"
+    },
+    "snack_bar": {
+     "value": "スナックバーを運営"
+    },
+    "lodging": {
+     "value": "ロッテリゾート扶余"
+    },
+    "other": {
+     "value": "プロショップ・カフェ・ラウンジ"
+    },
+    "closed_days": {
+     "value": "年中無休"
+    },
+    "shuttle": {
+     "value": "シャトルバスを運行（利用案内あり）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "扶余・窺岩面の百済門路にある18ホールパブリックです。リムジンカート・5人ラウンドプロモーションを運営しています。18ホール5時間基準で、ティーオフ30分前にフロントで登録します。"
+   }
+  }
  }
 }

@@ -250,10 +250,13 @@
   "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 110000,
-   "weekend_min": 130000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekend_min": 110000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k199",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -610,5 +613,327 @@
   "facility": 0.5,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Golden Bay Golf & Resort",
+    "type": "Public",
+    "address": "Chungcheongnam-do Taean-gun Geunheung-myeon Jeongseonpo-ro 217",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Taean-gun"
+    },
+    "nearest_ic": {
+     "name": "Haemi IC"
+    }
+   },
+   "course": {
+    "course_names": "27 holes",
+    "membership_type": "Public",
+    "grass": {
+     "fairway": "Zoysia",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Golden Bay",
+     "nine_hole_courses": [
+      "Ocean",
+      "Mountain",
+      "Valley"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Monday to Thursday KRW 190,000 / Friday KRW 220,000 (rounds 1 and 2 the same)",
+    "weekend_text": "Sat KRW 240,000 / Sun KRW 220,000",
+    "basis": "Per person, 18 holes, November green fee notice. Cart and caddie fees separate, four players required (four-player rate when three enter)",
+    "cart": {
+     "text": "5-seat cart KRW 100,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Normal cancellation (18-hole booking): up to 3 days before on weekdays and 4 days before at weekends and on public holidays\n• Thereafter (team fee basis): 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show\n• Packages apply stepwise from 10% fifteen days before",
+    "open_cycle": "On the 1st of each month, golf bookings for the following month and packages for the month after next open together",
+    "notes": "Three-player rounds are available on weekdays (four-player rate). At weekends four players are required and two-player bookings are not possible",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Thereafter: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Thereafter: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Thereafter: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Packages apply stepwise from 10% fifteen days before"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays",
+      "Normal cancellation: up to 3 days before on weekdays and 4 days before at weekends and on public holidays"
+     ],
+     "penalty_text": [
+      "Thereafter: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show",
+      "Thereafter: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show",
+      "Thereafter: 10% three days before at weekends · 10% two days before · 20% one day before · 30% on the day or no-show"
+     ]
+    },
+    "parsed_open": {
+     "text": "On the 1st of each month, golf bookings for the following month and packages for the month after next open together"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Self rounds available"
+    },
+    "two_player": {
+     "value": "Not possible (weekends)"
+    },
+    "three_player": {
+     "value": "Available (weekdays, four-player rate)"
+    },
+    "cart_type": {
+     "value": "5-seat cart"
+    },
+    "cart_entry": {
+     "value": "Conditional: single-seat single carts may enter the fairway"
+    },
+    "checkin": {
+     "value": "Arrive 30 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Available (4-digit PIN)"
+    },
+    "sauna": {
+     "value": "Sauna on site"
+    },
+    "dress": {
+     "value": "A jacket is required on entry and rubber-spike golf shoes must be worn"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Grill and snack bar"
+    },
+    "snack_bar": {
+     "value": "Available"
+    },
+    "locker_sauna": {
+     "value": "Available (4-digit PIN)"
+    },
+    "lodging": {
+     "value": "Tuscan Village · golf tel"
+    },
+    "other": {
+     "value": "Golf shop; rubber-spike golf shoes required"
+    },
+    "parking": {
+     "value": "Park yourself in the car park"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "KRW 50,000 · 18 holes",
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "27 public holes on the coast of Geunheung-myeon, Taean. Bookings for the following month open on the 1st of each month. Event products have separate penalty rules and are not refundable."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ゴールデンベイゴルフ＆リゾート",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Taean-gun Geunheung-myeon Jeongseonpo-ro 217",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "泰安郡"
+    },
+    "nearest_ic": {
+     "name": "海美IC（Haemi）"
+    }
+   },
+   "course": {
+    "course_names": "27ホール",
+    "membership_type": "パブリック",
+    "grass": {
+     "fairway": "中芝",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "ゴールデンベイ",
+     "nine_hole_courses": [
+      "オーシャン",
+      "マウンテン",
+      "バレー"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "月〜木190,000ウォン／金220,000ウォン（1・2部同額）",
+    "weekend_text": "土240,000ウォン／日220,000ウォン",
+    "basis": "1人・18ホール 11月のグリーンフィー告知。カート・キャディフィー別途、4名必須（3名入場時は4人料金）",
+    "cart": {
+     "text": "5人乗りカート100,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 通常キャンセル（18ホール予約）：平日3日前・週末・祝日4日前まで\n• 以降（組利用料金基準）：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%\n• パッケージは15日前10%から段階的に適用",
+    "open_cycle": "毎月1日に翌月のゴルフ予約と翌々月のパッケージ予約が一緒に開放",
+    "notes": "平日は3人プレーが可能です（4人料金）。週末は4名が必須で2名予約はできません",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "以降：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "以降：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "以降：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "パッケージは15日前10%から段階的に適用"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：平日3日前・週末・祝日4日前まで",
+      "通常キャンセル：平日3日前・週末・祝日4日前まで"
+     ],
+     "penalty_text": [
+      "以降：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%",
+      "以降：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%",
+      "以降：週末3日前10%・2日前10%・1日前20%・当日・ノーショー30%"
+     ]
+    },
+    "parsed_open": {
+     "text": "毎月1日に翌月のゴルフ予約と翌々月のパッケージ予約が一緒に開放"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "セルフラウンドが可能"
+    },
+    "two_player": {
+     "value": "不可（週末）"
+    },
+    "three_player": {
+     "value": "可能（平日、4人料金）"
+    },
+    "cart_type": {
+     "value": "5人乗りカート"
+    },
+    "cart_entry": {
+     "value": "条件付き：1人乗りシングルカートはフェアウェイ進入可"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前到着"
+    },
+    "locker": {
+     "value": "あり（4桁の暗証番号）"
+    },
+    "sauna": {
+     "value": "サウナを運営"
+    },
+    "dress": {
+     "value": "入場時はジャケットが必須で、ゴム鋲ゴルフシューズを着用"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "グリル・売店"
+    },
+    "snack_bar": {
+     "value": "あり"
+    },
+    "locker_sauna": {
+     "value": "あり（4桁の暗証番号）"
+    },
+    "lodging": {
+     "value": "トスカンヴィレッジ・ゴルフテル"
+    },
+    "other": {
+     "value": "ゴルフショップ・ゴム鋲ゴルフシューズ着用"
+    },
+    "parking": {
+     "value": "駐車場にセルフ駐車"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "50,000ウォン・18ホール",
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "泰安・近興面の海岸にある27ホールパブリックです。毎月1日に翌月の予約を開放します。イベント商品は別途の違約規定があり返金されません。"
+   }
+  }
  }
 }

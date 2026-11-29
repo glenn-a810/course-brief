@@ -199,7 +199,17 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-29",
+  "market": {
+   "weekday_min": 55000,
+   "weekend_min": 85000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k367",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -507,5 +517,267 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Buyeong CC",
+    "type": "Public",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Namwon-eup Namjo-ro 960",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    }
+   },
+   "course": {
+    "membership_type": "Public",
+    "grass": {
+     "tee": "Cool-season grass",
+     "fairway": "Korean zoysia",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Buyeong",
+     "nine_hole_courses": [
+      "Sarang",
+      "Wonang",
+      "Woojeong"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 120,000",
+    "weekend_text": "KRW 160,000",
+    "basis": "Official fee table per person, 18 holes, non-member",
+    "cart": {
+     "text": "KRW 90,000 per team"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Cancelling up to 3 days before on weekdays and 4 days before at weekends and on public holidays refunds the deposit in full; same-day cancellation or no-show costs 30% of the team fee"
+    },
+    "notes": "There is no regular closing day",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancelling up to 3 days before on weekdays and 4 days before at weekends and on public holidays refunds the deposit in full",
+      "Cancelling up to 3 days before on weekdays and 4 days before at weekends and on public holidays refunds the deposit in full"
+     ]
+    }
+   },
+   "ops": {
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Main dining room"
+    },
+    "snack_bar": {
+     "value": "Available"
+    },
+    "lodging": {
+     "value": "Buyeong Hotel (tourist hotel, 15- and 30-pyeong rooms)"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "None"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "From KRW 75,000 on 11/27 and from KRW 55,000 on 12/1 (promotional prices)",
+    "course_notes": "Mid-mountain at 300 m above sea level. Little effect from wind, snow, fog or rain, with views of the oreum, Hallasan and the sea. A high share of provincial residents, and fees are considered reasonable."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "富栄CC",
+    "type": "パブリック",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Namwon-eup Namjo-ro 960",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック",
+    "grass": {
+     "tee": "洋芝",
+     "fairway": "コウライ芝",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "富栄",
+     "nine_hole_courses": [
+      "愛",
+      "鴛鴦",
+      "友情"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "120,000ウォン",
+    "weekend_text": "160,000ウォン",
+    "basis": "1人・18ホール・ビジターの公式料金表",
+    "cart": {
+     "text": "90,000ウォン／組"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "平日利用3日前・週末・祝日4日前までのキャンセルは予約金全額返金、当日キャンセル・ノーショーは組利用料金30%"
+    },
+    "notes": "定期休場日はありません",
+    "parsed_cancel": {
+     "basis_text": [
+      "平日利用3日前・週末・祝日4日前までのキャンセルは予約金全額返金",
+      "平日利用3日前・週末・祝日4日前までのキャンセルは予約金全額返金"
+     ]
+    }
+   },
+   "ops": {
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "大食堂"
+    },
+    "snack_bar": {
+     "value": "あり"
+    },
+    "lodging": {
+     "value": "富栄ホテル（観光ホテル、15坪・30坪）"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "なし"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "11/27 75,000ウォン〜・12/1 55,000ウォン〜（プロモーション価格）",
+    "course_notes": "標高300mの中山間。風・雪・霧・雨の影響が少なく、オルム・漢拏山・海を望みます。道民の比率が高く、料金が合理的という評価です。"
+   }
+  }
  }
 }

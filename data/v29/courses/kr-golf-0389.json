@@ -232,11 +232,14 @@
   "resident": null,
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 105000,
-   "weekend_min": 160000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 95000,
+   "weekend_min": 140000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k379",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -596,5 +599,343 @@
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Lotte Skyhill Jeju",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Sangye-ro 530",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    },
+    "nearest_ic": {
+     "name": "Donggwang IC"
+    }
+   },
+   "course": {
+    "course_names": "SKY, HILL, OCEAN and FOREST 9 holes each. Tournament (members) SKY-Ocean / Challenge (public) Hill-Forest",
+    "membership_type": "Members only + public",
+    "grass": {
+     "fairway": "Bentgrass (public course being converted to Korean zoysia in March 2026)",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Lotte Skyhill Jeju CC",
+     "nine_hole_courses": [
+      "Ocean",
+      "Sky",
+      "Hill",
+      "Forest"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Tournament (members-only) KRW 240,000 / Challenge (public) KRW 195,000 plus facility fee KRW 10,000",
+    "weekend_text": "Tournament KRW 300,000 / Challenge KRW 250,000 plus facility fee KRW 10,000",
+    "basis": "Per person, 18 holes, non-member. The tournament Friday is KRW 270,000 and includes VAT",
+    "tax_included": "Included (VAT)",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 2–4 players), five players KRW 200,000, limousine for 4–5 players KRW 200,000"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (one caddie for 2–4 players), five players KRW 300,000, designated caddie KRW 180,000"
+    },
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "Bookings can be cancelled without penalty or points until the period specified from the booking date, either directly on the website or after enquiring with the reservations office."
+    },
+    "open_cycle": "Internet and phone bookings from 60 days before (full and associate members 70 days before for members-only play). Online once per day, first come first served",
+    "notes": "Using the mixed course applies the public green fee and individual consumption tax",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "60 days before"
+      }
+     ],
+     "text": "Internet and phone bookings from 60 days before (full and associate members 70 days before for members-only play). Online once per day, first come first served"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Operated as self (no-caddie) rounds at those times"
+    },
+    "two_player": {
+     "value": "Available"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "five_player": {
+     "value": "Available (two carts and two caddies, fees separate)"
+    },
+    "cart_type": {
+     "value": "5-seat standard cart, 6-seat limousine cart, single-seat cart"
+    },
+    "cart_entry": {
+     "value": "Carts may enter the fairway"
+    },
+    "checkin": {
+     "value": "Arrive at the start hole 15 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Locker room on site"
+    },
+    "dress": {
+     "value": "Not operated (smart clothing recommended)"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Available (coin-operated, KRW 10,000 standard)"
+    },
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "Snack bar on site"
+    },
+    "lodging": {
+     "value": "Adjacent to Lotte Hotel Jeju (resort)"
+    },
+    "other": {
+     "value": "6-seat limousine cart (phone booking, first 2 teams per day)"
+    },
+    "shuttle": {
+     "value": "• From Jeju International Airport take airport limousine bus 600 to Jungmun Tourist Complex, then a taxi (about 52 minutes; first bus 06:00, last 21:50)\n• A Jeju Airport shuttle bus also runs — board at B-3 and B-4 in Exit 3"
+    },
+    "proshop": {
+     "value": "Available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "The 2025–26 season operates year-round",
+    "course_notes": "The SKY and OCEAN courses look out to Marado, Sanbangsan and Hallasan; HILL and FOREST are mid-mountain forest terrain. Hallasan creates many optical illusions of slope on the greens, and tree windbreaks on the flat land at 250–300 m reduce the wind. It sits directly above the Jungmun tourist complex."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ロッテスカイヒル済州",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Sangye-ro 530",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    },
+    "nearest_ic": {
+     "name": "東光IC（Donggwang）"
+    }
+   },
+   "course": {
+    "course_names": "SKY・HILL・OCEAN・FOREST各9ホール。トーナメント（メンバー）SKY-Ocean／チャレンジ（パブリック）Hill-Forest",
+    "membership_type": "メンバーシップ＋パブリック",
+    "grass": {
+     "fairway": "ベントグラス（パブリックコースは2026年3月にコウライ芝へ品種変更工事中）",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "ロッテスカイヒル済州CC",
+     "nine_hole_courses": [
+      "オーシャン",
+      "スカイ",
+      "ヒル",
+      "フォレスト"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "トーナメント（メンバー制）240,000ウォン／チャレンジ（パブリック）195,000ウォン＋施設利用料10,000ウォン",
+    "weekend_text": "トーナメント300,000ウォン／チャレンジ250,000ウォン＋施設利用料10,000ウォン",
+    "basis": "1人・18ホール・ビジター基準。トーナメントの金曜は270,000ウォンでVAT込み",
+    "tax_included": "込み（VAT）",
+    "cart": {
+     "text": "100,000ウォン／組（2〜4名1台）、5名200,000ウォン、リムジン4〜5名200,000ウォン"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（2〜4名1キャディ）、5名300,000ウォン、キャディ指定180,000ウォン"
+    },
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "予約キャンセルは予約日から指定期間まではペナルティ／違約金なしで可能で、ホームページからの直接キャンセルまたは予約室への問い合わせ後のキャンセルが可能です。"
+    },
+    "open_cycle": "インターネット・電話予約は60日前から（正会員・準会員のメンバー制は70日前）。インターネットは1日1回先着順",
+    "notes": "混用コースを利用するとパブリックグリーンフィーと個別消費税を適用します",
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "60日前"
+      }
+     ],
+     "text": "インターネット・電話予約は60日前から（正会員・準会員のメンバー制は70日前）。インターネットは1日1回先着順"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "当該時間はセルフ（キャディなし）ラウンドで運営"
+    },
+    "two_player": {
+     "value": "可能"
+    },
+    "three_player": {
+     "value": "可能"
+    },
+    "five_player": {
+     "value": "可能（カート2台・キャディ2名、料金は別途）"
+    },
+    "cart_type": {
+     "value": "5人乗り一般カート・6人乗りリムジンカート・1人乗りシングルカート"
+    },
+    "cart_entry": {
+     "value": "カートがフェアウェイに進入できます"
+    },
+    "checkin": {
+     "value": "ティーオフ15分前までにスタートホール到着"
+    },
+    "locker": {
+     "value": "ロッカーを運営"
+    },
+    "dress": {
+     "value": "運営していません（端正な服装を推奨）"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "あり（1コイン一般10,000ウォン）"
+    },
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "スナックバーを運営"
+    },
+    "lodging": {
+     "value": "ロッテホテル済州に隣接（リゾート）"
+    },
+    "other": {
+     "value": "6人乗りリムジンカート（電話予約、1日先着2組）"
+    },
+    "shuttle": {
+     "value": "• 済州国際空港から空港リムジンバス600番で中文観光団地まで行き、タクシーで移動（約52分、始発06:00・終発21:50）\n• 済州空港シャトルバスも運行 — 3番出口のB-3・B-4区画で乗車"
+    },
+    "proshop": {
+     "value": "あり"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2025-26シーズンは年中無休で運営します",
+    "course_notes": "SKY・OCEANコースは馬羅島・山房山・漢拏山を望み、HILL・FORESTは中山間の森の地形です。漢拏山の影響でグリーンに錯覚を起こす傾斜が多く、標高250〜300mの平地に樹木の防風林を置いて風の影響を抑えています。中文観光団地のすぐ上にあります。"
+   }
+  }
  }
 }

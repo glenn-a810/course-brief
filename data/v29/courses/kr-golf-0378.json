@@ -317,11 +317,14 @@
   "weekend_basis": "max",
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 176000,
-   "weekend_min": 166000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 100000,
+   "weekend_min": 160000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k251",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -636,5 +639,283 @@
   "facility": 0.6,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Hilmaru Country Club",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Changnyeong-gun Jangma-myeon Yeongsangyeseong-ro 469-195",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Changnyeong-gun"
+    },
+    "nearest_ic": {
+     "name": "Changnyeong IC"
+    }
+   },
+   "course": {
+    "course_names": "Members-only 18 holes (Maru course, 7,322 yd) + public 18 holes (7,092 yd), with South, East, North and West 9 holes each",
+    "membership_type": "Members-only 18 holes + public 18 holes",
+    "night_light": "Third-round (twilight/night) play available",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": {
+      "value": "Bentgrass"
+     }
+    },
+    "kga": {
+     "name": "Hilmalu Golf & Resort Changnyeong",
+     "nine_hole_courses": [
+      "Maru (South)",
+      "Maru (North)",
+      "Hill (East)",
+      "Hill (West)"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 100,000–170,000 (November public rates, by course and time slot)",
+    "weekend_text": "KRW 160,000–200,000 (November public rates for Sat, Sun and public holidays)",
+    "basis": "• Per person, 18 holes, following the official November green fee notice (2026-11-01 to 11-30, image)\n• East–West course Mon KRW 100,000–150,000, Tue–Thu KRW 100,000–160,000, Fri KRW 110,000–170,000\n• South–North course Mon KRW 110,000–160,000, Tue–Thu KRW 110,000–170,000, Fri KRW 120,000–180,000\n• Sat and substitute holidays: East–West KRW 160,000–190,000, South–North KRW 170,000–200,000\n• Sunday: East–West KRW 160,000–180,000, South–North KRW 170,000–190,000\n• Third round (16:30–19:00) Tue–Thu KRW 100,000/110,000, Fri KRW 110,000/120,000\n• Includes the facility base fee (KRW 20,000)",
+    "cart": {
+     "text": "Per cart 18 holes KRW 100,000 / 27 holes KRW 150,000"
+    },
+    "caddie": {
+     "text": "Per team 18 holes KRW 150,000 / 27 holes KRW 230,000"
+    },
+    "note": "• Opened in October 2010\n• November and December low-season rates are much lower than the high season (regular weekdays KRW 180,000, weekends KRW 210,000)\n• Golf tel and sauna on site\n• The November–December two-day package (36 holes + golf tel quad room + breakfast) is KRW 405,000 on weekdays and KRW 505,000 at weekends",
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "No penalty when cancelling up to 3 days before on weekdays and 4 days before at weekends (per public course terms)",
+    "open_cycle": "Tee times open 09:00 three weeks before on Friday; after priority allocation for full members, general booking proceeds (non-members register online and book online)",
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation without penalty up to 3 days before on weekdays and 4 days before at weekends",
+      "Cancellation without penalty up to 3 days before on weekdays and 4 days before at weekends"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Friday three weeks before"
+      }
+     ],
+     "text": "Tee times open 09:00 three weeks before on Friday; after priority allocation for full members, general booking proceeds (non-members register online and book online)"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Not possible — two-player rounds are not allowed (four players per team)"
+    },
+    "five_player": {
+     "value": "Not possible — five-player rounds are not allowed (four players per team)"
+    },
+    "sauna": {
+     "value": "Available"
+    },
+    "dress": {
+     "value": "Prohibited-clothing rules apply (club dress guide)"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Practice putting green"
+    },
+    "food": {
+     "value": "Main dining room, banquet hall and restaurant"
+    },
+    "snack_bar": {
+     "value": "Available · start house also on site"
+    },
+    "lodging": {
+     "value": "Golf tel (on-site rooms)"
+    },
+    "other": {
+     "value": "Pro shop on site; separate clubhouses for members and public play"
+    },
+    "shuttle": {
+     "value": "5 minutes by car from Changnyeong intercity bus terminal and Miryang and Dongdaegu stations/terminals; 40 minutes by car from Miryang and Dongdaegu stations"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set of clubs KRW 50,000 · 18 holes",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "Opened in October 2010. Little elevation change but varied terrain keeps shot values alive. The Hill course draws in forest streams and lakes, and the Maru course is a strategic layout with rock, forest and lakes. Wide fairways look easy but the difficulty is upper-intermediate",
+    "alert": {
+     "summary": "Two- and five-player rounds are difficult — the third round closes with fewer than five teams",
+     "detail": "The third round (night) may be closed at the course's discretion if fewer than five teams are booked."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ヒルマルカントリークラブ",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Changnyeong-gun Jangma-myeon Yeongsangyeseong-ro 469-195",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "昌寧郡"
+    },
+    "nearest_ic": {
+     "name": "昌寧IC（Changnyeong）"
+    }
+   },
+   "course": {
+    "course_names": "メンバーシップ18ホール（マルコース、7,322yd）＋パブリック18ホール（7,092yd）、南・東・北・西各9ホール",
+    "membership_type": "メンバーシップ18ホール＋パブリック18ホール",
+    "night_light": "3部（薄暮・ナイト）ラウンドを実施",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": {
+      "value": "ベントグラス"
+     }
+    },
+    "kga": {
+     "name": "ヒルマルゴルフ＆リゾート昌寧",
+     "nine_hole_courses": [
+      "マル（南）",
+      "マル（北）",
+      "ヒル（東）",
+      "ヒル（西）"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "100,000〜170,000ウォン（11月パブリック、コース・時間帯別）",
+    "weekend_text": "160,000〜200,000ウォン（11月パブリックの土・日・祝日）",
+    "basis": "• 1人・18ホール、11月の公式グリーンフィー告知（2026-11-01〜30、画像）に準拠\n• 東西コース 月100,000〜150,000・火〜木100,000〜160,000・金110,000〜170,000\n• 南北コース 月110,000〜160,000・火〜木110,000〜170,000・金120,000〜180,000\n• 土・（振替）祝日 東西160,000〜190,000・南北170,000〜200,000\n• 日曜 東西160,000〜180,000・南北170,000〜190,000\n• 3部（16:30〜19:00）火〜木100,000/110,000・金110,000/120,000\n• 施設利用基本料（2万ウォン）込み",
+    "cart": {
+     "text": "1台18ホール100,000ウォン／27ホール150,000ウォン"
+    },
+    "caddie": {
+     "text": "組あたり18ホール150,000ウォン／27ホール230,000ウォン"
+    },
+    "note": "• 2010年10月に開場\n• 11・12月の閑散期料金は繁忙期（平日180,000・週末210,000ウォンの正規料金）より大幅に低い\n• ゴルフテルとサウナが併設\n• 11・12月の1泊2日パッケージ（36ホール＋ゴルフテル4人部屋＋朝食）は平日405,000ウォン・週末505,000ウォン",
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "平日3日前・週末4日前まで違約なくキャンセル（パブリック利用規約基準）",
+    "open_cycle": "3週間前の金曜09:00にタイムオープン、正会員の優先予約の割当後に一般予約を進行（ビジターはインターネット会員登録後にインターネット予約）",
+    "parsed_cancel": {
+     "basis_text": [
+      "平日3日前・週末4日前まで違約なしでキャンセル",
+      "平日3日前・週末4日前まで違約なしでキャンセル"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前の金曜日"
+      }
+     ],
+     "text": "3週間前の金曜09:00にタイムオープン、正会員の優先予約の割当後に一般予約を進行（ビジターはインターネット会員登録後にインターネット予約）"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "不可 — 2人プレーはできません（4名1組）"
+    },
+    "five_player": {
+     "value": "不可 — 5人プレーはできません（4名1組）"
+    },
+    "sauna": {
+     "value": "あり"
+    },
+    "dress": {
+     "value": "禁止服装規定を運営（クラブ利用服装案内）"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "パッティング練習グリーン"
+    },
+    "food": {
+     "value": "大食堂・宴会場・レストラン"
+    },
+    "snack_bar": {
+     "value": "あり・スタートハウスもあり"
+    },
+    "lodging": {
+     "value": "ゴルフテル（宿泊施設）"
+    },
+    "other": {
+     "value": "プロショップがあり、メンバー制・パブリックのクラブハウスを別々に運営"
+    },
+    "shuttle": {
+     "value": "昌寧市外バスターミナル・密陽駅・東大邱駅ターミナルから車で5分、密陽駅・東大邱駅から車で40分"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ（フルセット）50,000ウォン・18ホール",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "2010年10月開場。高低差が少なく地形に変化があるため、ショットの価値が生きるコースです。ヒルコースは森の小川と湖、マルコースは岩・森・湖を取り込んだ戦略型です。フェアウェイが広く簡単に見えますが難易度は中上級です",
+    "alert": {
+     "summary": "2名・5名のプレーは難しいです — 3部は5組未満の場合休場します",
+     "detail": "3部（ナイト）は予約組が5組未満の場合、ゴルフ場の都合により任意で休場することがあります。"
+    }
+   }
+  }
  }
 }

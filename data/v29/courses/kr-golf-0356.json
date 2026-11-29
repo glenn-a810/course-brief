@@ -214,11 +214,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 100000,
-   "weekend_min": 170000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 60000,
+   "weekend_min": 60000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k236",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -506,5 +509,297 @@
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Pohwol CC Gimhae",
+    "type": "Members only",
+    "address": "Gyeongsangnam-do Gimhae-si Lilrye-myeon Gomo-ro 134beon-gil 54-49",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Gimhae-si"
+    },
+    "nearest_ic": {
+     "name": "Nam-Jillye IC"
+    }
+   },
+   "course": {
+    "course_names": "Sky 9 holes + Hill 9 holes (3,246 m and 3,157 m)",
+    "membership_type": "Members only (non-members may book)",
+    "night_light": "Third-round (twilight/night) play available",
+    "grass": {
+     "fairway": "Korean zoysia",
+     "green": {
+      "value": "Bentgrass"
+     }
+    },
+    "kga": {
+     "name": "Pohwol CC Gimhae",
+     "nine_hole_courses": [
+      "Sky",
+      "Hill"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 200,000 (non-member 18 holes, Monday to Friday)",
+    "weekend_text": "KRW 240,000 (Sat, Sun and public holidays)",
+    "basis": "• Per person, 18 holes, non-member (official fee table of 2026-11-01)\n• Opened in 2008 as Lotte Skyhill Gimhae CC, then acquired in 2023 by Mega BMC of the MegaStudy group and renamed Pohwol CC; information sites show both names",
+    "cart": {
+     "text": "KRW 100,000 per team (3–4 players), five players KRW 200,000 per team (two caddies)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (3–4 players), five players KRW 300,000 per team (two caddies)"
+    },
+    "note": "Regular non-member rates. Member fees by membership tier and internet booking events are separate. Three-player rounds add KRW 30,000 per person.",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation in advance for bad weather is not possible. Holing out for personal reasons is not settled by hole and the full 18-hole green fee and cart fee apply",
+    "open_cycle": "Book online (phone booking is possible once the online limit is exceeded). For same-day bookings, call the reservations office",
+    "notes": "• For a three-player non-member round add KRW 30,000 to one player\n• Two caddies are assigned per team (advance booking required)\n• Booking transfers are applied online by 17:00 one day before the play date"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No-caddie rounds possible (cart fee KRW 110,000)"
+    },
+    "two_player": {
+     "value": "Available (two caddies per team and advance booking required)"
+    },
+    "three_player": {
+     "value": "Available (KRW 30,000 extra per non-member)"
+    },
+    "five_player": {
+     "value": "Available — five-player rounds are possible (two caddies assigned and advance booking required)"
+    },
+    "bagdrop": {
+     "value": "Yes — at night the bag is unloaded at the clubhouse entrance"
+    },
+    "checkin": {
+     "value": "Hand over the bag at the entrance and be at the start hole 15 minutes before tee-off"
+    },
+    "locker": {
+     "value": "VIP sauna (A KRW 300,000, B KRW 200,000); coffee service on cart with locker purchase"
+    },
+    "dress": {
+     "value": "Dress code for entering and playing (maintaining a dignified club atmosphere)"
+    },
+    "pace": {
+     "value": "18 holes in 4 hours 30 minutes to 4 hours 50 minutes"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant and café (menu downloads available)"
+    },
+    "snack_bar": {
+     "value": "Snack bar on site"
+    },
+    "locker_sauna": {
+     "value": "VIP sauna (A KRW 300,000, B KRW 200,000); coffee service on cart with locker purchase"
+    },
+    "other": {
+     "value": "Pro shop · lounge · VIP locker room"
+    },
+    "night": {
+     "value": "Night rounds available"
+    },
+    "closed_days": {
+     "value": "Open year-round"
+    },
+    "parking": {
+     "value": "Park directly in the car park"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set of clubs KRW 50,000 · 18 holes, golf shoes KRW 10,000",
+    "shoes": "KRW 10,000",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Non-member regular rates KRW 200,000 on weekdays and KRW 240,000 at weekends (taxes and public dues separate)"
+      }
+     ]
+    },
+    "course_notes": "18 holes stepped into the forest (site 1,030,540 m²). Bunkers and water hazards are placed on every hole. The club says the night view is good"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ポウォルCC金海",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangnam-do Gimhae-si Lilrye-myeon Gomo-ro 134beon-gil 54-49",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "金海市"
+    },
+    "nearest_ic": {
+     "name": "南進礼IC（Nam-Jillye）"
+    }
+   },
+   "course": {
+    "course_names": "スカイ9ホール＋ヒル9ホール（3,246m・3,157m）",
+    "membership_type": "メンバーシップ（ビジター予約可）",
+    "night_light": "3部（薄暮・ナイト）ラウンドを実施",
+    "grass": {
+     "fairway": "コウライ芝",
+     "green": {
+      "value": "ベントグラス"
+     }
+    },
+    "kga": {
+     "name": "ポウォルCC金海",
+     "nine_hole_courses": [
+      "スカイ",
+      "ヒル"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "200,000ウォン（ビジター18ホール、月〜金）",
+    "weekend_text": "240,000ウォン（土・日・祝日）",
+    "basis": "• 1人・18ホールのビジター基準（2026-11-01公式料金表）\n• 2008年にロッテスカイヒル金海CCとして開場後、2023年にメガスタディ系のメガBMCが買収してポウォルCCに改称、情報サイトには両方の名称が併記されています",
+    "cart": {
+     "text": "100,000ウォン／組（3〜4名）、5名200,000ウォン／組（2名配置）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（3〜4名）、5名300,000ウォン／組（2名配置）"
+    },
+    "note": "ビジターの正規料金です。会員権の次数別料金とインターネット予約イベントは別に運営。3人プレーは1人3万ウォン追加。",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "悪天候による事前キャンセルはできません。個人都合でホールアウトした場合はホール別精算ができず、18ホールのグリーンフィー・カート代基準を適用します",
+    "open_cycle": "インターネットで予約します（回数を超えると電話予約も可能）。当日予約は予約室へ電話でお問い合わせください",
+    "notes": "• ビジター3人プレーなら1名に3万ウォンを追加\n• 1組あたり2名を配置（事前予約が必須）\n• 予約の譲渡はプレー日1日前17:00までにオンラインで申請"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "キャディなしで進行できます（カート代110,000ウォン）"
+    },
+    "two_player": {
+     "value": "可能（1組につき2名を配置し、事前予約が必須）"
+    },
+    "three_player": {
+     "value": "可能（ビジター1名につき30,000ウォン追加）"
+    },
+    "five_player": {
+     "value": "可能 — 5人プレーが可能（キャディ2名を配置し、事前予約が必須です）"
+    },
+    "bagdrop": {
+     "value": "あり — 夜間はクラブハウス入口でキャディバッグを下ろします"
+    },
+    "checkin": {
+     "value": "玄関でキャディバッグを引き渡し、ティーオフ15分前までにスタートホールへ到着"
+    },
+    "locker": {
+     "value": "VIPサウナ（A 300,000ウォン・B 200,000ウォン）、ロッカー購入時にカートコーヒーサービス"
+    },
+    "dress": {
+     "value": "入場・プレーの服装規定を運営（品格あるクラブの雰囲気を維持）"
+    },
+    "pace": {
+     "value": "18ホール4時間30分〜4時間50分"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン・カフェ（メニューダウンロードあり）"
+    },
+    "snack_bar": {
+     "value": "スナックバーを運営"
+    },
+    "locker_sauna": {
+     "value": "VIPサウナ（A 300,000ウォン・B 200,000ウォン）、ロッカー購入時にカートコーヒーサービス"
+    },
+    "other": {
+     "value": "プロショップ・ラウンジ・VIPロッカー室"
+    },
+    "night": {
+     "value": "ナイトラウンドを実施"
+    },
+    "closed_days": {
+     "value": "年中無休"
+    },
+    "parking": {
+     "value": "駐車場に直接駐車"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "クラブ（フルセット）50,000ウォン・18ホール、ゴルフシューズ 10,000ウォン",
+    "shoes": "10,000ウォン",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "ビジター正規料金 平日200,000・週末240,000（諸税公課別途）"
+      }
+     ]
+    },
+    "course_notes": "森の中に階段状に配置された18ホール（敷地1,030,540㎡）。ホールごとにバンカーとウォーターハザードを配置しています。夜間の眺めが良いとコース紹介にあります"
+   }
+  }
  }
 }

@@ -226,11 +226,14 @@
    }
   ],
   "market": {
-   "weekday_min": 70000,
-   "weekend_min": 120000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekday_min": 40000,
+   "weekend_min": 80000,
+   "part1": null,
+   "part2": null,
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k675",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   },
   "checked_at": "2026-11-29"
  },
@@ -558,5 +561,275 @@
   "facility": 0.4,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Flamingo CC",
+    "type": "Public",
+    "address": "Chungcheongnam-do Dangjin-si Seongmun-myeon Sandan8ro 299",
+    "region": {
+     "sido_name": "Chungcheongnam-do",
+     "sido_short": "Chungnam",
+     "sigungu_name": "Dangjin-si"
+    },
+    "nearest_ic": {
+     "name": "Dangjin IC"
+    }
+   },
+   "course": {
+    "course_names": "36 holes (links style, west coast)",
+    "membership_type": "Public",
+    "night_light": "Whether night rounds operate could not be confirmed (no separate note in the fee table)",
+    "kga": {
+     "name": "Flamingo",
+     "nine_hole_courses": [
+      "Dunes",
+      "River",
+      "Links",
+      "Park"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 200,000 (weekdays, standard fee table, 18 holes)",
+    "weekend_text": "KRW 250,000 (weekends and public holidays, standing table)",
+    "basis": "Per the standard fee table for 18 holes. The monthly 'internet member' table operates lower by date and time slot (November, for example, around KRW 70,000–190,000)",
+    "cart": {
+     "text": "KRW 100,000 per cart"
+    },
+    "caddie": {
+     "text": "Rounds 1 and 2 KRW 150,000 per team, round 3 house caddie KRW 160,000 (intern KRW 100,000, new KRW 120,000)"
+    },
+    "note": "• The standard usage fee table is KRW 200,000 for 18 holes on weekdays and KRW 250,000 at weekends and on public holidays\n• Monthly internet member rates are lower, in the KRW 70,000–190,000 range",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Non-members have no penalty if cancelling by 4 days before the day of use at weekends and on public holidays and 3 days before on weekdays (terms). Same-day cancellation or no-show incurs a penalty per team",
+    "open_cycle": "Every day at 09:00, bookings open four weeks later. Online booking one team per person per day (groups and same-day through the reservations office)",
+    "notes": "Teams of three or more are possible (one team of four is required at weekends). Open year-round",
+    "parsed_cancel": {
+     "basis_text": [
+      "Non-members: 4 days before the day of use at weekends and on public holidays",
+      "No penalty when cancelling up to 3 days before on weekdays. Same-day cancellation or no-show incurs a penalty per team"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Four weeks later"
+      }
+     ],
+     "text": "Every day at 09:00, bookings open four weeks later. Online booking one team per person per day (groups and same-day through the reservations office)"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "No-caddie self rounds on weekdays"
+    },
+    "two_player": {
+     "value": "Not possible (on weekdays three or more players are allowed, but at weekends a team of four is required)"
+    },
+    "three_player": {
+     "value": "Available (weekdays)"
+    },
+    "mat": {
+     "value": "No mats (36 holes of natural turf)"
+    },
+    "checkin": {
+     "value": "Arrive 40 minutes before the booking time; board the cart 10 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Locker room on site"
+    },
+    "dress": {
+     "value": "No entry to the club in jeans, slippers and so on"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant"
+    },
+    "snack_bar": {
+     "value": "No snack bar on the course"
+    },
+    "other": {
+     "value": "36 holes of natural turf with no mats, links-style course on the west coast"
+    },
+    "night": {
+     "value": "Night rounds available"
+    },
+    "parking": {
+     "value": "Self-parking"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Chungcheong",
+     "providers": [
+      {
+       "name": "The B",
+       "coverage": "Conditional",
+       "basis": "No store or quick-service information. 'Nationwide same-day delivery' plus freight parcel only.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "course_notes": "Links-style 36 holes on the west coast beside the Seongmun industrial complex in Dangjin. Play on natural turf with no mats. The gap between the standing table and internet member rates is large, so per-person cost varies widely with the booking route."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "フラミンゴCC",
+    "type": "パブリック",
+    "address": "Chungcheongnam-do Dangjin-si Seongmun-myeon Sandan8ro 299",
+    "region": {
+     "sido_name": "忠清南道",
+     "sido_short": "忠南",
+     "sigungu_name": "唐津市"
+    },
+    "nearest_ic": {
+     "name": "唐津IC（Dangjin）"
+    }
+   },
+   "course": {
+    "course_names": "36ホール（西海リンクス型）",
+    "membership_type": "パブリック",
+    "night_light": "ナイトラウンドの実施可否は確認できませんでした（料金表に別途の表記なし）",
+    "kga": {
+     "name": "フラミンゴ",
+     "nine_hole_courses": [
+      "デューンズ",
+      "リバー",
+      "リンクス",
+      "パーク"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "200,000ウォン（平日、常時利用料金表18ホール）",
+    "weekend_text": "250,000ウォン（週末・祝日、常時表）",
+    "basis": "常時利用料金表の18ホール基準。月別「インターネット会員価格」料金表は日付・時間帯別により低く運営（11月の例で7万〜19万ウォン台）",
+    "cart": {
+     "text": "1台100,000ウォン"
+    },
+    "caddie": {
+     "text": "1・2部150,000ウォン／組、3部ハウスキャディ160,000ウォン（インターン100,000・新人120,000ウォン）"
+    },
+    "note": "• 常時利用料金表は18ホール200,000ウォン（平日）／250,000ウォン（週末・祝日）\n• 月別のインターネット会員価格は70,000〜190,000ウォン台でより低い",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "ビジターは週末・祝日利用日4日前、平日3日前までのキャンセルなら違約なし（規約）。当日キャンセル・ノーショーは組ごとの違約金",
+    "open_cycle": "毎日午前9時、4週間後の予約を開放。インターネット予約は1人1日1組（団体・当日は予約室）",
+    "notes": "1組3名以上が可能です（週末の1組は4名が必須）。年中無休で運営しています",
+    "parsed_cancel": {
+     "basis_text": [
+      "ビジター：週末・祝日利用日4日前",
+      "平日3日前までのキャンセルは違約なし。当日キャンセル・ノーショーは組ごとの違約金"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "4週間後"
+      }
+     ],
+     "text": "毎日午前9時、4週間後の予約を開放。インターネット予約は1人1日1組（団体・当日は予約室）"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "平日にキャディなしのセルフラウンドを運営"
+    },
+    "two_player": {
+     "value": "不可（平日は3名以上可能ですが、週末は1組4名が必須です）"
+    },
+    "three_player": {
+     "value": "可能（平日）"
+    },
+    "mat": {
+     "value": "マットはありません（天然芝36ホール）"
+    },
+    "checkin": {
+     "value": "予約時間40分前到着、ティーオフ10分前にカート乗車"
+    },
+    "locker": {
+     "value": "ロッカーを運営"
+    },
+    "dress": {
+     "value": "ジーンズ・スリッパなどではクラブに入場できません"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン"
+    },
+    "snack_bar": {
+     "value": "コース内の売店は運営していません"
+    },
+    "other": {
+     "value": "マットなしの天然芝36ホール、西海リンクス型コース"
+    },
+    "night": {
+     "value": "ナイトラウンドを実施"
+    },
+    "parking": {
+     "value": "セルフ駐車"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "忠清",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "coverage": "条件付き",
+       "basis": "店舗・クイック便の案内なし。「全国当日配送」表記および貨物宅配のみ該当。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "course_notes": "唐津・石門産業団地の横、西海リンクス型36ホール。マットなしの天然芝でプレーします。常時料金表とインターネット会員価格の差が大きく、予約経路によって1人あたりの費用が大きく変わります。"
+   }
+  }
  }
 }

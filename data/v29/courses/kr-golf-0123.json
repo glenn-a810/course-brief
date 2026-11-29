@@ -240,14 +240,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 100000.0,
-   "weekend_min": 180000.0,
+   "weekday_min": 65000,
+   "weekend_min": 135000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%95%88%EC%84%B1Hcc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가",
-   "checked_at": "2026-11-27"
+   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
+   "checked_at": "2026-11-29"
   },
   "official_green": {
    "value": 20000,
@@ -703,5 +703,253 @@
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Golfzon County Anseong H",
+    "type": "Public course",
+    "address": "302, Bosam-ro, Bogae-myeon, Anseong-si, Gyeonggi-do",
+    "region": {
+     "sido_name": "Gyeonggi-do",
+     "sigungu_name": "Anseong-si",
+     "sido_short": "Gyeonggi"
+    },
+    "nearest_ic": {
+     "name": "Iljuk IC"
+    },
+    "opened_note": "\"Opened\" as listed in the course history on a public booking channel"
+   },
+   "course": {
+    "course_names": "Hill, Lake 9 holes each",
+    "membership_type": "Public course",
+    "kga": {
+     "nine_hole_courses": [
+      "Hill",
+      "Lake"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 180,000–200,000",
+    "weekend_text": "KRW 230,000–270,000",
+    "basis": "Official price list",
+    "official_table": {
+     "rows": [
+      {
+       "section": "Cart usage fee",
+       "value": "KRW 100,000 per team"
+      },
+      {
+       "section": "Caddie fee",
+       "value": "KRW 150,000 per team"
+      },
+      {
+       "section": "Golf club rental fee",
+       "value": "Full set KRW 50,000 / putter KRW 20,000"
+      },
+      {
+       "section": "Golf club rental fee",
+       "value": "KRW 20,000"
+      },
+      {
+       "section": "Facility fee + {(green fee − facility fee) × 75%} + cart fee",
+       "value": "Facility fee KRW 20,000"
+      },
+      {
+       "section": "Per-hole guidance for interrupted play (caddie fee)",
+       "value": "KRW 30,000"
+      },
+      {
+       "section": "Per-hole guidance for interrupted play (caddie fee)",
+       "value": "KRW 80,000"
+      },
+      {
+       "section": "Per-hole guidance for interrupted play (caddie fee)",
+       "value": "KRW 150,000"
+      },
+      {
+       "section": "Per-hole guidance for interrupted play (caddie fee)",
+       "value": "KRW 230,000"
+      },
+      {
+       "section": "Per-hole guidance for interrupted play (caddie fee)",
+       "value": "Based on 18 holes: KRW 150,000"
+      },
+      {
+       "section": "Per-hole guidance for interrupted play (caddie fee)",
+       "value": "Based on 27 holes: KRW 230,000"
+      }
+     ]
+    },
+    "market": {
+     "source": "Teepick booking · Teepick Golf"
+    }
+   },
+   "cancel": {
+    "open_cycle": "Every Monday at 09:00 tee times open for Mon–Sun four weeks ahead, counting the opening week",
+    "notes": "• Voluntary cancellation after check-in: 50% of the green fee plus the cart fee\n• Stopping during holes 1–9: facility fee plus {(green fee − facility fee) × 75%} plus cart fee\n• Stopping during holes 10–18: settled at 100% of the usage fee",
+    "weather_summary": [
+     "Suspension charges: cancellation fees based on the round date are as follows."
+    ]
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Optional in selected tee times"
+    },
+    "two_player": {
+     "value": "Difficult"
+    },
+    "checkin": {
+     "value": "Check in 40 minutes before tee-off"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "Night rounds offered"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Full set KRW 50,000 / putter KRW 20,000"
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Customer services for golf bookings and tee-time reservations (directly operated courses and the TeeScanner service)",
+       "date": "2025-05-04"
+      }
+     ]
+    },
+    "unconfirmed": [
+     "Cancellation and penalty rules not confirmed",
+     "Night (third-round) operation not confirmed"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ゴルフゾンカウンティ 安城H",
+    "type": "大衆制",
+    "address": "京畿道 Anseong-si Bogae-myeon Bosam-ro 302",
+    "region": {
+     "sido_name": "京畿道",
+     "sigungu_name": "安城市",
+     "sido_short": "京畿"
+    },
+    "nearest_ic": {
+     "name": "Iljuk IC"
+    },
+    "opened_note": "公開予約チャネルのゴルフ場ヒストリーの「開場」表記"
+   },
+   "course": {
+    "course_names": "Hill, Lake 各9ホール",
+    "membership_type": "大衆制",
+    "kga": {
+     "nine_hole_courses": [
+      "Hill",
+      "Lake"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "180,000〜200,000ウォン",
+    "weekend_text": "230,000〜270,000ウォン",
+    "basis": "公式料金表",
+    "official_table": {
+     "rows": [
+      {
+       "section": "カート使用料",
+       "value": "100,000ウォン/チーム"
+      },
+      {
+       "section": "キャディフィ",
+       "value": "150,000ウォン/チーム"
+      },
+      {
+       "section": "ゴルフクラブレンタル料",
+       "value": "フルセット50,000ウォン／パター20,000ウォン"
+      },
+      {
+       "section": "ゴルフクラブレンタル料",
+       "value": "20,000ウォン"
+      },
+      {
+       "section": "施設利用料+{（グリーンフィ−施設利用料）×75％}+カート代",
+       "value": "施設利用料20,000ウォン"
+      },
+      {
+       "section": "競技中断時のホール別案内（キャディフィ）",
+       "value": "30,000ウォン"
+      },
+      {
+       "section": "競技中断時のホール別案内（キャディフィ）",
+       "value": "80,000ウォン"
+      },
+      {
+       "section": "競技中断時のホール別案内（キャディフィ）",
+       "value": "150,000ウォン"
+      },
+      {
+       "section": "競技中断時のホール別案内（キャディフィ）",
+       "value": "230,000ウォン"
+      },
+      {
+       "section": "競技中断時のホール別案内（キャディフィ）",
+       "value": "18ホール基準：150,000ウォン"
+      },
+      {
+       "section": "競技中断時のホール別案内（キャディフィ）",
+       "value": "27ホール基準：230,000ウォン"
+      }
+     ]
+    },
+    "market": {
+     "source": "ティーピック予約・ティーピックゴルフ"
+    }
+   },
+   "cancel": {
+    "open_cycle": "毎週月曜午前9時にオープン週を含む4週後の月〜日曜のティータイムをオープン",
+    "notes": "• 入場手続き後の任意キャンセル：グリーンフィ50％とカート代\n• 1〜9ホール中断：施設利用料と{（グリーンフィ−施設利用料）×75％}、カート代\n• 10〜18ホール中断：利用料金100％で精算",
+    "weather_summary": [
+     "競技中断の料金案内 ラウンド日基準のキャンセル手数料は以下のとおりです。"
+    ]
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "選択可能"
+    },
+    "two_player": {
+     "value": "難しい"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前にチェックイン"
+    }
+   },
+   "facilities": {
+    "night": {
+     "value": "ナイターラウンドを運営"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "フルセット50,000ウォン／パター20,000ウォン"
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "ゴルフ場予約・ブッキングなどの顧客サービス（直営ゴルフ場およびティースキャナーサービス）",
+       "date": "2025-05-04"
+      }
+     ]
+    },
+    "unconfirmed": [
+     "キャンセル・違約規程未確認",
+     "ナイター（3部）運営の有無未確認"
+    ]
+   }
+  }
  }
 }

@@ -130,14 +130,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 155000,
-   "weekend_min": 190000,
-   "part1": null,
-   "part2": null,
+   "weekday_min": 130000,
+   "weekend_min": 185000,
+   "part1": "5만 ~ 25만",
+   "part2": "9만 ~ 29만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%A6%AC%EB%B2%A0%EB%9D%BCcc",
-   "note": "공시가 아닌 최근 관측 실거래 최저가",
-   "checked_at": "2026-11-27"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
+   "checked_at": "2026-11-29"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -425,5 +425,161 @@
   "facility": 0.2,
   "briefing": 0.25,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Riviera Country Club",
+    "address": "183, Jungri-gil, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "Jungri IC"
+    },
+    "type": "Membership",
+    "region": {
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "course_names": "Cherry Hill, Pine Hill, Lake and Valley, 9 holes each",
+    "blocks": [
+     "Cherry Hill · Pine Hill · Lake · Valley"
+    ],
+    "night_light": "Night rounds available (review, Oct 2026)"
+   },
+   "fee": {
+    "weekday_text": "210,000–240,000 won",
+    "weekend_text": "280,000–300,000 won",
+    "note": "Weekday and weekend green fees are a low-to-high range by tee time and season (the lowest value is shown as the headline)",
+    "basis": "Official rate sheet",
+    "cart": {
+     "note": "Per team (one cart for four players)"
+    },
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Capital area",
+     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "operating_status": "Operating normally",
+       "price_headline": "From 90,000 won for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
+       "delivery": "Unconfirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Unconfirmed",
+       "coverage": "Conditional",
+       "caution": "Club sets sold out — currently not bookable",
+       "bookable_reason": "Club sets sold out — currently not bookable"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "open_cycle": "• Online applications run from 09:00 to 15:00\n• Weekdays and holidays open on the same weekday 28 days ahead\n• Weekends open on the Tuesday three weeks (25 days) ahead\n• You are notified by KakaoTalk or text around 17:00 the next day"
+   },
+   "ops": {
+    "mat": {
+     "value": "Some holes tee off from mats."
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "There is a 144-bay driving range and a short-game practice area."
+    },
+    "night": {
+     "value": "Night rounds are offered."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "リベラカントリークラブ",
+    "address": "183, Jungri-gil, Hwaseong-si, Gyeonggi-do",
+    "nearest_ic": {
+     "name": "チュンリIC"
+    },
+    "type": "会員制",
+    "region": {
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "course_names": "チェリーヒル・パインヒル・レイク・バレー 各9ホール",
+    "blocks": [
+     "チェリーヒル・パインヒル・レイク・バレー"
+    ],
+    "night_light": "ナイター営業あり（2026年10月の口コミ）"
+   },
+   "fee": {
+    "weekday_text": "210,000〜240,000ウォン",
+    "weekend_text": "280,000〜300,000ウォン",
+    "note": "平日／週末のグリーンフィは時間帯・シーズン別の最低〜最高範囲（最低値を代表値として記載）",
+    "basis": "公式料金表",
+    "cart": {
+     "note": "1チーム（4名1台）"
+    },
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "首都圏",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "providers": [
+      {
+       "name": "ザ・B",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "operating_status": "正常営業",
+       "price_headline": "12時間で90,000ウォンから"
+      },
+      {
+       "name": "カンナムゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオズ",
+       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
+       "operating_status": "予約停止（完売）— クラブセットに限る",
+       "delivery": "未確認",
+       "coverage": "条件付き",
+       "caution": "クラブセット完売 — 現在予約不可",
+       "bookable_reason": "クラブセット完売 — 現在予約不可"
+      }
+     ]
+    }
+   },
+   "cancel": {
+    "open_cycle": "• インターネット受付は9時〜15時です\n• 平日・祝日は希望日の4週間前の同じ曜日（28日前）にオープンします\n• 週末は3週間前の火曜（25日前）です\n• 翌日17時ごろカカオトークまたはSMSで通知します"
+   },
+   "ops": {
+    "mat": {
+     "value": "一部のホールはマットからティーショットします。"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "144打席のドライビングレンジとショートゲーム練習場があります。"
+    },
+    "night": {
+     "value": "ナイターラウンドを運営しています。"
+    }
+   }
+  }
  }
 }

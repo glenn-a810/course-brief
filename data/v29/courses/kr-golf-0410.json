@@ -195,10 +195,13 @@
   "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 130000,
-   "weekend_min": null,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "weekend_min": 160000,
+   "part1": "4만 ~ 15만",
+   "part2": "11만 ~ 42.5만",
+   "source": "카카오골프(실거래 관측)",
+   "url": "https://www.kakao.golf/tee-time?area=6&date=20261202",
+   "note": "공시가가 아니라 오늘 카카오골프예약 티타임에 올라온 실제 최저가예요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -525,5 +528,371 @@
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Eco Land",
+    "type": "Public course",
+    "address": "1278-169 Beonyeon-ro, Jocheon-eup, Jeju-si, Jeju-do",
+    "tel_official": "064-802-8000 (reservation 064-802-8114)",
+    "nearest_ic_note": "There is no highway IC in the Jeju area, so the master's nearest IC value (130-160km outside the province) is not valid.",
+    "types": [
+     "Public course"
+    ],
+    "addresses": [
+     "1278-169 Beonyeon-ro, Jocheon-eup, Jeju-si, Jeju-do"
+    ],
+    "operators": [
+     "The One Co., Ltd. (Jung Woo-seok)"
+    ],
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sigungu_name": "Jeju-si",
+     "sido_short": "Jeju"
+    }
+   },
+   "course": {
+    "membership_type": "Public course",
+    "grass": {
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Eco Land",
+     "nine_hole_courses": [
+      "Echo",
+      "Beach Hills",
+      "Wild"
+     ],
+     "hole_combinations": [
+      "Eco+Beach Hills",
+      "Wild+Eco",
+      "Beach Hills + Wild"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "135,000 won (October~December) / Normally announced 150,000 won",
+    "weekend_text": "165,000 won (October~December) / Normally announced 180,000 won",
+    "basis": "1 person, 18 holes, non-member",
+    "cart": {
+     "text": "5-seater 100,000 won / 3-seater 75,000 won / 2-seater 50,000 won (25,000 won per person without caddy)"
+    },
+    "caddie": {
+     "text": "150,000 won/team"
+    },
+    "market": {
+     "source": "Kakao Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Full refund of reservation deposit up to 4 days before weekends and public holidays and 3 days before weekdays, 10-30% cancellation fee for cancellations after that. Same-day cancellation/no-show 30%",
+    "open_cycle": "Accepted 2 months in advance. Telephone/fax 09:00~18:00, Internet 24 hours a day (inquiry/cancellation possible)",
+    "notes": "A 10% reservation deposit may be requested. Postpaid settlement (green fee, cart, rental, food and beverage)"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Available (drive self-team electric cart, equipped with GPS)"
+    },
+    "two_player": {
+     "value": "Available"
+    },
+    "three_player": {
+     "value": "Available"
+    },
+    "cart_type": {
+     "value": "2, 3, 5 seater electric cart"
+    },
+    "cart_entry": {
+     "value": "Cart access to fairway: conditional"
+    },
+    "sauna": {
+     "value": "Available"
+    },
+    "pace": {
+     "value": "• Intentional delay in play: 1st warning, 2nd ejection and 1 month suspension.\n• Delaying the progress of the game by hitting two balls at a time: 1st warning, 2nd expulsion.",
+     "note": "It was based on public information compiled from official golf course information."
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant (breakfast and lunch only, no dinner)"
+    },
+    "snack_bar": {
+     "value": "Starthouse snacks, beverages, unmanned concession stand (vending machine cart key tag)"
+    },
+    "locker_sauna": {
+     "value": "There is a sauna (shower, hot/cold bath, and open-air bath)."
+    },
+    "lodging": {
+     "value": "Ecoland Hotel"
+    },
+    "other": {
+     "value": "Golf bag storage service, mandatory rubber stud golf shoes"
+    },
+    "closed_days": {
+     "value": "Not available"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "24-hour unmanned pickup at Jeju branch + ‘Delivery available throughout Jeju, free delivery for 2 or more items’ (delivery included in rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "‘Delivery to all areas of Jeju/Direct delivery/collection from golf courses’ is specified on the homepage homepage and in the customer center FAQ.",
+       "operating_status": "Operating normally",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Instructions for using rental service: 'Select one of 29 golf courses in Jeju Island and make a reservation, delivered 30 minutes before tee-off.'",
+       "operating_status": "Web access is normal, but catalogs and notices have been updated out of date (the most recent notice was 2017) — phone confirmation is required before making a reservation.",
+       "caution": "Catalog and notice updates stagnant (latest notice in 2017) — Telephone confirmation required before reservation",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Sky Golf (Jeju Sky Golf / SKY GOLF)",
+       "basis": "‘Free delivery/collection to all golf courses in Jeju’ is specified (par 3, driving range, public, and hotel not allowed).",
+       "operating_status": "Operating normally",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Easy Jeju",
+       "basis": "Direct delivery to the golf course and free delivery structure have been confirmed, but reservations are currently not possible due to the end of the sales period for all products.",
+       "operating_status": "Reservation not possible — All products ‘Awaiting sale/Sale period closed’",
+       "caution": "Sale period for all products closed — currently unavailable for reservations",
+       "bookable_reason": "Sale period for all products closed — currently unavailable for reservations",
+       "coverage": "Conditional",
+       "delivery": "Conditional"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "basis": "Check for direct pickup at the store (connected to Jeju City). I couldn't confirm the delivery service as there was no public information.",
+       "operating_status": "Operating normally (8 hours prior to last band activity)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Continuing eco-friendly course management and no-caddie operation.",
+    "course_notes": "350m above sea level, Gotjawal preservation, Korea’s first pesticide-free, eco-friendly course management. Mediterranean-style clubhouse. Optimized for 2-player rounds with no caddies.",
+    "unconfirmed": [
+     "Night lighting",
+     "5-player play",
+     "Marshal caddie",
+     "Self bag drop",
+     "Mat tee shots",
+     "Practice green",
+     "Indoor practice range",
+     "Club rental availability",
+     "Club rental fee",
+     "Left-handed clubs",
+     "Golf shoe rental"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "エコランド",
+    "type": "大衆制（パブリック）",
+    "address": "済州特別自治道済州市朝天邑繁栄路1278-169",
+    "tel_official": "064-802-8000(予約064-802-8114)",
+    "nearest_ic_note": "済州圏域には高速道路ICがなく、マスターの最近接IC値（都外130～160km）が無効",
+    "types": [
+     "大衆制（パブリック）"
+    ],
+    "addresses": [
+     "済州特別自治道済州市朝天邑繁栄路1278-169"
+    ],
+    "operators": [
+     "㈱ザワン(チョン・ウソク)"
+    ],
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sigungu_name": "済州市",
+     "sido_short": "済州"
+    }
+   },
+   "course": {
+    "membership_type": "大衆制（パブリック）",
+    "grass": {
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "エコランド",
+     "nine_hole_courses": [
+      "エコー",
+      "ビーチヒルズ",
+      "ワイルド"
+     ],
+     "hole_combinations": [
+      "エコ+ビーチヒルズ",
+      "ワイルド+エコ",
+      "ビーチヒルズ+ワイルド"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "135,000ウォン（10〜12月）/公示頂上150,000ウォン",
+    "weekend_text": "165,000ウォン(10～12月) / 公示頂上 180,000ウォン",
+    "basis": "1人・18ホール・非会員",
+    "cart": {
+     "text": "5人乗り100,000ウォン/3人乗り75,000ウォン/2人乗り50,000ウォン（ノーキャディ市1人25,000ウォン）"
+    },
+    "caddie": {
+     "text": "150,000ウォン/チーム"
+    },
+    "market": {
+     "source": "カカオゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "週末・祝日の4日前・平日の3日前までに予約金全額払い戻し、以後キャンセル時10～30％のキャンセル料。当日キャンセル・ノーショー30％",
+    "open_cycle": "2ヶ月前から受付。電話・ファックス 09:00～18:00、インターネット24時間（照会・キャンセル可能）",
+    "notes": "予約金10％要求可能です。後払い精算（グリーンフィー・カート・レンタル・飲食）"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "利用可能ですす（セルフチーム電動カート直接運転、GPS装着）"
+    },
+    "two_player": {
+     "value": "利用可能です"
+    },
+    "three_player": {
+     "value": "利用可能です"
+    },
+    "cart_type": {
+     "value": "2・3・5人乗り電動カート"
+    },
+    "cart_entry": {
+     "value": "フェアウェイ乗り入れ：条件付き"
+    },
+    "sauna": {
+     "value": "運営しています"
+    },
+    "pace": {
+     "value": "•意図的なプレー進行遅延：1次警告、2次退場、1ヶ月入場停止\n•ボールを2つずつ置きながらプレー進行遅延：1次警告、2次退場",
+     "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン（朝食・昼食のみ、夕食なし）"
+    },
+    "snack_bar": {
+     "value": "スタートハウス軽食・飲料、売店無人（自動販売機カートキータグ）"
+    },
+    "locker_sauna": {
+     "value": "サウナがあります（シャワー、温/冷湯と露天風呂）"
+    },
+    "lodging": {
+     "value": "エコランド ホテル"
+    },
+    "other": {
+     "value": "ゴルフバッグ収納サービス、ゴムゴルフシューズ義務"
+    },
+    "closed_days": {
+     "value": "なし"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "済州店24時間無人ピックアップ+「済州全地域デリバリー可能、2個以上無料配送」(レンタル料金に配送料含む)。",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全地域配送・ゴルフ場直接配送・収集」をホームページ初画面とお客様センターのFAQで明示。",
+       "operating_status": "通常営業中",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "サイゴルフ (Cygolf)",
+       "basis": "レンタルサービス利用案内：「済州島内ゴルフ場29店の中から選択して予約、ティオフ30分前まで配送」。",
+       "operating_status": "Web正常接続、ただしカタログ・お知らせ更新が古くなった（お知らせ最新2017年） — 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせ更新渋滞（お知らせ最新2017年） — 予約前に電話確認が必要",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ/ SKY GOLF）",
+       "basis": "「済州全地域ゴルフ場で送料無料/収集」を明示（パー3・練習場・パブリック・ホテル不可）。",
+       "operating_status": "通常営業中",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "イージー済州",
+       "basis": "ゴルフ場の直接配送・配送無料の構造は確認されるが、全商品の販売期間の締め切りで現在予約不可。",
+       "operating_status": "予約不可 — 全商品「販売待機/販売期間締切」",
+       "caution": "全商品の販売期間の締切",
+       "bookable_reason": "全商品の販売期間の締切",
+       "coverage": "条件付き",
+       "delivery": "条件付き"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "basis": "店舗直接受領は確認（済州市連動）。配送サービスは公開案内がないので確認できませんでした。",
+       "operating_status": "正常営業（バンド最近の活動8時間前）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "環境にやさしいコース管理・ノーキャディ運営持続",
+    "course_notes": "標高350m、岬ジャワル保存、国内初の無農薬環境にやさしいコース管理。地中海風クラブハウス。ノーキャディ2人ラウンドに最適化。",
+    "unconfirmed": [
+     "ナイトライト",
+     "5人プレー",
+     "マーシャルキャディ",
+     "セルフバッグドロップ",
+     "マットティーショット",
+     "練習グリーン",
+     "屋内練習場",
+     "クラブレンタルかどうか",
+     "クラブレンタル料金",
+     "左利き用クラブ",
+     "ゴルフシューズレンタル"
+    ]
+   }
+  }
  }
 }

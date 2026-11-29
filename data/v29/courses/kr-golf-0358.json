@@ -212,9 +212,12 @@
   "market": {
    "weekday_min": 430000,
    "weekend_min": null,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EC%95%84%EB%82%9C%ED%8B%B0%20%EB%82%A8%ED%95%B4cc",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요. 성수기·비회원 조건으로 관측된 값이라 공식 평일 요금보다 높아요. 주말 시세는 아직 확인되지 않았어요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -543,5 +546,303 @@
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Ananti Namhae CC",
+    "type": "Public",
+    "address": "Gyeongsangnam-do Namhae-gun Nam-myeon Namseo-daero 1179beon-gil 40-109",
+    "region": {
+     "sido_name": "Gyeongsangnam-do",
+     "sido_short": "Gyeongnam",
+     "sigungu_name": "Namhae-gun"
+    },
+    "nearest_ic": {
+     "name": "Manheung IC"
+    }
+   },
+   "course": {
+    "course_names": "OUT 9 holes + IN 9 holes (18 holes, 7,244 yd) — registered with the Ministry of Culture, Sports and Tourism as two 9-hole courses, Ananti Namhae CC and GC",
+    "membership_type": "Public",
+    "grass": {
+     "fairway": "Korean zoysia"
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 180,000 (non-member, per person, 18 holes)",
+    "weekend_text": "KRW 240,000 (Sat, Sun and public holidays, 18 holes)",
+    "basis": "Per person, 18 holes, non-member (official fee table, applied 2026-04-01). Cart, caddie and rental fees are separate.",
+    "cart": {
+     "text": "KRW 100,000 per team (one cart for 4 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 per team (4 players)"
+    },
+    "note": "• Registered with the Ministry of Culture, Sports and Tourism as 9 holes, but the official fee table gives a single price for the 18-hole course\n• With three players one gallery may enter (weekday KRW 110,000, weekend KRW 120,000)",
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% for cancellation on the day or no-show\n• Four or more cancellations a month means a 1-month booking suspension",
+    "open_cycle": "Golf bookings open every Tuesday at 09:00 and can be made up to six weeks ahead (room + golf packages open eight weeks ahead)",
+    "notes": "A single complex registered in the Ministry of Culture, Sports and Tourism's national golf course list as Ananti Namhae CC (9 holes) and Ananti Namhae GC (9 holes). Member bookings take priority, with a lottery between members in case of competition (terms of use)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% on the day or no-show"
+      }
+     ],
+     "penalty_text": [
+      "Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% on the day or no-show",
+      "Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% on the day or no-show",
+      "Based on the day of use, weekends 10% 3 days before · 10% 2 days before · 20% 1 day before · 30% on the day or no-show"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Sunday six weeks before"
+      }
+     ],
+     "text": "Golf bookings open every Tuesday at 09:00 and can be made up to six weeks ahead (room + golf packages open eight weeks ahead)"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "Discussed if unavoidable (single non-member rate applies)"
+    },
+    "three_player": {
+     "value": "Available (three to four players). For three players one gallery is allowed (weekday KRW 110,000, weekend KRW 120,000; advance enquiry required)"
+    },
+    "checkin": {
+     "value": "Arrive and check in 40 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Clubhouse locker and shower rooms (included in the fee)"
+    },
+    "dress": {
+     "value": "Shorts, slippers and sleeveless tops are a dress breach (change before play); short shorts and collarless shirts are discouraged during play"
+    },
+    "pace": {
+     "value": "Intentional delay (more than two requests from staff) means forced removal at the full 18-hole rate, and a 3-month booking and entry suspension if repeated"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Restaurant and Cove late-night diner"
+    },
+    "locker_sauna": {
+     "value": "Lockers, showers, men's sauna and fitness room"
+    },
+    "lodging": {
+     "value": "Ananti Namhae Hotel"
+    },
+    "other": {
+     "value": "Resort amenities (spa, dining)"
+    },
+    "shuttle": {
+     "value": "Busan Station–Ananti dedicated limousine bus"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Rental clubs KRW 88,000 (full set), rental shoes KRW 33,000",
+    "shoes": "KRW 33,000",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Green fees KRW 180,000 on weekdays and KRW 240,000 at weekends (applied from 2026-04-01)"
+      },
+      {
+       "title": "Golf bookings are completed after card registration, with payment after the round"
+      }
+     ]
+    },
+    "course_notes": "A seaside course laid out along the South Sea. Seven holes touch the sea and 11 holes have sea views. The out 4th is a green across the sea, the 7th par 3 is 140 m over water and the 8th has a penalty area and a large bunker. Total area about 220,000 pyeong"
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "アナンティ南海CC",
+    "type": "パブリック",
+    "address": "Gyeongsangnam-do Namhae-gun Nam-myeon Namseo-daero 1179beon-gil 40-109",
+    "region": {
+     "sido_name": "慶尚南道",
+     "sido_short": "慶南",
+     "sigungu_name": "南海郡"
+    },
+    "nearest_ic": {
+     "name": "万興IC（Manheung）"
+    }
+   },
+   "course": {
+    "course_names": "OUT 9ホール＋IN 9ホール（18ホール、7,244yd）— 文化体育観光部への登録はアナンティ南海CC・GCの9ホールずつに分割",
+    "membership_type": "パブリック",
+    "grass": {
+     "fairway": "コウライ芝"
+    }
+   },
+   "fee": {
+    "weekday_text": "180,000ウォン（ビジター1人、18ホール）",
+    "weekend_text": "240,000ウォン（土・日・祝日、18ホール）",
+    "basis": "1人・18ホールのビジター基準（公式利用料金表、2026-04-01適用）。カート・キャディ・レンタル料は別途。",
+    "cart": {
+     "text": "100,000ウォン／組（4名1台）"
+    },
+    "caddie": {
+     "text": "150,000ウォン／組（4名基準）"
+    },
+    "note": "• 文化体育観光部への登録は9ホールだが、公式料金表は18ホール単一コースの単一価格\n• 3人プレーの場合ギャラリー1名の入場が可能（平日110,000・週末120,000）",
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%\n• 月4回以上のキャンセルで1か月の予約停止",
+    "open_cycle": "ゴルフ予約は毎週火曜午前9時に開放され、6週間前の日程まで予約できます（客室＋ゴルフパッケージは8週間前に開放）",
+    "notes": "文化体育観光部の全国ゴルフ場現況にアナンティ南海CC（9ホール）・アナンティ南海GC（9ホール）として分けて登録された1団地。会員予約優先、会員間の競合時は抽選（利用規約）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%"
+      },
+      {
+       "text": "利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%"
+      },
+      {
+       "text": "利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%"
+      }
+     ],
+     "penalty_text": [
+      "利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%",
+      "利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%",
+      "利用日基準で週末3日前10%・2日前10%・1日前20%・当日キャンセル・ノーショー30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "6週間前の日曜"
+      }
+     ],
+     "text": "ゴルフ予約は毎週火曜午前9時に開放され、6週間前の日程まで予約できます（客室＋ゴルフパッケージは8週間前に開放）"
+    }
+   },
+   "ops": {
+    "two_player": {
+     "value": "やむを得ない場合は協議（1名ビジター料金を適用）"
+    },
+    "three_player": {
+     "value": "可能（3〜4名）。3人プレーの場合はギャラリー1名の同伴が可能（平日110,000・週末120,000、事前問い合わせが必須）"
+    },
+    "checkin": {
+     "value": "ティーオフ40分前までに到着してチェックイン"
+    },
+    "locker": {
+     "value": "クラブハウスのロッカー・シャワー室を運営（利用料金に含む）"
+    },
+    "dress": {
+     "value": "短パン・スリッパ・ノースリーブは服装不良（着替えてプレー）、プレー中の短い短パン・襟なしシャツは控えてください"
+    },
+    "pace": {
+     "value": "故意の進行遅延（スタッフの協力要請が2回を超える）は強制退場・18ホール料金適用、再発時は3か月の予約・入場停止"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "レストラン・コーブ夜食店"
+    },
+    "locker_sauna": {
+     "value": "ロッカー・シャワー室・男性サウナ・フィットネス"
+    },
+    "lodging": {
+     "value": "アナンティ南海ホテル"
+    },
+    "other": {
+     "value": "リゾート付帯施設（スパ・ダイニング）"
+    },
+    "shuttle": {
+     "value": "釜山駅〜アナンティ専用リムジンバスを運行"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "レンタルクラブ 88,000ウォン（フルセット）、レンタルシューズ 33,000ウォン",
+    "shoes": "33,000ウォン",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "グリーンフィーは平日180,000・週末240,000（2026-04-01から適用）"
+      },
+      {
+       "title": "Golf予約はカード登録後に完了し、ラウンド終了後に決済します"
+      }
+     ]
+    },
+    "course_notes": "南海の海沿いに造成されたシーサイドコースです。7ホールが海に接し、11ホールから海を望みます。アウト4番は海を渡るグリーン、7番パー3は140mの海越え、8番はペナルティエリアと大型バンカーがあります。総面積約22万坪"
+   }
+  }
  }
 }

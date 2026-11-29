@@ -205,7 +205,17 @@
    "source_file": "2-golf_16_courses_fees_notices.json"
   },
   "weekday_basis": "max",
-  "weekend_basis": "max"
+  "weekend_basis": "max",
+  "market": {
+   "weekday_min": 45000,
+   "weekend_min": 75000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k483",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -584,5 +594,269 @@
   "facility": 0.0,
   "briefing": 0.75,
   "rental": 0.25
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gasan CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Chilgok-gun Gasan-myeon Hakha2gil 54-171",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Chilgok-gun"
+    },
+    "nearest_ic": {
+     "name": "Waegwan IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "KRW 70,000–90,000 (December, rounds 1 and 2)",
+    "weekend_text": "KRW 100,000–110,000 (December, rounds 1 and 2)",
+    "basis": "• Per person, 18 holes, December green fee notice (2026-11-20, image)\n• Weekday round 1 07:00–08:52 KRW 70,000 (regular KRW 100,000)\n• Weekday round 2 11:12–14:00 KRW 90,000 (regular KRW 110,000)\n• Per the October notice: weekdays KRW 80,000–120,000, weekends and public holidays KRW 90,000–135,000\n• Chilgok residents KRW 10,000 off (co-prosperity agreement)",
+    "cart": {
+     "text": "KRW 90,000 per team (18 holes) / KRW 45,000 (9 holes)"
+    },
+    "caddie": {
+     "text": "KRW 140,000 per team (18 holes, semi caddie) / KRW 70,000 (9 holes) — settlement by hole KRW 30,000/70,000/140,000"
+    },
+    "note": "• Operated by Daewon NV Tech since 2025-08-08 and renamed Gasan CC; existing members must rejoin\n• Bookings open every Monday at 10:00 for the week two weeks ahead\n• Guests must register online\n• Outside food may not be brought in (KRW 20,000 per person for breaches)\n• The December notice states the caddie and cart fees are separate (per team of 18 holes)",
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: by 17:00 four days before at weekends and on public holidays and 17:00 three days before on weekdays\n• Thereafter (team fee, booking suspension also applies): 10% two days before · 20% one day before · 30% on the day or no-show\n• 10% three days before at weekends\n• Six cancellations a month means a 2-month booking suspension"
+    },
+    "open_cycle": "Every Monday at 10:00, Monday to Sunday two weeks later opens (up to one team per person per day)",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Thereafter: 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Thereafter: 10% two days before · 20% one day before · 30% on the day or no-show"
+      },
+      {
+       "text": "Weekends three days before 10%"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: 17:00 four days before at weekends and on public holidays · 17:00 three days before on weekdays",
+      "Normal cancellation: 17:00 four days before at weekends and on public holidays · 17:00 three days before on weekdays"
+     ],
+     "penalty_text": [
+      "Thereafter: 10% two days before · 20% one day before · 30% on the day or no-show",
+      "Thereafter: 10% two days before · 20% one day before · 30% on the day or no-show",
+      "Weekends three days before 10%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday two weeks later"
+      }
+     ],
+     "text": "Every Monday at 10:00, Monday to Sunday two weeks later opens (up to one team per person per day)"
+    }
+   },
+   "ops": {
+    "pace": {
+     "value": "A 3-month booking suspension for removal under rules on poor manners or slow play"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Winter closure notice"
+      },
+      {
+       "title": "December green fee notice"
+      },
+      {
+       "title": "November green fee notice"
+      },
+      {
+       "title": "2026 Haeneom (sunset) Golf Tournament"
+      },
+      {
+       "title": "Hole-in-one event notice"
+      },
+      {
+       "title": "October green fee notice"
+      }
+     ]
+    },
+    "recent_notice_text": "November and December green fee notice",
+    "course_notes": "From August 2025 Daewon NV Tech operates the course as Gasan CC, and existing members must rejoin. Bookings open every Monday at 10:00 for the week two weeks later. Guests must register online. Outside food may not be brought in (KRW 20,000 per person for breaches). Caddie and cart fees are separate.",
+    "alert": {
+     "summary": "Winter closure confirmed: closed 2027-01-18 to 02-18 and reopening 02-19 (normal operation in December)",
+     "detail": "The course closes for winter from Monday 18 January to Thursday 18 February 2027 and reopens normally on Friday 19 February. During the closure the lockers (floors 1 and 2) and the course (tee grounds, pond retaining walls, holes 2 and 9) are being renewed. December operates normally, with Monday nights closed."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "伽山CC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Chilgok-gun Gasan-myeon Hakha2gil 54-171",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "漆谷郡"
+    },
+    "nearest_ic": {
+     "name": "倭館IC（Waegwan）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "70,000〜90,000ウォン（12月、1部・2部）",
+    "weekend_text": "100,000〜110,000ウォン（12月、1部・2部）",
+    "basis": "• 1人・18ホール、12月のグリーンフィー告知（2026-11-20、画像）\n• 平日1部 07:00〜08:52 70,000ウォン（正規100,000ウォン）\n• 平日2部 11:12〜14:00 90,000ウォン（正規110,000ウォン）\n• 10月の告知基準 平日80,000〜120,000ウォン・週末・祝日90,000〜135,000ウォン\n• 漆谷郡民10,000ウォン割引（共生協約）",
+    "cart": {
+     "text": "90,000ウォン／組（18ホール）／45,000ウォン（9ホール）"
+    },
+    "caddie": {
+     "text": "140,000ウォン／組（18ホール、セミキャディ）／70,000ウォン（9ホール）— ホール別精算30,000・70,000・140,000ウォン"
+    },
+    "note": "• 2025-08-08から（株）大元エンビテックが運営し「伽山CC」に転換、既存会員は再登録が必要\n• 予約は毎週月曜10:00に2週間後の1週間分を開放\n• 入場客はインターネット会員登録が必須\n• 外部からの飲食物持ち込み不可（違反時1人20,000ウォン）\n• 12月の告知にキャディフィー・カート代は別途（18ホール1組基準）と明記",
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：週末・祝日4日前17時・平日3日前17時まで\n• 以降（組利用料金、予約停止併科）：2日前10%・1日前20%・当日・ノーショー30%\n• 週末3日前10%\n• 月6回のキャンセルで2か月の予約停止"
+    },
+    "open_cycle": "毎週月曜10:00、2週間後の月〜日曜分を開放（1人1日1組まで）",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "以降：2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "以降：2日前10%・1日前20%・当日・ノーショー30%"
+      },
+      {
+       "text": "週末3日前10%"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：週末・祝日4日前17時・平日3日前17時まで",
+      "通常キャンセル：週末・祝日4日前17時・平日3日前17時まで"
+     ],
+     "penalty_text": [
+      "以降：2日前10%・1日前20%・当日・ノーショー30%",
+      "以降：2日前10%・1日前20%・当日・ノーショー30%",
+      "週末3日前10%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "2週間後の月曜"
+      }
+     ],
+     "text": "毎週月曜10:00、2週間後の月〜日曜分を開放（1人1日1組まで）"
+    }
+   },
+   "ops": {
+    "pace": {
+     "value": "マナー違反・進行遅延など退場規定に該当する場合は3か月の予約停止"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "冬季休場のご案内"
+      },
+      {
+       "title": "12月のグリーンフィー案内"
+      },
+      {
+       "title": "11月のグリーンフィー案内"
+      },
+      {
+       "title": "2026年日没ゴルフ大会"
+      },
+      {
+       "title": "ホールインワンイベントのご案内"
+      },
+      {
+       "title": "10月のグリーンフィー案内"
+      }
+     ]
+    },
+    "recent_notice_text": "11月・12月のグリーンフィー案内",
+    "course_notes": "2025年8月から（株）大元エンビテックが運営し「伽山CC」に転換、既存会員は再登録が必要です。予約は毎週月曜10:00に2週間後の1週間分を開放します。入場客はインターネット会員登録が必須です。外部からの飲食物は持ち込めません（違反時1人20,000ウォン）。キャディフィーとカート代は別途です。",
+    "alert": {
+     "summary": "冬季休場確定：2027-01-18〜02-18は休場し、02-19に開場します（12月は通常営業）",
+     "detail": "2027年1月18日（月）〜2月18日（木）は冬季休場し、2月19日（金）に通常開場します。休場期間中はロッカー（1・2階の入れ替え）とコース（ティーグラウンド整備、池の補強土、2番・9番ホール）の改修を行います。12月は通常営業で、毎週月曜の夜間は休場します。"
+    }
+   }
+  }
  }
 }

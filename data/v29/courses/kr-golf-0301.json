@@ -540,6 +540,16 @@
     }
    ],
    "url": "https://sillacc.co.kr/swp/charge"
+  },
+  "market": {
+   "weekday_min": 70000,
+   "weekend_min": 70000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k275",
+   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -913,5 +923,459 @@
   "facility": 0.6,
   "briefing": 0.75,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gyeongju Silla CC",
+    "type": "Members only",
+    "address": "Gyeongsangbuk-do Gyeongju-si Bolul-ro 319",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gyeongju-si"
+    },
+    "nearest_ic": {
+     "name": "Dong-Yeoju IC"
+    }
+   },
+   "course": {
+    "membership_type": "Members only",
+    "night_light": "Open for night rounds",
+    "kga": {
+     "nine_hole_courses": [
+      "Cheonma OUT",
+      "Cheonma IN",
+      "Hwarang OUT",
+      "Hwarang IN"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "Cheonma OUT",
+       "course_name_2": "Cheonma IN"
+      },
+      {
+       "course_name_1": "Hwarang OUT",
+       "course_name_2": "Hwarang IN"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "caddie": {
+     "note": "The third round at night is a no-caddie self round (entry 30 minutes before the booking time)"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "Green fee and cart fee (natural disaster)",
+       "label": "Fee / green fee and cart fee (natural disaster) / before holing out on the 1st",
+       "value": "Facility fee KRW 15,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Before play / not collected / holes 1–9",
+       "value": "KRW 70,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Holes 10–18",
+       "value": "KRW 140,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Before play / not collected / holes 1–9",
+       "value": "KRW 70,000"
+      },
+      {
+       "section": "Caddie fee",
+       "label": "Holes 10–18",
+       "value": "KRW 140,000"
+      },
+      {
+       "section": "5-seat guide cart",
+       "label": "Amount / notes / 5-seat guide cart",
+       "value": "KRW 80,000"
+      },
+      {
+       "section": "Extra charge for choosing no caddie (see the green fee notice)",
+       "label": "Extra charge for choosing no caddie (see the green fee notice) / clubs / men's new model",
+       "value": "KRW 60,000"
+      },
+      {
+       "section": "Extra charge for choosing no caddie (see the green fee notice)",
+       "label": "TaylorMade (steel and graphite) full set / men's older model",
+       "value": "KRW 30,000"
+      },
+      {
+       "section": "Extra charge for choosing no caddie (see the green fee notice)",
+       "label": "Callaway (graphite) full set / women's new model",
+       "value": "KRW 60,000"
+      },
+      {
+       "section": "Extra charge for choosing no caddie (see the green fee notice)",
+       "label": "Elord full set / putter",
+       "value": "KRW 10,000"
+      },
+      {
+       "section": "Extra charge for choosing no caddie (see the green fee notice)",
+       "label": "Golf shoes",
+       "value": "KRW 5,000"
+      },
+      {
+       "section": "Self-cart use guide",
+       "label": "Change of name: the member name on first- and second-round bookings cannot be changed / sanctions for booking breaches",
+       "value": "No-show by a group team — KRW 200,000 penalty per team (no circle-event time assigned until paid)"
+      },
+      {
+       "section": "Self-cart use guide",
+       "label": "Full group-team cancellation — by 12:00 twelve days before, excluding the booking day / cancellation of one group team — by 12:00 four days before, excluding the booking day",
+       "value": "No-show by a private team — KRW 200,000 penalty (3-month booking suspension if unpaid)"
+      },
+      {
+       "section": "Self-cart use guide",
+       "value": "If the booking member does not appear on the day, entry is allowed but the member may choose either a 3-month booking suspension (effective the day after the breach) or a KRW 200,000 penalty"
+      }
+     ]
+    },
+    "market": {
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Cancellation by 12:00 four days before the intended date: full refund of the deposit\n• Later cancellation or non-use without notice: deposit not refunded or a penalty charged"
+    },
+    "parsed_cancel": {
+     "basis_text": [
+      "Cancellation by 12:00 four days before the intended date: full refund of the deposit"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Can be chosen"
+    },
+    "two_player": {
+     "value": "Not possible (teams of three to four as a rule)"
+    },
+    "five_player": {
+     "value": "Not possible (teams of three to four as a rule)"
+    },
+    "marshal_caddie": {
+     "value": "Rounds are played with a caddie"
+    },
+    "cart_type": {
+     "value": "5-seat guide cart (YAMAHA)"
+    },
+    "cart_entry": {
+     "value": "Prohibited (breach means a 3-month self-cart driving suspension)"
+    },
+    "checkin": {
+     "value": "Please arrive 30 minutes before tee-off"
+    },
+    "locker": {
+     "value": "Clubhouse facilities including lockers and showers"
+    },
+    "sauna": {
+     "value": "Available"
+    },
+    "pace": {
+     "value": "Play is expected to take under 2 hours for nine holes"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "Driving range"
+    },
+    "food": {
+     "value": "Restaurant on site"
+    },
+    "snack_bar": {
+     "value": "Course-side snack bar on site"
+    },
+    "other": {
+     "value": "Pro shop"
+    },
+    "night": {
+     "value": "Available"
+    },
+    "closed_days": {
+     "value": "Last Monday of each month"
+    }
+   },
+   "rental": {
+    "fee_text": "KRW 30,000–60,000 · by new or older model · 18 holes",
+    "shoes": "KRW 5,000",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "Winter closing day notice"
+      },
+      {
+       "title": "Winter clubhouse food and beverage consolidated operation notice"
+      },
+      {
+       "title": "December green fee notice"
+      }
+     ]
+    },
+    "recent_notice_text": "Winter closure announced (2026-11-24) — please check the notice for the closure period\n• Notice on consolidated clubhouse food and beverage operations for winter (2026-11-27)\n• December green fee notice (2026-11-23)",
+    "course_notes": "A 36-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Dong-Yeoju IC, about 4.2 km away."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "慶州新羅CC",
+    "type": "メンバーシップ",
+    "address": "Gyeongsangbuk-do Gyeongju-si Bolul-ro 319",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "慶州市"
+    },
+    "nearest_ic": {
+     "name": "東驪州IC（Dong-Yeoju）"
+    }
+   },
+   "course": {
+    "membership_type": "メンバーシップ",
+    "night_light": "ナイトラウンドを実施",
+    "kga": {
+     "nine_hole_courses": [
+      "天馬OUT",
+      "天馬IN",
+      "花郎OUT",
+      "花郎IN"
+     ],
+     "hole_combinations": [
+      {
+       "course_name_1": "天馬OUT",
+       "course_name_2": "天馬IN"
+      },
+      {
+       "course_name_1": "花郎OUT",
+       "course_name_2": "花郎IN"
+      }
+     ]
+    }
+   },
+   "fee": {
+    "caddie": {
+     "note": "3部ナイトはキャディなしのセルフラウンド（予約時間30分前入場）"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "グリーンフィーおよびカート代（天災）",
+       "label": "料金／グリーンフィーおよびカート代（天災）／1ホール目のホールアウト前",
+       "value": "施設利用料 15,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "プレー前／徴収なし／1〜9ホール",
+       "value": "70,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "10〜18ホール",
+       "value": "140,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "プレー前／徴収なし／1〜9ホール",
+       "value": "70,000ウォン"
+      },
+      {
+       "section": "キャディフィー",
+       "label": "10〜18ホール",
+       "value": "140,000ウォン"
+      },
+      {
+       "section": "5人乗り誘導カート",
+       "label": "金額／備考／5人乗り誘導カート",
+       "value": "80,000ウォン"
+      },
+      {
+       "section": "キャディなし選択時の追加料金（お知らせのグリーンフィー案内参照）",
+       "label": "キャディなし選択時の追加料金（お知らせのグリーンフィー案内参照）／クラブ／男性新型",
+       "value": "60,000ウォン"
+      },
+      {
+       "section": "キャディなし選択時の追加料金（お知らせのグリーンフィー案内参照）",
+       "label": "TaylorMade（スチール＆グラファイト）フルセット／男性旧型",
+       "value": "30,000ウォン"
+      },
+      {
+       "section": "キャディなし選択時の追加料金（お知らせのグリーンフィー案内参照）",
+       "label": "Callaway（グラファイト）フルセット／女性新型",
+       "value": "60,000ウォン"
+      },
+      {
+       "section": "キャディなし選択時の追加料金（お知らせのグリーンフィー案内参照）",
+       "label": "エロード フルセット／パター",
+       "value": "10,000ウォン"
+      },
+      {
+       "section": "キャディなし選択時の追加料金（お知らせのグリーンフィー案内参照）",
+       "label": "ゴルフシューズ",
+       "value": "5,000ウォン"
+      },
+      {
+       "section": "セルフカート利用案内",
+       "label": "名義変更：1部・2部予約の株主会員名義は変更不可／予約違反の制裁措置",
+       "value": "団体チームの不参加 — 1組あたり違約金200,000ウォンを課します（未納の場合はサークル行事の時間を割り当てません）"
+      },
+      {
+       "section": "セルフカート利用案内",
+       "label": "団体チーム全体のキャンセル — 予約日を除く12日前12:00まで／団体チーム1組のキャンセル — 予約日を除く4日前12:00まで",
+       "value": "個人チームの不参加 — 違約金200,000ウォンを課します（未納の場合は3か月の予約停止）"
+      },
+      {
+       "section": "セルフカート利用案内",
+       "value": "予約当日に予約株主が入場しない場合、入場は許可しますが、予約株主は3か月の予約停止（違反翌日から適用）または違約金200,000ウォンのいずれかを選択"
+      }
+     ]
+    },
+    "market": {
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 利用予定日4日前12:00までのキャンセル：予約金全額返金\n• 以降のキャンセル・無断不利用：予約金返金なしまたは違約金請求"
+    },
+    "parsed_cancel": {
+     "basis_text": [
+      "利用予定日4日前12:00までのキャンセル：予約金全額返金"
+     ]
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "選択可能"
+    },
+    "two_player": {
+     "value": "不可（3〜4名の構成が原則）"
+    },
+    "five_player": {
+     "value": "不可（3〜4名の構成が原則）"
+    },
+    "marshal_caddie": {
+     "value": "キャディ（プレー補助員）と一緒にラウンド"
+    },
+    "cart_type": {
+     "value": "5人乗り誘導カート（YAMAHA）"
+    },
+    "cart_entry": {
+     "value": "禁止（違反時は3か月のセルフカート運転停止）"
+    },
+    "checkin": {
+     "value": "ティーオフ30分前までにお越しください"
+    },
+    "locker": {
+     "value": "ロッカー・シャワー室などクラブハウス施設を運営"
+    },
+    "sauna": {
+     "value": "あり"
+    },
+    "pace": {
+     "value": "プレー所要時間は9ホール基準で2時間以内が原則"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "ドライビングレンジ"
+    },
+    "food": {
+     "value": "レストランを運営"
+    },
+    "snack_bar": {
+     "value": "コース内の売店（スナックバー）を運営"
+    },
+    "other": {
+     "value": "プロショップ"
+    },
+    "night": {
+     "value": "あり"
+    },
+    "closed_days": {
+     "value": "毎月最終月曜日"
+    }
+   },
+   "rental": {
+    "fee_text": "30,000〜60,000ウォン・新型／旧型別・18ホール",
+    "shoes": "5,000ウォン",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "冬季休場日のご案内"
+      },
+      {
+       "title": "冬季クラブハウス飲食施設統合運営のご案内"
+      },
+      {
+       "title": "12月のグリーンフィー案内"
+      }
+     ]
+    },
+    "recent_notice_text": "冬季休場日をご案内しました（2026-11-24）— 休場期間はお知らせでご確認ください\n• 冬季クラブハウス飲食施設の統合運営のお知らせ（2026-11-27）\n• 12月のグリーンフィー案内（2026-11-23）",
+    "course_notes": "慶北慶州市にあるメンバー制36ホールのゴルフ場です。最寄りICは東驪州ICで距離は約4.2kmです。"
+   }
+  }
  }
 }

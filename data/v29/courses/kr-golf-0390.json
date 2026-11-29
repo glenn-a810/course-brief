@@ -229,9 +229,12 @@
   "market": {
    "weekday_min": 105000,
    "weekend_min": 135000,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "part1": null,
+   "part2": null,
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EB%B3%BC%EC%B9%B4%EB%85%B8",
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
+   "checked_at": "2026-11-29"
   },
   "checked_at": "2026-11-29"
  },
@@ -564,5 +567,341 @@
   "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Volcano Golf & Resort",
+    "type": "Members only",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Lalrongnam-ro 1391",
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sido_short": "Jeju",
+     "sigungu_name": "Seogwipo-si"
+    },
+    "nearest_ic": {
+     "name": "Donggwang IC"
+    },
+    "course_blocks": [
+     "Emerald",
+     "Aquamarine",
+     "Topaz"
+    ],
+    "status_note": "Filed for rehabilitation proceedings in December 2024 → rehabilitation plan approved by the Seoul Rehabilitation Court on 2026-07-03. Plans to convert from members only to public and to sell resort units (reports in August 2026 that member approval is on hold)."
+   },
+   "course": {
+    "course_names": "Aquamarine, Topaz and Emerald 9 holes each (par 36)",
+    "membership_type": "Members only (conversion to public under way)",
+    "blocks": [
+     "Emerald",
+     "Aquamarine",
+     "Topaz"
+    ],
+    "kga": {
+     "name": "Volcano",
+     "nine_hole_courses": [
+      "Emerald",
+      "Aquamarine",
+      "Topaz"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "KRW 198,000",
+    "weekend_text": "KRW 258,000",
+    "basis": "Per person, 18 holes, 4 players, taxes and dues KRW 21,120 separate",
+    "tax_included": "Separate (taxes and dues KRW 21,120)",
+    "cart": {
+     "text": "Standard cart KRW 100,000 (18 holes), limousine cart KRW 180,000 (4 or 5 players)"
+    },
+    "caddie": {
+     "text": "KRW 150,000 (4 players) / KRW 210,000 (5 players, two caddies)"
+    },
+    "note": "• Regular non-resident rates per the official fee table of March 2026\n• The official fee page lists only resident rates for October and November (weekdays KRW 100,000, weekends KRW 120,000); non-residents are guided by phone booking with the reservations office\n• Please confirm current non-resident green fees by phone",
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• Free cancellation up to 5 days before\n• 4–1 days before: a 1-month booking suspension or the day's green fee and cart fee apply (4 players)\n• On the day or no-show: a 2-month suspension or the green fee and cart fee",
+    "open_cycle": "Online booking (registration required). Customers with passes apply every Monday from 10:00 to 17:00, eight weeks ahead. One team per person per day",
+    "notes": "There is a notice that the terms of use, including booking cancellation, will be revised from 2025",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "4 to 1 days before: a 1-month booking suspension or the day's green fee and cart fee apply"
+      }
+     ],
+     "basis_text": [
+      "Free cancellation up to 5 days before"
+     ],
+     "penalty_text": [
+      "4 to 1 days before: a 1-month booking suspension or the day's green fee and cart fee apply"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8 weeks before"
+      }
+     ],
+     "text": "Online booking (registration required). Customers with passes apply every Monday from 10:00 to 17:00, eight weeks ahead. One team per person per day"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Two players not available"
+    },
+    "two_player": {
+     "value": "Two-player no-caddie play not available. Two-player rounds are charged the three-player green fee."
+    },
+    "five_player": {
+     "value": "Available (KRW 210,000 for 18 holes)"
+    },
+    "cart_type": {
+     "value": "Standard cart KRW 100,000 (18 holes), limousine cart KRW 180,000 (4 or 5 players)"
+    },
+    "sauna": {
+     "value": "Available"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "Main dining room and lounge pub"
+    },
+    "snack_bar": {
+     "value": "Available · start house also on site"
+    },
+    "lodging": {
+     "value": "Resort sale plan"
+    },
+    "other": {
+     "value": "Banquet hall, pro shop and coffee shop; clubhouse of 2,400 pyeong on two floors"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "PRGR KRW 50,000",
+    "nearby_delivery": {
+     "region": "Jeju",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "Jeju branch: 24-hour unmanned pickup + 'delivery anywhere in Jeju, free delivery from 2 items' (delivery included in the rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "'Delivery across Jeju, direct delivery to and collection from golf courses' stated on the homepage and in the customer centre FAQ.",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Rental service guide: 'choose and book one of 29 golf courses in Jeju, delivered by 30 minutes before tee-off'.",
+       "operating_status": "Website reachable, but the catalogue and notices are long out of date (latest notice 2017) — call before booking",
+       "caution": "Catalogue and notices are out of date (latest notice 2017) — call before booking"
+      },
+      {
+       "name": "SKY GOLF (Jeju Sky Golf)",
+       "basis": "'Free delivery and collection to golf courses across Jeju' stated (not available for par-3, practice ranges, public courses or hotels).",
+       "operating_status": "Operating normally"
+      },
+      {
+       "name": "Easy Jeju",
+       "coverage": "Conditional",
+       "basis": "Direct delivery to courses with free delivery is confirmed, but sales for all products have ended, so booking is currently unavailable.",
+       "operating_status": "Booking unavailable — all products 'on hold / sales period ended'",
+       "caution": "Sales period ended for all products — booking currently unavailable"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "coverage": "Conditional",
+       "basis": "In-store pickup confirmed (Yeondong, Jeju-si). No public information on delivery, so it could not be verified.",
+       "operating_status": "Operating normally (Band activity 8 hours ago)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Rehabilitation plan approved by the Seoul Rehabilitation Court (July 2026) — converting from members only to public, with a resort sale plan",
+    "course_notes": "At 400 m above sea level with an average slope of 10% or less, gently sloping and facing due south. Views of the sea off Seogwipo to the south and Hallasan to the north. Designed by Frank O'Dowd. Formerly Lake Hills Jeju CC (opened 2002)."
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ボルカノゴルフ＆リゾート",
+    "type": "メンバーシップ",
+    "address": "Jeju Special Self-Governing Province Seogwipo-si Lalrongnam-ro 1391",
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sido_short": "済州",
+     "sigungu_name": "西帰浦市"
+    },
+    "nearest_ic": {
+     "name": "東光IC（Donggwang）"
+    },
+    "course_blocks": [
+     "エメラルド",
+     "アクアマリン",
+     "トパーズ"
+    ],
+    "status_note": "2024年12月に再生手続開始を申請 → 2026-07-03にソウル再生法院が再生計画を認可。メンバーシップからパブリックへの転換・リゾート分譲計画を推進（2026年8月、会員承認が保留との報道）"
+   },
+   "course": {
+    "course_names": "アクアマリン・トパーズ・エメラルド各9ホール（パー36）",
+    "membership_type": "メンバーシップ（パブリック転換を推進中）",
+    "blocks": [
+     "エメラルド",
+     "アクアマリン",
+     "トパーズ"
+    ],
+    "kga": {
+     "name": "ボルカノ",
+     "nine_hole_courses": [
+      "エメラルド",
+      "アクアマリン",
+      "トパーズ"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "198,000ウォン",
+    "weekend_text": "258,000ウォン",
+    "basis": "1人・18ホール・4名基準、諸税21,120ウォン別途",
+    "tax_included": "別途（諸税21,120ウォン）",
+    "cart": {
+     "text": "一般カート100,000ウォン（18ホール）、リムジンカート180,000ウォン（4名・5名）"
+    },
+    "caddie": {
+     "text": "150,000ウォン（4名）／210,000ウォン（5名、キャディ2名）"
+    },
+    "note": "• 2026年3月の公式料金表基準の非道民正規料金\n• 公式利用料金ページには10・11月の道民料金（平日100,000・週末120,000）のみ掲載され、非道民は予約室への電話予約で案内\n• 現在の非道民グリーンフィーは電話でご確認ください",
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "• 5日前まで無料でキャンセルできます\n• 4〜1日前：1か月の予約停止または当日のグリーンフィー・カート代を適用（4名基準）\n• 当日・ノーショー：2か月停止またはグリーンフィー・カート代",
+    "open_cycle": "インターネット予約（会員登録）。利用券顧客は8週間前の毎週月曜10:00〜17:00に受付。1人1日1組",
+    "notes": "2025年から予約キャンセルを含む利用規約を改定する予定との案内があります",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "4〜1日前：1か月の予約停止または当日のグリーンフィー・カート代を適用"
+      }
+     ],
+     "basis_text": [
+      "5日前まで無料でキャンセルできます"
+     ],
+     "penalty_text": [
+      "4〜1日前：1か月の予約停止または当日のグリーンフィー・カート代を適用"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "8週間前"
+      }
+     ],
+     "text": "インターネット予約（会員登録）。利用券顧客は8週間前の毎週月曜10:00〜17:00に受付。1人1日1組"
+    }
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "2名は不可"
+    },
+    "two_player": {
+     "value": "2名のキャディなしは不可。2名ラウンドの場合は3人グリーンフィーを適用"
+    },
+    "five_player": {
+     "value": "可能（18ホール210,000ウォン）"
+    },
+    "cart_type": {
+     "value": "一般カート100,000ウォン（18ホール）、リムジンカート180,000ウォン（4人・5人）"
+    },
+    "sauna": {
+     "value": "あり"
+    }
+   },
+   "facilities": {
+    "food": {
+     "value": "大食堂・ラウンジパブ"
+    },
+    "snack_bar": {
+     "value": "あり・スタートハウスもあり"
+    },
+    "lodging": {
+     "value": "リゾート分譲計画"
+    },
+    "other": {
+     "value": "宴会場・プロショップ・コーヒーショップ、クラブハウス2階2,400坪"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "fee_text": "PRGR 50,000ウォン",
+    "nearby_delivery": {
+     "region": "済州",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "済州店は24時間無人受け取り＋「済州全域へ配送可能、2点以上で送料無料」（レンタル料に配送費込み）",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全域への配送・ゴルフ場への直送・引き取り」をホームページのトップとカスタマーセンターFAQに明記",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "サイゴルフ（Cygolf）",
+       "basis": "レンタルサービス利用案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」",
+       "operating_status": "ウェブは正常に接続できますが、カタログ・お知らせの更新が古い（最新のお知らせが2017年）— 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせの更新が停滞（最新のお知らせが2017年）— 予約前に電話確認が必要"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ／SKY GOLF）",
+       "basis": "「済州全域のゴルフ場へ無料配送・引き取り」と明記（パー3・練習場・パブリック・ホテルは不可）",
+       "operating_status": "正常営業"
+      },
+      {
+       "name": "イージー済州",
+       "coverage": "条件付き",
+       "basis": "ゴルフ場への直送・配送無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可",
+       "operating_status": "予約不可 — 全商品「販売待機／販売期間終了」",
+       "caution": "全商品の販売期間が終了 — 現在予約不可"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "coverage": "条件付き",
+       "basis": "店頭受け取りは確認（済州市連洞）。配送サービスは公開案内がなく確認できませんでした",
+       "operating_status": "正常営業（バンドの最近の活動は8時間前）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "ソウル再生法院が再生計画を認可（2026年7月）— メンバーシップからパブリックへ転換、リゾート分譲計画",
+    "course_notes": "標高400m、平均傾斜10%以下の緩やかな真南向きです。南は西帰浦の沖合、北は漢拏山を望みます。設計はフランク・オドウド。旧レイクヒルズ済州CC（2002年開場）です。"
+   }
+  }
  }
 }

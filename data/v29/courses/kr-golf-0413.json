@@ -181,9 +181,12 @@
   "market": {
    "weekday_min": 120000,
    "weekend_min": null,
+   "part1": null,
+   "part2": null,
    "source": "공개 예약 채널 실거래 관측(티픽)",
-   "url": "https://teepickgolf.com/",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "url": "https://teepickgolf.com/course/%ED%83%80%EB%AF%B8%EC%9A%B0%EC%8A%A4",
+   "note": "오늘은 새로 올라온 티가 없어 최근에 관측된 최저가를 그대로 뒀어요. 공시가가 아니라 실제 판매가 기준이에요.",
+   "checked_at": "2026-11-29"
   }
  },
  "cancel": {
@@ -496,5 +499,317 @@
   "facility": 0.2,
   "briefing": 0.25,
   "rental": 1.0
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Tamius CC",
+    "type": "Membership course",
+    "address": "201 Hwajeon-gil, Aewol-eup, Jeju-si, Jeju-do",
+    "tel_official": "064-793-0707 (Membership 064-793-0802)",
+    "nearest_ic_note": "V2.8: Straight line value was left blank as the straight line nearest neighbor calculation (150 km range of Yeongam IC, Jeollanam-do) was calculated, skipping the maritime section in Jeju. The displayed distance (Donggwang IC) is maintained.",
+    "types": [
+     "Membership course"
+    ],
+    "addresses": [
+     "201 Hwajeon-gil, Aewol-eup, Jeju-si, Jeju-do"
+    ],
+    "operators": [
+     "Tamius Co., Ltd. (Kim Yang-ok)"
+    ],
+    "region": {
+     "sido_name": "Jeju Special Self-Governing Province",
+     "sigungu_name": "Jeju-si",
+     "sido_short": "Jeju"
+    }
+   },
+   "course": {
+    "course_names": "MOUNTAIN(3,438yd)·WOODS(3,593yd)·LAKE(3,414yd), each par 36",
+    "membership_type": "Membership course",
+    "grass": {
+     "fairway": "Bentgrass",
+     "green": "Bentgrass"
+    },
+    "kga": {
+     "name": "Tamius",
+     "nine_hole_courses": [
+      "Wood",
+      "Lake",
+      "Mountain"
+     ],
+     "hole_combinations": [
+      "Wood+Rake",
+      "Mountain + Wood",
+      "Lake + Mountain"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "Normal 202,000 won",
+    "weekend_text": "Normal 242,000 won",
+    "basis": "Regular price for 1 person, 18 holes, non-members. 2026-10~12 Actual posting 120,000~135,000 won on weekdays, 165,000~185,000 won on weekends",
+    "cart": {
+     "text": "120,000 won/team"
+    },
+    "caddie": {
+     "text": "150,000 won/team"
+    },
+    "market": {
+     "source": "Observed transactions on public booking channels (Teepick)"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "Cancellation recommended 7 days in advance\n• 7-4 days in advance: Cancellation fee or 2-month suspension of green fee for 2 accompanying persons.\n• 3-1 day before: Green fee for 3 people or 3 months.\n• Same-day/no-show: Green fee for 4 people or 6 months",
+    "open_cycle": "Real-time reservation on website (login), phone/fax. We operate a join reservation menu.",
+    "notes": "Cancellation of rooms up to 8 days in advance (cost per night). Open all year round"
+   },
+   "facilities": {
+    "lodging": {
+     "value": "Golf Village"
+    },
+    "other": {
+     "value": "We operate a join reservation."
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "fee_text": "Mizuno class 50,000 won / Maruman class 60,000 won",
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "24-hour unmanned pickup at Jeju branch + ‘Delivery available throughout Jeju, free delivery for 2 or more items’ (delivery included in rental fee).",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "RENT ZONE",
+       "basis": "‘Delivery to all areas of Jeju/Direct delivery/collection from golf courses’ is specified on the homepage homepage and in the customer center FAQ.",
+       "operating_status": "Operating normally",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Cygolf",
+       "basis": "Instructions for using rental service: 'Select one of 29 golf courses in Jeju Island and make a reservation, delivered 30 minutes before tee-off.'",
+       "operating_status": "Web access is normal, but catalogs and notices have been updated out of date (the most recent notice was 2017) — phone confirmation is required before making a reservation.",
+       "caution": "Catalog and notice updates stagnant (latest notice in 2017) — Telephone confirmation required before reservation",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Sky Golf (Jeju Sky Golf / SKY GOLF)",
+       "basis": "‘Free delivery/collection to all golf courses in Jeju’ is specified (par 3, driving range, public, and hotel not allowed).",
+       "operating_status": "Operating normally",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Easy Jeju",
+       "basis": "Direct delivery to the golf course and free delivery structure have been confirmed, but reservations are currently not possible due to the end of the sales period for all products.",
+       "operating_status": "Reservation not possible — All products ‘Awaiting sale/Sale period closed’",
+       "caution": "Sale period for all products closed — currently unavailable for reservations",
+       "bookable_reason": "Sale period for all products closed — currently unavailable for reservations",
+       "coverage": "Conditional",
+       "delivery": "Conditional"
+      },
+      {
+       "name": "Jeju Golf Rental",
+       "basis": "Check for direct pickup at the store (connected to Jeju City). I couldn't confirm the delivery service as there was no public information.",
+       "operating_status": "Operating normally (8 hours prior to last band activity)",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "course_notes": "Opened in 2005-02. Three 27-hole courses have different distances and rhythms. 400m above sea level. The review said that the course was full of the scent of cedar trees, and mentioned that it was exposed to strong winds and fog in winter.",
+    "unconfirmed": [
+     "Night lighting",
+     "2-player play",
+     "3-player play",
+     "5-player play",
+     "No-Caddy (self-play)",
+     "Marshal caddie",
+     "Cart type",
+     "Cart access to fairway",
+     "Self bag drop",
+     "Mat tee shots",
+     "Practice green",
+     "Indoor practice range",
+     "Restaurant / breakfast",
+     "Snack bar",
+     "Locker / sauna",
+     "Left-handed clubs",
+     "Golf shoe rental"
+    ]
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "タミウスCC",
+    "type": "会員制",
+    "address": "済州特別自治道済州市アウォル邑花殿道201",
+    "tel_official": "064-793-0707 (会員券 064-793-0802)",
+    "nearest_ic_note": "v2.8: 済州で海上区間をスキップした直線最近接計算(全南ヨンアムIC 150km台)が捕まって直線値を空にしました。表示距離（東光IC）は維持。",
+    "types": [
+     "会員制"
+    ],
+    "addresses": [
+     "済州特別自治道済州市アウォル邑花殿道201"
+    ],
+    "operators": [
+     "㈱タミウス（キム・ヤンオク）"
+    ],
+    "region": {
+     "sido_name": "済州特別自治道",
+     "sigungu_name": "済州市",
+     "sido_short": "済州"
+    }
+   },
+   "course": {
+    "course_names": "MOUNTAIN(3,438yd)・WOODS(3,593yd)・LAKE(3,414yd)、各波36",
+    "membership_type": "会員制",
+    "grass": {
+     "fairway": "ベントグラス",
+     "green": "ベントグラス"
+    },
+    "kga": {
+     "name": "タミウス",
+     "nine_hole_courses": [
+      "木",
+      "レイク",
+      "マウンテン"
+     ],
+     "hole_combinations": [
+      "ウッド+レイク",
+      "マウンテン+ウッド",
+      "レイク+マウンテン"
+     ]
+    }
+   },
+   "fee": {
+    "weekday_text": "トップ202,000ウォン",
+    "weekend_text": "トップ242,000ウォン",
+    "basis": "1人・18ホール・非会員通常料金。 2026-10～12 実際の投稿平日120,000～135,000ウォン・週末165,000～185,000ウォン",
+    "cart": {
+     "text": "120,000ウォン/チーム"
+    },
+    "caddie": {
+     "text": "150,000ウォン/チーム"
+    },
+    "market": {
+     "source": "公開予約チャネルの実取引観測（ティーピック）"
+    }
+   },
+   "cancel": {
+    "cancel_policy": "7日前までキャンセル推奨\n•7〜4日前：同伴者2人のグリーンフィーキャンセル料または2ヶ月停止\n•3〜1日前：3人グリーンフィーまたは3ヶ月\n•当日・ノーショー：4人グリーンフィーまたは6ヶ月",
+    "open_cycle": "ホームページリアルタイム予約（ログイン）、電話・ファックス。参加予約メニューを運営します。",
+    "notes": "客室は8日前までキャンセル（1泊料金）。年中無休です"
+   },
+   "facilities": {
+    "lodging": {
+     "value": "ゴルフビレッジ"
+    },
+    "other": {
+     "value": "参加予約を運営します"
+    }
+   },
+   "rental": {
+    "available": "利用可能です",
+    "fee_text": "水野級50,000ウォン/床網級60,000ウォン",
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "済州店24時間無人ピックアップ+「済州全地域デリバリー可能、2個以上無料配送」(レンタル料金に配送料含む)。",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "レントゾーン（RENT ZONE）",
+       "basis": "「済州全地域配送・ゴルフ場直接配送・収集」をホームページ初画面とお客様センターのFAQで明示。",
+       "operating_status": "通常営業中",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "サイゴルフ (Cygolf)",
+       "basis": "レンタルサービス利用案内：「済州島内ゴルフ場29店の中から選択して予約、ティオフ30分前まで配送」。",
+       "operating_status": "Web正常接続、ただしカタログ・お知らせ更新が古くなった（お知らせ最新2017年） — 予約前に電話確認が必要",
+       "caution": "カタログ・お知らせ更新渋滞（お知らせ最新2017年） — 予約前に電話確認が必要",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "スカイゴルフ（済州スカイゴルフ/ SKY GOLF）",
+       "basis": "「済州全地域ゴルフ場で送料無料/収集」を明示（パー3・練習場・パブリック・ホテル不可）。",
+       "operating_status": "通常営業中",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "イージー済州",
+       "basis": "ゴルフ場の直接配送・配送無料の構造は確認されるが、全商品の販売期間の締め切りで現在予約不可。",
+       "operating_status": "予約不可 — 全商品「販売待機/販売期間締切」",
+       "caution": "全商品の販売期間の締切",
+       "bookable_reason": "全商品の販売期間の締切",
+       "coverage": "条件付き",
+       "delivery": "条件付き"
+      },
+      {
+       "name": "済州ゴルフレンタル",
+       "basis": "店舗直接受領は確認（済州市連動）。配送サービスは公開案内がないので確認できませんでした。",
+       "operating_status": "正常営業（バンド最近の活動8時間前）",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "course_notes": "2005-02オープン。 27ホール3コースが距離・リズムの異なる構成。標高400m。杉の香りがいっぱいのコースという後期とともに冬の強風・霧露出があるという言及。",
+    "unconfirmed": [
+     "ナイトライト",
+     "2人プレー",
+     "3人プレー",
+     "5人プレー",
+     "セルフプレー（ノーキャディ）",
+     "マーシャルキャディ",
+     "カートの種類",
+     "カートのフェアウェイ乗り入れ",
+     "セルフバッグドロップ",
+     "マットティーショット",
+     "練習グリーン",
+     "屋内練習場",
+     "レストラン・朝食",
+     "売店",
+     "ロッカー・サウナ",
+     "左利き用クラブ",
+     "ゴルフシューズレンタル"
+    ]
+   }
+  }
  }
 }

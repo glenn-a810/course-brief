@@ -177,7 +177,16 @@
    },
    "note": "한양CC와 동일 사이트(서울한양컨트리클럽) 요금표. 비회원 요금은 한양CC와 같은 표에 표기"
   },
-  "market": {}
+  "market": {
+   "weekday_min": 130000,
+   "weekend_min": 190000,
+   "part1": "3만 ~ 32만",
+   "part2": "3만 ~ 35만",
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EC%84%9C%EC%9A%B8",
+   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요.",
+   "checked_at": "2026-11-29"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -489,5 +498,169 @@
   "facility": 0.2,
   "briefing": 0.75,
   "rental": 0.5
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Seoul CC",
+    "type": "Membership course",
+    "address": "152-1 Seosamneung-gil, Deogyang-gu, Goyang-si, Gyeonggi-do",
+    "addresses": [
+     "152-1 Seosamneung-gil, Deogyang-gu, Goyang-si, Gyeonggi-do"
+    ],
+    "region": {
+     "sido_name": "Gyeonggi-do",
+     "sigungu_name": "Goyang-si",
+     "sido_short": "Gyeonggi"
+    }
+   },
+   "course": {
+    "membership_type": "Membership course"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "Selectable"
+    },
+    "cart_type": {
+     "value": "Limousine cart (6 seats) · 18 holes 220,000 won"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "60 practice bays (new in 2018)"
+    },
+    "closed_days": {
+     "value": "Every Monday",
+     "third_party": "Every Monday Cart Trimoojin Cart"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "Items that can only be confirmed through phone, text, or KakaoTalk consultation (inventory, individual quotation, actual delivery availability by region) are left as ‘Not confirmed.’",
+     "note_code": "Golf club rental and delivery company for overseas golfers. Even if it is in the same area, it is necessary to confirm by phone whether actual delivery is possible, inventory, and quotation.",
+     "legend": {
+      "O": "Coverage confirmed by official information",
+      "X": "No service in this area per official information (e.g., advertised for Jeju region only)",
+      "조건부": "Possible per official information, with conditions (method, price, sales suspended, etc.); conditions are in basis/detail",
+      "미확인": "No mention of this item in public official information (not assumed)"
+     },
+     "providers": [
+      {
+       "name": "Derby (The B)",
+       "basis": "5 24-hour unmanned pickup stores in Dongtan, Gimpo, Siheung, Yongin, and Icheon + Damas quick/courier delivery. The homepage lists the following areas: ‘Gangnam, Dongtan, Pangyo, Suji, Gwanggyo, Bundang’, ‘Siheung, Baegot, Incheon, Ansan, Songdo’, and ‘Icheon and Yeoju’.",
+       "operating_status": "Operating normally",
+       "price_headline": "Starting from 90,000 won for 12 hours",
+       "coverage": "Available",
+       "delivery": "Available"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "basis": "The address of the base store in Seocho-gu, Seoul has been revealed, and the company's blog announces that 'delivery is available in all areas'.",
+       "operating_status": "Operating normally (Last posted on our blog 2026-04-28)",
+       "coverage": "Available",
+       "delivery": "Not confirmed"
+      },
+      {
+       "name": "Apioz",
+       "basis": "Information on Seoul accommodation delivery and airport pickup options. However, the golf set is sold out and is currently unavailable.",
+       "operating_status": "Sold Out — Limited to golf club sets",
+       "caution": "Golf Club Set Sold Out — Currently Unavailable for Reservation",
+       "bookable_reason": "Golf Club Set Sold Out — Currently Unavailable for Reservation",
+       "coverage": "Conditional",
+       "delivery": "Not confirmed"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "Clubhouse reconstruction completed and approval for use completed\n• Information on accepting reservations for December, application for new joint organizations in 2027\n• Electric vehicle charging facility relocation/expansion construction"
+   },
+   "fee": {
+    "market": {
+     "source": "Teepick Golf (observed transactions)"
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "ソウルCC",
+    "type": "会員制",
+    "address": "京畿道高陽市徳陽区西三陵路152-1",
+    "addresses": [
+     "京畿道高陽市徳陽区西三陵路152-1"
+    ],
+    "region": {
+     "sido_name": "京畿道",
+     "sigungu_name": "高陽市",
+     "sido_short": "京畿"
+    }
+   },
+   "course": {
+    "membership_type": "会員制"
+   },
+   "ops": {
+    "nocaddie": {
+     "value": "選択可能です"
+    },
+    "cart_type": {
+     "value": "リムジンカート（6人乗り）・18ホール220,000ウォン"
+    }
+   },
+   "facilities": {
+    "practice": {
+     "value": "60打席（2018年新設）"
+    },
+    "closed_days": {
+     "value": "毎週月曜日",
+     "third_party": "毎週月曜日カトリムジンカート"
+    }
+   },
+   "rental": {
+    "nearby_delivery": {
+     "not_verified": "電話・文字・カカオトーク相談でのみ確認可能な項目（在庫、個別見積、圏域別実際配送可能可否）は「未確認」と残す",
+     "note_code": "海外ゴルファー用ゴルフクラブのレンタル・デリバリーメーカー。同じ圏域でも実際の配送可能可否・在庫・見積は電話確認が必要。",
+     "legend": {
+      "O": "公式案内で当該地域の利用を確認",
+      "X": "公式案内上、当該地域のサービスなし（例：「済州全域」専用のみ案内）",
+      "조건부": "公式案内上は可能だが条件（手段・料金・販売停止中など）付き。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内で当該項目の記載が見つからない（推測しない）"
+     },
+     "providers": [
+      {
+       "name": "ダービー (The B)",
+       "basis": "ドンタン・金浦・始興・龍仁・利川24時間無人ピックアップ店舗5ヶ所+ダマスクイック/宅配便配送。ホームページに「江南・東弾・板橋・樹脂・光橋・盆唐」、「始興・おなか・仁川・安山・松島」、「利川・ヨジュ」圏域表記。",
+       "operating_status": "通常営業中",
+       "price_headline": "12時間基準90,000ウォンから",
+       "coverage": "対応可",
+       "delivery": "対応可"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "ソウル瑞草区拠点店舗住所公開、自社ブログ「全地域配送可能」案内",
+       "operating_status": "通常営業（自社ブログ最新公開2026-04-28）",
+       "coverage": "対応可",
+       "delivery": "未確認"
+      },
+      {
+       "name": "アピオス(Apioz)",
+       "basis": "ソウル宿泊施設配送・空港ピックアップオプション案内。ただし、ゴルフセットSold Outで現在利用できません。",
+       "operating_status": "予約中止(Sold Out) — ゴルフコースセット限定",
+       "caution": "ゴルフコースセット Sold Out — 現在予約できません",
+       "bookable_reason": "ゴルフコースセット Sold Out — 現在予約できません",
+       "coverage": "条件付き",
+       "delivery": "未確認"
+      }
+     ]
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "クラブハウス再建築竣工・使用承認完了\n• 12月予約受付案内、2027年新規連団体申請\n•電気自動車充電施設移設・増設工事"
+   },
+   "fee": {
+    "market": {
+     "source": "ティーピックゴルフ（実取引の観測）"
+    }
+   }
+  }
  }
 }

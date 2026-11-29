@@ -182,13 +182,14 @@
   ],
   "checked_at": "2026-11-29",
   "market": {
-   "weekday_min": 109000.0,
-   "weekend_min": 181000.0,
+   "weekday_min": 50000,
+   "weekend_min": 50000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EA%B2%BD%EC%A3%BCCC",
-   "note": "공시가 아닌 최근 관측 실거래 최저가"
+   "source": "인원 + 티픽 교차",
+   "url": "https://inwon.kr/c/k233",
+   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요. 티픽은 이 구장 주말가를 18만원대로 보고해요. 실제 예약 화면의 시세를 기준으로 삼았어요.",
+   "checked_at": "2026-11-29"
   },
   "official_browser": {
    "green": {
@@ -633,5 +634,263 @@
   "facility": 0.2,
   "briefing": 0.75,
   "rental": 0.75
+ },
+ "i18n": {
+  "en": {
+   "master": {
+    "name": "Gyeongju CC",
+    "type": "Public",
+    "address": "Gyeongsangbuk-do Gyeongju-si Bolul-ro 182-98",
+    "region": {
+     "sido_name": "Gyeongsangbuk-do",
+     "sido_short": "Gyeongbuk",
+     "sigungu_name": "Gyeongju-si"
+    },
+    "nearest_ic": {
+     "name": "Buk-Gyeongju IC"
+    }
+   },
+   "course": {
+    "membership_type": "Public"
+   },
+   "fee": {
+    "weekday_text": "KRW 70,000–140,000 (November, by time slot)",
+    "weekend_text": "KRW 75,000–170,000 (November Sat, Sun and public holidays)",
+    "basis": "• Per person, 18 holes, non-member, official November fee table (image)\n• Weekdays: early 1 KRW 85,000, early 2 KRW 100,000, round 1 KRW 120,000, round 2 KRW 140,000, round 3 KRW 80,000/70,000 (Fri KRW 90,000/80,000)\n• Sat and public holidays: early 1 KRW 140,000, early 2 KRW 155,000, round 1 KRW 170,000, round 2 KRW 170,000, round 3 KRW 95,000/85,000\n• Sun: early 1 KRW 140,000, early 2 KRW 155,000, round 1 KRW 170,000, round 2 KRW 170,000, round 3 KRW 85,000/75,000\n• Women KRW 10,000 off Monday and Tuesday",
+    "cart": {
+     "text": "KRW 90,000 per team (18 holes) / KRW 45,000 (9 holes)"
+    },
+    "caddie": {
+     "text": "KRW 140,000 per team (18 holes, rounds 1–3, weekdays and weekends the same)"
+    },
+    "note": "• Limousine cart available\n• Bookings open three weeks ahead on Mondays at 09:00 for one week at a time\n• Cancellation is free up to 3 days before, then 10% 2 days before, 20% 1 day before and 30% on the day (based on the four-player green fee, excluding the cart fee)\n• Club rental is KRW 40,000 for 18 holes",
+    "market": {
+     "source": "Inwon + Teepick cross-check"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• Normal cancellation: up to 3 days before\n• Two days before: 10% of the fee · one day before: 20% · on the day: 30%\n• In force from 2023-02-27; the fee is based on the four-player green fee (cart fee excluded)"
+    },
+    "open_cycle": "09:00 Monday three weeks before, one week at a time",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "Two days before: 10% of the fee · one day before: 20% · on the day: 30%"
+      },
+      {
+       "text": "Two days before: 10% of the fee · one day before: 20% · on the day: 30%"
+      }
+     ],
+     "basis_text": [
+      "Normal cancellation: up to 3 days before"
+     ],
+     "penalty_text": [
+      "Two days before: 10% of the fee · one day before: 20% · on the day: 30%",
+      "Two days before: 10% of the fee · one day before: 20% · on the day: 30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "Monday three weeks before"
+      }
+     ],
+     "text": "09:00 Monday three weeks before, one week at a time"
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "Limousine cart"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "Pro shop"
+    },
+    "closed_days": {
+     "value": "Open year-round"
+    }
+   },
+   "rental": {
+    "available": "Available",
+    "nearby_delivery": {
+     "region": "Yeongnam",
+     "providers": [
+      {
+       "name": "The B",
+       "basis": "24-hour unmanned pickup and return at the Busan branch (Yangjeong-dong, Busanjin-gu); the website lists 'Busan, Gyeongju, Gimhae area'. Elsewhere in Gyeongnam and Gyeongbuk by parcel or quick service.",
+       "operating_status": "Operating normally",
+       "price_headline": "From KRW 90,000 for 12 hours"
+      },
+      {
+       "name": "Gangnam Golf Club Rental",
+       "coverage": "Conditional",
+       "basis": "Same (delivery nationwide, separate consultation).",
+       "operating_status": "Operating normally (latest company blog post 2026-04-28)"
+      }
+     ],
+     "legend": {
+      "O": "Use in this region confirmed in official information",
+      "X": "No service for this region per official information (e.g. offered only for 'all of Jeju')",
+      "조건부": "Possible per official information, but with conditions (method, fee, currently suspended sales, etc.). Conditions are noted in basis/detail",
+      "미확인": "No mention of this item in official public information (not inferred)"
+     },
+     "not_verified": "Items that can only be confirmed by phone, text or KakaoTalk consultation (stock, individual quotes, actual delivery to each region) are left as 'Not verified'",
+     "note_code": "Club rental and delivery service for visiting golfers. Even within the same region, actual delivery, stock and quotes need a phone check."
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "December 2026 tee-off times and fees notice"
+      },
+      {
+       "title": "November 2026 tee-off times and fees notice"
+      },
+      {
+       "title": "2027 consecutive-group recruitment notice"
+      },
+      {
+       "title": "Limousine cart use and operation notice"
+      }
+     ]
+    },
+    "course_notes": "Limousine carts available. Bookings open three weeks ahead on Mondays at 09:00 for one week at a time. Cancellation is free up to 3 days before, then 10% 2 days before, 20% 1 day before and 30% on the day (based on the four-player green fee, excluding the cart fee). Club rental is KRW 40,000 for 18 holes.",
+    "alert": {
+     "summary": "Open year-round — December applies low-season rates",
+     "detail": "Open year-round with no winter closure. In December a time-banded low-season fee table applies (12/1–11 and 12/12–31); for example, 12/1–11 early 1 Monday to Thursday KRW 50,000, round 1 KRW 80,000 and Saturday and Sunday round 1 KRW 140,000."
+    }
+   }
+  },
+  "jp": {
+   "master": {
+    "name": "慶州CC",
+    "type": "パブリック",
+    "address": "Gyeongsangbuk-do Gyeongju-si Bolul-ro 182-98",
+    "region": {
+     "sido_name": "慶尚北道",
+     "sido_short": "慶北",
+     "sigungu_name": "慶州市"
+    },
+    "nearest_ic": {
+     "name": "北慶州IC（Buk-Gyeongju）"
+    }
+   },
+   "course": {
+    "membership_type": "パブリック"
+   },
+   "fee": {
+    "weekday_text": "70,000〜140,000ウォン（11月、時間帯別）",
+    "weekend_text": "75,000〜170,000ウォン（11月の土・日・祝日）",
+    "basis": "• 1人・18ホールのビジター、11月の公式料金表（画像）\n• 平日：早朝1 85,000・早朝2 100,000・1部120,000・2部140,000・3部80,000/70,000（金90,000/80,000）\n• 土・祝日：早朝1 140,000・早朝2 155,000・1部170,000・2部170,000・3部95,000/85,000\n• 日：早朝1 140,000・早朝2 155,000・1部170,000・2部170,000・3部85,000/75,000\n• 月〜火は女性10,000ウォン割引",
+    "cart": {
+     "text": "90,000ウォン／組（18ホール）／45,000ウォン（9ホール）"
+    },
+    "caddie": {
+     "text": "140,000ウォン／組（18ホール、1〜3部、平日・週末共通）"
+    },
+    "note": "• リムジンカートを運営\n• 予約は3週間前の月曜09:00に1週間単位で開放\n• キャンセルは3日前まで無料、2日前10%・1日前20%・当日30%（4人グリーンフィー基準、カート代除く）\n• クラブレンタルは18ホール40,000ウォン",
+    "market": {
+     "source": "インワン＋ティーピック照合"
+    }
+   },
+   "cancel": {
+    "cancel_policy": {
+     "value": "• 通常キャンセル：3日前まで\n• 2日前：利用料金10%・1日前：20%・当日：30%\n• 2023-02-27施行、利用料金＝4人グリーンフィー基準（カート代除く）"
+    },
+    "open_cycle": "3週間前の月曜09:00、1週間単位で開放",
+    "parsed_cancel": {
+     "penalty": [
+      {
+       "text": "2日前：利用料金10%・1日前：20%・当日：30%"
+      },
+      {
+       "text": "2日前：利用料金10%・1日前：20%・当日：30%"
+      }
+     ],
+     "basis_text": [
+      "通常キャンセル：3日前まで"
+     ],
+     "penalty_text": [
+      "2日前：利用料金10%・1日前：20%・当日：30%",
+      "2日前：利用料金10%・1日前：20%・当日：30%"
+     ]
+    },
+    "parsed_open": {
+     "rules": [
+      {
+       "text": "3週間前の月曜日"
+      }
+     ],
+     "text": "3週間前の月曜09:00、1週間単位で開放"
+    }
+   },
+   "ops": {
+    "cart_type": {
+     "value": "リムジンカート"
+    }
+   },
+   "facilities": {
+    "other": {
+     "value": "プロショップ"
+    },
+    "closed_days": {
+     "value": "年中無休"
+    }
+   },
+   "rental": {
+    "available": "可能",
+    "nearby_delivery": {
+     "region": "嶺南",
+     "providers": [
+      {
+       "name": "ザ・B（The B）",
+       "basis": "釜山店は24時間無人受け取り・返却（釜山鎮区楊亭洞）。ホームページに「釜山・慶州・金海周辺」と表記。その他の慶南・慶北は宅配／クイック便",
+       "operating_status": "正常営業",
+       "price_headline": "12時間基準 90,000ウォンから"
+      },
+      {
+       "name": "江南ゴルフクラブレンタル",
+       "coverage": "条件付き",
+       "basis": "同じ（全国配送・別途相談）。",
+       "operating_status": "正常営業（自社ブログ最新投稿 2026-04-28）"
+      }
+     ],
+     "legend": {
+      "O": "公式案内でこの地域での利用が確認されています",
+      "X": "公式案内上、この地域のサービスはありません（例：「済州全域」専用のみの案内）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・現在販売停止など）が付きます。条件はbasis/detailに記載",
+      "미확인": "公式の公開案内でこの項目についての記載が見つかりません（推測はしていません）"
+     },
+     "not_verified": "電話・メール・カカオトークでの相談でのみ確認できる項目（在庫、個別見積、地域ごとの実際の配送可否）は「未確認」のままです",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積は電話での確認が必要です"
+    }
+   },
+   "briefing": {
+    "notices": {
+     "items": [
+      {
+       "title": "2026年12月のティーオフ時間および利用料金のご案内"
+      },
+      {
+       "title": "2026年11月のティーオフ時間および利用料金のご案内"
+      },
+      {
+       "title": "2027年連続団体募集のご案内"
+      },
+      {
+       "title": "リムジンカートの利用・運営案内"
+      }
+     ]
+    },
+    "course_notes": "リムジンカートを運営しています。予約は3週間前の月曜09:00に1週間単位で開放します。キャンセルは3日前まで無料で、2日前10%・1日前20%・当日30%です（4人グリーンフィー基準、カート代除く）。クラブレンタルは18ホール40,000ウォンです。",
+    "alert": {
+     "summary": "年中無休で運営します — 12月は閑散期料金を適用します",
+     "detail": "冬季休場なしで年中無休で運営しています。12月は区間別の閑散期料金表（12/1〜11、12/12〜31）を適用し、例えば12/1〜11の早朝1は月〜木50,000ウォン・1部80,000ウォン、土・日1部140,000ウォンです。"
+    }
+   }
+  }
  }
 }
