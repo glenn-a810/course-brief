@@ -18,6 +18,9 @@
       · 다른 구장에서 확인된 동일 라벨(`master.type`·`region.sido_short`·`region.sigungu_name`)의
         번역을 빈 구장에 채운다(경기·충북 135곳이 라벨 번역 없이 들어옴).
       · 검수에서 잡힌 오역 4건 + 누락 1건은 아래 `FIX` 표의 값으로 바로잡는다.
+      · 관측최저가의 출처(17종)와 사유(36종), 렌탈·딜리버리 안내(62종)는 화면에 그대로 나오는데
+        베이스라인에 빠져 있어 아래 표(`MARKET_SOURCE`·`MARKET_NOTE`·`RENTAL_TEXT`)로 옮긴다.
+        `fee.market.note` 의 기존 번역은 병합 전(예전) 시세 기준이라 내용이 틀려 지운다.
   - 원본 소스(`data/source/golf_courses_all_v29.json`)에 쓴다. `data/v29` 는 이 스크립트 뒤에
     `npm run data:build` 로 다시 만든다(그래야 `data:rules` 파생 필드와 순서가 맞는다).
 
@@ -72,6 +75,127 @@ FIX: dict[tuple[str, str, tuple[str, ...]], str] = {
         "セルフのティータイムを運営しています。セルフで予約するとキャディは付かず、1組につきカート"
         "セッティング代20,000ウォンが加算されます。"
     ),
+}
+
+# 렌탈·딜리버리 안내(rental.nearby_delivery) — 540곳이 같은 업체 8곳·권역 표기를 되풀이하므로
+# 값 단위로 옮긴다(62종). 이 묶음이 EN/JP 화면에 남던 한국어의 대부분이었다.
+RENTAL_TEXT = {
+    "조건부": ("Conditional", "条件付き"),
+    "미확인": ("Not verified", "未確認"),
+    "정상 영업": ("Operating normally", "正常営業"),
+    "더비 (The B)": ("The B", "The B（ザ・ビー）"),
+    "12시간 기준 90,000원부터": ("From KRW 90,000 for 12 hours", "12時間基準90,000ウォンから"),
+    "공식 안내로 해당 권역 이용이 확인됨": (
+        "Confirmed available in this area by the operator's official notice",
+        "公式案内で当該エリアの利用が確認済み"),
+    "공식 안내상 해당 권역 서비스가 없음(예: '제주 전 지역' 전용으로만 안내)": (
+        "The official notice does not cover this area (e.g. it only lists \"all of Jeju\")",
+        "公式案内上、当該エリアのサービスはありません（例：「済州全地域」専用の案内のみ）"),
+    "공식 안내상 가능하나 조건(수단·요금·현재 판매중지 등)이 붙어 있음. 조건은 basis/detail에 기재": (
+        "Available per the official notice, but with conditions (method, price, currently suspended, etc.). Conditions are listed in basis/detail.",
+        "公式案内上は可能ですが条件（手段・料金・販売停止中など）が付きます。条件はbasis/detailに記載。"),
+    "공식 공개 안내에서 해당 항목에 대한 언급을 찾지 못함(추정하지 않음)": (
+        "No mention of this item in the operator's public notice (not guessed)",
+        "公式の公開案内に当該項目の記載が見つかりません（推測しません）"),
+    "전화·문자·카카오톡 상담으로만 확인 가능한 항목(재고, 개별 견적, 권역별 실제 배송 가능 여부)은 '미확인'으로 남김": (
+        "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\".",
+        "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。"),
+    "해외 골퍼용 골프채 렌탈·딜리버리 업체. 같은 권역이라도 실제 배송 가능 여부·재고·견적은 전화 확인 필요.": (
+        "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+        "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。"),
+    "강남골프클럽렌탈": ("Gangnam Golf Club Rental", "江南ゴルフクラブレンタル"),
+    "정상 영업(자사 블로그 최신 게시 2026-04-28)": (
+        "Operating normally (latest post on their blog 2026-04-28)",
+        "正常営業（自社ブログの最新投稿 2026-04-28）"),
+    "골프채 세트 Sold Out — 현재 예약 불가": (
+        "Club sets sold out — not bookable right now",
+        "クラブセット Sold Out — 現在予約不可"),
+    "동일(전지역 배송·별도 상담).": ("Same (delivery nationwide, separate consultation).", "同様（全地域配送・別途相談）。"),
+    "수도권": ("Capital area", "首都圏"),
+    "동탄·김포·시흥·용인·이천 24시간 무인픽업 매장 5곳 + 다마스 퀵/택배 배송. 홈페이지에 '강남·동탄·판교·수지·광교·분당', '시흥·배곧·인천·안산·송도', '이천·여주' 권역 표기.": (
+        "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick delivery and courier. Their site lists the areas \"Gangnam, Dongtan, Pangyo, Suji, Gwanggyo, Bundang\", \"Siheung, Baegot, Incheon, Ansan, Songdo\" and \"Icheon, Yeoju\".",
+        "東灘・金浦・始興・龍仁・利川の24時間無人受取店5店＋ダマス（軽貨物）迅速配送・宅配。サイトには「江南・東灘・板橋・水枝・光教・盆唐」「始興・ベイゴッ・仁川・安山・松島」「利川・驪州」のエリア表記。"),
+    "서울 서초구 거점 매장 주소 공개, 자사 블로그 '전지역 배송 가능' 안내.": (
+        "Store address in Seocho-gu, Seoul is public; their blog says \"delivery to all regions\".",
+        "ソウル瑞草区の拠点店舗の住所を公開、自社ブログで「全地域配送可能」と案内。"),
+    "아피오즈 (Apioz)": ("Apioz", "アピオズ（Apioz）"),
+    "서울 숙소 배송·공항 픽업 옵션 안내. 단 골프세트 Sold Out으로 현재 이용 불가.": (
+        "Delivery to Seoul lodgings and airport pickup are offered, but the club sets are sold out and unavailable now.",
+        "ソウル市内宿泊先への配送・空港受け取りのオプションあり。ただしクラブセットが Sold Out で現在利用不可。"),
+    "예약 중단(Sold Out) — 골프채 세트 한정": (
+        "Bookings paused (sold out) — club sets only",
+        "予約停止（Sold Out）— クラブセット限定"),
+    "경기도": ("Gyeonggi-do", "京畿道"),
+    "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.": (
+        "No store or quick-delivery information. Only \"same-day delivery nationwide\" and freight courier service.",
+        "店舗・迅速配送の案内はなし。「全国当日配送」の表記と貨物宅配のみ。"),
+    "영남": ("Yeongnam", "嶺南"),
+    "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.": (
+        "The Busan store offers 24-hour unmanned pickup and return (Yangjeong-dong, Busanjin-gu); the site says \"near Busan, Gyeongju and Gimhae\". Elsewhere in Gyeongnam and Gyeongbuk it is courier or quick delivery.",
+        "釜山店は24時間無人受取・返却（釜山鎮区楊亭洞）、サイトに「釜山・慶州・金海付近」と表記。その他の慶南・慶北は宅配／迅速配送。"),
+    "충청": ("Chungcheong", "忠清"),
+    "호남": ("Honam", "湖南"),
+    "강원": ("Gangwon", "江原"),
+    "강원특별자치도": ("Gangwon Special Self-Governing Province", "江原特別自治道"),
+    "매장·퀵 안내 없음. '전국 당일 배송' 표기와 화물택배(월~금, 2일 이상 무료)만 적용 가능. 권역별 확정 안내는 없음.": (
+        "No store or quick-delivery information. Only \"same-day delivery nationwide\" and freight courier (Mon–Fri, free for two days or more) apply. No confirmed guidance by area.",
+        "店舗・迅速配送の案内はなし。「全国当日配送」の表記と貨物宅配（月〜金、2日以上は無料）のみ。エリア別の確定案内はなし。"),
+    "'전지역 배송 가능합니다(요금은 별도상담)' 문구만 있음. 권역별 확정 안내 없음.": (
+        "Only the line \"delivery to all regions (rates by consultation)\". No confirmed guidance by area.",
+        "「全地域配送可能（料金は別途相談）」とのみ記載。エリア別の確定案内はなし。"),
+    "전 상품 판매기간 마감 — 현재 예약 불가": (
+        "All products' sales period has ended — not bookable now",
+        "全商品の販売期間終了 — 現在予約不可"),
+    "경상북도": ("Gyeongsangbuk-do", "慶尚北道"),
+    "전남광주통합특별시": ("Jeonnam-Gwangju Integrated Special City", "全南広州統合特別市"),
+    "충청북도": ("Chungcheongbuk-do", "忠清北道"),
+    "경상남도": ("Gyeongsangnam-do", "慶尚南道"),
+    "충청남도": ("Chungcheongnam-do", "忠清南道"),
+    "제주": ("Jeju", "済州"),
+    "제주특별자치도": ("Jeju Special Self-Governing Province", "済州特別自治道"),
+    "제주점 24시간 무인픽업 + '제주 전 지역 딜리버리 가능, 2개 이상 무료배송'(렌트비에 딜리버리 포함).": (
+        "The Jeju store offers 24-hour unmanned pickup plus \"delivery anywhere in Jeju, free for two sets or more\" (delivery included in the rental fee).",
+        "済州店は24時間無人受取＋「済州全地域へ配送可能、2セット以上は無料配送」（レンタル料に配送費込み）。"),
+    "렌트존 (RENT ZONE)": ("RENT ZONE", "レントゾーン（RENT ZONE）"),
+    "'제주 전 지역 배송·골프장 직접 배송·수거'를 홈페이지 첫 화면과 고객센터 FAQ에서 명시.": (
+        "Their home page and support FAQ state \"delivery anywhere in Jeju, direct delivery to and pickup from courses\".",
+        "ホームページのトップとカスタマーセンターFAQに「済州全地域へ配送・ゴルフ場へ直接配送・回収」と明記。"),
+    "싸이골프 (Cygolf)": ("Cygolf", "サイゴルフ（Cygolf）"),
+    "렌탈서비스 이용안내: '제주도 내 골프장 29곳 중 선택해 예약, 티오프 30분 전까지 배송'.": (
+        "Rental guide: \"choose from 29 courses in Jeju when booking; delivered 30 minutes before tee-off\".",
+        "レンタルサービスの案内：「済州島内のゴルフ場29か所から選んで予約、ティーオフ30分前までに配送」。"),
+    "웹 정상 접속, 단 카탈로그·공지 갱신이 오래됨(공지 최신 2017년) — 예약 전 유선 확인 필요": (
+        "The site is reachable, but the catalogue and notices are long out of date (latest notice 2017) — confirm by phone before booking",
+        "サイトには正常に接続できますが、カタログ・お知らせの更新が古い（最新2017年）— 予約前に電話でご確認ください"),
+    "카탈로그·공지 갱신 정체(공지 최신 2017년) — 예약 전 유선 확인 필요": (
+        "Catalogue and notices not updated (latest notice 2017) — confirm by phone before booking",
+        "カタログ・お知らせの更新が停滞（最新2017年）— 予約前に電話でご確認ください"),
+    "스카이골프 (제주스카이골프 / SKY GOLF)": ("SKY GOLF (Jeju Sky Golf)", "スカイゴルフ（済州スカイゴルフ）"),
+    "'제주 전지역 골프장으로 무료 배송/수거' 명시(파3·연습장·퍼블릭·호텔 불가).": (
+        "States \"free delivery and pickup to courses across Jeju\" (not for par-3, practice ranges, public courses or hotels).",
+        "「済州全地域のゴルフ場へ無料配送・回収」と明記（パー3・練習場・パブリック・ホテルは不可）。"),
+    "이지제주": ("Easy Jeju", "イージー済州"),
+    "골프장 직접배송·배송무료 구조는 확인되나 전 상품 판매기간 마감으로 현재 예약 불가.": (
+        "Direct delivery to courses with free shipping is confirmed, but all products' sales periods have ended, so booking is unavailable now.",
+        "ゴルフ場への直接配送・送料無料の仕組みは確認できますが、全商品の販売期間が終了しており現在予約不可。"),
+    "예약 불가 — 전 상품 '판매대기/판매 기간 마감'": (
+        "Not bookable — all products \"on hold / sales period ended\"",
+        "予約不可 — 全商品「販売待ち／販売期間終了」"),
+    "제주골프렌탈": ("Jeju Golf Rental", "済州ゴルフレンタル"),
+    "매장 직접 수령은 확인(제주시 연동). 배송 서비스는 공개 안내가 없어 확인하지 못했어요.": (
+        "In-store pickup is confirmed (Yeondong, Jeju City). No public notice covers delivery, so we could not verify it.",
+        "店頭受け取りは確認済み（済州市連洞）。配送サービスは公開案内がなく確認できませんでした。"),
+    "정상 영업(밴드 최근 활동 8시간 전)": (
+        "Operating normally (last activity on their Band 8 hours ago)",
+        "正常営業（バンドの最新活動は8時間前）"),
+    "전북특별자치도": ("Jeonbuk Special Self-Governing Province", "全北特別自治道"),
+    "인천광역시": ("Incheon", "仁川広域市"),
+    "부산광역시": ("Busan", "釜山広域市"),
+    "대구광역시": ("Daegu", "大邱広域市"),
+    "울산광역시": ("Ulsan", "蔚山広域市"),
+    "대전광역시": ("Daejeon", "大田広域市"),
+    "세종특별자치시": ("Sejong", "世宗特別自治市"),
+    "서울특별시": ("Seoul", "ソウル特別市"),
 }
 
 LABELS = (("type", ("master", "type")),
@@ -291,6 +415,36 @@ def prune(node, base, path: tuple, dropped: collections.Counter):
     return node
 
 
+def translate_by_value(base, node, value_map, path=()):
+    """base(한국어 원문) 구조를 따라가며 value_map 에 있는 문자열만 번역 트리로 만든다."""
+    if isinstance(base, dict):
+        out = {}
+        for key, value in base.items():
+            if isinstance(value, (dict, list)):
+                child = translate_by_value(value, (node or {}).get(key) if isinstance(node, dict) else None, value_map, path + (key,))
+                if child:
+                    out[key] = child
+            elif isinstance(value, str) and value.strip() in value_map:
+                out[key] = value_map[value.strip()]
+        return out
+    if isinstance(base, list):
+        out = []
+        for i, value in enumerate(base):
+            child = translate_by_value(value, node[i] if isinstance(node, list) and i < len(node) else None, value_map, path + (i,))
+            out.append(child)
+        return out
+    return None
+
+
+def deep_update(target, patch):
+    for key, value in patch.items():
+        if isinstance(value, dict) and isinstance(target.get(key), dict):
+            deep_update(target[key], value)
+        else:
+            target[key] = value
+    return target
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("market")
@@ -407,6 +561,16 @@ def main() -> int:
                         block = {k: v for k, v in target.items() if v}
                         node["market"] = block
                         label_filled[f"market.{lang}"] += 1
+            # 렌탈·딜리버리 안내 — 값 단위 번역(업체 8곳·권역 표기가 540곳에 반복된다)
+            nd_base = (course.get("rental") or {}).get("nearby_delivery")
+            if isinstance(nd_base, dict):
+                nd_tr = translate_by_value(nd_base, (tree.get("rental") or {}).get("nearby_delivery"),
+                                           {k: v[0 if lang == "en" else 1] for k, v in RENTAL_TEXT.items()})
+                if nd_tr:
+                    rental_tree = tree.setdefault("rental", {})
+                    if isinstance(rental_tree, dict):
+                        deep_update(rental_tree, {"nearby_delivery": nd_tr})
+                        label_filled[f"rental.{lang}"] += 1
             i18n[lang] = tree
         if i18n:
             course["i18n"] = i18n

@@ -556,30 +556,38 @@
    "rental": {
     "nearby_delivery": {
      "region": "Capital area",
-     "note_code": "Club rental and delivery services for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
+     "note_code": "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone.",
      "providers": [
       {
        "name": "The B",
-       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick and courier delivery. The website lists the Gangnam/Dongtan/Pangyo/Suji/Gwanggyo/Bundang, Siheung/Baegot/Incheon/Ansan/Songdo and Icheon/Yeoju areas.",
+       "basis": "Five 24-hour unmanned pickup stores (Dongtan, Gimpo, Siheung, Yongin, Icheon) plus Damas quick delivery and courier. Their site lists the areas \"Gangnam, Dongtan, Pangyo, Suji, Gwanggyo, Bundang\", \"Siheung, Baegot, Incheon, Ansan, Songdo\" and \"Icheon, Yeoju\".",
        "operating_status": "Operating normally",
-       "price_headline": "From 90,000 won for 12 hours"
+       "price_headline": "From KRW 90,000 for 12 hours"
       },
       {
        "name": "Gangnam Golf Club Rental",
-       "basis": "Store address in Seocho-gu, Seoul is public; the company blog says delivery is available nationwide.",
-       "operating_status": "Operating normally (latest company blog post 2026-04-28)",
-       "delivery": "Unconfirmed"
+       "basis": "Store address in Seocho-gu, Seoul is public; their blog says \"delivery to all regions\".",
+       "operating_status": "Operating normally (latest post on their blog 2026-04-28)",
+       "delivery": "Not verified"
       },
       {
        "name": "Apioz",
-       "basis": "Delivery to Seoul accommodation and airport pickup are offered, but club sets are sold out and currently unavailable.",
-       "operating_status": "Bookings paused (sold out) — club sets only",
-       "delivery": "Unconfirmed",
        "coverage": "Conditional",
-       "caution": "Club sets sold out — currently not bookable",
-       "bookable_reason": "Club sets sold out — currently not bookable"
+       "basis": "Delivery to Seoul lodgings and airport pickup are offered, but the club sets are sold out and unavailable now.",
+       "operating_status": "Bookings paused (sold out) — club sets only",
+       "delivery": "Not verified",
+       "caution": "Club sets sold out — not bookable right now",
+       "bookable_reason": "Club sets sold out — not bookable right now"
       }
-     ]
+     ],
+     "sido": "Gyeonggi-do",
+     "legend": {
+      "O": "Confirmed available in this area by the operator's official notice",
+      "X": "The official notice does not cover this area (e.g. it only lists \"all of Jeju\")",
+      "조건부": "Available per the official notice, but with conditions (method, price, currently suspended, etc.). Conditions are listed in basis/detail.",
+      "미확인": "No mention of this item in the operator's public notice (not guessed)"
+     },
+     "not_verified": "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\"."
     }
    },
    "cancel": {
@@ -667,30 +675,38 @@
    "rental": {
     "nearby_delivery": {
      "region": "首都圏",
-     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者。同じ地域でも実際の配送可否・在庫・見積もりは電話での確認が必要です。",
+     "note_code": "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。",
      "providers": [
       {
-       "name": "ザ・B",
-       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受け取り店舗5か所＋ダマス便／宅配。ホームページに「江南・東灘・板橋・水枝・光教・盆唐」「始興・ペゴッ・仁川・安山・松島」「利川・驪州」の地域表記。",
+       "name": "The B（ザ・ビー）",
+       "basis": "東灘・金浦・始興・龍仁・利川の24時間無人受取店5店＋ダマス（軽貨物）迅速配送・宅配。サイトには「江南・東灘・板橋・水枝・光教・盆唐」「始興・ベイゴッ・仁川・安山・松島」「利川・驪州」のエリア表記。",
        "operating_status": "正常営業",
-       "price_headline": "12時間で90,000ウォンから"
+       "price_headline": "12時間基準90,000ウォンから"
       },
       {
-       "name": "カンナムゴルフクラブレンタル",
-       "basis": "ソウル瑞草区の拠点店舗住所を公開、自社ブログで「全地域配送可能」と案内。",
-       "operating_status": "正常営業（自社ブログ最新投稿2026-04-28）",
+       "name": "江南ゴルフクラブレンタル",
+       "basis": "ソウル瑞草区の拠点店舗の住所を公開、自社ブログで「全地域配送可能」と案内。",
+       "operating_status": "正常営業（自社ブログの最新投稿 2026-04-28）",
        "delivery": "未確認"
       },
       {
-       "name": "アピオズ",
-       "basis": "ソウル宿泊先への配送・空港受け取りのオプションを案内。ただしクラブセットは完売で現在利用不可。",
-       "operating_status": "予約停止（完売）— クラブセットに限る",
-       "delivery": "未確認",
+       "name": "アピオズ（Apioz）",
        "coverage": "条件付き",
-       "caution": "クラブセット完売 — 現在予約不可",
-       "bookable_reason": "クラブセット完売 — 現在予約不可"
+       "basis": "ソウル市内宿泊先への配送・空港受け取りのオプションあり。ただしクラブセットが Sold Out で現在利用不可。",
+       "operating_status": "予約停止（Sold Out）— クラブセット限定",
+       "delivery": "未確認",
+       "caution": "クラブセット Sold Out — 現在予約不可",
+       "bookable_reason": "クラブセット Sold Out — 現在予約不可"
       }
-     ]
+     ],
+     "sido": "京畿道",
+     "legend": {
+      "O": "公式案内で当該エリアの利用が確認済み",
+      "X": "公式案内上、当該エリアのサービスはありません（例：「済州全地域」専用の案内のみ）",
+      "조건부": "公式案内上は可能ですが条件（手段・料金・販売停止中など）が付きます。条件はbasis/detailに記載。",
+      "미확인": "公式の公開案内に当該項目の記載が見つかりません（推測しません）"
+     },
+     "not_verified": "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。"
     }
    },
    "cancel": {
