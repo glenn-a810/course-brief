@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import json
+import math
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,9 +19,57 @@ RAW = os.path.join(ROOT, "data", "source", "google_ratings_raw.json")
 TODAY = "2026-11-29"
 
 
+def haversine_km(a, b) -> float:
+    (lat1, lng1), (lat2, lng2) = a, b
+    r = 6371.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lng2 - lng1)
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(h))
+
+
+def resolve_shared_places(data: dict, raw: dict) -> list[str]:
+    """같은 Google 장소를 여러 구장이 가져간 경우 정리한다.
+
+    한 부지에 코스가 여럿인 복합 구장(마스터 좌표가 같은 경우)은 같이 쓰는 게 맞지만,
+    마스터 좌표가 500m 넘게 떨어진 서로 다른 구장(한양CC vs 서울CC)이 한 장소를
+    가져가면 더 가까운 쪽만 남기고 나머지는 평점을 비운다.
+    """
+    by_course = {c["course_id"]: c for c in data["courses"]}
+    groups: dict[str, list[str]] = {}
+    for cid, rec in raw.items():
+        m = rec.get("match") or {}
+        pid = m.get("place_id")
+        if pid:
+            groups.setdefault(pid, []).append(cid)
+    dropped: list[str] = []
+    for pid, ids in groups.items():
+        if len(ids) < 2:
+            continue
+        def coord(cid: str):
+            m = by_course[cid]["master"]
+            return (m.get("lat") or 0.0, m.get("lng") or 0.0)
+        ids.sort(key=lambda cid: raw[cid]["match"]["distance_km"])
+        keeper = ids[0]
+        for cid in ids[1:]:
+            if haversine_km(coord(keeper), coord(cid)) > 0.5:
+                raw[cid]["match"] = None
+                raw[cid]["dropped"] = f"같은 Google 장소({raw[keeper]['match']['place_name']})를 {by_course[keeper]['master']['name']} 가 사용"
+                dropped.append(f"{by_course[cid]['master']['name']} ({by_course[keeper]['master']['name']}와 공유)")
+    return dropped
+
+
 def main() -> None:
     data = json.load(open(SRC, encoding="utf-8"))
     raw = json.load(open(RAW, encoding="utf-8"))["courses"]
+    shared = resolve_shared_places(data, raw)
+    if shared:
+        print("공유 장소 정리:", ", ".join(shared))
+        with open(RAW, encoding="utf-8") as f:
+            raw_doc = json.load(f)
+        raw_doc["courses"] = raw
+        with open(RAW, "w", encoding="utf-8") as f:
+            json.dump(raw_doc, f, ensure_ascii=False, indent=1)
 
     applied = dropped = 0
     for c in data["courses"]:
