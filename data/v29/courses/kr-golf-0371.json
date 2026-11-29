@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -54,7 +54,8 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0371",
@@ -184,7 +185,7 @@
    "text": "140,000원/팀(1·2·3부), 3부 인턴캐디 80,000원, 설당일 160,000원",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://wondergolf.co.kr/courses/kr-kakao-12490693",
   "note": "전환 후 가격은 예약 플랫폼(인원) 공개가 기준. 표시 숫자를 대표가로 쓰지 않아요(마스터/앱에서는 실시간 예약가로 안내).",
   "sources": [
@@ -199,7 +200,7 @@
     "checked_at": "2026-10"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 71000,
    "weekend_min": 111000,
@@ -208,7 +209,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k302",
    "note": "이번 주 날짜별 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -257,8 +258,14 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "어려워요",
+   "evidence": [
+    "2인 플레이 불가"
+   ],
+   "source_url": "https://www.kakao.golf/golf/302",
+   "source_type": "kakao_notice",
+   "confidence": "high",
+   "checked_at": "2026-11-30"
   },
   "three_player": {
    "value": "가능해요",
@@ -500,7 +507,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -518,7 +525,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.36,
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25
@@ -595,6 +602,9 @@
     },
     "checkin": {
      "value": "Arrive 40 minutes before tee-off (Golfzon County standard notice)"
+    },
+    "two_player": {
+     "value": "Not available"
     }
    },
    "facilities": {
@@ -726,6 +736,9 @@
     },
     "checkin": {
      "value": "ティーオフ40分前到着（ゴルフゾンカウンティ共通案内）"
+    },
+    "two_player": {
+     "value": "利用できません"
     }
    },
    "facilities": {

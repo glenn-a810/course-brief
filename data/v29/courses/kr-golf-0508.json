@@ -34,7 +34,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -44,7 +44,8 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 1개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0508",
@@ -163,7 +164,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "http://www.yemizicc.co.kr/",
   "note": "공식 기본요금(1인·18홀) 기준. 2026-11-27 공개 예약채널 실거래 최저가는 평일 90,000원·주말 170,000원으로 공식 기본가보다 낮게 관측됨(시즌·잔여석 할인). 2026-04-25 18홀 개장, 2026-09 27홀 완공.",
   "sources": [
@@ -183,16 +184,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 90000,
-   "weekend_min": 170000,
+   "weekend_min": 120000,
    "part1": "3만 ~ 21.5만",
    "part2": "7만 ~ 44만",
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%98%88%EB%AF%B8%EC%A7%80",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -254,8 +255,15 @@
    "evidence": []
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(3인 내장 시 4인 요금)",
+   "evidence": [
+    "당 클럽은 4인 1팀 기준입니다. 3인 내장 시 4인 기준 요금으로 정산하여야 합니다."
+   ],
+   "source_url": "https://www.yemizicc.co.kr/guide/guide",
+   "source_type": "official_site",
+   "confidence": "high",
+   "value_from": "daily_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": null,
@@ -433,7 +441,6 @@
    "잔디(페어웨이)",
    "잔디(그린)",
    "2인 플레이",
-   "3인 플레이",
    "5인 플레이",
    "노캐디",
    "마샬캐디",
@@ -468,7 +475,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -485,7 +492,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
@@ -530,7 +537,8 @@
      "text": "150,000 won/team"
     },
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times."
     }
    },
    "cancel": {
@@ -544,6 +552,9 @@
     },
     "dress": {
      "value": "Not available to enter wearing jeans, shorts, slippers, sandals, etc."
+    },
+    "three_player": {
+     "value": "Available (three players are charged the four-player rate)"
     }
    },
    "facilities": {
@@ -590,7 +601,6 @@
      "Turf (fairway)",
      "Turf (green)",
      "2-player play",
-     "3-player play",
      "5-player play",
      "No-Caddy (self-play)",
      "Marshal caddie",
@@ -651,7 +661,8 @@
      "text": "150,000ウォン/チーム"
     },
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
     }
    },
    "cancel": {
@@ -665,6 +676,9 @@
     },
     "dress": {
      "value": "ジーンズ・ショーツ・スリッパ・サンダルなど入場しにくい"
+    },
+    "three_player": {
+     "value": "可能（3人入場の場合は4人料金）"
     }
    },
    "facilities": {
@@ -711,7 +725,6 @@
      "芝（フェアウェイ）",
      "芝（グリーン）",
      "2人プレー",
-     "3人プレー",
      "5人プレー",
      "セルフプレー（ノーキャディ）",
      "マーシャルキャディ",

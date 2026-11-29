@@ -8,14 +8,15 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0043",
@@ -367,7 +368,7 @@
    "url": "https://www.mudeungsancc.com/html/v2_guide02.asp",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -386,7 +387,7 @@
    "url": "https://www.mudeungsancc.com/html/v2_guide02.asp",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 91000,
    "weekend_min": null,
@@ -394,8 +395,8 @@
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%AC%B4%EB%93%B1%EC%82%B0cc",
-   "note": "주중은 티픽골프장이 집계한 최근 관측 최저가이고, 주말은 아직 올라온 티가 없어요. 11월 27일 관측 기준이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 27일 관측 기준이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_detail": {
    "green_detail": "주중 160,000 / 토요일(공휴일) 200,000 / 일요일 200,000, 계절·월·시간대 탄력 운영, 카트비 별도",
@@ -972,7 +973,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": null,
   "course_notes": null,
@@ -1062,11 +1063,13 @@
       },
       {
        "section": "Golf club rental fee",
-       "value": "Full set KRW 50,000 / putter KRW 20,000"
+       "value": "Full set KRW 50,000 / putter KRW 20,000",
+       "label": "Golf club rental"
       },
       {
        "section": "Green fee",
-       "value": "KRW 160,000"
+       "value": "KRW 160,000",
+       "label": "Green fee"
       },
       {
        "section": "Green fee",
@@ -1098,7 +1101,8 @@
       },
       {
        "section": "Caddie fee by hole for interrupted play",
-       "value": "Based on 18 holes: KRW 150,000"
+       "value": "Based on 18 holes: KRW 150,000",
+       "label": "Round stopped for personal reasons"
       },
       {
        "section": "Caddie fee by hole for interrupted play",
@@ -1110,7 +1114,8 @@
       },
       {
        "section": "Four-seat cart",
-       "value": "KRW 100,000"
+       "value": "KRW 100,000",
+       "label": "Holes 10–18"
       },
       {
        "section": "Premium cart",
@@ -1118,7 +1123,8 @@
       },
       {
        "section": "Premium cart",
-       "value": "KRW 150,000"
+       "value": "KRW 150,000",
+       "label": "Holes 10–18"
       },
       {
        "section": "Premium cart",
@@ -1130,10 +1136,14 @@
      "green_detail": "Weekdays 160,000 / Saturday (holidays) 200,000 / Sunday 200,000, flexibly operated by season, month and time slot, cart fee separate",
      "cart_detail": "KRW 100,000 per team, premium cart KRW 150,000 per team",
      "caddie_detail": "150,000",
-     "rental": "Full set 50,000, putter 20,000"
+     "rental": "Full set 50,000, putter 20,000",
+     "source": "Official website"
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
+    },
+    "official_green": {
+     "label": "Green fee"
     }
    },
    "cancel": {
@@ -1295,11 +1305,13 @@
       },
       {
        "section": "ゴルフクラブレンタル料",
-       "value": "フルセット50,000ウォン／パター20,000ウォン"
+       "value": "フルセット50,000ウォン／パター20,000ウォン",
+       "label": "ゴルフクラブレンタル料"
       },
       {
        "section": "グリーンフィ",
-       "value": "160,000ウォン"
+       "value": "160,000ウォン",
+       "label": "グリーンフィー"
       },
       {
        "section": "グリーンフィ",
@@ -1331,7 +1343,8 @@
       },
       {
        "section": "競技中断によるキャディフィのホール別料金",
-       "value": "18ホール基準：150,000ウォン"
+       "value": "18ホール基準：150,000ウォン",
+       "label": "個人の事情によるプレー中断"
       },
       {
        "section": "競技中断によるキャディフィのホール別料金",
@@ -1343,7 +1356,8 @@
       },
       {
        "section": "4人乗りカート",
-       "value": "100,000ウォン"
+       "value": "100,000ウォン",
+       "label": "10〜18ホール"
       },
       {
        "section": "プレミアムカート",
@@ -1351,7 +1365,8 @@
       },
       {
        "section": "プレミアムカート",
-       "value": "150,000ウォン"
+       "value": "150,000ウォン",
+       "label": "10〜18ホール"
       },
       {
        "section": "プレミアムカート",
@@ -1363,10 +1378,14 @@
      "green_detail": "平日160,000／土曜（祝日）200,000／日曜200,000、季節・月・時間帯で弾力的に運営、カート代別途",
      "cart_detail": "100,000/チーム、プレミアムカート150,000/チーム",
      "caddie_detail": "150,000",
-     "rental": "フルセット50,000、パター20,000"
+     "rental": "フルセット50,000、パター20,000",
+     "source": "公式サイト"
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"
+    },
+    "official_green": {
+     "label": "グリーンフィー"
     }
    },
    "cancel": {

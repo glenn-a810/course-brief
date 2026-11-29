@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0204",
@@ -507,7 +508,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://blog.naver.com/y870505/224342725029",
   "note": "평일 125,000~150,000원, 주말·공휴일 150,000~220,000원",
   "sources": [
@@ -518,16 +519,16 @@
     "note": "그린피 평일 125,000~ 150,000원 주말 및 공휴일 150,000 ~ 220,000원"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 120000,
-   "weekend_min": 180000,
+   "weekend_min": 160000,
    "part1": "7.9만 ~ 32만",
    "part2": "8만 ~ 27만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%84%9C%EC%9B%90%ED%9E%90%EC%8A%A4",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
-   "checked_at": "2026-11-29"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -785,7 +786,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "티오프에 20분 이상 늦으면 라운드가 취소되고 1개월 예약정지예요\n• 골프장 안에서 유튜브 등 촬영은 제한해요\n• 선결제 예약의 카드 변경은 취소 후 재예약으로 하고, 악천후로 중단되면 전액 환불해요",
   "course_notes": null,
   "alert": null,
@@ -928,7 +929,8 @@
     "note": "Weekday 125,000–150,000 won, weekend and holidays 150,000–220,000 won",
     "basis": "Per player, 18 holes, non-member (public rate information cited from blogs and reviews)",
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf (observed transactions)",
+     "note": "This is not an official price but the lowest recently booked price."
     }
    },
    "briefing": {
@@ -1096,7 +1098,8 @@
     "note": "平日125,000〜150,000ウォン、週末・祝日150,000〜220,000ウォン",
     "basis": "1名・18ホール非会員（公開料金情報、ブログ・口コミからの引用）",
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
     }
    },
    "briefing": {

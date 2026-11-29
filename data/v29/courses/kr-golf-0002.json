@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0002",
@@ -441,7 +442,7 @@
    "url": "https://www.beachegolf.com/html/guide02.asp",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -464,16 +465,16 @@
    "url": "https://www.beachegolf.com/html/guide02.asp",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 156000,
+   "weekday_min": 107000,
    "weekend_min": 428000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%8B%A4%EC%82%B0%EB%B2%A0%EC%95%84%EC%B1%84cc",
-   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 28일 관측 기준이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
+   "checked_at": "2026-11-30"
   },
   "official_detail": {
    "green_detail": "주중(월~목) 1부 135,000 / 2부 145,000, 금요일 1부 135,000 / 2부 165,000, 주말·공휴일 1부·2부 185,000, 9홀(추가) 주중 62,500~67,500·금 62,500~77,500·주말 87,500",
@@ -898,7 +899,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": null,
   "course_notes": null,
@@ -1009,7 +1010,8 @@
      "green_detail": "Weekdays (Mon–Thu) 1st round 135,000 / 2nd round 145,000, Friday 1st round 135,000 / 2nd round 165,000, weekends and holidays 1st/2nd round 185,000; 9 holes (additional) weekdays 62,500–67,500, Friday 62,500–77,500, weekends 87,500",
      "cart_detail": "Six-seat 4-bag passenger-only cart, KRW 100,000 per cart (four players), 9 holes KRW 50,000",
      "caddie_detail": "9 holes 80,000 / 18 holes 150,000 (4 bags), 5 bags 110,000/220,000",
-     "rental": "Clubs 50,000 per full set, putter 10,000"
+     "rental": "Clubs 50,000 per full set, putter 10,000",
+     "source": "Official website"
     },
     "market": {
      "source": "Teepick Golf"
@@ -1118,7 +1120,27 @@
        "title": "Fairway colouring work guidance",
        "date": "2025-11-24"
       }
-     ]
+     ],
+     "tags": {
+      "모집": [
+       {
+        "title": "142 2027 annual group booking recruitment"
+       }
+      ],
+      "이벤트": [
+       {
+        "title": "140 7th anniversary resort member friendship golf tournament"
+       },
+       {
+        "title": "140 7th anniversary resort member friendship golf tournament"
+       }
+      ],
+      "운영": [
+       {
+        "title": "136 limousine cart operation notice"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "Cancellation and penalty rules",
@@ -1188,7 +1210,8 @@
      "green_detail": "平日（月〜木）1部135,000／2部145,000、金曜1部135,000／2部165,000、週末・祝日1部・2部185,000、9ホール（追加）平日62,500〜67,500・金曜62,500〜77,500・週末87,500",
      "cart_detail": "6人乗り4Bag乗用専用カート、1台100,000（4名基準）、9ホール50,000",
      "caddie_detail": "9ホール80,000／18ホール150,000（4Bag）、5Bag 110,000/220,000",
-     "rental": "クラブ50,000/フルセット、パター10,000"
+     "rental": "クラブ50,000/フルセット、パター10,000",
+     "source": "公式サイト"
     },
     "market": {
      "source": "ティーピックゴルフ"
@@ -1297,7 +1320,27 @@
        "title": "フェアウェイ着色剤作業の案内",
        "date": "2025-11-24"
       }
-     ]
+     ],
+     "tags": {
+      "모집": [
+       {
+        "title": "142 2027年 年間団体募集"
+       }
+      ],
+      "이벤트": [
+       {
+        "title": "140 創立7周年記念 リゾート会員親善ゴルフ大会"
+       },
+       {
+        "title": "140 創立7周年記念 リゾート会員親善ゴルフ大会"
+       }
+      ],
+      "운영": [
+       {
+        "title": "136 リムジンカート運営のご案内"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "キャンセル・違約規程",

@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,8 @@
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0366",
@@ -147,7 +148,7 @@
    "text": "150,000원/팀(18홀), 27홀 230,000원",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.tanicc.co.kr/",
   "note": null,
   "sources": [
@@ -157,7 +158,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 315000,
    "weekend_min": 360000,
@@ -165,8 +166,8 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%83%80%EB%8B%88cc",
-   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요. 성수기·비회원 조건으로 관측된 값이라 공식 요금보다 높아요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요. 성수기·비회원 조건으로 관측된 값이라 공식 요금보다 높아요. 오늘 확인했을 때는 공개 예약처에 새 티타임이 없었어요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -425,7 +426,7 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
+   "url": "http://tanicc.co.kr/?bct=06&mct=01",
    "items": [
     {
      "title": "12월 단부제 운영 안내",
@@ -436,11 +437,16 @@
      "title": "12월 8시대·10시대 27홀 할인 안내",
      "date": "2026-11-09",
      "url": "http://tanicc.co.kr/?bct=06&mct=01&sct=01&opt=&key=&PageNum=&PostIdx=11615"
+    },
+    {
+     "title": "12월 1박2일 패키지 안내 (12.1~12.20) / (12.21~12.31)",
+     "date": "2026-11-09",
+     "url": "http://tanicc.co.kr/?bct=06&mct=01"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 단부제 운영과 8시대·10시대 27홀 할인을 안내해요",
+  "recent_notice_text": "12월 단부제 운영 안내\n• 12월 8시대·10시대 27홀 할인 안내\n• 12월 1박2일 패키지 안내 (12.1~12.20) / (12.21~12.31)",
   "course_notes": "자연림과 강 조망이 어우러진 36홀(4코스, 파144). 균형과 비대칭을 함께 고려한 배치",
   "review": {
    "score_5": 4.2,
@@ -478,7 +484,7 @@
    "http://tanicc.co.kr/?bct=04&mct=01",
    "https://wondergolf.co.kr/courses/kr-kakao-9941492"
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -640,14 +646,17 @@
     "notices": {
      "items": [
       {
-       "title": "December round-segment operation notice"
+       "title": "December single-round (danbu-je) operation notice"
       },
       {
        "title": "December 08:00 and 10:00 slot 27-hole discount notice"
+      },
+      {
+       "title": "December 1-night-2-day package (12.1–12.20 / 12.21–12.31)"
       }
      ]
     },
-    "recent_notice_text": "December round-segment operation and 27-hole discounts for the 08:00 and 10:00 slots",
+    "recent_notice_text": "December single-round operation",
     "course_notes": "36 holes (4 courses, par 144) blending natural forest and river views. A layout that considers both balance and asymmetry"
    }
   },
@@ -790,14 +799,17 @@
     "notices": {
      "items": [
       {
-       "title": "12月部制運営のご案内"
+       "title": "12月単部制運営案内"
       },
       {
        "title": "12月8時台・10時台27ホール割引のご案内"
+      },
+      {
+       "title": "12月1泊2日パッケージ（12.1〜12.20／12.21〜12.31）"
       }
      ]
     },
-    "recent_notice_text": "12月の部制運営と8時台・10時台の27ホール割引をご案内します",
+    "recent_notice_text": "12月の単部制運営",
     "course_notes": "自然林と川の眺望が調和した36ホール（4コース、パー144）。均衡と非対称の両方を考慮した配置です"
    }
   }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0006",
@@ -138,7 +139,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0183/",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -156,7 +157,7 @@
    "url": "https://www.eodeungsancc.com/use-information/fee-information",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 86000,
    "weekend_min": 146000,
@@ -164,8 +165,8 @@
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%96%B4%EB%93%B1%EC%82%B0cc",
-   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_detail": {
    "green_detail": "비회원 18홀 기준, 2024-06-01 적용. 공휴일(대체 포함)은 토요일 요금 적용, 계절·월별 변동",
@@ -405,8 +406,15 @@
    "checked_at": "2026-11-29"
   },
   "two_player": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "- 3인 이상 타임을 예약하고 2인이 내장할 경우 3인 요금 적용"
+   ],
+   "value": "3인 이상 티타임을 예약하고 2인이 내장하면 3인 요금이 적용돼요",
+   "source_url": "https://www.kakao.golf/golf/335",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   },
   "three_player": {
    "value": null,
@@ -627,7 +635,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": null,
   "course_notes": null,
@@ -673,7 +681,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.29,
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25
@@ -718,7 +726,8 @@
       },
       {
        "section": "Category",
-       "value": "KRW 175,000"
+       "value": "KRW 175,000",
+       "label": "Weekend (incl. public holidays)"
       },
       {
        "section": "Cart fee (per cart)",
@@ -746,7 +755,8 @@
       },
       {
        "section": "Category",
-       "value": "KRW 100,000"
+       "value": "KRW 100,000",
+       "label": "Holes 10–18"
       },
       {
        "section": "Category",
@@ -766,7 +776,8 @@
      "green_detail": "Non-member 18 holes, effective 2024-06-01. Public holidays (including substitute holidays) use the Saturday rate; varies by season and month",
      "cart_detail": "KRW 100,000 per team (four players), per-hole settlement holes 1–9 KRW 50,000 / holes 10–18 KRW 100,000",
      "caddie_detail": "No fixed caddie fee posted. Settlement on interruption: hole 1 30,000, holes 2–9 80,000, hole 10 110,000, holes 11–18 150,000",
-     "rental": "Club set 55,000, putter 10,000 (advance booking required)"
+     "rental": "Club set 55,000, putter 10,000 (advance booking required)",
+     "source": "Official website"
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
@@ -803,6 +814,9 @@
     },
     "checkin": {
      "value": "Green fee and cart fee upfront; restaurant and snack bar after play"
+    },
+    "two_player": {
+     "value": "If you book a tee time for three or more and only two play, the three-player rate applies."
     }
    },
    "briefing": {
@@ -824,7 +838,17 @@
        "title": "No. 2303",
        "date": "2026-10-16"
       }
-     ]
+     ],
+     "tags": {
+      "모집": [
+       {
+        "title": "2027 annual group bookings now open"
+       },
+       {
+        "title": "2027 annual group bookings now open"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "Cancellation and penalty rules",
@@ -904,7 +928,8 @@
       },
       {
        "section": "区分",
-       "value": "175,000ウォン"
+       "value": "175,000ウォン",
+       "label": "週末（祝日含む）"
       },
       {
        "section": "カート代（1台基準）",
@@ -932,7 +957,8 @@
       },
       {
        "section": "区分",
-       "value": "100,000ウォン"
+       "value": "100,000ウォン",
+       "label": "10〜18ホール"
       },
       {
        "section": "区分",
@@ -952,7 +978,8 @@
      "green_detail": "非会員18ホール基準、2024-06-01適用。祝日（振替含む）は土曜料金を適用、季節・月別に変動",
      "cart_detail": "チーム（4名基準）100,000、ホール別精算1〜9ホール50,000／10〜18ホール100,000",
      "caddie_detail": "固定のキャディフィは未掲載。中断時の精算：1ホール30,000、2〜9ホール80,000、10ホール110,000、11〜18ホール150,000",
-     "rental": "クラブSET 55,000、パター10,000（事前予約必須）"
+     "rental": "クラブSET 55,000、パター10,000（事前予約必須）",
+     "source": "公式サイト"
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"
@@ -989,6 +1016,9 @@
     },
     "checkin": {
      "value": "利用料とカート代は前払い、レストランとスナックバーは後払い"
+    },
+    "two_player": {
+     "value": "3名以上のティータイムを予約して2名で入場すると、3名料金が適用されます。"
     }
    },
    "briefing": {
@@ -1010,7 +1040,17 @@
        "title": "No. 2303",
        "date": "2026-10-16"
       }
-     ]
+     ],
+     "tags": {
+      "모집": [
+       {
+        "title": "2027年 年間団体の新規募集"
+       },
+       {
+        "title": "2027年 年間団体の新規募集"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "キャンセル・違約規程",

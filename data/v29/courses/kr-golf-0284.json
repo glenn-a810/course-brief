@@ -78,7 +78,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -89,7 +89,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0284",
@@ -207,7 +208,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "http://www.dogocc.co.kr",
   "note": null,
   "sources": [
@@ -223,7 +224,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 175000,
    "weekend_min": 210000,
@@ -232,7 +233,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%8F%84%EA%B3%A0",
    "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -486,11 +487,22 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.dogocc.co.kr/Board/Detail?bd_main_seq=440",
+   "items": [
+    {
+     "title": "26년 12월 7일 ~ 12월 31일 그린피 이용요금",
+     "date": "2026-11-20",
+     "url": "https://www.dogocc.co.kr/Board/Detail?bd_main_seq=440"
+    },
+    {
+     "title": "26년 11월 30일 ~ 12월 06일 그린피 이용요금",
+     "date": "2026-11-16",
+     "url": "https://www.dogocc.co.kr/Board/Detail?bd_main_seq=439"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "12월 7일~31일 그린피 이용요금 안내",
+  "recent_notice_text": "26년 12월 7일 ~ 12월 31일 그린피 이용요금\n• 26년 11월 30일 ~ 12월 06일 그린피 이용요금",
   "course_notes": "아산 선장면(도고온천 인근)의 18홀 회원제예요. 비회원 시간대 요금제에 유료 락커를 운영해요.",
   "review": {
    "score_5": 4.1,
@@ -531,7 +543,7 @@
    "https://greenfeeguide.co.kr/course/gc-0304/",
    "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0482/"
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -550,7 +562,7 @@
   "fee": 1.0,
   "ops": 0.36,
   "facility": 0.4,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -682,8 +694,18 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Green fee notice for 7–31 December",
-    "course_notes": "18 members-only holes in Seonjang-myeon, Asan (near Dogo hot spring). Time-slot rates for non-members and paid lockers operate."
+    "recent_notice_text": "Green fees for 7–31 December 2026",
+    "course_notes": "18 members-only holes in Seonjang-myeon, Asan (near Dogo hot spring). Time-slot rates for non-members and paid lockers operate.",
+    "notices": {
+     "items": [
+      {
+       "title": "Green fees for 7–31 December 2026"
+      },
+      {
+       "title": "Green fees for 30 November – 6 December 2026"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -814,8 +836,18 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月7日〜31日のグリーンフィー利用料金案内",
-    "course_notes": "牙山・仙掌面（道高温泉近く）の18ホールメンバー制です。ビジターの時間帯料金制と有料ロッカーを運営しています。"
+    "recent_notice_text": "2026年12月7日〜31日のグリーンフィー",
+    "course_notes": "牙山・仙掌面（道高温泉近く）の18ホールメンバー制です。ビジターの時間帯料金制と有料ロッカーを運営しています。",
+    "notices": {
+     "items": [
+      {
+       "title": "2026年12月7日〜31日のグリーンフィー"
+      },
+      {
+       "title": "2026年11月30日〜12月6日のグリーンフィー"
+      }
+     ]
+    }
    }
   }
  }

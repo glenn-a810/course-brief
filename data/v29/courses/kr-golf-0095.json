@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0095",
@@ -127,7 +128,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://123golfclub.co.kr/sub/sub0202.php",
   "note": "6홀 1인 기준이에요(6홀 전용 구장). 캐디피 12,000원·카트비 2,000원은 1인 기준이에요",
   "sources": [
@@ -138,7 +139,7 @@
     "note": "그린피(6홀 1인) 주중 29,000원 / 주말 32,000원"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -147,7 +148,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/1%C2%B72%C2%B73%20%EA%B3%A8%ED%94%84%EC%9E%A5",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 29000,
@@ -411,6 +412,17 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "주차장이 있어요",
+   "evidence": [
+    "도착 → 골프백 대기 → 주차 → 티켓팅 → 경기과 접수 → 티업 시간 배정 → 라운드"
+   ],
+   "source_url": "http://www.123golfclub.co.kr/sub/sub0204.php",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   }
  },
  "rental": {
@@ -485,78 +497,13 @@
    "url": "https://123golfclub.co.kr/sub/sub0501.php",
    "items": [
     {
-     "title": "2026년 11월 티-오프 시간 안내예요.[",
+     "title": "2026년 12월 티-오프 시간 안내",
+     "date": "2026-11-29",
+     "url": "https://123golfclub.co.kr/sub/sub0501.php?type=view&idx=477"
+    },
+    {
+     "title": "2026년 11월 티-오프 시간 안내",
      "date": "2026-10-31",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 10월 티-오프 시간 안내예요.[",
-     "date": "2026-09-30",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 9월 티-오프 시간 안내예요.[",
-     "date": "2026-08-30",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 8월 티-오프 시간 안내예요.[",
-     "date": "2026-07-31",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 7월 티-오프 시간 안내예요.[",
-     "date": "2026-06-30",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 6월 티-오프 시간 안내예요.[",
-     "date": "2026-06-07",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 5월 티-오프 시간 안내예요.[",
-     "date": "2026-05-01",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 4월 티-오프 시간 안내예요.[",
-     "date": "2026-03-31",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 3월 티-오프 시간 안내예요.[",
-     "date": "2026-02-28",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 2월 티-오프 시간 안내예요.[",
-     "date": "2026-01-31",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2026년 1월 티-오프 시간 안내예요.[",
-     "date": "2025-12-31",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2025년 12월 티-오프 시간 안내예요.[",
-     "date": "2025-11-30",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2025년 11월 티-오프 시간 안내예요.[",
-     "date": "2025-11-01",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "2025년 10월 티-오프 시간 안내예요.[",
-     "date": "2025-09-30",
-     "url": "https://123golfclub.co.kr/sub/sub0501.php"
-    },
-    {
-     "title": "라운드 조인 안내[",
-     "date": "2023-08-11",
      "url": "https://123golfclub.co.kr/sub/sub0501.php"
     }
    ],
@@ -571,8 +518,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-11-30T05:20:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 티-오프 시간 안내가 올라왔어요(2026-11-29 공지). 프론트는 오전 5시에 열고, 첫 티-오프는 오전 7시 30분, 마지막 티-오프는 오후 4시 10분이에요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -621,7 +568,7 @@
   "fee": 1.0,
   "ops": 0.43,
   "facility": 0.3,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -653,7 +600,8 @@
      "rows": [
       {
        "section": "Green fee (per player, 6 holes)",
-       "value": "KRW 29,000"
+       "value": "KRW 29,000",
+       "label": "Weekday / weekend / green fee (6 holes, per person)"
       },
       {
        "section": "Green fee (per player, 6 holes)",
@@ -661,21 +609,33 @@
       },
       {
        "section": "Caddie fee (per player, 6 holes)",
-       "value": "KRW 12,000"
+       "value": "KRW 12,000",
+       "label": "Caddie fee (6 holes, per person)"
       },
       {
        "section": "Cart fee (per player, 6 holes)",
-       "value": "KRW 2,000"
+       "value": "KRW 2,000",
+       "label": "Cart fee (6 holes, per person)"
       },
       {
        "section": "Cart fee (per player, 6 holes)",
-       "value": "1 box / KRW 11,000"
+       "value": "1 box / KRW 11,000",
+       "label": "Driving range"
       }
      ]
     },
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
+    },
+    "cart": {
+     "label": "Cart fee (6 holes, per person)"
+    },
+    "caddie": {
+     "label": "Caddie fee (6 holes, per person)"
+    },
+    "official_green": {
+     "label": "Weekday / weekend / green fee (6 holes, per person)"
     }
    },
    "cancel": {
@@ -713,70 +673,21 @@
     },
     "night": {
      "value": "Available"
+    },
+    "parking": {
+     "value": "Parking is available."
     }
    },
    "briefing": {
     "notices": {
      "items": [
       {
-       "title": "November 2026 tee-off times [",
+       "title": "December 2026 tee-off times",
+       "date": "2026-11-29"
+      },
+      {
+       "title": "November 2026 tee-off times",
        "date": "2026-10-31"
-      },
-      {
-       "title": "October 2026 tee-off times [",
-       "date": "2026-09-30"
-      },
-      {
-       "title": "September 2026 tee-off times [",
-       "date": "2026-08-30"
-      },
-      {
-       "title": "August 2026 tee-off times [",
-       "date": "2026-07-31"
-      },
-      {
-       "title": "July 2026 tee-off times [",
-       "date": "2026-06-30"
-      },
-      {
-       "title": "June 2026 tee-off times [",
-       "date": "2026-06-07"
-      },
-      {
-       "title": "May 2026 tee-off times [",
-       "date": "2026-05-01"
-      },
-      {
-       "title": "April 2026 tee-off times [",
-       "date": "2026-03-31"
-      },
-      {
-       "title": "March 2026 tee-off times [",
-       "date": "2026-02-28"
-      },
-      {
-       "title": "February 2026 tee-off times [",
-       "date": "2026-01-31"
-      },
-      {
-       "title": "January 2026 tee-off times [",
-       "date": "2025-12-31"
-      },
-      {
-       "title": "December 2025 tee-off times [",
-       "date": "2025-11-30"
-      },
-      {
-       "title": "November 2025 tee-off times [",
-       "date": "2025-11-01"
-      },
-      {
-       "title": "October 2025 tee-off times [",
-       "date": "2025-09-30"
-      },
-      {
-       "title": "Round joining guidance [",
-       "date": "2023-08-11"
       }
      ]
     },
@@ -784,7 +695,8 @@
      "Booking opening cycle not confirmed",
      "Grass type not confirmed",
      "Collection limit (2026-11-27): the official website renders via scripts and frames, so the fee and rule text could not be retrieved over HTTP"
-    ]
+    ],
+    "recent_notice_text": "Recent notices include:\n• The December tee-off times were posted (notice of 2026-11-29). The front desk opens at 05:00, the first tee-off is at 07:30 and the last tee-off is at 16:10."
    },
    "rental": {
     "nearby_delivery": {
@@ -852,7 +764,8 @@
      "rows": [
       {
        "section": "グリーンフィ（6ホール1名）",
-       "value": "29,000ウォン"
+       "value": "29,000ウォン",
+       "label": "平日 / 週末 / グリーンフィー（6ホール1名）"
       },
       {
        "section": "グリーンフィ（6ホール1名）",
@@ -860,21 +773,33 @@
       },
       {
        "section": "キャディフィ（6ホール1名）",
-       "value": "12,000ウォン"
+       "value": "12,000ウォン",
+       "label": "キャディフィ（6ホール1名）"
       },
       {
        "section": "カート代（6ホール1名）",
-       "value": "2,000ウォン"
+       "value": "2,000ウォン",
+       "label": "カート代（6ホール1名）"
       },
       {
        "section": "カート代（6ホール1名）",
-       "value": "1ボックス／11,000ウォン"
+       "value": "1ボックス／11,000ウォン",
+       "label": "ゴルフ練習場"
       }
      ]
     },
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
+    },
+    "cart": {
+     "label": "カート代（6ホール1名）"
+    },
+    "caddie": {
+     "label": "キャディフィ（6ホール1名）"
+    },
+    "official_green": {
+     "label": "平日 / 週末 / グリーンフィー（6ホール1名）"
     }
    },
    "cancel": {
@@ -912,70 +837,21 @@
     },
     "night": {
      "value": "運営あり"
+    },
+    "parking": {
+     "value": "駐車場があります。"
     }
    },
    "briefing": {
     "notices": {
      "items": [
       {
-       "title": "2026年11月ティーオフ時間の案内です。[",
+       "title": "2026年12月のティーオフ時間案内",
+       "date": "2026-11-29"
+      },
+      {
+       "title": "2026年11月のティーオフ時間案内",
        "date": "2026-10-31"
-      },
-      {
-       "title": "2026年10月ティーオフ時間の案内です。[",
-       "date": "2026-09-30"
-      },
-      {
-       "title": "2026年9月ティーオフ時間の案内です。[",
-       "date": "2026-08-30"
-      },
-      {
-       "title": "2026年8月ティーオフ時間の案内です。[",
-       "date": "2026-07-31"
-      },
-      {
-       "title": "2026年7月ティーオフ時間の案内です。[",
-       "date": "2026-06-30"
-      },
-      {
-       "title": "2026年6月ティーオフ時間の案内です。[",
-       "date": "2026-06-07"
-      },
-      {
-       "title": "2026年5月ティーオフ時間の案内です。[",
-       "date": "2026-05-01"
-      },
-      {
-       "title": "2026年4月ティーオフ時間の案内です。[",
-       "date": "2026-03-31"
-      },
-      {
-       "title": "2026年3月ティーオフ時間の案内です。[",
-       "date": "2026-02-28"
-      },
-      {
-       "title": "2026年2月ティーオフ時間の案内です。[",
-       "date": "2026-01-31"
-      },
-      {
-       "title": "2026年1月ティーオフ時間の案内です。[",
-       "date": "2025-12-31"
-      },
-      {
-       "title": "2025年12月ティーオフ時間の案内です。[",
-       "date": "2025-11-30"
-      },
-      {
-       "title": "2025年11月ティーオフ時間の案内です。[",
-       "date": "2025-11-01"
-      },
-      {
-       "title": "2025年10月ティーオフ時間の案内です。[",
-       "date": "2025-09-30"
-      },
-      {
-       "title": "ラウンドジョイン案内[",
-       "date": "2023-08-11"
       }
      ]
     },
@@ -983,7 +859,8 @@
      "予約オープン周期未確認",
      "芝の種類未確認",
      "収集限界（2026-11-27）：公式サイトがスクリプト・フレームベースでレンダリングされるため、HTTP収集で料金・規定本文を取得できません"
-    ]
+    ],
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月のティーオフ時間案内が掲載されました（2026-11-29のお知らせ）。フロントは05:00に開き、最初のティーオフは07:30、最後のティーオフは16:10です。"
    },
    "rental": {
     "nearby_delivery": {

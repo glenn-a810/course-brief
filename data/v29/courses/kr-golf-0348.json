@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -32,7 +32,8 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0348",
@@ -143,7 +144,7 @@
    "text": "150,000원/팀(5인은 카트 150,000원·캐디 200,000원)",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.geojeview.co.kr/customer/notice/17326",
   "note": null,
   "sources": [
@@ -153,16 +154,16 @@
     "checked_at": "2026-11-12(12월 요금 공지)"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 30000,
+   "weekday_min": 45000,
    "weekend_min": 45000,
    "part1": null,
    "part2": null,
    "source": "인원 + 티픽 교차",
    "url": "https://inwon.kr/c/k305",
    "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요. 체험·특가성 상품이 섞인 최저가라 18홀 정상 요금과는 차이가 커요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -397,7 +398,7 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
+   "url": "https://www.geojeview.co.kr/customer/notice",
    "items": [
     {
      "title": "12월 클럽 행사 안내",
@@ -408,11 +409,21 @@
      "title": "3부 스타트하우스 영업 종료 안내",
      "date": "2026-11-24",
      "url": "https://www.geojeview.co.kr/customer/notice/17329"
+    },
+    {
+     "title": "12월 운영시간 및 이용요금 안내",
+     "date": "2026-11-12",
+     "url": "https://www.geojeview.co.kr/customer/notice/17326"
+    },
+    {
+     "title": "12월 3부(야간) 그린피 안내",
+     "date": "2026-11-12",
+     "url": "https://www.geojeview.co.kr/customer/notice"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 클럽 행사와 3부 스타트하우스 영업 종료를 안내해요\n• 12월 운영시간·이용요금과 12월 3부 그린피\n• 2027 연단체 모집",
+  "recent_notice_text": "12월 클럽 행사 안내\n• 3부 스타트하우스 영업 종료 안내\n• 12월 운영시간 및 이용요금 안내\n• 12월 3부(야간) 그린피 안내",
   "course_notes": "평탄한 지형으로 걷기 골프에 적합하다는 평가. 해송을 홀마다 배치하고 편백나무 숲을 살린 18홀, 초급~상급자를 고려한 코스 레이팅",
   "review": {
    "score_5": 3.7,
@@ -458,7 +469,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -614,14 +625,20 @@
     "notices": {
      "items": [
       {
-       "title": "December club event notice"
+       "title": "December club events"
       },
       {
        "title": "Third-round start house closing notice"
+      },
+      {
+       "title": "December opening hours and rates"
+      },
+      {
+       "title": "December third-round (night) green fees"
       }
      ]
     },
-    "recent_notice_text": "December club events and the end of third-round start house operations\n• December opening hours and fees and December third-round green fees\n• 2027 consecutive-group recruitment",
+    "recent_notice_text": "December hours, rates and club events",
     "course_notes": "Rated as suitable for walking golf because of the flat terrain. 18 holes with pines on every hole and a preserved cypress forest, with course ratings that consider beginners to advanced players"
    }
   },
@@ -757,14 +774,20 @@
     "notices": {
      "items": [
       {
-       "title": "12月クラブ行事のご案内"
+       "title": "12月クラブイベント案内"
       },
       {
-       "title": "3部スタートハウス営業終了のご案内"
+       "title": "3部スタートハウス営業終了のお知らせ"
+      },
+      {
+       "title": "12月の営業時間・利用料金案内"
+      },
+      {
+       "title": "12月3部（夜間）グリーンフィー案内"
       }
      ]
     },
-    "recent_notice_text": "12月のクラブ行事と3部スタートハウスの営業終了をご案内します\n• 12月の営業時間・利用料金と12月の3部グリーンフィー\n• 2027連続団体募集",
+    "recent_notice_text": "12月の営業時間・料金・クラブイベント",
     "course_notes": "平坦な地形でウォーキングゴルフに適しているという評価です。ホールごとに松を配置し桧の森を生かした18ホールで、初級者から上級者まで考慮したコースレーティングです"
    }
   }

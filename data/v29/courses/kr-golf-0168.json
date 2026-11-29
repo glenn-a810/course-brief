@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0168",
@@ -134,7 +135,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0025/",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -144,7 +145,7 @@
     "checked_at": "2026-08-18"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "official_green_evidence": [],
   "official_rental": null,
   "market": {
@@ -154,8 +155,8 @@
    "part2": null,
    "source": "인원(예약 채널 최저가)",
    "url": "https://inwon.kr/c/k430",
-   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
-   "checked_at": "2026-11-29"
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -508,7 +509,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "3인 예약이 가능해요(예약 인원과 실제 내장 인원이 다르면 추가 요금이 붙어요)\n• 전 타임 노캐디이고, 카트피는 1인 12,500원(05:00~18:59)·8,000원(19:00~22:00)이에요\n• 18홀을 치려면 2시간 30분 간격으로 9홀을 더 예약해야 해요",
   "course_notes": null,
   "alert": null,
@@ -574,7 +575,8 @@
      "note": "Per team (one cart for four players) · 9-hole basis"
     },
     "market": {
-     "source": "Inwon (lowest on booking channels)"
+     "source": "Inwon (lowest on booking channels)",
+     "note": "The lowest one-person green fee for the next seven days across booking channels (Kakao Golf, Tscaner and others). Nine-hole and join products are included."
     }
    },
    "briefing": {
@@ -696,7 +698,8 @@
      "note": "1チーム（4名1台）・9ホール基準"
     },
     "market": {
-     "source": "インワン（予約チャネル最安値）"
+     "source": "インワン（予約チャネル最安値）",
+     "note": "予約チャネル（カカオゴルフ・ティースキャナーなど）に掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
     }
    },
    "briefing": {

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -110,7 +110,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch6_supplement_2026_11_27": "누락 필드 보완 배치6(대구·경북) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0303",
@@ -597,7 +598,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0333/",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -607,7 +608,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 110000,
    "weekend_min": 80000,
@@ -616,7 +617,7 @@
    "source": "인원 + 티픽 교차",
    "url": "https://inwon.kr/c/k272",
    "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 23880,
@@ -981,8 +982,14 @@
    "source_type": "notice"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요",
+   "evidence": [
+    "3인 플레이 가능"
+   ],
+   "source_url": "https://inwon.kr/c/k272",
+   "source_type": "예약 플랫폼 공개 안내",
+   "confidence": "medium",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": "5인 라운드가 가능해요(일반 카트 2대 20만원)",
@@ -1255,6 +1262,11 @@
    "url": "http://gj.kangdongcnl.com/content/05community/03_01.jsp",
    "items": [
     {
+     "title": "코스 착색 작업에 따른 이염 주의 안내",
+     "date": "2026-11-27",
+     "url": "http://gj.kangdongcnl.com/content/05community/01_01.jsp"
+    },
+    {
      "title": "강동 리조트 진·출입로 공사 우회 도로 안내",
      "date": "2026-11-11",
      "url": "http://gj.kangdongcnl.com/content/05community/01_01.jsp"
@@ -1362,8 +1374,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-11-30",
+  "recent_notice_text": "코스 착색 작업에 따른 이염 주의 안내\n• 강동 리조트 진·출입로 공사 우회 도로 안내\n• 2026년 12월 이용요금 안내\n• 2026년 11월 강동 디아너스 C.C 코스 컨디션 안내",
   "course_notes": "경북 경주시에 있는 회원제 27홀 골프장이에요. 최근접 IC는 왕신IC이고 거리는 약 14.2km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -1392,9 +1404,9 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.71,
+  "ops": 0.79,
   "facility": 0.5,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -1618,6 +1630,9 @@
     },
     "pace": {
      "value": "Intentionally delaying play with more than a hole open ahead ends the round, with a 2-month booking ban for breaches"
+    },
+    "three_player": {
+     "value": "Available"
     }
    },
    "facilities": {
@@ -1672,10 +1687,13 @@
     "notices": {
      "items": [
       {
-       "title": "Gangdong Resort entrance road construction detour notice"
+       "title": "Caution: dye transfer from course colouring work"
       },
       {
-       "title": "December 2026 fee notice"
+       "title": "Detour notice for Gangdong resort access road works"
+      },
+      {
+       "title": "December 2026 rate notice"
       },
       {
        "title": "Course condition notice for Gangdong Dianers CC, November 2026"
@@ -1703,7 +1721,8 @@
       }
      ]
     },
-    "course_notes": "A 27-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 14.2 km away."
+    "course_notes": "A 27-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 14.2 km away.",
+    "recent_notice_text": "December 2026 rates; dye-transfer caution"
    }
   },
   "jp": {
@@ -1926,6 +1945,9 @@
     },
     "pace": {
      "value": "前組と1ホール以上空けて故意に遅いプレーをするとプレー中断、違反時は2か月の予約禁止"
+    },
+    "three_player": {
+     "value": "可能です"
     }
    },
    "facilities": {
@@ -1980,10 +2002,13 @@
     "notices": {
      "items": [
       {
-       "title": "江東リゾート進出入路工事の迂回道路案内"
+       "title": "コース着色作業による色移り注意のお知らせ"
       },
       {
-       "title": "2026年12月の利用料金案内"
+       "title": "カンドンリゾート出入口工事による迂回路のお知らせ"
+      },
+      {
+       "title": "2026年12月利用料金案内"
       },
       {
        "title": "2026年11月 江東ディアナースC.Cコースコンディションのご案内"
@@ -2011,7 +2036,8 @@
       }
      ]
     },
-    "course_notes": "慶北慶州市にあるメンバー制27ホールのゴルフ場です。最寄りICは王信ICで距離は約14.2kmです。"
+    "course_notes": "慶北慶州市にあるメンバー制27ホールのゴルフ場です。最寄りICは王信ICで距離は約14.2kmです。",
+    "recent_notice_text": "2026年12月料金と色移り注意"
    }
   }
  }

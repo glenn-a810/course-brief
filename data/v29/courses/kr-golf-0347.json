@@ -63,7 +63,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -73,7 +73,8 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0347",
@@ -181,7 +182,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.debeach.co.kr/booking/use-guide",
   "note": "공식 표제가 \"1. 그린피 제세금\"이라 세금 포함 여부 문구로는 확정할 수 없어요(예약 시 확인). 폭우·폭설 중단 시 9홀 정산(카트 50,000·캐디 80,000).",
   "sources": [
@@ -191,7 +192,7 @@
     "checked_at": "2026-11-26"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 235000,
@@ -200,7 +201,7 @@
    "source": "인원 + 티픽 교차",
    "url": "https://inwon.kr/c/k234",
    "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -414,11 +415,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.debeach.co.kr/customer/notice/9187",
+   "items": [
+    {
+     "title": "12월 그린피 안내",
+     "date": "2026-11-16",
+     "url": "https://www.debeach.co.kr/customer/notice/9187"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피를 안내해요\n• 프리미엄 리무진 카트를 운영해요",
+  "recent_notice_text": "12월 그린피 안내",
   "course_notes": "3면이 바다로 둘러싸인 시사이드 링크스(설계 송호), 18홀 중 12개 홀 바다 조망, 해안 바람 영향이 큼. 2023년 1~3월 1·3·7·14·15번홀 리노베이션과 페어웨이 중지 전면 교체, 아웃 9번홀 비치벙커 조성.",
   "review": {
    "score_5": 4.3,
@@ -459,7 +466,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -479,7 +486,7 @@
   "fee": 1.0,
   "ops": 0.57,
   "facility": 0.3,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -607,8 +614,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December green fees\n• Premium limousine carts operate",
-    "course_notes": "A seaside links surrounded by sea on three sides (designed by Song Ho), with sea views from 12 of the 18 holes and a strong coastal wind. In January–March 2023 holes 1, 3, 7, 14 and 15 were renovated, the fairways fully replaced with zoysia and a beach bunker built on the out nine's 9th hole."
+    "recent_notice_text": "December green fees",
+    "course_notes": "A seaside links surrounded by sea on three sides (designed by Song Ho), with sea views from 12 of the 18 holes and a strong coastal wind. In January–March 2023 holes 1, 3, 7, 14 and 15 were renovated, the fairways fully replaced with zoysia and a beach bunker built on the out nine's 9th hole.",
+    "notices": {
+     "items": [
+      {
+       "title": "December green fee notice"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -735,8 +749,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィーをご案内します\n• プレミアムリムジンカートを運営しています",
-    "course_notes": "三方を海に囲まれたシーサイドリンクス（設計：宋虎）で、18ホールのうち12ホールから海を望み、海岸の風の影響が大きいです。2023年1〜3月に1・3・7・14・15番ホールをリノベーションし、フェアウェイの中芝を全面張り替え、アウト9番ホールにビーチバンカーを造成しました。"
+    "recent_notice_text": "12月のグリーンフィー",
+    "course_notes": "三方を海に囲まれたシーサイドリンクス（設計：宋虎）で、18ホールのうち12ホールから海を望み、海岸の風の影響が大きいです。2023年1〜3月に1・3・7・14・15番ホールをリノベーションし、フェアウェイの中芝を全面張り替え、アウト9番ホールにビーチバンカーを造成しました。",
+    "notices": {
+     "items": [
+      {
+       "title": "12月グリーンフィー案内"
+      }
+     ]
+    }
    }
   }
  }

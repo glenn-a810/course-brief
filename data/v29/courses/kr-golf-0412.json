@@ -78,7 +78,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -89,7 +89,8 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0412",
@@ -188,7 +189,7 @@
    "text": "150,000원/팀(공식 요금표 미게시, 예약처 기준)",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "http://jejucrowncc.com/sub/sub04_01.html",
   "note": null,
   "sources": [
@@ -205,16 +206,16 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 150000,
    "part1": "5만 ~ 15만",
    "part2": "10.5만 ~ 15만",
-   "source": "티픽골프장·카카오골프(실거래 관측)",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%81%AC%EB%9D%BC%EC%9A%B4cc",
-   "note": "공시가가 아니라 오늘 티픽골프장과 카카오골프예약에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -249,8 +250,15 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(1인당 주중 20,000원·주말 30,000원 추가)",
+   "evidence": [
+    "2인 라운딩 시, 1인당 주중 2만원 / 주말 3만원 추가요금 발생됩니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/386",
+   "source_type": "booking_channel",
+   "confidence": "high",
+   "value_from": "daily_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "three_player": {
    "value": null,
@@ -491,7 +499,6 @@
   "alert": null,
   "unconfirmed": [
    "예약 오픈 주기",
-   "2인 플레이",
    "3인 플레이",
    "5인 플레이",
    "노캐디",
@@ -522,7 +529,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -540,7 +547,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25
@@ -586,7 +593,8 @@
      "text": "150,000 won/team (official rate not posted, based on reservation office)"
     },
     "market": {
-     "source": "Teepick Golf · Kakao Golf (observed transactions)"
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times."
     }
    },
    "cancel": {
@@ -599,6 +607,9 @@
     },
     "sauna": {
      "value": "Available"
+    },
+    "two_player": {
+     "value": "Available (KRW 20,000 extra per person on weekdays, KRW 30,000 on weekends)"
     }
    },
    "facilities": {
@@ -677,7 +688,6 @@
     "course_notes": "Designed by Hakyoung Kim. It is a low-lying basin 60m above sea level, so it is less affected by wind. It is the lowest in Jeju, so even if it snows, it melts within a few hours, so it has the highest winter opening rate. The posted rate from 2026-10-31 to 12-31 is 125,000 won on weekdays and 145,000 won on weekends.",
     "unconfirmed": [
      "Booking opening cycle",
-     "2-player play",
      "3-player play",
      "5-player play",
      "No-Caddy (self-play)",
@@ -738,7 +748,8 @@
      "text": "150,000ウォン/チーム（公式料金表未掲載、予約窓口基準）"
     },
     "market": {
-     "source": "ティーピックゴルフ・カカオゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
     }
    },
    "cancel": {
@@ -751,6 +762,9 @@
     },
     "sauna": {
      "value": "運営しています"
+    },
+    "two_player": {
+     "value": "可能（1人あたり平日20,000ウォン・週末30,000ウォンの追加料金）"
     }
    },
    "facilities": {
@@ -829,7 +843,6 @@
     "course_notes": "キム・ハクヨン設計。海抜60mの低地盆地で風の影響が少なく、済州で最も低く、雪が降っても数時間で溶け、冬の開場率が最も高い。 2026-10-31～12-31 投稿料金は平日125,000ウォン・週末145,000ウォン。",
     "unconfirmed": [
      "予約受付開始サイクル",
-     "2人プレー",
      "3人プレー",
      "5人プレー",
      "セルフプレー（ノーキャディ）",

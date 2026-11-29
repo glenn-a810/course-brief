@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -30,7 +30,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0379",
@@ -158,7 +159,7 @@
    "none": false,
    "note": "야간 캐디피 1·2부 140,000원 · 3부(야간) 150,000원 (18홀) · 야간(3부) 라운드 입장요금 변경 안내(6/2부터, 2026-06-26 공지)"
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0375/",
   "note": null,
   "sources": [
@@ -168,7 +169,17 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-30",
+  "market": {
+   "weekday_min": null,
+   "weekend_min": null,
+   "part1": null,
+   "part2": null,
+   "source": "공개 예약처 없음",
+   "url": "https://inwon.kr/c/k292",
+   "note": "온라인 예약처에 빈자리를 올리지 않는 골프장이라 공개된 티타임 시세가 없어요.",
+   "checked_at": "2026-11-30"
+  }
  },
  "cancel": {
   "cancel_policy": "주중은 6일 전까지, 주말은 전주 일요일까지 취소할 수 있어요. 당일에 미입장하면 위약금 250,000원이고 전원 비회원 입장이 거절돼요",
@@ -402,12 +413,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
+   "url": "https://www.changwoncountryclub.co.kr/Board/View.aspx?bid=noti&postIdx=9740",
    "items": [
     {
      "title": "야간(3부) 라운드 입장요금 변경 안내 - 12/1부터",
      "date": "2026-11-23",
      "url": "https://www.changwoncountryclub.co.kr/View.aspx?postIdx=9740&bid=noti"
+    },
+    {
+     "title": "야간(3부) 라운드 입장요금 변경 안내 — 12/1부터",
+     "date": "2026-11-23",
+     "url": "https://www.changwoncountryclub.co.kr/Board/View.aspx?bid=noti&postIdx=9740"
     },
     {
      "title": "비회원 입장요금 할인 안내",
@@ -422,7 +438,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 1일부터 야간(3부) 라운드 입장요금이 바뀌어요\n• 비회원 입장요금 할인\n• 12/7(월) 비회원의 날 예약",
+  "recent_notice_text": "야간(3부) 라운드 입장요금 변경 안내 - 12/1부터\n• 야간(3부) 라운드 입장요금 변경 안내 — 12/1부터\n• 비회원 입장요금 할인 안내\n• 12/7(월) 비회원의 날 예약 안내",
   "course_notes": "1982년 12월 개장. 산악형 지형으로 홀마다 오르내림이 있고 소나무 숲과 자연경관을 살린 코스. 서코스 일부 홀에서 창원 시내가 내려다보임",
   "review": {
    "score_5": 3.9,
@@ -467,7 +483,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -536,6 +552,10 @@
     "caddie": {
      "text": "KRW 140,000 per team (4 players)",
      "note": "Night caddie fee rounds 1 and 2 KRW 140,000, round 3 (night) KRW 150,000 (18 holes) · notice of change to the night (third round) entry fee (from 6/2, notice of 2026-06-26)"
+    },
+    "market": {
+     "source": "No public booking channel",
+     "note": "This course does not list open tee times on online booking channels, so there is no public market price."
     }
    },
    "cancel": {
@@ -635,14 +655,17 @@
        "title": "Night (third round) entry fee change notice — from 12/1"
       },
       {
+       "title": "Night third-round entry fee change from 1 December"
+      },
+      {
        "title": "Non-member entry fee discount notice"
       },
       {
-       "title": "Non-member Day booking notice for Monday 12/7"
+       "title": "Non-member day booking notice for Monday 7 December"
       }
      ]
     },
-    "recent_notice_text": "Night (third round) entry fees change from 1 December\n• Non-member entry fee discount\n• Booking for Non-member Day on Monday 12/7",
+    "recent_notice_text": "Night round fee change from 1 December",
     "course_notes": "Opened in December 1982. The mountainous terrain rises and falls hole by hole, and the course makes use of pine forest and natural scenery. Some holes on the West course look down over Changwon city"
    }
   },
@@ -691,6 +714,10 @@
     "caddie": {
      "text": "140,000ウォン／組（4名基準）",
      "note": "ナイトキャディフィー1・2部140,000ウォン・3部（ナイト）150,000ウォン（18ホール）・ナイト（3部）ラウンド入場料金変更のご案内（6/2から、2026-06-26告知）"
+    },
+    "market": {
+     "source": "公開予約チャネルなし",
+     "note": "オンライン予約サイトに空きティータイムを掲載していないため、公開されている市場価格はありません。"
     }
    },
    "cancel": {
@@ -790,14 +817,17 @@
        "title": "ナイト（3部）ラウンド入場料金変更のご案内 — 12/1から"
       },
       {
-       "title": "ビジター入場料金割引のご案内"
+       "title": "12月1日からの夜間（3部）入場料金変更案内"
       },
       {
-       "title": "12/7（月）ビジターの日予約のご案内"
+       "title": "非会員入場料金割引案内"
+      },
+      {
+       "title": "12月7日（月）非会員デーの予約案内"
       }
      ]
     },
-    "recent_notice_text": "12月1日からナイト（3部）ラウンドの入場料金が変わります\n• ビジター入場料金の割引\n• 12/7（月）ビジターの日予約",
+    "recent_notice_text": "12月1日からの夜間料金変更",
     "course_notes": "1982年12月開場。山岳地形でホールごとにアップダウンがあり、松林と自然景観を生かしたコースです。西コースの一部ホールから昌原市内を見下ろせます"
    }
   }

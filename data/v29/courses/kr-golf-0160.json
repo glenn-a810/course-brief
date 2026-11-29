@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0160",
@@ -280,7 +281,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://blog.naver.com/atotravel/224329979912",
   "note": "18홀 평일 145,000~150,000원",
   "sources": [
@@ -291,16 +292,16 @@
     "note": "페럼클럽CC 이용요금 그린피 (18홀 기준) 평일 : 145,000원 ~ 150,000원"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 130000,
+   "weekday_min": 140000,
    "weekend_min": 210000,
    "part1": null,
    "part2": null,
    "source": "인원(예약 채널 최저가)",
    "url": "https://inwon.kr/c/k112",
-   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
-   "checked_at": "2026-11-29"
+   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -420,8 +421,12 @@
    "value_from": "capital_supplement(official_site)"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 플레이하면 정상가를 내요",
+   "evidence": [
+    "- 모든 티타임은 4인 필수로 3인 내장 시 골프장 정상가 적용"
+   ],
+   "source_url": "https://www.kakao.golf/golf/112",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": null,
@@ -766,8 +771,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-11-30T05:20:00+09:00",
+  "recent_notice_text": "동절기 2인 플레이를 11월 30일~12월 6일, 12월 7일~20일 두 차례로 나눠 허용해요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -803,9 +808,9 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 0.25,
-  "ops": 0.43,
+  "ops": 0.5,
   "facility": 0.1,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -866,7 +871,8 @@
     "note": "18 holes, weekday 145,000–150,000 won",
     "basis": "Per player, 18 holes, non-member (public rate information cited from blogs and reviews)",
     "market": {
-     "source": "Inwon (lowest on booking channels)"
+     "source": "Inwon (lowest on booking channels)",
+     "note": "The lowest one-person green fee for the next seven days across booking channels (Kakao Golf, Tscaner and others). Nine-hole and join products are included."
     }
    },
    "briefing": {
@@ -912,7 +918,8 @@
        "title": "Prepaid cards no longer sold"
       }
      ]
-    }
+    },
+    "recent_notice_text": "Two-player play is allowed in winter in two windows: November 30-December 6 and December 7-20."
    },
    "rental": {
     "nearby_delivery": {
@@ -975,6 +982,9 @@
     },
     "dress": {
      "value": "Shorts, jeans, collarless tops and revealing clothing restrict entry."
+    },
+    "three_player": {
+     "value": "Playing as three is charged at the regular rate."
     }
    },
    "facilities": {
@@ -1043,7 +1053,8 @@
     "note": "18ホール平日145,000〜150,000ウォン",
     "basis": "1名・18ホール非会員（公開料金情報、ブログ・口コミからの引用）",
     "market": {
-     "source": "インワン（予約チャネル最安値）"
+     "source": "インワン（予約チャネル最安値）",
+     "note": "予約チャネル（カカオゴルフ・ティースキャナーなど）に掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
     }
    },
    "briefing": {
@@ -1089,7 +1100,8 @@
        "title": "プリペイドカード販売中止の案内"
       }
      ]
-    }
+    },
+    "recent_notice_text": "冬季の2名プレーを11月30日～12月6日と12月7日～20日の2回に分けて許可しています。"
    },
    "rental": {
     "nearby_delivery": {
@@ -1152,6 +1164,9 @@
     },
     "dress": {
      "value": "短パン・ジーンズ・襟なしの上着・露出の多い服装は入場が制限されます。"
+    },
+    "three_player": {
+     "value": "3名でプレーすると正規料金になります。"
     }
    },
    "facilities": {

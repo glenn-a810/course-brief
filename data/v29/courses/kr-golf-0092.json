@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0092",
@@ -137,7 +138,7 @@
    "url": "https://ananti.kr/ko/chord/golfclub/information",
    "evidence": "정회원이 예약하고 준회원에게도 위임 불가- 예약자 미 내장시 라운딩 불가 회원의 날 예약 예약 대상 및 기간 - 예약자 : 정회원, 준회원(준회원 단독 예약 불가, 정회원이 동반자로 준회원 등록 가능)- 예약신청 : 오픈 주차를 제외한 2주 전 수요일 9시부터 실시간 예약- 예약마감 : 내장일 3일전 13시- 마감된 이후에는 취소가 불가합니다.- 부득이 취소 하실 경우 그린피, 캐디피 및 카트비는 지불 하셔야 합니다."
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://ananti.kr/ko/chord/golfclub/information",
   "note": "공식 사이트 이용요금표(시행일 2024-01-01) 기준이에요",
   "sources": [
@@ -148,7 +149,7 @@
     "note": "비회원 그린피 주중 260,000원 / 주말 290,000원, 캐디피 150,000원, 카트비 110,000원 (시행일 2024-01-01)"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "official_green_evidence": [
    "정회원이 예약하고 준회원에게도 위임 불가- 예약자 미 내장시 라운딩 불가 회원의 날 예약 예약 대상 및 기간 - 예약자 : 정회원, 준회원(준회원 단독 예약 불가, 정회원이 동반자로 준회원 등록 가능)- 예약신청 : 오픈 주차를 제외한 2주 전 수요일 9시부터 실시간 예약- 예약마감 : 내장일 3일전 13시- 마감된 이후에는 취소가 불가합니다.- 부득이 취소 하실 경우 그린피, 캐디피 및 카트비는 지불 하셔야 합니다."
   ],
@@ -184,7 +185,7 @@
    "source": "티픽골프장",
    "url": null,
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -484,6 +485,17 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "주차장이 있어요",
+   "evidence": [
+    "이용자는 승용차를 지정된 장소에 안전하게 주차하고 자신의 책임 하에 관리하여야 합니다."
+   ],
+   "source_url": "https://ananti.kr/ko/board/membership/PA0301",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   }
  },
  "rental": {
@@ -648,7 +660,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -788,6 +800,9 @@
     },
     "shuttle": {
      "value": "Seorak-myeon bus stop (Jamsil Station bus 7000) and Cheongpyeong/Gapyeong Station (ITX Gyeongchun line)"
+    },
+    "parking": {
+     "value": "Parking is available."
     }
    },
    "briefing": {
@@ -833,7 +848,25 @@
        "title": "2023 Ananti facility maintenance contractor recruitment notice",
        "date": "2022-12-13"
       }
-     ]
+     ],
+     "tags": {
+      "공사": [
+       {
+        "title": "2024 Ananti facility maintenance contractor recruitment notice"
+       },
+       {
+        "title": "2023 Ananti facility maintenance contractor recruitment notice"
+       }
+      ],
+      "모집": [
+       {
+        "title": "2024 Ananti facility maintenance contractor recruitment notice"
+       },
+       {
+        "title": "2023 Ananti facility maintenance contractor recruitment notice"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "Night (third-round) operation not confirmed"
@@ -975,6 +1008,9 @@
     },
     "shuttle": {
      "value": "雪岳面バス停（蚕室駅7000番）・清平駅/加平駅（ITX京春線）"
+    },
+    "parking": {
+     "value": "駐車場があります。"
     }
    },
    "briefing": {
@@ -1020,7 +1056,25 @@
        "title": "2023年 アナンティ施設維持補修協力会社新規募集公告",
        "date": "2022-12-13"
       }
-     ]
+     ],
+     "tags": {
+      "공사": [
+       {
+        "title": "2024年（株）アナンティ施設維持管理協力会社の新規募集公告"
+       },
+       {
+        "title": "2023年（株）アナンティ施設維持管理協力会社の新規募集公告"
+       }
+      ],
+      "모집": [
+       {
+        "title": "2024年（株）アナンティ施設維持管理協力会社の新規募集公告"
+       },
+       {
+        "title": "2023年（株）アナンティ施設維持管理協力会社の新規募集公告"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "ナイター（3部）運営の有無未確認"
