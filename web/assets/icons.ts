@@ -151,6 +151,38 @@ const DUO_BACK: Partial<Record<IconName, string>> = {
   golf: '<path d="M8 4.4l7.8 3.2L8 10.8z" fill="currentColor" stroke="none" opacity=".2"/><rect x="4.4" y="19.8" width="9.4" height="1.6" rx=".8" fill="currentColor" stroke="none" opacity=".16"/>',
 };
 
+/* ---------------- 날씨 (WMO 코드) ---------------- */
+
+/**
+ * 날씨 아이콘 7종 — 토스 날씨 카드처럼 "소프트 채움 + 선" 두 겹으로 그린다.
+ * 코드 → 종류 매핑은 `weather.ts`(`wxKind`)가 갖고, 이 파일은 모양만 안다.
+ * 채움과 선을 같은 패스로 그려 2-톤 경계가 어긋나지 않는다.
+ */
+export type WxKind = "clear" | "partly" | "cloudy" | "fog" | "rain" | "snow" | "thunder";
+
+const WX_CLOUD = "M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z";
+
+function wxCloud(transform?: string): string {
+  const body = `<path d="${WX_CLOUD}" fill="currentColor" stroke="none" opacity=".17"/><path d="${WX_CLOUD}"/>`;
+  return transform ? `<g transform="${transform}">${body}</g>` : body;
+}
+
+const WX_PATHS: Record<WxKind, string> = {
+  clear: '<circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none" opacity=".2"/><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/>',
+  partly: '<circle cx="8.4" cy="7.6" r="2.7" fill="currentColor" stroke="none" opacity=".2"/><circle cx="8.4" cy="7.6" r="2.7"/><path d="M8.4 2.9v1.6M3.7 7.6h1.6M5.1 4.3l1.1 1.1M11.7 4.3L10.6 5.4"/>' + wxCloud("translate(3.2,4.2) scale(0.78)"),
+  cloudy: wxCloud("translate(0,0.6) scale(0.96)"),
+  fog: wxCloud("translate(0,-2.8) scale(0.92)") + '<path d="M3.6 17.4h12.8M6.6 20.6h13.2"/>',
+  rain: wxCloud("translate(0,-3) scale(0.92)") + '<path d="M8.6 16.6l-.9 3.1M12.5 16.6l-.9 3.1M16.4 16.6l-.9 3.1"/>',
+  snow: wxCloud("translate(0,-3) scale(0.92)") + '<path d="M8.4 17.2h.01M12.2 16.2h.01M16 17.2h.01M8.4 20.4h.01M12.2 19.4h.01M16 20.4h.01"/>',
+  thunder: wxCloud("translate(0,-3.4) scale(0.92)") + '<path d="M13.2 15.2l-2.6 4.2h3.3L11.2 21.6"/>',
+};
+
+/** 날씨 아이콘. 색은 `tone-*` 클래스(없으면 글자색)가 정한다. 장식이라 숨김 처리한다. */
+export function wxIcon(kind: WxKind, extraClass = ""): string {
+  const cls = extraClass ? `ic wx-ic ${extraClass}` : "ic wx-ic";
+  return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${WX_PATHS[kind]}</svg>`;
+}
+
 /** 선 아이콘. 크기는 CSS(`.ic` 클래스)가 정한다. */
 export function icon(name: IconName, extraClass = ""): string {
   const body = PATHS[name];
