@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0025",
@@ -483,7 +484,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://everysearch.store/golf/포라이즌cc",
   "note": "10~11월 정규 요금은 주중 162,000원·주말·공휴일 212,000원이에요",
   "sources": [
@@ -494,7 +495,7 @@
     "note": "Q. 비회원 그린피는 얼마인가요? 10~11월 정규 요금은 주중 16만 2,000원, 주말·공휴일 21만 2,000원이에요."
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -503,7 +504,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8F%AC%EB%9D%BC%EC%9D%B4%EC%A6%8C%28%EA%B5%AC%20%EC%8A%B9%EC%A3%BC%29",
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -704,6 +705,17 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "직접 주차하거나 발렛 주차(유료)를 이용해요",
+   "evidence": [
+    "포라이즌은 셀프주차 또는 발렛주차(유료)를 실시하고 있습니다."
+   ],
+   "source_url": "http://www.fourizon.co.kr/",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   }
  },
  "rental": {
@@ -775,7 +787,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -924,6 +936,11 @@
      "not_verified": "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\".",
      "note_code": "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone."
     }
+   },
+   "facilities": {
+    "parking": {
+     "value": "Self-parking or paid valet parking is available."
+    }
    }
   },
   "jp": {
@@ -1026,6 +1043,11 @@
      },
      "not_verified": "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。",
      "note_code": "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。"
+    }
+   },
+   "facilities": {
+    "parking": {
+     "value": "セルフ駐車または有料バレーパーキングを利用できます。"
     }
    }
   }

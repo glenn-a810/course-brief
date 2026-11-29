@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0024",
@@ -438,7 +439,7 @@
    "url": "https://www.pinehills.co.kr/pinehills/pagesite/use/charge.asp",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -461,16 +462,16 @@
    "url": "https://www.pinehills.co.kr/pinehills/pagesite/use/charge.asp",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 81000,
+   "weekday_min": 96000,
    "weekend_min": 145000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%9D%B8%ED%9E%90%EC%8A%A4cc",
-   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_detail": {
    "green_detail": "18홀 4Bag 기준, 일자·시간대별 특별요금은 인터넷 예약 공지",
@@ -1047,7 +1048,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": null,
   "course_notes": null,
@@ -1145,15 +1146,18 @@
       },
       {
        "section": "Cart usage fee",
-       "value": "KRW 100,000 per team (four players)"
+       "value": "KRW 100,000 per team (four players)",
+       "label": "Cart fee"
       },
       {
        "section": "Limousine cart usage fee",
-       "value": "KRW 140,000 per team (four players)"
+       "value": "KRW 140,000 per team (four players)",
+       "label": "Limousine cart fee"
       },
       {
        "section": "Limousine cart usage fee",
-       "value": "KRW 20,000"
+       "value": "KRW 20,000",
+       "label": "Base fee (facility fee)"
       },
       {
        "section": "Caddie fee by hole",
@@ -1169,7 +1173,8 @@
       },
       {
        "section": "Caddie fee by hole",
-       "value": "KRW 150,000"
+       "value": "KRW 150,000",
+       "label": "Round stopped for personal reasons"
       },
       {
        "section": "Category",
@@ -1185,7 +1190,8 @@
      "green_detail": "Based on 18 holes and 4 bags; special rates by date and time are announced on the online booking notice",
      "cart_detail": "KRW 100,000 per team (four players), limousine cart KRW 140,000 per team",
      "caddie_detail": "Pro caddie, 1 caddie per 4 bags: 9 holes 80,000 / 18 holes 150,000 / 27 holes 230,000; 5 bags 110,000/220,000/330,000, paid on site",
-     "rental": "Golf clubs 50,000 per set, putter 10,000"
+     "rental": "Golf clubs 50,000 per set, putter 10,000",
+     "source": "Official website"
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
@@ -1392,15 +1398,18 @@
       },
       {
        "section": "カート利用料",
-       "value": "100,000ウォン/チーム（4名基準）"
+       "value": "100,000ウォン/チーム（4名基準）",
+       "label": "カート利用料"
       },
       {
        "section": "リムジンカート利用料",
-       "value": "140,000ウォン/チーム（4名基準）"
+       "value": "140,000ウォン/チーム（4名基準）",
+       "label": "リムジンカート利用料"
       },
       {
        "section": "リムジンカート利用料",
-       "value": "20,000ウォン"
+       "value": "20,000ウォン",
+       "label": "基本料金（施設利用料）"
       },
       {
        "section": "キャディフィのホール別料金",
@@ -1416,7 +1425,8 @@
       },
       {
        "section": "キャディフィのホール別料金",
-       "value": "150,000ウォン"
+       "value": "150,000ウォン",
+       "label": "個人の事情によるプレー中断"
       },
       {
        "section": "区分",
@@ -1432,7 +1442,8 @@
      "green_detail": "18ホール4Bag基準、日付・時間帯別の特別料金はインターネット予約案内で告知",
      "cart_detail": "100,000/チーム（4名）、リムジンカート140,000/チーム",
      "caddie_detail": "プロキャディ1キャディ4Bag、9ホール80,000/18ホール150,000/27ホール230,000、5Bag 110,000/220,000/330,000、現場払い",
-     "rental": "ゴルフクラブ50,000/SET、パター10,000"
+     "rental": "ゴルフクラブ50,000/SET、パター10,000",
+     "source": "公式サイト"
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0104",
@@ -115,7 +116,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://parkgolfinfo.co.kr/%ea%b7%b8%eb%a6%b0%ed%9e%90cc-%ea%b3%a8%ed%94%84%ec%9e%a5-%ec%98%88%ec%95%bd-%ec%a0%84-%ea%bc%ad-%ed%99%95%ec%9d%b8-%ed%9a%8c%ec%9b%90%ec%a0%9c-18%ed%99%80-%ec%9a%94%ea%b8%88%c2%b7%ec%98%88%ec%95%bd/",
   "note": "비회원 18홀은 평일 220,000원·휴일 300,000원이고, 회원가는 62,000원이에요",
   "sources": [
@@ -126,16 +127,16 @@
     "note": "비회원 18홀 그린피는 평일 220,000원 / 휴일 300,000원, 회원가는 평일·휴일 62,000원, 캐디피 130,000원, 카트비 100,000원"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 140000,
+   "weekday_min": 100000,
+   "weekend_min": 130000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B7%B8%EB%A6%B0%ED%9E%90cc",
-   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -309,8 +310,15 @@
    "value": null
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "4인 필수 상품은 3인으로 내장해도 4인 요금이 적용돼요",
+   "evidence": [
+    "- 해당 골프장은 [4인필수] 조건으로 3인 내장 시"
+   ],
+   "source_url": "https://www.kakao.golf/golf/104",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": null,
@@ -491,7 +499,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 그린피+카트비 현장 선불 결제\n• 4인필수 조건(3인 내장 시 4인 그린피)\n• 예약실 주중 9~17시 운영, 주말·공휴일 미운영하고 있어요",
   "course_notes": null,
   "alert": null,
@@ -552,7 +560,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 0.25,
-  "ops": 0.0,
+  "ops": 0.07,
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25
@@ -676,6 +684,11 @@
      "not_verified": "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\".",
      "note_code": "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone."
     }
+   },
+   "ops": {
+    "three_player": {
+     "value": "On four-player-required products, the four-player rate applies even when only three play."
+    }
    }
   },
   "jp": {
@@ -795,6 +808,11 @@
      },
      "not_verified": "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。",
      "note_code": "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。"
+    }
+   },
+   "ops": {
+    "three_player": {
+     "value": "4名必須商品は3名で入場しても4名料金が適用されます。"
     }
    }
   }

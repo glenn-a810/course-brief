@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -56,7 +56,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0273",
@@ -183,7 +184,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.edinburgh.co.kr/",
   "note": null,
   "sources": [
@@ -199,16 +200,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 99000,
-   "weekend_min": 140000,
+   "weekday_min": 120000,
+   "weekend_min": 130000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k190",
    "note": "이번 주 날짜별 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -450,11 +451,22 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.edinburgh.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1379",
+   "items": [
+    {
+     "title": "2026년 12월 그린피 안내",
+     "date": "2026-11-23",
+     "url": "https://www.edinburgh.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1379"
+    },
+    {
+     "title": "2027년 1월 타임테이블 안내",
+     "date": "2026-11-23",
+     "url": "https://www.edinburgh.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1380"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피와 2027년 1월 타임테이블 안내",
+  "recent_notice_text": "2026년 12월 그린피 안내\n• 2027년 1월 타임테이블 안내",
   "course_notes": "금산 진산면(대둔산 자락) 18홀 회원제. 1990년대 개장, 옛 이름 대둔산CC. 카트 도로를 고무칩으로 포장해 잔디·소음 부담이 적다는 안내.",
   "review": {
    "score_5": 4.1,
@@ -501,7 +513,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -521,7 +533,7 @@
   "fee": 1.0,
   "ops": 0.36,
   "facility": 0.4,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -656,8 +668,18 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December green fees and January 2027 timetable notice",
-    "course_notes": "18 members-only holes in Jinsan-myeon, Geumsan (Daeunsan foothills). Opened in the 1990s, formerly Daeunsan CC. The club says the cart paths are paved with rubber chips, reducing turf and noise impact."
+    "recent_notice_text": "December 2026 green fees announced",
+    "course_notes": "18 members-only holes in Jinsan-myeon, Geumsan (Daeunsan foothills). Opened in the 1990s, formerly Daeunsan CC. The club says the cart paths are paved with rubber chips, reducing turf and noise impact.",
+    "notices": {
+     "items": [
+      {
+       "title": "December 2026 green fee notice"
+      },
+      {
+       "title": "January 2027 tee-time table notice"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -791,8 +813,18 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィーと2027年1月のタイムテーブル案内",
-    "course_notes": "錦山・珍山面（大屯山麓）の18ホールメンバー制。1990年代開場、旧名は大屯山CC。カート道をゴムチップで舗装し、芝や騒音への負担が少ないと案内しています。"
+    "recent_notice_text": "2026年12月のグリーンフィーが案内されました",
+    "course_notes": "錦山・珍山面（大屯山麓）の18ホールメンバー制。1990年代開場、旧名は大屯山CC。カート道をゴムチップで舗装し、芝や騒音への負担が少ないと案内しています。",
+    "notices": {
+     "items": [
+      {
+       "title": "2026年12月グリーンフィー案内"
+      },
+      {
+       "title": "2027年1月タイムテーブル案内"
+      }
+     ]
+    }
    }
   }
  }

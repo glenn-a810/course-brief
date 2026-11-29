@@ -8,14 +8,15 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0131",
@@ -209,7 +210,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.ansungcc.co.kr/Guide/Fees.aspx",
   "note": null,
   "sources": [
@@ -225,7 +226,7 @@
     "note": "비회원 그린피 평일 220,000원 / 주말·공휴일 280,000원, 캐디피 15~18홀 150,000원(팀), 카트비 10~18홀 100,000원(팀)"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "official_green": {
    "value": 50000,
    "raw": "1~5홀 50,000원6~9홀 80,000원10~14홀 120,000원15~18홀 150,000원",
@@ -424,7 +425,7 @@
    "source": "티픽골프장",
    "url": null,
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요. 골프존카운티 안성W와는 다른 구장이에요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -981,7 +982,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -1084,11 +1085,13 @@
       },
       {
        "section": "Cart usage fee",
-       "value": "Per team: KRW 100,000 (from 2025-01-01)"
+       "value": "Per team: KRW 100,000 (from 2025-01-01)",
+       "label": "Cart fee"
       },
       {
        "section": "Caddie service gratuity",
-       "value": "Per team: KRW 150,000"
+       "value": "Per team: KRW 150,000",
+       "label": "Caddie service fee"
       },
       {
        "section": "Caddie service gratuity",
@@ -1284,7 +1287,43 @@
        "title": "Anseong CC golf, value beyond",
        "date": "2026-04-08"
       }
-     ]
+     ],
+     "tags": {
+      "요금": [
+       {
+        "title": "Special discount green fees for Monday, November 30 | Event"
+       },
+       {
+        "title": "Special discount green fees for Monday, November 30"
+       },
+       {
+        "title": "December green fee special discount event | Event"
+       },
+       {
+        "title": "December green fee special discount event"
+       },
+       {
+        "title": "November green fee special discount event"
+       }
+      ],
+      "이벤트": [
+       {
+        "title": "Special discount green fees for Monday, November 30 | Event"
+       },
+       {
+        "title": "Special discount green fees for Monday, November 30"
+       },
+       {
+        "title": "December green fee special discount event | Event"
+       },
+       {
+        "title": "December green fee special discount event"
+       },
+       {
+        "title": "November green fee special discount event"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "Night (third-round) operation not confirmed"
@@ -1389,11 +1428,13 @@
       },
       {
        "section": "カート使用料",
-       "value": "チーム当たり：100,000ウォン（2025-01-01から）"
+       "value": "チーム当たり：100,000ウォン（2025-01-01から）",
+       "label": "カート使用料"
       },
       {
        "section": "キャディサービス料",
-       "value": "チーム当たり：150,000ウォン"
+       "value": "チーム当たり：150,000ウォン",
+       "label": "キャディサービス料"
       },
       {
        "section": "キャディサービス料",
@@ -1589,7 +1630,43 @@
        "title": "安城CC ゴルフ、それ以上の価値",
        "date": "2026-04-08"
       }
-     ]
+     ],
+     "tags": {
+      "요금": [
+       {
+        "title": "11月30日（月）特別割引グリーンフィーのご案内 | イベント"
+       },
+       {
+        "title": "11月30日（月）特別割引グリーンフィーのご案内"
+       },
+       {
+        "title": "12月グリーンフィー特別割引イベント | イベント"
+       },
+       {
+        "title": "12月グリーンフィー特別割引イベント"
+       },
+       {
+        "title": "11月グリーンフィー特別割引イベント"
+       }
+      ],
+      "이벤트": [
+       {
+        "title": "11月30日（月）特別割引グリーンフィーのご案内 | イベント"
+       },
+       {
+        "title": "11月30日（月）特別割引グリーンフィーのご案内"
+       },
+       {
+        "title": "12月グリーンフィー特別割引イベント | イベント"
+       },
+       {
+        "title": "12月グリーンフィー特別割引イベント"
+       },
+       {
+        "title": "11月グリーンフィー特別割引イベント"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "ナイター（3部）運営の有無未確認"

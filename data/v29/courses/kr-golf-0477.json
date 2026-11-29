@@ -59,7 +59,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -69,7 +69,8 @@
   "user_supplement_batch3_2026_11_27": "2차(일반 사용자 자료) 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0477",
@@ -184,7 +185,7 @@
    "text": "1·2부 150,000원/팀\n• 3부(야간) 노캐디 가능, 새싹 100,000원·실버 120,000원·하우스 150,000원",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://twinpapa1.com/옥스필드cc-oxfield-예약-그린피-18홀-코스공략-날씨-후기/",
   "note": "고정 요금표 없이 일자·시간대·기후별 그린피 적용. 2026-11 실거래 주중 40,000~59,000원, 주말 50,000원~.",
   "sources": [
@@ -200,16 +201,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 59000,
    "weekend_min": 50000,
    "part1": "3만 ~ 17.9만",
    "part2": "3만 ~ 18만",
-   "source": "티픽골프장·카카오골프(실거래 관측)",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%98%A5%EC%8A%A4%ED%95%84%EB%93%9Ccc",
-   "note": "공시가가 아니라 오늘 티픽골프장과 카카오골프예약에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -237,8 +238,15 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(3인 내장 시 4인 요금)",
+   "evidence": [
+    "-3인 내장시 4인요금결제"
+   ],
+   "source_url": "https://www.kakao.golf/golf/162",
+   "source_type": "booking_channel",
+   "confidence": "high",
+   "value_from": "daily_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": null,
@@ -402,7 +410,6 @@
    "예약 오픈 주기",
    "취소·위약 규정",
    "2인 플레이",
-   "3인 플레이",
    "5인 플레이",
    "마샬캐디",
    "카트 종류",
@@ -437,7 +444,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -455,7 +462,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 0.75,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25
@@ -511,7 +518,8 @@
      "text": "Sessions 1 and 2 150,000 won/team\n• Session 3 (night) No caddy available, Sprout 100,000 won, Silver 120,000 won, House 150,000 won"
     },
     "market": {
-     "source": "Teepick Golf · Kakao Golf (observed transactions)"
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times."
     }
    },
    "cancel": {
@@ -523,6 +531,9 @@
     },
     "two_player": {
      "value": "Not available (4-person rate applies to 3 people)"
+    },
+    "three_player": {
+     "value": "Available (three players are charged the four-player rate)"
     }
    },
    "facilities": {
@@ -567,7 +578,6 @@
      "Booking opening cycle",
      "Cancellation & penalty policy",
      "2-player play",
-     "3-player play",
      "5-player play",
      "Marshal caddie",
      "Cart type",
@@ -639,7 +649,8 @@
      "text": "1・2部 150,000ウォン/チーム\n•3部（夜間）ノーキャディ可能、芽100,000ウォン・シルバー120,000ウォン・ハウス150,000ウォン"
     },
     "market": {
-     "source": "ティーピックゴルフ・カカオゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
     }
    },
    "cancel": {
@@ -651,6 +662,9 @@
     },
     "two_player": {
      "value": "難しいです（3人は4人料金適用）"
+    },
+    "three_player": {
+     "value": "可能（3人入場の場合は4人料金）"
     }
    },
    "facilities": {
@@ -695,7 +709,6 @@
      "予約受付開始サイクル",
      "キャンセル・違約金規定",
      "2人プレー",
-     "3人プレー",
      "5人プレー",
      "マーシャルキャディ",
      "カートの種類",

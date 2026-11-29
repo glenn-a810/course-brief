@@ -113,7 +113,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -123,7 +123,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch3_2026_11_27": "2차(일반 사용자 자료) 배치3(강원·제주) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0421",
@@ -238,7 +239,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0224/",
   "note": null,
   "sources": [
@@ -254,16 +255,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 225000,
-   "weekend_min": 215000,
-   "part1": null,
-   "part2": null,
-   "source": "공개 예약 채널 실거래 관측(티픽)",
+   "weekday_min": 80000,
+   "weekend_min": 150000,
+   "part1": "4.9만 ~ 14만",
+   "part2": "4.9만 ~ 41.3만",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%B8%94%EB%9E%99%EB%B0%B8%EB%A6%AC",
-   "note": "오늘은 새로 올라온 티가 없어 최근에 관측된 최저가를 그대로 뒀어요. 공시가가 아니라 실제 판매가 기준이에요. 이 값은 공식 요금표보다 높게 잡혀 있어 참고로만 봐 주세요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장에 11/29 관측치로 표시된 최저가예요. 오늘 새 관측은 아직 없어요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -300,8 +301,15 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "어려워요(1팀 3인 이상)",
+   "evidence": [
+    "플레이 인원은 1팀기준 3인이상 4인까지 기준으로 합니다."
+   ],
+   "source_url": "https://www.blackcc.co.kr/guide/guide",
+   "source_type": "official_site",
+   "confidence": "high",
+   "value_from": "daily_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "three_player": {
    "value": "1팀 3인 이상 4인까지",
@@ -498,7 +506,6 @@
   "alert": null,
   "unconfirmed": [
    "예약 오픈 주기",
-   "2인 플레이",
    "3인 플레이",
    "5인 플레이",
    "노캐디",
@@ -533,7 +540,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -551,7 +558,7 @@
   "basic": 0.89,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.36,
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25
@@ -605,7 +612,8 @@
      "text": "150,000 won/team"
     },
     "market": {
-     "source": "Observed transactions on public booking channels (Teepick)"
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "This is the lowest price Teepick Golf shows, observed on Nov 29. No fresh observation has come in today yet."
     }
    },
    "cancel": {
@@ -626,6 +634,9 @@
     "pace": {
      "value": "• If play is delayed despite the cooperation and requests of the staff, you will be kicked out.\n• Warning and expulsion for violations of unreasonable delay in play due to betting golf, etc.",
      "note": "It was based on public information compiled from official golf course information."
+    },
+    "two_player": {
+     "value": "Not available (minimum three players per team)"
     }
    },
    "facilities": {
@@ -673,7 +684,6 @@
     "course_notes": "Competition for reservations is high during peak fall foliage season (September to November). Among mountain-type public properties, it is highly cost-effective. We operate a 1 night 2 day package.",
     "unconfirmed": [
      "Booking opening cycle",
-     "2-player play",
      "3-player play",
      "5-player play",
      "No-Caddy (self-play)",
@@ -744,7 +754,8 @@
      "text": "150,000ウォン/チーム"
     },
     "market": {
-     "source": "公開予約チャネルの実取引観測（ティーピック）"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "ティーピックゴルフに11月29日の観測値として表示されている最低価格です。今日の新しい観測はまだありません。"
     }
    },
    "cancel": {
@@ -765,6 +776,9 @@
     "pace": {
      "value": "• 進行要員の協力と要請にも、プレー遅延時の退場措置\n•賭けゴルフなどによる不当な遅延プレイ違反の場合の警告と退場措置",
      "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    },
+    "two_player": {
+     "value": "不可（1チーム3人以上）"
     }
    },
    "facilities": {
@@ -812,7 +826,6 @@
     "course_notes": "秋の紅葉繁忙期（9～11月）予約競争が高い。山岳型パブリックのうちコスパ比が高い方。 1泊2日パッケージ運営します",
     "unconfirmed": [
      "予約受付開始サイクル",
-     "2人プレー",
      "3人プレー",
      "5人プレー",
      "セルフプレー（ノーキャディ）",

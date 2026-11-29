@@ -100,7 +100,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -109,7 +109,8 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 1개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0387",
@@ -231,7 +232,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.ninebridges.co.kr/lounge/fee.asp",
   "note": "표시 요금은 회원제 18홀 기준이에요(적용 2024-01-01). 비회원은 회원제를 이용할 수 없고, 같은 부지의 6홀 퍼블릭만 이용할 수 있어요.",
   "sources": [
@@ -248,7 +249,17 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-29"
+  "checked_at": "2026-11-30",
+  "market": {
+   "weekday_min": null,
+   "weekend_min": null,
+   "part1": null,
+   "part2": null,
+   "source": "공개 예약처 없음",
+   "url": "https://inwon.kr/c/k376",
+   "note": "온라인 예약처에 빈자리를 올리지 않는 골프장이라 공개된 티타임 시세가 없어요.",
+   "checked_at": "2026-11-30"
+  }
  },
  "cancel": {
   "cancel_policy": null,
@@ -543,7 +554,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30"
  },
  "collection": {
   "official_site": "ok",
@@ -608,7 +619,11 @@
     "caddie": {
      "text": "KRW 150,000 per team"
     },
-    "note": "The rates shown are for the members-only 18-hole course (applied 2024-01-01). Non-members cannot use the members-only course and may play only the 6-hole public course on the same site."
+    "note": "The rates shown are for the members-only 18-hole course (applied 2024-01-01). Non-members cannot use the members-only course and may play only the 6-hole public course on the same site.",
+    "market": {
+     "source": "No public booking channel",
+     "note": "This course does not list open tee times on online booking channels, so there is no public market price."
+    }
    },
    "cancel": {
     "open_cycle": "Only members may book. Bookings must be made at least one day before by the method the club specifies and approved",
@@ -750,7 +765,11 @@
     "caddie": {
      "text": "150,000ウォン／組"
     },
-    "note": "表示料金はメンバーシップ18ホール基準です（2024-01-01適用）。ビジターはメンバー制コースを利用できず、同じ敷地の6ホールパブリックのみ利用できます。"
+    "note": "表示料金はメンバーシップ18ホール基準です（2024-01-01適用）。ビジターはメンバー制コースを利用できず、同じ敷地の6ホールパブリックのみ利用できます。",
+    "market": {
+     "source": "公開予約チャネルなし",
+     "note": "オンライン予約サイトに空きティータイムを掲載していないため、公開されている市場価格はありません。"
+    }
    },
    "cancel": {
     "open_cycle": "会員のみ予約できます。最低1日前までにクラブの定める方法で予約し承認を受ける必要があります",

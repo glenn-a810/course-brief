@@ -8,14 +8,15 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0496",
@@ -145,11 +146,11 @@
    "source": "공식"
   },
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 60000,
    "weekend_min": 150000,
@@ -157,8 +158,8 @@
    "part2": "5만 ~ 19만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%83%81%EB%96%BC%ED%9E%90%EC%9D%B5%EC%82%B0cc",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장에 11/29 관측치로 표시된 최저가예요. 오늘 새 관측은 아직 없어요.",
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [
    "② 9홀 추가 이용 시 18홀의 입장료(그린피&카트피 및 보조원 봉사료 포함)의 50%를 적용합니다."
@@ -559,7 +560,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:45:00+09:00",
   "recent_notice_text": "12월 이용요금표가 게시됐어요(2026-11-27).",
   "course_notes": null,
   "alert": null,
@@ -673,7 +674,8 @@
    },
    "fee": {
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf (observed transactions)",
+     "note": "This is the lowest price Teepick Golf shows, observed on Nov 29. No fresh observation has come in today yet."
     }
    }
   },
@@ -756,7 +758,8 @@
    },
    "fee": {
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "ティーピックゴルフに11月29日の観測値として表示されている最低価格です。今日の新しい観測はまだありません。"
     }
    }
   }

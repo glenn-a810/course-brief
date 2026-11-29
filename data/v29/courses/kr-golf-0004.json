@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0004",
@@ -273,20 +274,20 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 90000,
+   "weekday_min": 91000,
    "weekend_min": null,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%A5%B4%EC%98%A4%EB%84%A4%EB%9C%A8cc",
-   "note": "주중은 티픽골프장이 집계한 최근 관측 최저가이고, 주말은 아직 올라온 티가 없어요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 145000,
@@ -470,11 +471,14 @@
   },
   "two_player": {
    "evidence": [
-    "르오네뜨CC ℃ 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 공지사항 이벤트 / 공지사항 조인게시판 로그인 회원가입 top 오늘 하루 그만보기 닫기 “시간이 머무는 공간, 르오네뜨의 품격을 경험하세요.” 완벽한 하루의 여운, 당신의 휴식이 작품이 됩니다.",
-    "르오네뜨CC ℃ 로그인 회원가입 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 고객센터 공지사항 조인게시판 로그인 회원가입 top CLUB INFORMATION 클럽소개 클럽소개 코스공략 코스소개 코스공략 시설안내 즐길거리 오시는 길 OUT COURSE IN COURSE OUT 1 Hole Par 4 ·",
-    "르오네뜨CC ℃ 로그인 회원가입 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 고객센터 공지사항 조인게시판 로그인 회원가입 top 시간이 머무는 듯한 고요함, 공간이 완성하는 품격."
+    "- 4인 필수 내장 골프장으로,"
    ],
-   "value": null
+   "value": "4인이 필수라 2인 라운드는 어려워요",
+   "source_url": "https://www.kakao.golf/golf/683",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   },
   "three_player": {
    "value": "4인을 기준으로 예약해요",
@@ -690,7 +694,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -732,7 +736,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.29,
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
@@ -768,7 +772,8 @@
      "rows": [
       {
        "section": "Green fee (per player)",
-       "value": "KRW 145,000"
+       "value": "KRW 145,000",
+       "label": "Weekday / weekend (incl. holidays) / green fee (per person)"
       },
       {
        "section": "Green fee (per player)",
@@ -776,7 +781,8 @@
       },
       {
        "section": "Standard cart",
-       "value": "KRW 100,000"
+       "value": "KRW 100,000",
+       "label": "Cart fee / caddie fee separate / cart fee / standard cart"
       },
       {
        "section": "Limousine cart",
@@ -794,6 +800,15 @@
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
+    },
+    "cart": {
+     "label": "Cart fee / caddie fee separate / cart fee / standard cart"
+    },
+    "caddie": {
+     "label": "Cart fee / caddie fee separate / cart fee / standard cart"
+    },
+    "official_green": {
+     "label": "Weekday / weekend (incl. holidays) / green fee (per person)"
     }
    },
    "cancel": {
@@ -824,6 +839,9 @@
     },
     "dress": {
      "value": "Dress code applies"
+    },
+    "two_player": {
+     "value": "A foursome is required, so two-player rounds are not available."
     }
    },
    "facilities": {
@@ -907,7 +925,8 @@
      "rows": [
       {
        "section": "グリーンフィ（1名）",
-       "value": "145,000ウォン"
+       "value": "145,000ウォン",
+       "label": "平日 / 週末（祝日含む） / グリーンフィー（1名）"
       },
       {
        "section": "グリーンフィ（1名）",
@@ -915,7 +934,8 @@
       },
       {
        "section": "一般カート",
-       "value": "100,000ウォン"
+       "value": "100,000ウォン",
+       "label": "カート代 / キャディフィ別 / カート代 / 一般カート"
       },
       {
        "section": "リムジンカート",
@@ -933,6 +953,15 @@
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"
+    },
+    "cart": {
+     "label": "カート代 / キャディフィ別 / カート代 / 一般カート"
+    },
+    "caddie": {
+     "label": "カート代 / キャディフィ別 / カート代 / 一般カート"
+    },
+    "official_green": {
+     "label": "平日 / 週末（祝日含む） / グリーンフィー（1名）"
     }
    },
    "cancel": {
@@ -963,6 +992,9 @@
     },
     "dress": {
      "value": "服装規定があります"
+    },
+    "two_player": {
+     "value": "4名揃えることが必須のため、2名でのラウンドはできません。"
     }
    },
    "facilities": {

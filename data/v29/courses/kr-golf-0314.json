@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -45,7 +45,8 @@
   "batch6_supplement_2026_11_27": "누락 필드 보완 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0314",
@@ -256,7 +257,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -266,16 +267,16 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 35000,
+   "weekday_min": 40000,
    "weekend_min": 60000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k406",
    "note": "이번 주 날짜별 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 10000,
@@ -560,8 +561,14 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요",
+   "evidence": [
+    "3인 플레이 가능"
+   ],
+   "source_url": "https://inwon.kr/c/k406",
+   "source_type": "예약 플랫폼 공개 안내",
+   "confidence": "medium",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": null,
@@ -773,6 +780,11 @@
      "url": "https://www.daegayacc.com/Board/BoardList.aspx?cfgid=notice"
     },
     {
+     "title": "12월 그린피 안내 (12월 1일~12월 31일)",
+     "date": "2026-11-17",
+     "url": "https://www.daegayacc.com/Board/BoardView.aspx?post=3992&cfgid=notice"
+    },
+    {
      "title": "11월 그린피 안내 (11월1일~11월30일)",
      "date": "2026-10-12",
      "url": "https://www.daegayacc.com/Board/BoardList.aspx?cfgid=notice"
@@ -889,8 +901,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-11-30",
+  "recent_notice_text": "12월 그린피 안내 (12월1일~12월31일)\n• 12월 그린피 안내 (12월 1일~12월 31일)\n• 11월 그린피 안내 (11월1일~11월30일)\n• 그린 에어레이션 작업 안내",
   "course_notes": "경북 고령군에 있는 대중제 9홀 골프장이에요. 최근접 IC는 고령IC이고 거리는 약 2.0km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -918,9 +930,9 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.29,
   "facility": 0.3,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -1067,6 +1079,9 @@
     },
     "locker": {
      "value": "Locker room on site"
+    },
+    "three_player": {
+     "value": "Available"
     }
    },
    "facilities": {
@@ -1116,6 +1131,9 @@
        "title": "December green fee notice (1 December to 31 December)"
       },
       {
+       "title": "December green fee notice (1–31 December)"
+      },
+      {
        "title": "November green fee notice (1 November to 30 November)"
       },
       {
@@ -1147,7 +1165,8 @@
       }
      ]
     },
-    "course_notes": "A 9-hole public course in Goryeong-gun, Gyeongbuk. The nearest IC is Goryeong IC, about 2.0 km away."
+    "course_notes": "A 9-hole public course in Goryeong-gun, Gyeongbuk. The nearest IC is Goryeong IC, about 2.0 km away.",
+    "recent_notice_text": "December green fees (1–31 December)"
    }
   },
   "jp": {
@@ -1293,6 +1312,9 @@
     },
     "locker": {
      "value": "ロッカールームを運営"
+    },
+    "three_player": {
+     "value": "可能です"
     }
    },
    "facilities": {
@@ -1342,6 +1364,9 @@
        "title": "12月のグリーンフィー案内（12月1日〜12月31日）"
       },
       {
+       "title": "12月グリーンフィー案内（12月1日〜31日）"
+      },
+      {
        "title": "11月のグリーンフィー案内（11月1日〜11月30日）"
       },
       {
@@ -1373,7 +1398,8 @@
       }
      ]
     },
-    "course_notes": "慶北高霊郡にあるパブリック9ホールのゴルフ場です。最寄りICは高霊ICで距離は約2.0kmです。"
+    "course_notes": "慶北高霊郡にあるパブリック9ホールのゴルフ場です。最寄りICは高霊ICで距離は約2.0kmです。",
+    "recent_notice_text": "12月のグリーンフィー（12月1日〜31日）"
    }
   }
  }

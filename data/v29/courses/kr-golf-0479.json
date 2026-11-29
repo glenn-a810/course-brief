@@ -48,7 +48,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -56,7 +56,8 @@
   "batch3_patch": "2026-11-27 배치3 보완: 1개 항목(공식 홈페이지·공개 요금 안내 기준, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0479",
@@ -166,7 +167,7 @@
    "text": null
   },
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0042/",
   "note": "공식 요금표 미게시, 예약처 실시간 가격으로만 확인돼요(2026-10~11 실거래 18홀 주중 130,000원선, 주말 140,000~160,000원).",
   "sources": [
@@ -188,7 +189,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -197,7 +198,7 @@
    "source": "확인된 부킹 시세 없음",
    "url": null,
    "note": "퍼블릭 코스는 공개 부킹 목록에 따로 올라오지 않아 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -310,8 +311,15 @@
    "evidence": []
   },
   "shuttle": {
-   "value": null,
-   "evidence": []
+   "value": "KTX 둔내역 셔틀과 원주·수도권 셔틀을 운행해요. 시간표는 홈페이지 '오시는길/셔틀안내'에서 확인해요",
+   "evidence": [
+    "KTX 둔내역 셔틀 / 원주셔틀 / 수도권셔틀"
+   ],
+   "source_url": "https://www.wellihillipark.com/home/guide/map/wp-shuttle",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "daily_2026_11_30",
+   "checked_at": "2026-11-30"
   }
  },
  "rental": {
@@ -432,7 +440,7 @@
    "https://wapi.wellihillipark.com/sub3/eng/guide/guide_01_new.asp?idx=312",
    "https://greenfeeguide.co.kr/course/gc-0234/"
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -450,7 +458,7 @@
   "course": 0.4,
   "fee": 0.0,
   "ops": 0.0,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 1.0,
   "rental": 0.25
  },
@@ -493,6 +501,9 @@
     },
     "lodging": {
      "value": "Welli Hilli Park (Condo)"
+    },
+    "shuttle": {
+     "value": "Runs a KTX Dunnae station shuttle plus Wonju and Seoul metropolitan shuttles; the timetable is on the website's directions/shuttle page"
     }
    },
    "rental": {
@@ -601,6 +612,9 @@
     },
     "lodging": {
      "value": "ウェリーヒリーパーク（コンド）"
+    },
+    "shuttle": {
+     "value": "KTX屯内駅シャトルと原州・首都圏シャトルを運行しています。時刻表はホームページの「アクセス/シャトル案内」で確認できます"
     }
    },
    "rental": {

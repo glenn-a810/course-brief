@@ -156,7 +156,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -167,7 +167,8 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0419",
@@ -275,7 +276,7 @@
    "none": false,
    "note": "2026년 10월 11일까지(10월 12일부터 1·2부만)\n• 3부(수~일) 17:08~18:36, 야간 3부 그린피 월~목 150,000원·금 170,000원·토·공휴일 180,000원·일 170,000원\n• 야간 라운드는 수~일 운영, 전 타임 노캐디·셀프라운드"
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=674",
   "note": "12월 운영안내(2026-11-05) 기준 최고가 250,000원. '최대 27만원'은 극성수기(7·8월) 토·일·공휴일 요금. 전 타임 최소 3인, 5일 전 예약 5팀 미만 시 휴장.",
   "sources": [
@@ -292,16 +293,16 @@
   ],
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 112000,
-   "weekend_min": 161000,
+   "weekday_min": 122000,
+   "weekend_min": 185000,
    "part1": "4.9만 ~ 20.2만",
    "part2": "13.6만 ~ 20.5만",
-   "source": "티픽골프장·카카오골프(실거래 관측)",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%8D%B8%ED%94%BC%EB%85%B8cc",
-   "note": "공시가가 아니라 오늘 티픽골프장과 카카오골프예약에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장에 11/29 관측치로 표시된 최저가예요. 오늘 새 관측은 아직 없어요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -668,7 +669,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -731,7 +732,8 @@
      "text": "150,000 won/team (no caddy time, self at night)"
     },
     "market": {
-     "source": "Teepick Golf · Kakao Golf (observed transactions)"
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "This is the lowest price Teepick Golf shows, observed on Nov 29. No fresh observation has come in today yet."
     }
    },
    "cancel": {
@@ -882,7 +884,8 @@
      "text": "150,000ウォン/チーム(指定ノーキャディタイム・夜間はセルフ)"
     },
     "market": {
-     "source": "ティーピックゴルフ・カカオゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "ティーピックゴルフに11月29日の観測値として表示されている最低価格です。今日の新しい観測はまだありません。"
     }
    },
    "cancel": {

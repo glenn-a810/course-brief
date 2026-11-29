@@ -74,14 +74,15 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "batch3_patch": "2026-11-27 배치3 보완: 3개 항목(공식 홈페이지·공개 요금 안내 기준, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0473",
@@ -202,7 +203,7 @@
    "text": "160,000원/팀, 5인 220,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://write84675.tistory.com/82",
   "note": "회원 전용 코스라 비회원은 단독으로 이용할 수 없어요. 표시 요금은 회원권 안내자료 기준이고 공식 요금표는 비공개예요.",
   "sources": [
@@ -212,16 +213,16 @@
     "checked_at": "2026-10-29(회원권 자료·공식 홈페이지 조회)"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 120000,
+   "weekend_min": 130000,
    "part1": null,
    "part2": null,
-   "source": "확인된 부킹 시세 없음",
-   "url": null,
-   "note": "오너스 코스는 공개 부킹 목록에 따로 올라오지 않아 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "source": "공개 예약 채널(실거래 관측)",
+   "url": "https://inwon.kr/c/k688",
+   "note": "공개 예약 채널이 집계한 앞으로 2주 최저가예요. 9홀·인원 조건을 가리지 않은 1인 기준이라 18홀 정상가와는 다를 수 있어요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -241,8 +242,15 @@
    "evidence": []
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(공개 예약 채널에 3인 티가 올라와요)",
+   "evidence": [
+    "3인 플레이 가능"
+   ],
+   "source_url": "https://inwon.kr/c/k688",
+   "source_type": "booking_channel",
+   "confidence": "medium",
+   "value_from": "daily_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": "가능해요(리무진 필수, 사전 예약)",
@@ -407,7 +415,6 @@
    "예약 오픈 주기",
    "취소·위약 규정",
    "2인 플레이",
-   "3인 플레이",
    "마샬캐디",
    "카트 종류",
    "카트 페어웨이 진입",
@@ -435,7 +442,7 @@
    "https://todaygolfgo.com/regions/gangwon/",
    "https://www.bella45.com/"
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -451,7 +458,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 0.25
@@ -498,8 +505,8 @@
      "text": "160,000 won/team, 5 people 220,000 won/team"
     },
     "market": {
-     "source": "No booking price found",
-     "note": "The owner's course is not listed separately in public booking lists, so we could not confirm a market price."
+     "source": "Public booking channels (observed transactions)",
+     "note": "This is the lowest price over the next two weeks aggregated by public booking channels, per person without restricting to 18 holes or party size, so it can differ from the 18-hole regular price."
     }
    },
    "cancel": {
@@ -511,6 +518,9 @@
     },
     "five_player": {
      "value": "Available (limousine required, advance reservation)"
+    },
+    "three_player": {
+     "value": "Available (3-player tee times are listed on public booking channels)"
     }
    },
    "rental": {
@@ -550,7 +560,6 @@
      "Booking opening cycle",
      "Cancellation & penalty policy",
      "2-player play",
-     "3-player play",
      "Marshal caddie",
      "Cart type",
      "Cart access to fairway",
@@ -612,8 +621,8 @@
      "text": "160,000ウォン/チーム、5人220,000ウォン/チーム"
     },
     "market": {
-     "source": "予約相場なし",
-     "note": "オーナーズコースは公開予約リストに別掲されないため、相場を確認できませんでした。"
+     "source": "公開予約チャネル（実取引の観測）",
+     "note": "公開予約チャネルが集計した今後2週間の最低価格です。9ホールや人数の条件を問わない1人基準のため、18ホールの通常料金とは異なる場合があります。"
     }
    },
    "cancel": {
@@ -625,6 +634,9 @@
     },
     "five_player": {
      "value": "利用可能ですす（リムジン必須、事前予約）"
+    },
+    "three_player": {
+     "value": "可能（公開予約チャネルに3人のティーが掲載されています）"
     }
    },
    "rental": {
@@ -664,7 +676,6 @@
      "予約受付開始サイクル",
      "キャンセル・違約金規定",
      "2人プレー",
-     "3人プレー",
      "マーシャルキャディ",
      "カートの種類",
      "カートのフェアウェイ乗り入れ",

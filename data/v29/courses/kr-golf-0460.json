@@ -193,7 +193,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -204,7 +204,8 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0460",
@@ -345,7 +346,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.yongpyong.co.kr/kor/golf/appointment/priceInfo.do",
   "note": null,
   "sources": [
@@ -361,16 +362,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 60000,
    "weekend_min": 110000,
    "part1": "6만 ~ 26.8만",
    "part2": "8.5만 ~ 56.8만",
-   "source": "티픽골프장(실거래 관측)",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%B2%84%EC%B9%98%ED%9E%90",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장에 11/29 관측치로 표시된 최저가예요. 오늘 새 관측은 아직 없어요. 지금은 휴장 중이라 실제 예약은 어려워요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -654,19 +655,19 @@
   "alert": {
    "type": "winter_closure",
    "level": "closure",
-   "summary": "동계 휴장 2026.11.30~2027.03.18 (11/30 영업 종료)",
-   "detail": "2026 시즌은 11/30 영업을 끝으로 동계 휴장에 들어가 2027-03-18까지 문을 닫아요.",
+   "summary": "동계 휴장 2026-11-30~2027-03-18",
+   "detail": "2027 동계휴장이 2026-11-30~2027-03-18로 공지돼 있어요. 2026-11-30부터 휴장에 들어갔어요.",
    "period": {
     "from": "2026-11-30",
     "to": "2027-03-18",
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-11-26",
-   "source_url": null,
+   "checked_at": "2026-11-30",
+   "source_url": "https://www.yongpyong.co.kr/kor/guide/notice/read.do?noticeId=1711",
    "source_file": "기존 수집값(원문 문장)",
-   "raw": "2026 시즌 영업 종료 11/30, 동계 휴장 2026-11-30~2027-03-18.",
-   "currently_closed": false
+   "raw": "버치힐CC 휴장기간 2026.11.30(월)~2027.3.18(목) (모나용평 [골프]2027 동계 휴장 안내, 2026-11-24)",
+   "currently_closed": true
   },
   "unconfirmed": [
    "야간 라이트",
@@ -706,7 +707,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -784,7 +785,8 @@
      "text": "150,000 won/team"
     },
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "This is the lowest price Teepick Golf shows, observed on Nov 29. No fresh observation has come in today yet. The course is currently closed, so booking is not possible right now."
     }
    },
    "cancel": {
@@ -946,7 +948,8 @@
      "text": "150,000ウォン/チーム"
     },
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "ティーピックゴルフに11月29日の観測値として表示されている最低価格です。今日の新しい観測はまだありません。 現在はクローズ中のため、予約はできません。"
     }
    },
    "cancel": {

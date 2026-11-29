@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0216",
@@ -128,7 +129,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0116/"
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -138,7 +139,7 @@
     "checked_at": "2026-11-05"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": null,
    "weekend_min": 160000,
@@ -146,8 +147,8 @@
    "part2": "3만 ~ 24만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%ED%9E%90cc",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
-   "checked_at": "2026-11-29"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 30000,
@@ -838,7 +839,7 @@
      "url": "https://www.foresthill.kr/html/board/notice.asp"
     },
     {
-     "title": "(이벤트종료) N골프 최대 1억원 홀인원 챌린지(",
+     "title": "(이벤트종료) N골프 최대 1억원 홀인원 챌린지",
      "date": "2026-08-23",
      "url": "https://www.foresthill.kr/html/board/notice.asp"
     }
@@ -913,8 +914,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-11-30T05:20:00+09:00",
+  "recent_notice_text": "12월 요금과 2027년 연단체 추가모집, 추첨예약 일정 변경을 안내해요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -949,7 +950,7 @@
   "fee": 1.0,
   "ops": 0.79,
   "facility": 0.4,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -1077,7 +1078,8 @@
      ]
     },
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf (observed transactions)",
+     "note": "This is not an official price but the lowest recently booked price."
     }
    },
    "briefing": {
@@ -1114,7 +1116,8 @@
        "title": "(Event ended) N Golf hole-in-one challenge, up to 100 million won ("
       }
      ]
-    }
+    },
+    "recent_notice_text": "December rates, additional 2027 annual group recruitment and a lottery booking schedule change are posted."
    },
    "rental": {
     "nearby_delivery": {
@@ -1339,7 +1342,8 @@
      ]
     },
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
     }
    },
    "briefing": {
@@ -1376,7 +1380,8 @@
        "title": "（イベント終了）Nゴルフ 最大1億ウォンのホールインワンチャレンジ（"
       }
      ]
-    }
+    },
+    "recent_notice_text": "12月の料金、2027年年間団体の追加募集、抽選予約日程の変更をご案内します。"
    },
    "rental": {
     "nearby_delivery": {

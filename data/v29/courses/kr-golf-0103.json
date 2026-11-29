@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0103",
@@ -234,7 +235,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0071/",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -244,7 +245,7 @@
     "checked_at": "2026-11-04"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 200000,
    "weekend_min": null,
@@ -252,8 +253,8 @@
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B3%A4%EC%A7%80%EC%95%94",
-   "note": "주중은 티픽골프장이 집계한 최근 관측 최저가이고, 주말은 아직 올라온 티가 없어요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [],
   "official_rental": {
@@ -1018,7 +1019,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• '26년 동계휴장 안내를 공지했어요(2026-10-16)\n• 26년 11월 곤지암 신규 BI 상품 출시(2026-10-27)와 '26년 하반기 에어레이션 안내(2026-08-11)가 있어요",
   "course_notes": null,
   "alert": null,
@@ -1122,7 +1123,8 @@
       },
       {
        "section": "Category",
-       "value": "KRW 80,000"
+       "value": "KRW 80,000",
+       "label": "Weekday member (annual)"
       },
       {
        "section": "Category",
@@ -1130,7 +1132,8 @@
       },
       {
        "section": "Category",
-       "value": "KRW 140,000"
+       "value": "KRW 140,000",
+       "label": "Weekday member (deposit)"
       },
       {
        "section": "Category",
@@ -1138,7 +1141,8 @@
       },
       {
        "section": "Category",
-       "value": "KRW 310,000"
+       "value": "KRW 310,000",
+       "label": "Non-member"
       },
       {
        "section": "Category",
@@ -1356,7 +1360,19 @@
        "title": "'26 Chuseok holiday closure guidance",
        "date": "2026-07-21"
       }
-     ]
+     ],
+     "tags": {
+      "휴장": [
+       {
+        "title": "'26 winter closure notice"
+       }
+      ],
+      "동계": [
+       {
+        "title": "'26 winter closure notice"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "Cancellation and penalty rules not confirmed",
@@ -1415,7 +1431,8 @@
       },
       {
        "section": "区分",
-       "value": "80,000ウォン"
+       "value": "80,000ウォン",
+       "label": "平日会員（年会員）"
       },
       {
        "section": "区分",
@@ -1423,7 +1440,8 @@
       },
       {
        "section": "区分",
-       "value": "140,000ウォン"
+       "value": "140,000ウォン",
+       "label": "平日会員（保証金会員）"
       },
       {
        "section": "区分",
@@ -1431,7 +1449,8 @@
       },
       {
        "section": "区分",
-       "value": "310,000ウォン"
+       "value": "310,000ウォン",
+       "label": "非会員"
       },
       {
        "section": "区分",
@@ -1649,7 +1668,19 @@
        "title": "26年秋夕連休 休場案内",
        "date": "2026-07-21"
       }
-     ]
+     ],
+     "tags": {
+      "휴장": [
+       {
+        "title": "'26年冬季休場のお知らせ"
+       }
+      ],
+      "동계": [
+       {
+        "title": "'26年冬季休場のお知らせ"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "キャンセル・違約規程未確認",

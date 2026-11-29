@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0012",
@@ -240,7 +241,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0454/",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -250,16 +251,16 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 70000,
-   "weekend_min": 110000,
+   "weekday_min": 105000,
+   "weekend_min": 136000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%B4%ED%94%BC%EB%8B%88%EC%8A%A4",
-   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -618,7 +619,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -771,7 +772,17 @@
        "title": "October and November package rate guidance",
        "date": "2026-09-07"
       }
-     ]
+     ],
+     "tags": {
+      "요금": [
+       {
+        "title": "December package rates"
+       },
+       {
+        "title": "October and November package rates"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "Dress code",
@@ -917,7 +928,17 @@
        "title": "10月・11月パッケージ料金案内",
        "date": "2026-09-07"
       }
-     ]
+     ],
+     "tags": {
+      "요금": [
+       {
+        "title": "12月パッケージ料金のご案内"
+       },
+       {
+        "title": "10月・11月パッケージ料金のご案内"
+       }
+      ]
+     }
     },
     "unconfirmed": [
      "服装",

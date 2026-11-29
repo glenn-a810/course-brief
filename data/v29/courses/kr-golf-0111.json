@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0111",
@@ -223,7 +224,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.gimpocc.co.kr/guide/fee"
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.gimpocc.co.kr/guide/fee",
   "note": null,
   "sources": [
@@ -239,7 +240,7 @@
     "note": "비회원 그린피 주중 220,000원 / 주말 270,000원, 카트료 100,000원(10~18홀), 캐디피 150,000원"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -248,7 +249,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B9%80%ED%8F%AC%EC%8B%9C%EC%82%AC%EC%9D%B4%EB%93%9C",
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-11-30"
   },
   "official_green_evidence": [
    "그린피(18홀기준) 구분 정회원 주중회원 가족회원 비회원 주중 95,000원 130,000원 165,000원 220,000원 주말 105,000원 270,000원 270,000원 270,000원 당 클럽은 골프규칙 4.1b (2) 클럽의 공동 사용 금지에 의거 1인 1BAG을 원칙으로 합니다."
@@ -833,7 +834,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 외부 음식물 반입 금지(위반 시 퇴장)\n• 전신 문신은 긴팔·긴바지 착용 후 경기 가능, 샤워실 사용 제한\n• 반바지 라운드·슬리퍼 입장 제한\n• 예약자 미내장 시 입장 제한",
   "course_notes": null,
   "alert": null,
@@ -949,7 +950,8 @@
       },
       {
        "section": "Category",
-       "value": "KRW 105,000"
+       "value": "KRW 105,000",
+       "label": "Weekend"
       },
       {
        "section": "Category",
@@ -1165,7 +1167,8 @@
       },
       {
        "section": "区分",
-       "value": "105,000ウォン"
+       "value": "105,000ウォン",
+       "label": "週末"
       },
       {
        "section": "区分",

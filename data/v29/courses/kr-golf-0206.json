@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0206",
@@ -135,11 +136,11 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 130000,
@@ -147,8 +148,8 @@
    "part2": "4.9만 ~ 25만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%83%80%EC%9D%B4%EA%B1%B0cc",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요. 오늘 기준 시세예요.",
-   "checked_at": "2026-11-29"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 80000,
@@ -312,8 +313,12 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인 이상도 플레이할 수 있어요",
+   "evidence": [
+    "- 3인이상 라운드가능"
+   ],
+   "source_url": "https://www.kakao.golf/golf/29",
+   "checked_at": "2026-11-30"
   },
   "five_player": {
    "value": null,
@@ -554,7 +559,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "3인 이상 라운드할 수 있어요(2인으로 내장하면 3인 요금)\n• 1~2부 캐디 진행 시 카트비 10만원·캐디피 15만원이고, 티오프 30분 전까지 내장해야 해요\n• 월요일에는 3부가 없고, 주중 1·2부는 노캐디 선택제예요(5회 이상 방문 고객·하루 10팀·카트비 11만원)",
   "course_notes": null,
   "alert": null,
@@ -588,7 +593,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 0.5,
-  "ops": 0.43,
+  "ops": 0.5,
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 0.25
@@ -642,7 +647,8 @@
      ]
     },
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf (observed transactions)",
+     "note": "This is not an official price but the lowest recently booked price."
     }
    },
    "briefing": {
@@ -709,6 +715,9 @@
     },
     "pace": {
      "value": "Gambling bets, insufficient ability or uncooperative pace bring removal."
+    },
+    "three_player": {
+     "value": "Three or more players can play."
     }
    },
    "facilities": {
@@ -771,7 +780,8 @@
      ]
     },
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
     }
    },
    "briefing": {
@@ -838,6 +848,9 @@
     },
     "pace": {
      "value": "賭博的な賭けや競技能力の不足、進行への非協力があると退場です。"
+    },
+    "three_player": {
+     "value": "3名以上でもプレーできます。"
     }
    },
    "facilities": {

@@ -8,14 +8,15 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0021",
@@ -346,7 +347,7 @@
    "url": "https://greenfeeguide.co.kr/region/jeonnam/",
    "none": false
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -355,16 +356,16 @@
     "url": "https://greenfeeguide.co.kr/region/jeonnam/"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 80000,
-   "weekend_min": 130000,
+   "weekday_min": 90000,
+   "weekend_min": 150000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B3%A8%ED%94%84%EC%A1%B4%20%EC%88%9C%EC%B2%9Ccc",
-   "note": "티픽 예약과 티픽골프장에 올라온 값 가운데 가장 낮은 가격이에요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
+   "checked_at": "2026-11-30"
   },
   "official_green": {
    "value": 20000,
@@ -783,7 +784,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -857,43 +858,53 @@
      "rows": [
       {
        "section": "Cart usage fee",
-       "value": "KRW 100,000 per team"
+       "value": "KRW 100,000 per team",
+       "label": "Cancellation and penalty rules / usage table / cart fee"
       },
       {
        "section": "Caddie fee",
-       "value": "KRW 150,000 per team"
+       "value": "KRW 150,000 per team",
+       "label": "Caddie fee"
       },
       {
        "section": "Golf club rental fee",
-       "value": "Full set KRW 50,000 / putter KRW 20,000"
+       "value": "Full set KRW 50,000 / putter KRW 20,000",
+       "label": "Golf club rental"
       },
       {
        "section": "Golf club rental fee",
-       "value": "KRW 20,000"
+       "value": "KRW 20,000",
+       "label": "Facility fee"
       },
       {
        "section": "Facility fee + {(green fee − facility fee) × 75%} + cart fee",
-       "value": "Facility fee KRW 20,000"
+       "value": "Facility fee KRW 20,000",
+       "label": "If the round cannot be completed, fees are charged as follows.\n• From the start until before the 1st hole is finished"
       },
       {
        "section": "Per-hole guidance for interrupted play (caddie fee)",
-       "value": "KRW 30,000"
+       "value": "KRW 30,000",
+       "label": "Early-stop hole-by-hole guide (caddie fee)\n• From the start until the 1st hole is finished"
       },
       {
        "section": "Per-hole guidance for interrupted play (caddie fee)",
-       "value": "KRW 80,000"
+       "value": "KRW 80,000",
+       "label": "From the 2nd hole start to the 9th hole finish"
       },
       {
        "section": "Per-hole guidance for interrupted play (caddie fee)",
-       "value": "KRW 150,000"
+       "value": "KRW 150,000",
+       "label": "From the 10th hole start to the 18th hole finish"
       },
       {
        "section": "Per-hole guidance for interrupted play (caddie fee)",
-       "value": "KRW 230,000"
+       "value": "KRW 230,000",
+       "label": "From the 19th hole start to the 27th hole finish"
       },
       {
        "section": "Per-hole guidance for interrupted play (caddie fee)",
-       "value": "Based on 18 holes: KRW 150,000"
+       "value": "Based on 18 holes: KRW 150,000",
+       "label": "Round stopped for personal reasons"
       },
       {
        "section": "Per-hole guidance for interrupted play (caddie fee)",
@@ -903,6 +914,9 @@
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
+    },
+    "official_green": {
+     "label": "If the round cannot be completed, fees are charged as follows.\n• From the start until before the 1st hole is finished"
     }
    },
    "cancel": {
@@ -1009,43 +1023,53 @@
      "rows": [
       {
        "section": "カート使用料",
-       "value": "100,000ウォン/チーム"
+       "value": "100,000ウォン/チーム",
+       "label": "キャンセル・違約規定 / 利用案内表 / カート使用料"
       },
       {
        "section": "キャディフィ",
-       "value": "150,000ウォン/チーム"
+       "value": "150,000ウォン/チーム",
+       "label": "キャディフィ"
       },
       {
        "section": "ゴルフクラブレンタル料",
-       "value": "フルセット50,000ウォン／パター20,000ウォン"
+       "value": "フルセット50,000ウォン／パター20,000ウォン",
+       "label": "ゴルフクラブレンタル料"
       },
       {
        "section": "ゴルフクラブレンタル料",
-       "value": "20,000ウォン"
+       "value": "20,000ウォン",
+       "label": "施設利用料"
       },
       {
        "section": "施設利用料+{（グリーンフィ−施設利用料）×75％}+カート代",
-       "value": "施設利用料20,000ウォン"
+       "value": "施設利用料20,000ウォン",
+       "label": "ラウンドを完了できなかった場合、利用料金は次のとおりです。\n• ラウンド開始〜1ホール終了前"
       },
       {
        "section": "競技中断時のホール別案内（キャディフィ）",
-       "value": "30,000ウォン"
+       "value": "30,000ウォン",
+       "label": "プレー中断時のホール別案内（キャディフィ）\n• ラウンド開始〜1ホール終了時"
       },
       {
        "section": "競技中断時のホール別案内（キャディフィ）",
-       "value": "80,000ウォン"
+       "value": "80,000ウォン",
+       "label": "2ホール開始〜9ホール終了時"
       },
       {
        "section": "競技中断時のホール別案内（キャディフィ）",
-       "value": "150,000ウォン"
+       "value": "150,000ウォン",
+       "label": "10ホール開始〜18ホール終了時"
       },
       {
        "section": "競技中断時のホール別案内（キャディフィ）",
-       "value": "230,000ウォン"
+       "value": "230,000ウォン",
+       "label": "19ホール開始〜27ホール終了時"
       },
       {
        "section": "競技中断時のホール別案内（キャディフィ）",
-       "value": "18ホール基準：150,000ウォン"
+       "value": "18ホール基準：150,000ウォン",
+       "label": "個人の事情によるプレー中断"
       },
       {
        "section": "競技中断時のホール別案内（キャディフィ）",
@@ -1055,6 +1079,9 @@
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"
+    },
+    "official_green": {
+     "label": "ラウンドを完了できなかった場合、利用料金は次のとおりです。\n• ラウンド開始〜1ホール終了前"
     }
    },
    "cancel": {

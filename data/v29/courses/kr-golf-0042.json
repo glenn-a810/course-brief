@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0042",
@@ -562,7 +563,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://everysearch.store/golf/파인비치cc",
   "note": "2026년 비회원 그린피는 36만원 안팎이에요(후기 집계)",
   "sources": [
@@ -573,7 +574,7 @@
     "note": "후기에 적힌 비회원 그린피는 2026년에는 36만 원 안팎이었어요."
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 241000,
    "weekend_min": null,
@@ -581,8 +582,8 @@
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%9D%B8%EB%B9%84%EC%B9%98",
-   "note": "티픽골프장이 집계한 최근 관측 최저가예요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -668,14 +669,15 @@
   },
   "two_player": {
    "evidence": [
+    "※ 2인 플레이는 가능합니다. 단, 예약실 전화상담 필수입니다.",
     "-금요일2부~ 주말 2인플레이 불가 안내"
    ],
-   "value": "2인 플레이는 안 돼요",
+   "value": "예약실에 전화하면 2인 플레이가 가능해요. 금요일 2부부터 주말은 어려워요",
    "source_url": "https://www.kakao.golf/golf/352",
    "source_type": "public_info(kakao_golf)",
    "confidence": "high",
-   "value_from": "supplement_2026-11-29",
-   "checked_at": "2026-11-29"
+   "value_from": "daily_2026-11-30",
+   "checked_at": "2026-11-30"
   },
   "three_player": {
    "value": null,
@@ -891,7 +893,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T10:35:00+09:00",
+  "collected_at": "2026-11-30T05:20:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 11월 그린피 안내, 2027 파인비치 LPGA Experience Package(1/1~1/31)\n• 2026 BMW 레이디스 챔피언십 개최 및 셔틀버스 안내가 있어요\n• 2026 LPGA Experience Package 12월분(12/1~12/31) 판매하고 있어요",
   "course_notes": null,
   "alert": null,
@@ -1005,7 +1007,7 @@
      "value": "No-caddy rounds offered"
     },
     "two_player": {
-     "value": "2-player play is not allowed"
+     "value": "Two-player rounds are available if you call the reservation desk; Friday afternoon (second round) through the weekend are not."
     },
     "cart_type": {
      "value": "Limousine cart fee 40,000 won per player (advance booking required)"
@@ -1139,7 +1141,7 @@
      "value": "セルフプレーを実施"
     },
     "two_player": {
-     "value": "2名プレーはできません"
+     "value": "予約室に電話すれば2名プレーが可能です。金曜2部から週末はできません。"
     },
     "cart_type": {
      "value": "リムジンカート代1名40,000ウォン（事前予約制/予約必須）"

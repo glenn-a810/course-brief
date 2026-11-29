@@ -57,7 +57,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T11:30:00+09:00",
+  "normalized_at": "2026-11-30T05:42:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -69,7 +69,8 @@
   "user_supplement_batch3_2026_11_27": "2차(일반 사용자 자료) 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
  },
  "master": {
   "course_id": "kr-golf-0466",
@@ -192,7 +193,7 @@
    "none": true,
    "text": "없음(전면 셀프·노캐디)"
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=609",
   "note": null,
   "sources": [
@@ -208,16 +209,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 136000,
+   "weekend_min": 184000,
    "part1": "12.8만 ~ 22.4만",
    "part2": "12.6만 ~ 22.4만",
-   "source": "확인된 부킹 시세 없음",
+   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%B9%84%EB%B0%9C%EB%94%94%ED%8C%8C%ED%81%AC",
-   "note": "마운틴 코스는 공개 부킹 목록에 따로 올라오지 않아 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-29"
+   "note": "티픽골프장에 11/24 관측치로 표시된 최저가예요. 오늘 새 관측은 아직 없어요.",
+   "checked_at": "2026-11-30"
   }
  },
  "cancel": {
@@ -544,7 +545,7 @@
    "https://greenfeeguide.co.kr/course/gc-0226/",
    "https://todaygolfgo.com/regions/gangwon/"
   ],
-  "collected_at": "2026-11-29T10:35:00+09:00"
+  "collected_at": "2026-11-30T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -605,8 +606,8 @@
      "text": "None (front self, no caddy)"
     },
     "market": {
-     "source": "No booking price found",
-     "note": "The mountain course is not listed separately in public booking lists, so we could not confirm a market price."
+     "source": "Teepick Golf and public booking channels (observed transactions)",
+     "note": "This is the lowest price Teepick Golf shows, observed on Nov 24. No fresh observation has come in today yet."
     }
    },
    "cancel": {
@@ -732,8 +733,8 @@
      "text": "なし（前面セルフ・ノーキャディ）"
     },
     "market": {
-     "source": "予約相場なし",
-     "note": "マウンテンコースは公開予約リストに別掲されないため、相場を確認できませんでした。"
+     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
+     "note": "ティーピックゴルフに11月24日の観測値として表示されている最低価格です。今日の新しい観測はまだありません。"
     }
    },
    "cancel": {
