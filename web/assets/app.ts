@@ -2075,7 +2075,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const rentalRows: Array<[string, unknown]> = [
     [t("rental.available"), rt.available], [t("rental.fullSet"), rt.full_set != null ? won(rt.full_set) : null],
     [t("rental.feeText"), rt.fee_text], [t("rental.brand"), rt.brand], [t("rental.leftHanded"), rt.left_handed],
-    [t("rental.shoes"), rt.shoes], [t("rental.nineHole"), rt.nine_hole], [t("rental.rangeFinder"), rt.range_finder],
+    [t("rental.shoes"), typeof rt.shoes === "number" ? won(rt.shoes) : rt.shoes], [t("rental.nineHole"), rt.nine_hole], [t("rental.rangeFinder"), rt.range_finder],
     [t("rental.reservation"), rt.reservation],
   ];
   const rentalTiles = rentalRows.map(([label, v]) => {
