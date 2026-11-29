@@ -665,6 +665,11 @@ async function main() {
   const hashed = await hashAssets();
   // 3) 데이터
   await cp(dataDir, path.join(dist, "data/v29"), { recursive: true });
+  // 분석용 이력(매일 쌓이는 날씨·관측최저가 JSON)은 사이트가 쓰지 않으므로 배포본에서 뺀다.
+  // 리포에는 남기고(git 추적) dist 에만 복사하지 않는다.
+  for (const analysis of ["weather_history", "market_price_history"]) {
+    await rm(path.join(dist, "data/v29", analysis), { recursive: true, force: true });
+  }
 
   const builtAt = new Date().toISOString();
   const details = await loadDetails(idx.courses);

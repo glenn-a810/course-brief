@@ -23,6 +23,8 @@ data/v29/
 ├── sido.json               시도 코드·건수 (17개)
 ├── rental_providers.json   클럽 렌탈·딜리버리 업체 8곳
 ├── price_history.json      그린피 스냅샷 이력(L2) — 값이 바뀐 날만 기록
+├── weather_history/YYYY-MM.json      일일 날씨 이력(L3) — 날짜·구장별 관측(어제)·예보(오늘)
+├── market_price_history/YYYY-MM.json 일일 관측최저가 이력(L3) — 날씨와 같은 날짜·구장 키로 조인
 ├── rental_deliveries.md    렌탈 시장 조사 원문
 └── schema.md               이 문서
 ```
@@ -311,7 +313,68 @@ data/v29/
 
 ---
 
-## 8. 검색
+## 8. 일일 날씨 이력 (`weather_history/YYYY-MM.json`, L3)
+
+```jsonc
+{
+  "dataset": {
+    "schema": "coursebrief/weather-history-1",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-29T12:35:37+09:00",
+    "source": { "api": "open-meteo.com/v1/forecast", "request": "timezone=Asia/Seoul&past_days=2&forecast_days=1" },
+    "rule": "observed-wins",
+    "units": { "temp_max": "°C", "precip_mm": "mm (그날 누적)", "…": "…" },
+    "counts": { "days": 2, "courses": 539, "records": 1078, "by_day": { "2026-11-28": 539, "2026-11-29": 539 } }
+  },
+  "days": {
+    "2026-11-28": {
+      "kr-golf-0001": { "weather_code": 3, "temp_max": 8.1, "temp_min": 1.3, "precip_mm": 0.0,
+                        "precip_prob_max": 4, "wind_max_kmh": 22.5,
+                        "sunrise": "07:25", "sunset": "17:15", "kind": "observed" }
+    },
+    "2026-11-29": { "kr-golf-0001": { "…": "…", "kind": "forecast" } }
+  }
+}
+```
+
+- 단위: 날짜 → 구장 `id` → 그날 값. **`price_history.json`·`market_price_history` 와 `id` · 날짜로 그대로 조인**합니다.
+- 그날의 지난 날짜는 **관측·재분석 확정치(`kind: "observed"`)**, 당일은 **예보치(`kind: "forecast"`)** 입니다. 어제 남긴 예보치는 다음 실행에서 확정치로 바뀝니다.
+- 이미 `observed` 인 칸은 덮어쓰지 않습니다(멱등). 같은 날 다시 돌리면 오늘의 예보만 새 값으로 갱신됩니다.
+- 좌표가 있는 구장 전부(**539곳**)를 남깁니다. 좌표가 없는 1곳(미착공)은 빠집니다.
+- 출처: Open-Meteo 무료 Forecast API(비상업 이용 조건). 50곳씩 묶어 호출하고 429·5xx 는 지수 백오프로 재시도합니다.
+- 값이 없는 항목은 `null` 입니다.
+- 갱신: `npm run data:weather` (`scripts/record_weather_snapshot.py`, `--date`/`--dry-run`/`--batch-size` 지원).
+- 배포본(`dist/`)에는 복사하지 않습니다(사이트가 쓰지 않는 분석용 이력).
+
+---
+
+## 9. 일일 관측최저가 이력 (`market_price_history/YYYY-MM.json`, L3)
+
+```jsonc
+{
+  "dataset": {
+    "schema": "coursebrief/market-price-history-1",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29T12:38:37+09:00",
+    "counts": { "days": 1, "courses": 278, "records": 278, "by_day": { "2026-11-29": 278 } }
+  },
+  "days": {
+    "2026-11-29": {
+      "kr-golf-0001": { "weekday": 120000, "weekend": 190000,
+                        "source": "티픽골프장(실거래 관측)", "checked_at": "2026-11-27" }
+    }
+  }
+}
+```
+
+- 값은 상세 `fee.market` 의 실거래 관측 최저가(`weekday_min` → `weekday`, `weekend_min` → `weekend`)입니다. `fee.market` 이 없으면 `fee.weekday_basis`/`weekend_basis` 가 `market` 인 요금, 그것도 없으면 `index.json` 의 `green_fee.basis == "market"` 값을 시드로 씁니다.
+- **값이 바뀌지 않아도 매일 남깁니다** — 날씨와 날짜로 맞물려 봐야 하므로 `price_history.json`(값이 바뀐 날만)과 규칙이 다릅니다.
+- 그날 관측최저가가 없는 구장은 그날 기록하지 않습니다(2026-11-29 기준 278곳).
+- 갱신: `npm run data:market` (`scripts/record_market_snapshot.py`, `--date`/`--dry-run` 지원). 배포본에는 복사하지 않습니다.
+
+---
+
+## 10. 검색
 
 ### 정적 검색 (기본, 0원)
 
@@ -334,11 +397,14 @@ ES 가 응답하지 않으면 자동으로 정적 검색으로 되돌아갑니�
 
 ---
 
-## 9. 갱신·검증
+## 11. 갱신·검증
 
 ```bash
 npm run data:build   # data/source/golf_courses_all_v29.json → data/v29/* 재생성
 npm run data:check   # 12키 무결성·개수·금지 문자열·인덱스 300KB 이하 검증
+npm run data:snapshot # 그린피 스냅샷(price_history.json, 값이 바뀐 날만)
+npm run data:weather # 일일 날씨 이력(어제 관측 + 오늘 예보, 539곳)
+npm run data:market  # 일일 관측최저가 이력(날씨와 같은 날짜·구장 키)
 npm run typecheck    # TypeScript(웹·Pages Functions) 타입 검사
 npm run build        # typecheck 후 dist/ 생성 (웹 번들 + 데이터)
 npm run verify       # 빌드 산출물 검증
@@ -346,14 +412,14 @@ npm run verify       # 빌드 산출물 검증
 
 갱신 주기 권고: 요금·공지는 **월 1회**, 상태(폐업·개칭)는 **분기 1회**, KGA 레이팅은 **반기 1회**.
 
-## 10. 한계
+## 12. 한계
 
 - 문체부 원본은 2024-12-31 기준이라 신규·폐업 골프장이 반영되지 않을 수 있습니다(상태는 별도 조사로 보정).
 - KGA 레이팅은 회원사 중심 276개 골프장만 존재하며, 9홀 단독 코스는 "핸디캡 산정 불가"로 등록된 경우가 있습니다.
 - 공지 본문이 이미지인 골프장이 많아 제목·날짜만 수집된 경우가 있습니다.
 - 좌표 정밀도는 `master.geo_confidence`(high/medium/low)로 구분되며, 건설 예정지는 주소 지오코딩 오차가 있습니다.
 
-## 11. 공개 배포 처리
+## 13. 공개 배포 처리
 
 이 저장소는 공개 저장소입니다. 분할 과정에서 다음을 제거·치환했습니다.
 
