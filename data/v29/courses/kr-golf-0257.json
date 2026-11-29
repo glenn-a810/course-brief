@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -65,7 +65,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 5개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0257",
@@ -192,7 +192,7 @@
    "none": false,
    "note": "야간 캐디피 하우스캐디 1·2부 150,000원 · 3부(야간) 160,000원"
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://daeyoungcc.co.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -207,7 +207,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 59000,
@@ -217,8 +217,8 @@
   }
  },
  "cancel": {
-  "cancel_policy": "평일 3일 전 · 주말 4일 전까지(이용약관 기준)",
-  "open_cycle": "예약은 7주 전 해당 요일 09시 오픈, 홈페이지·모바일·전화",
+  "cancel_policy": "평일 3일 전, 주말 4일 전까지 취소하면 위약금이 없어요.",
+  "open_cycle": "7주 전 해당 요일 9시에 오픈해요. 홈페이지·모바일·전화로 예약해요.",
   "notes": null,
   "evidence": [
    "위약 없이 취소 평일 3일 전 · 주말 4일 전까지(이용약관 기준)"
@@ -231,48 +231,7 @@
     "checked_at": "2026-11-27",
     "source_type": "third_party"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 3일 전 · 주말 4일 전까지",
-    "평일 3일 전 · 주말 4일 전까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 7,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "7주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약은 7주 전 해당 요일 09시 오픈, 홈페이지·모바일·전화"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -284,7 +243,7 @@
    "evidence": []
   },
   "three_player": {
-   "value": "팀당 월~목 6만·금~일 9만 원 추가",
+   "value": "3인으로 플레이하면 팀당 월~목 6만 원, 금~일 9만 원을 더 내요.",
    "evidence": [
     "3인 플레이 팀당 월~목 6만·금~일 9만 원 추가"
    ],
@@ -298,11 +257,15 @@
    "evidence": []
   },
   "marshal_caddie": {
-   "value": null,
-   "evidence": []
+   "value": "마샬 캐디를 운영해요",
+   "evidence": [
+    "[마샬(시니어)캐디 안내]"
+   ],
+   "source_url": "https://www.kakao.golf/golf/224",
+   "checked_at": "2026-11-29"
   },
   "cart_type": {
-   "value": "리무진카트 160,000원",
+   "value": "리무진 카트를 운영해요. 160,000원이에요.",
    "evidence": [
     "리무진·특수 카트: 리무진카트 160,000원"
    ],
@@ -320,7 +283,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "일부 매트 티박스",
+   "value": "일부 홀에 매트 티박스가 있어요.",
    "evidence": [
     "비용 부담 없이 자주 라운드하려는 골퍼에게 알맞고, 티박스 매트와 잔디 컨디션에 민감한 골퍼에게는 호불호가 갈립니다."
    ],
@@ -331,8 +294,12 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": null,
-   "evidence": []
+   "value": "키오스크로 체크인해요",
+   "evidence": [
+    "골프장 키오스크를 통한 셀프체크인을 진행 중으로,"
+   ],
+   "source_url": "https://www.kakao.golf/golf/224",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "value": null,
@@ -361,7 +328,7 @@
    "evidence": []
   },
   "food": {
-   "value": "카페·라운지",
+   "value": "카페와 라운지가 있어요.",
    "evidence": [
     "카페·라운지"
    ],
@@ -379,15 +346,15 @@
    "evidence": []
   },
   "lodging": {
-   "value": "호텔 더베이스(충주 호암지 인접)",
+   "value": "호텔 더베이스에서 묵을 수 있어요. 충주 호암지에 인접해 있어요.",
    "evidence": []
   },
   "other": {
-   "value": "대영베이스·대영힐스·모카·알프스대영·보령베이스 패밀리",
+   "value": "대영베이스 패밀리로 모카·대영베이스·대영힐스·알프스대영·보령베이스가 있어요.",
    "evidence": []
   },
   "night": {
-   "value": "3부(야간) 운영 — 3부 캐디피 160,000원",
+   "value": "3부 야간 라운드를 운영해요. 3부 캐디피는 160,000원이에요.",
    "evidence": []
   },
   "closed_days": {
@@ -401,9 +368,9 @@
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "빌릴 수 있어요",
   "full_set": 25000,
-  "fee_text": "25,000~50,000원 · 세트 종류별 · 18홀",
+  "fee_text": "세트 종류에 따라 25,000~50,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -414,8 +381,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -504,7 +471,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -522,7 +489,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.36,
   "facility": 0.4,
   "briefing": 0.25,
   "rental": 1.0

@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -32,7 +32,7 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0367",
@@ -153,7 +153,7 @@
    "text": "140,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0398/",
   "note": null,
   "sources": [
@@ -163,7 +163,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 161000,
    "weekend_min": null,
@@ -177,50 +177,7 @@
   "open_cycle": "• 1부: 28일 전 09시~경기일 전일 21시에 예약해요\n• 2·3부: 28일 전 09시~당일 14시예요(당일 예약은 2·3부만 가능해요)",
   "notes": "정기 휴장일은 없어요. 지역주민 할인도 있어요. 중복예약으로 당일 노쇼하면 위약금을 낼 때까지 당일 라운드가 안 돼요",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "정상 취소: 평일 3일 전·주말 4일 전 17:00까지예요",
-    "정상 취소: 평일 3일 전·주말 4일 전 17:00까지예요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 28,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "28일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 1부: 28일 전 09시~경기일 전일 21시에 예약해요\n• 2·3부: 28일 전 09시~당일 14시예요(당일 예약은 2·3부만 가능해요)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -337,8 +294,13 @@
    "value_from": "final_pass_2026-11-27(greenfee guide tables)"
   },
   "night": {
-   "value": null,
-   "evidence": []
+   "value": "야간 라운드를 운영해요",
+   "evidence": [
+    "8/30(금) 2부,3부는 카카오골프 예약어플을 통하여 예약이 가능합니다."
+   ],
+   "source_url": "http://www.diamondcc.co.kr/Reservation/Reservation.aspx",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "closed_days": {
    "value": "없어요",
@@ -366,8 +328,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -464,7 +426,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:33:21+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -483,7 +445,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.43,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25
  }

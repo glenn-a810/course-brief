@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조"
+  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0162",
@@ -491,11 +492,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 125000,
    "weekend_min": 160000,
@@ -511,11 +512,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "예약일 7일 전(예약일 미포함) 17:00까지 위약 없이 취소\n• 4~6일 전 취소: 1개월 예약정지\n• 주말·공휴일 2~3일 전: 2개월 정지 또는 팀별 이용요금 10%\n• 평일 1~2일 전: 3개월 정지 또는 20%\n• 당일 미내장·당일 취소: 영구 예약정지 또는 30%",
+   "value": "예약일을 빼고 7일 전 17시까지는 위약금 없이 취소할 수 있어요.\n• 4~6일 전 취소는 1개월 예약정지예요\n• 주말·공휴일 2~3일 전은 2개월 정지나 팀 이용요금 10%예요\n• 평일 1~2일 전은 3개월 정지나 20%예요\n• 당일 미내장이나 당일 취소는 영구 예약정지나 30%예요",
    "source": "공식 홈페이지",
    "url": "https://www.jayurocc.com/View?ID=guide05"
   },
-  "open_cycle": "• 인터넷 예약: 3주 전 해당 요일 오전 10시 오픈, 하루 전 24시까지\n• 전화 예약: 2주 전 해당 요일 오전 10시부터 접수, 하루 전 오후 6시까지",
+  "open_cycle": "• 인터넷은 3주 전 해당 요일 오전 10시에 오픈하고 하루 전 24시까지예요\n• 전화는 2주 전 해당 요일 오전 10시부터 접수하고 하루 전 오후 6시까지예요",
   "notes": null,
   "evidence": [
    "모바일에서 로그인 후 간편하게 예약 / 변경 / 취소가 가능합니다.",
@@ -524,97 +525,11 @@
   ],
   "weather_evidence": [
    "우천 예보만으로는 취소 불가(현장 기준), 기상악화 취소 시 위약 미적용"
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 7,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 1,
-     "to_days": 2,
-     "pct": 20.0,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "평일 1~2일 전: 3개월 정지 또는 20%"
-    },
-    {
-     "day": "weekend",
-     "from_days": 2,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "주말·공휴일 2~3일 전: 2개월 정지 또는 팀별 이용요금 10%"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 6,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "4~6일 전 취소: 1개월 예약정지"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일 7일 전 17:00까지 위약 없이 취소"
-   ],
-   "penalty_text": [
-    "4~6일 전 취소: 1개월 예약정지",
-    "주말·공휴일 2~3일 전: 2개월 정지 또는 팀별 이용요금 10%",
-    "평일 1~2일 전: 3개월 정지 또는 20%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "3주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "2주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "• 인터넷 예약: 3주 전 해당 요일 오전 10시 오픈, 하루 전 24시까지\n• 전화 예약: 2주 전 해당 요일 오전 10시부터 접수, 하루 전 오후 6시까지"
-  },
-  "weather_summary": [
-   "우천 예보만으로는 취소 불가(현장 기준), 기상악화 취소 시 위약 미적용"
   ]
  },
  "ops": {
   "nocaddie": {
-   "value": "라운드 운영(약관에 규정)",
+   "value": "약관에 정한 대로 노캐디 라운드를 운영해요.",
    "evidence": [
     "제 17조 노캐디 라운드 이용 안내"
    ],
@@ -628,7 +543,7 @@
    "value": null
   },
   "three_player": {
-   "value": "3인 가능(3.5인 그린피 적용)",
+   "value": "3인 플레이도 할 수 있어요. 3.5인 그린피를 적용해요.",
    "evidence": [
     "주중/주말 3인 내장시 \"3.5인 그린피 적용\""
    ],
@@ -646,7 +561,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "카트 1팀 기준 운영",
+   "value": "카트는 한 팀 기준으로 운영해요.",
    "evidence": [
     "캐디피 및 카트 사용료 (1팀 기준)"
    ],
@@ -667,7 +582,7 @@
    "evidence": [
     "파3홀이지만 잔디에서 티샷한다. 매트가 없다는 것이 좋았다. ... 통일코스 9번홀. 매트티가 드디어 나타났다."
    ],
-   "value": "대부분 잔디, 일부 홀 매트 티 운영",
+   "value": "대부분 잔디이고, 일부 홀만 매트 티로 운영해요.",
    "source_url": "https://blog.naver.com/jupiterhsm/224252796719",
    "source_type": "blog",
    "confidence": "medium",
@@ -675,7 +590,7 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": "예약 1시간 전 도착",
+   "value": "예약 시간 1시간 전까지 도착해야 해요.",
    "evidence": [
     "예약 한시간 전에 도착"
    ],
@@ -693,7 +608,7 @@
    "value": null
   },
   "dress": {
-   "value": "청바지·트레이닝복·노출 심한 복장 입장 불가",
+   "value": "청바지·트레이닝복·노출이 심한 복장으로는 입장할 수 없어요.",
    "evidence": [
     "통상적인 골프웨어가 아닌 청바지나 트레이닝복 및 노출이 심한 복장은 입장이 불가하오니 유의 바랍니다."
    ],
@@ -706,7 +621,7 @@
    "evidence": [
     "티오프 (Tee-off) : 7분 간격으로 진행 하고 있으며, 라운드 소요시간은 18홀 기준 4시간 30분~5시간 입니다."
    ],
-   "value": "라운드 소요 4시간 30분",
+   "value": "라운드에 약 4시간 30분 걸려요.",
    "source_url": "https://www.jayurocc.com/View?ID=guide01",
    "confidence": "medium",
    "source_type": "official_site",
@@ -732,7 +647,7 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": "락커·샤워실 등 클럽하우스 시설",
+   "value": "락카·샤워실 등 클럽하우스 시설을 쓸 수 있어요.",
    "evidence": [
     "락커, 샤워실 등 클럽하우스 시설 이용"
    ],
@@ -750,7 +665,7 @@
    "evidence": []
   },
   "night": {
-   "value": "후반 4개홀 조명 설치, 22시까지 운영",
+   "value": "후반 4개 홀에 조명을 설치해 22시까지 야간 라운드를 운영해요.",
    "evidence": [
     "조명이 후반 4개홀에 설치되어 있는 바 22시까지로 정합니다"
    ],
@@ -796,8 +711,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -975,7 +890,7 @@
    "url": "https://teepickgolf.com/course/%EC%9E%90%EC%9C%A0%EB%A1%9Ccc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:54+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

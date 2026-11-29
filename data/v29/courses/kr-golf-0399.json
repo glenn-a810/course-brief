@@ -90,7 +90,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -99,7 +99,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 요금 확인일·출처 기록 갱신(값 변경 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0399",
@@ -209,7 +209,7 @@
    "text": "150,000원/팀 / 드라이빙캐디 90,000원",
    "none": false
   },
-  "as_of": "2026-11 공식 요금안내 기준",
+  "as_of": "2026-11-29",
   "source_url": "https://www.haevichi.com/ccjeju/ko/club-guide/booking-guide",
   "note": null,
   "sources": [
@@ -226,7 +226,7 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 140000,
    "weekend_min": 180000,
@@ -240,56 +240,7 @@
   "open_cycle": "비회원 2개월 전 둘째 주 화요일 오픈(휴일이면 다음 날). 회원 13주 전 수요일",
   "notes": "티오프 30분 전 도착·본인 등록",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    }
-   },
-   "penalty": [
-    {
-     "day": "weekend",
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "주말·공휴일은 3일 전부터 위약 수수료가 붙어요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중 내장은 3일 전까지 취소할 수 있고"
-   ],
-   "penalty_text": [
-    "주말·공휴일은 3일 전부터 위약 수수료가 붙어요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "month",
-     "before": 2,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "2개월 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "비회원 2개월 전 둘째 주 화요일 오픈(휴일이면 다음 날). 회원 13주 전 수요일"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -406,8 +357,8 @@
   "nearby_delivery": {
    "region": "제주",
    "sido": "제주특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -532,7 +483,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T09:35:01+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

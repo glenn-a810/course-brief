@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0225",
@@ -120,11 +120,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -152,7 +152,7 @@
    "evidence": [
     "진행방식 : 노캐디 셀프 라운드 또는 카트 운영 방식으로"
    ],
-   "value": "셀프 라운드 또는 카트 운영",
+   "value": "셀프 라운드나 카트 라운드 중에서 고를 수 있어요.",
    "source_url": "https://blog.naver.com/seo-juni/224384696050",
    "source_type": "blog",
    "confidence": "medium",
@@ -164,7 +164,7 @@
    "value": null
   },
   "three_player": {
-   "value": "• 4인 플레이 원칙, 조인 거부 불가\n• 조인예약은 2명 예약\n• 3인 예약 시 1인 조인 가능\n• 1인은 당일 전화예약 가능(2026년 9·10월 요금안내)",
+   "value": "4인 플레이가 원칙이고 조인을 거부할 수 없어요.\n• 조인 예약은 2명부터 받아요\n• 3인 예약 시 1인 조인이 가능해요\n• 1인은 당일 전화로 예약할 수 있어요",
    "evidence": [
     "팀 구성: 4인 플레이 원칙, 조인 거부 불가. 조인예약은 2명 예약. 3인 예약 시 1인 조인 가능, 1인은 당일 전화예약 가능(2026년 9·10월 요금안내)."
    ],
@@ -198,7 +198,7 @@
    "evidence": [
     "다만 티박스는 전부 매트 였는데 ... ✔️ 티박스는 매트"
    ],
-   "value": "전 홀 매트 티박스",
+   "value": "전 홀 매트 티박스를 운영해요.",
    "source_url": "https://blog.naver.com/228mm/224394594680",
    "source_type": "blog",
    "confidence": "medium",
@@ -219,7 +219,7 @@
     "웰빙 라비돌호텔 사우나는 피로에 지친 고객님들에게 여유와 활력을 찾아드리는 휴식 공간 입니다.",
     "수영장·스파·찜질·피트니스 — 라비돌호텔 시설(사우나·실내수영장·헬스장)"
    ],
-   "value": "수영장·스파·찜질·피트니스 — 라비돌호텔 시설(사우나·실내수영장·헬스장)",
+   "value": "라비돌호텔 시설로 수영장·스파·찜질·피트니스·사우나·실내수영장·헬스장을 쓸 수 있어요.",
    "value_previous": null,
    "source_url": "https://www.laviedor.com/facilities01.asp",
    "confidence": "high",
@@ -242,7 +242,7 @@
    "evidence": [
     "약 10만 평 부지에 40타석 연습장과 클럽하우스, 객실 241실 규모의 숙박시설을 함께 갖춘 복합 휴양지입니다."
    ],
-   "value": "40타석",
+   "value": "40타석 연습장을 운영해요.",
    "source_url": "https://teepickgolf.com/course/라비돌cc",
    "source_type": "teepick",
    "confidence": "low",
@@ -259,7 +259,7 @@
     "라비돌 BISTRO 창너머 야외 가든 풍경과 서구식의 심플한 인테리어가 조화를 이루는 Bistro에서는 여유로운 조식 뷔페를 제공합니다.",
     "→ 월드마트 → 공단식당입구 → 수원과학대학"
    ],
-   "value": "운영",
+   "value": "식당을 운영해요.",
    "source_url": "https://www.laviedor.com/silver6.asp",
    "confidence": "low",
    "source_type": "official_site",
@@ -275,7 +275,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "라비돌 호텔",
+   "value": "라비돌 호텔에서 묵을 수 있어요.",
    "evidence": [
     "라비돌 호텔"
    ],
@@ -287,7 +287,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "other": {
-   "value": "피트니스 · 수영장 · 스파·찜질",
+   "value": "피트니스, 수영장, 스파·찜질 시설이 있어요.",
    "evidence": [
     "수영장·스파·찜질·피트니스 — 라비돌호텔 시설(사우나·실내수영장·헬스장)"
    ],
@@ -314,7 +314,7 @@
     "배차간격 45분 위치 : 수원역 AK플라자 앞 (03-022) 노선 : 수원역 AK플라자 → 기안동 입구 → 기안중 → 수원대학교 → 그린피아호텔 → 남산공단입구 → 수원과학대학 병점역 병점역 35-1번 (오산시 부광운수 마을버스) ·",
     "제목 : 2025 셔틀버스 운행안내 이름 : 라비돌 조회 : 7851 셔틀버스운행안내"
    ],
-   "value": "셔틀버스 운행(공지 안내)",
+   "value": "셔틀버스를 운행해요",
    "source_url": "https://www.laviedor.com/community/event/content.asp?idx=134&GotoPage=1",
    "source_type": "official_site",
    "confidence": "medium",
@@ -347,8 +347,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -411,7 +411,7 @@
    "url": "https://teepickgolf.com/course/%EB%9D%BC%EB%B9%84%EB%8F%8CCC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "2~3인으로 예약하면 현장에서 조인이 생길 수 있어요(조인을 거부하면 4인 요금)\n• 예약한 인원은 현장에서 바꿀 수 없어요\n• 이벤트 상품은 18홀을 마쳐야 적용돼요",
   "course_notes": null,
   "alert": null,

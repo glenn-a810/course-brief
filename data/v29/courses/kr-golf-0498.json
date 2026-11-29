@@ -8,14 +8,14 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0498",
@@ -168,7 +168,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0418/",
    "none": false
   },
-  "as_of": "2026-10-06",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -182,7 +182,7 @@
     "checked_at": "2026-10-06"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "official_green_evidence": [
    "② 9홀 추가 이용 시 18홀의 입장료(그린피&카트피 및 보조원 봉사료 포함)의 50%를 적용합니다."
   ],
@@ -215,51 +215,6 @@
   ],
   "weather_evidence": [
    "② 클럽의 사정에 따라 정기 또는 임시로 휴장 할 수 있습니다.(단, 천재지변 또는 악천후 같은 경우에는 티오프 2시간 전에 통보 할 수 있습니다.) ③ 당 클럽이 정한 이용시간과 개장일 이외에는 이용할 수 없습니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "4일 전 17:00까지 취소해야 위약 없어요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "수",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 수요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "주중·주말 모두 해당주 3주 전 수요일 09:00 예약 오픈"
-  },
-  "weather_summary": [
-   "② 클럽의 사정에 따라 정기 또는 임시로 휴장 할 수 있어요.(단, 천재지변 또는 악천후 같은 경우에는 티오프 2시간 전에 통보 할 수 있어요.) ③ 당 클럽이 정한 이용시간과 개장일 이외에는 이용할 수 없어요."
   ]
  },
  "ops": {
@@ -329,9 +284,13 @@
   },
   "dress": {
    "evidence": [
-    "당 클럽이 정한 복장 및 용모를 위반하였을 때 -반바지, 청바지, 카라 없는 상의 노출이 심한 복장 등 -입욕 시 신체의 전신문신으로 인하여 다른 내장객에게 위화감을 초래할 때 7."
+    "반바지·청바지·칼라 없는 상의·노출이 심한 옷은 복장 규정 위반"
    ],
-   "value": null
+   "value": "반바지·청바지·칼라 없는 상의·노출이 심한 옷은 복장 규정 위반 규정이에요",
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0418/",
+   "source_type": "greenfee_guide",
+   "confidence": "medium",
+   "checked_at": "2026-11-29"
   },
   "pace": {
    "evidence": [],
@@ -422,8 +381,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전북특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -624,7 +583,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T06:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 이용요금표가 게시됐어요(2026-11-27).",
   "course_notes": null,
   "alert": null,
@@ -659,7 +618,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.0,
+  "ops": 0.07,
   "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25

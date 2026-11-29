@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0044",
@@ -238,7 +238,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0466/",
    "none": false
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -248,7 +248,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": 156000.0,
@@ -324,34 +324,19 @@
   "weather_evidence": [
    "입장요금안내 ※카트비 별도 구 분 정상요금 주중 1부 155,000 2부 155,000 주말/공휴일 175,000 ※1팀 4인기준 1인그린피 카트 대여료 ※ 카트대여료 : 대당 10만원(8/9~시행)(4인티업 기준) ※ 5인플레이는 예약실로 사전문의 9홀 추가 요금 ※ 카트비 별도 구 분 정상요금 주중 91,000 주말/공휴일 101,000 ※ 1팀 4인기준 1인그린피 ※ 카트비:팀당 50,000원(8/9~시행)(4인티업 기준) ※갤러리 입장불가 ※기상악화로 인한 구분정산시 정상그린피에서 적용됩니다.",
    "필드매니저 요금 구 분 1캐디 18홀 150,000 9홀 80,000 ※ 기상악화로 인한 플레이 중단시 구분정산합니다."
-  ],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 57,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "57일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "비회원은 57일 전부터예요(회원은 60일 전)"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "■노캐디 안내"
+   ],
+   "value": "노캐디 라운드를 운영해요",
+   "source_url": "https://www.kakao.golf/golf/320",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "evidence": [
@@ -366,8 +351,15 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인은 4인 요금으로 내장해요",
+   "evidence": [
+    "- '4인 필수' 상품은 3인 내장 시에도 '4인 요금'이 적용됩니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/320",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -509,8 +501,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -601,7 +593,7 @@
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%88%9C%EC%97%98%EB%A6%AC%EC%B2%B4(%EA%B5%AC.%EB%82%A8%EA%B4%91%EC%A3%BC)"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -630,7 +622,7 @@
   "basic": 1.0,
   "course": 0.2,
   "fee": 1.0,
-  "ops": 0.07,
+  "ops": 0.21,
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 1.0

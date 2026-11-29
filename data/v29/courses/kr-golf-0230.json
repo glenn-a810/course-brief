@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0230",
@@ -124,7 +124,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0044/"
   },
-  "as_of": "2026-10-05",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -134,7 +134,7 @@
     "checked_at": "2026-10-05"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 100000,
@@ -147,38 +147,17 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "위약 없이 취소: 평일 3일 전 · 주말 4일 전 17:00까지 / 기한 경과 시 위약금·예약 제한 적용",
+   "value": "평일 3일 전, 주말 4일 전 17시까지 취소하면 위약금이 없어요. 기한이 지나면 위약금과 예약 제한이 적용돼요.",
    "source": "그린피가이드(공식 안내 인용)",
    "url": "https://greenfeeguide.com/course/gc-0044/"
   },
   "open_cycle": null,
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "“위약 취소는 주말이나 공휴일인 이용예정일로부터 4일전까지, 평일인 이용예정일로부터 3일전까지 예약취소 접수가 가능하고 이를 위반할 시에는 위약으로 간주합니다. / - 취소 접수 가능 시간 - 주말이나 공휴일인 이용예정일로부터 4일전 오후 17시 까지 - 평일인 이용예정일로부터 3일전 오후 17시 까지”",
    "골프장 공식 홈페이지 안내(비회원 예약 기준) · 2026.11.25 확인 ·"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "위약 없이 취소: 평일 3일 전 · 주말 4일 전 17:00까지 / 기한 경과 시 위약금·예약 제한 적용",
-    "위약 없이 취소: 평일 3일 전 · 주말 4일 전 17:00까지 / 기한 경과 시 위약금·예약 제한 적용"
-   ],
-   "penalty_text": []
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -223,7 +202,7 @@
    "evidence": [
     "모든 홀이 매트티샷이라 조금.. ㅋㅋ 티가 잘 안들어가요"
    ],
-   "value": "전 홀",
+   "value": "전 홀 매트 티박스를 운영해요.",
    "source_url": "https://blog.naver.com/dlsryd7/224483378810",
    "source_type": "blog",
    "confidence": "medium",
@@ -240,8 +219,12 @@
    }
   },
   "locker": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "과도한 문신은 출입이(락카 및 샤워)제한적이오니 이용에 착오없으시길 바랍니다."
+   ],
+   "value": "락카와 샤워실을 이용할 수 있어요. 다만 과도한 문신은 출입이 제한돼요",
+   "source_url": "https://www.kakao.golf/golf/100",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
    "evidence": [],
@@ -262,7 +245,7 @@
    "evidence": [
     "퍼팅 연습 그린·드라이빙 레인지"
    ],
-   "value": "드라이빙레인지 · 퍼팅연습그린",
+   "value": "드라이빙 레인지와 퍼팅 연습 그린이 있어요.",
    "source_url": "https://www.hwaseonggc.com/driving/intro.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -291,7 +274,7 @@
    "evidence": []
   },
   "other": {
-   "value": "퍼팅 연습 그린·드라이빙 레인지",
+   "value": "퍼팅 연습 그린과 드라이빙 레인지가 있어요.",
    "evidence": [
     "퍼팅 연습 그린·드라이빙 레인지"
    ],
@@ -339,8 +322,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -429,7 +412,7 @@
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%84%B1cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 상반기 요금을 안내해요\n• 매달 상·하반기로 나눠 요금을 공지하고, 2027년 연단체도 모집해요",
   "course_notes": null,
   "alert": null,
@@ -468,7 +451,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.07,
+  "ops": 0.14,
   "facility": 0.2,
   "briefing": 0.75,
   "rental": 0.25

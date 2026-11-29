@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0037",
@@ -419,11 +419,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": null
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": {
@@ -435,124 +435,7 @@
   "open_cycle": "4주 전 월요일 오전 10:00부터 예약을 열어요(주중·주말 시간대별)",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 10
-    },
-    "weekend": {
-     "days_before": 10
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 6,
-     "suspend_days": null,
-     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-    },
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 20%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 5,
-     "suspend_days": null,
-     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "위약금은 3일·2일 전 10%"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-    },
-    {
-     "day": null,
-     "from_days": 5,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-    },
-    {
-     "day": null,
-     "from_days": 6,
-     "to_days": 6,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "정상 취소: 10~7일 전"
-   ],
-   "penalty_text": [
-    "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월",
-    "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월",
-    "예약정지는 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월·2일 전 5개월·1일 전 6개월"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "10:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "4주 전 월요일 오전 10:00부터 예약을 열어요(주중·주말 시간대별)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -564,15 +447,15 @@
    "value": null
   },
   "three_player": {
-   "value": "3인 내장 시 추가요금이 있어요(현장 문의)",
+   "value": "3인 플레이가 가능하고 추가 요금이 붙어요",
    "evidence": [
-    "모든 티타임은 4인 필수이며, 3인 내장 시 추가요금 발생됩니다. (현장문의)"
+    "- 모든 티타임은 4인 필수이며, 3인 내장 시 추가요금 발생됩니다. (현장문의)"
    ],
    "source_url": "https://www.kakao.golf/golf/672",
-   "source_type": "public_booking(kakao_golf)",
-   "confidence": "medium",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
    "checked_at": "2026-11-29",
-   "value_from": "daily_2026-11-29(kakao_golf)"
+   "value_from": "supplement_2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -687,8 +570,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -749,7 +632,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-27T22:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "5인 플레이 VIP카트 예약을 진행하고, 아트 골프 카트를 운영해요",
   "course_notes": null,
   "alert": null,

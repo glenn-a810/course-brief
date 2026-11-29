@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0089",
@@ -285,7 +285,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.midasgolf.co.kr/Reservation/ReservPrice"
   },
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-29",
   "source_url": "https://www.midasgolf.co.kr/Reservation/ReservPrice",
   "note": "월별·시간대별 정상 그린피와 다를 수 있는 가이드 요금이에요",
   "sources": [
@@ -296,7 +296,7 @@
     "note": "18홀 그린피(1인) 주중 230,000원 / 주말·공휴일 290,000원, 카트료 100,000원(1팀), 캐디피 150,000원"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -323,91 +323,7 @@
    "1일 전 취소 [팀별 이용요금의 20% 위약금] 또는 [4개월 예약정지]",
    "예약 오픈 주기: 주중은 3주 전 월요일 오전 9시, 주말은 3주 전 금요일 오전 9시 일괄 오픈 (https://www.midasgolf.co.kr/Reservation/ReservInfo2?lgubun=113)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "1일 전: 20% 또는 4개월 예약정지"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "2일 전: 이용요금 10% 또는 3개월 예약정지"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "3일 전 취소: 위약이 없어요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "위약 없이 취소할 수 있어요: 주말·공휴일은 이용예정일 4일 전 17시",
-    "평일은 3일 전 17시까지"
-   ],
-   "penalty_text": [
-    "3일 전 취소: 위약이 없어요",
-    "2일 전: 이용요금 10% 또는 3개월 예약정지",
-    "1일 전: 20% 또는 4개월 예약정지"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 3,
-     "weekday": "금",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 금요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "주중은 3주 전 월요일 오전 9시, 주말은 3주 전 금요일 오전 9시에 한꺼번에 열어요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -634,8 +550,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -690,6 +606,16 @@
    "url": "https://www.midasgolf.co.kr/",
    "items": [
     {
+     "title": "마이다스 청평 회원 마이다스 이천 적용 그린피 안내",
+     "date": "2026-11-27",
+     "url": "https://www.midasgolf.co.kr/Board/BoardView?lgubun=109&board_idx=1&bd_main_seq=1799"
+    },
+    {
+     "title": "26년도 12월 요금안내",
+     "date": "2026-11-10",
+     "url": "https://www.midasgolf.co.kr/Board/BoardView?lgubun=113&board_idx=1&bd_main_seq=1796"
+    },
+    {
      "title": "26년 겨울 시즌 메뉴 안내",
      "date": null,
      "url": "https://www.midasgolf.co.kr/"
@@ -704,8 +630,8 @@
    "url": "https://teepickgolf.com/course/%EB%A7%88%EC%9D%B4%EB%8B%A4%EC%8A%A4%EB%B0%B8%EB%A6%AC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
-  "recent_notice_text": "겨울 시즌 메뉴 안내가 있어요(11/6~, 스타트하우스·대식당)",
+  "collected_at": "2026-11-29T10:35:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 청평 회원의 이천 적용 그린피를 안내했어요(2026-11-27 공지)\n• 2026년 12월 요금을 안내했어요(2026-11-10 공지)",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0217",
@@ -441,7 +441,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0107/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -451,7 +451,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -466,55 +466,15 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "개인팀 예약 취소는 라운드 4일 전 오후 5시까지 가능",
+   "value": "개인팀 예약은 라운드 4일 전 오후 5시까지 취소할 수 있어요.",
    "source": "공식 홈페이지",
    "url": "https://www.adoniscc.co.kr/intro/notice",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "라운드일 3주 전 같은 요일 오전 9시부터 예약 시작(정회원 우선, 17일 전 2차 접수)",
+  "open_cycle": "라운드일 3주 전 같은 요일 오전 9시부터 예약해요. 정회원이 먼저고, 17일 전에 2차 접수를 받아요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "개인팀 예약 취소는 라운드 4일 전 오후 5시까지 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "라운드일 3주 전 같은 요일 오전 9시부터 예약 시작(정회원 우선, 17일 전 2차 접수)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -540,7 +500,7 @@
    "evidence": []
   },
   "marshal_caddie": {
-   "value": "경기운영팀이 경기 진행과 캐디 교육·관리 담당",
+   "value": "경기운영팀이 경기 진행과 캐디 교육·관리를 맡아요.",
    "evidence": [
     "경기운영팀 경기 진행 플레이 중인 고객에 대한 서비스를 담당합니다. 전체 고객의 경기 진행을 원활하게 하여 고객 불편을 최소화하고, 캐디들을 교육·관리하여"
    ],
@@ -554,7 +514,7 @@
    "evidence": [
     "리무진 카트(팀당) 200,000원"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://www.adoniscc.co.kr/intro/guide",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -574,7 +534,7 @@
    "evidence": [
     "티샷이 매트는 당연없고 전부 잔디티석이고 디봇도 별로 없고"
    ],
-   "value": "매트 없이 전 홀 잔디 티샷",
+   "value": "매트 없이 전 홀 잔디에서 티샷해요.",
    "source_url": "https://blog.naver.com/gaeng9_/224413420739",
    "source_type": "blog",
    "confidence": "medium",
@@ -594,7 +554,7 @@
    "evidence": [
     "2. 락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금"
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "source_url": "https://www.adoniscc.co.kr/standard-terms",
    "confidence": "low",
    "source_type": "official_site",
@@ -609,7 +569,7 @@
    "evidence": [
     "복장 불량(반바지 라운드 불가) 내장 및 라운드 불가 주말 및 주중"
    ],
-   "value": "복장 불량(반바지) 시 라운드 불가",
+   "value": "반바지 등 복장이 불량하면 라운드할 수 없어요.",
    "source_url": "https://www.adoniscc.co.kr/intro/notice",
    "source_type": "official_site",
    "confidence": "medium",
@@ -622,7 +582,7 @@
   },
   "grass": null,
   "cart_limousine": {
-   "value": "리무진 카트(팀당) 200,000원",
+   "value": "리무진 카트는 팀당 200,000원이에요.",
    "evidence": [
     "리무진 카트(팀당) 200,000원"
    ],
@@ -656,7 +616,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "아도니스 호텔",
+   "value": "아도니스 호텔에서 묵을 수 있어요.",
    "evidence": [
     "아도니스 호텔"
    ],
@@ -680,7 +640,7 @@
     "2026년 영업 기간: — · 겨울 휴장 혹한기 동계휴장(일정은 홈페이지 공지)"
    ],
    "third_party": null,
-   "value": "겨울 휴장 혹한기 동계휴장(일정은 홈페이지 공지)",
+   "value": "혹한기 동계휴장이 있어요. 일정은 홈페이지 공지로 안내해요.",
    "source_url": "https://www.adoniscc.co.kr/standard-terms",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -703,7 +663,7 @@
  "rental": {
   "available": true,
   "full_set": 100000,
-  "fee_text": "80,000~100,000원 · 남성용, 브랜드별 · 18홀",
+  "fee_text": "브랜드에 따라 80,000~100,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -718,8 +678,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -782,7 +742,7 @@
    "url": "https://teepickgolf.com/course/%ED%8F%AC%EC%B2%9C%EC%95%84%EB%8F%84%EB%8B%88%EC%8A%A4"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "캐디피가 15만원에서 16만원으로 올랐어요(2026년 6월 15일부터)\n• 만 19세 미만은 보호자 동반 여부와 관계없이 입장할 수 없어요",
   "course_notes": null,
   "alert": null,

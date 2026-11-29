@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0182",
@@ -118,7 +118,7 @@
    "url": "https://greenfeeguide.com/course/gc-0028/",
    "note": "전면 노캐디(모든 라운드 셀프)"
   },
-  "as_of": "2026-10-09",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -128,61 +128,30 @@
     "checked_at": "2026-10-09"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {}
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 무단결장(당일 취소 포함): 1회 3개월 · 1년 내 2회 영구 예약정지\n• 임박취소(3일 전 17시 이후~1일 전 17시): 1회 1개월 · 6개월 내 2회 3개월 · 3회 영구정지",
+   "value": "무단결장(당일 취소 포함)은 1회 3개월, 1년 안에 2회면 영구 예약정지예요.\n• 임박 취소(3일 전 17시 이후~1일 전 17시)는 1회 1개월, 6개월 안에 2회면 3개월, 3회면 영구정지예요",
    "source": "공식 홈페이지 예약취소 안내",
    "url": "https://www.jisanresort.co.kr/w/reservation/golfResv/public_reserv_list.asp"
   },
-  "open_cycle": "라운드 희망일 기준 3주 전 월요일 11:00부터 1일 전 17:00까지",
+  "open_cycle": "라운드 희망일 3주 전 월요일 11시부터 1일 전 17시까지 예약할 수 있어요.",
   "notes": null,
   "evidence": [
    "무단결장(당일취소 포함) 1회 3개월 / 1년 내 2회 영구",
    "임박취소,매너불량,예약자 미내장 등 1회 1개월 / 6개월 내 2회 3개월 / 6개월 내 3회 영구",
    "예약기간: 주중/주말/휴일 라운드희망일 기준 3주전 월요일 11시부터 1일전 17시까지 — https://www.jisanresort.co.kr/w/reservation/golfResv/public_reserv01.asp"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "11:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 1,
-     "weekday": null,
-     "time": "17:00",
-     "member": null,
-     "text": "1일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "라운드 희망일 기준 3주 전 월요일 11:00부터 1일 전 17:00까지"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "노캐디: 전면 노캐디"
    ],
-   "value": "전면 운영",
+   "value": "전면 노캐디로 운영해요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/public/price.asp",
    "confidence": "high",
    "checked_at": "2026-10-13",
@@ -194,7 +163,7 @@
    "evidence": [
     "2인 플레이: 주중 가능, 주말·공휴일은 3인 요금"
    ],
-   "value": "2인 — 주중 가능, 주말·공휴일은 3인 요금",
+   "value": "주중에는 2인으로 플레이할 수 있고, 주말·공휴일에는 3인 요금을 내요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/public/price.asp",
    "confidence": "high",
    "checked_at": "2026-10-15",
@@ -203,7 +172,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "three_player": {
-   "value": "3인 — 가능",
+   "value": "3인 플레이도 할 수 있어요.",
    "evidence": [
     "3인 플레이: 가능"
    ],
@@ -242,7 +211,7 @@
    "evidence": [
     "30분 전 도착(클럽하우스) / 스타트·카트 10분 전"
    ],
-   "value": "30분 전 도착(클럽하우스) / 스타트·카트 10분 전",
+   "value": "티오프 30분 전까지 클럽하우스에 도착하고, 10분 전까지 스타트·카트에 서야 해요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/public/price.asp",
    "confidence": "high",
    "checked_at": "2026-10-17",
@@ -266,7 +235,7 @@
    "evidence": [
     "9홀 2시간 10분 이내"
    ],
-   "value": "9홀 2시간 10분 이내",
+   "value": "9홀 라운드를 2시간 10분 안에 마쳐야 해요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/public/price.asp",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -280,7 +249,7 @@
    "evidence": [
     "어프로치 연습·드라이빙 레인지"
    ],
-   "value": "드라이빙레인지 · 어프로치연습",
+   "value": "드라이빙 레인지와 어프로치 연습장이 있어요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -296,7 +265,7 @@
    "evidence": [
     "회원제 프론트 031-330-1411 ~ 2 회원제 대식당 031-330-1430 ~ 1 퍼블릭 프론트/예약실"
    ],
-   "value": "회원제 대식당 운영",
+   "value": "회원제 대식당을 운영해요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/public/info.asp",
    "source_type": "official_site",
    "confidence": "medium",
@@ -312,7 +281,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "리조트 내 메이플 콘도 운영",
+   "value": "리조트 안 메이플 콘도를 운영해요.",
    "evidence": [
     "골프 회원제 퍼블릭/연습장 회원제 예약하기 퍼블릭 예약하기 콘도 메이플 콘도 안내 부대시설"
    ],
@@ -350,7 +319,7 @@
    "evidence": [
     "전기차 충전 안내(골프장)"
    ],
-   "value": "안내(골프장)",
+   "value": "골프장에서 전기차 충전을 안내해요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -363,7 +332,7 @@
    "evidence": [
     "전기차 충전 가능 · 어프로치 연습·드라이빙 레인지 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.jisanresort.co.kr/w/golf/",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -388,8 +357,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -463,7 +432,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "동계 운영과 월요일 영업·예약 스케줄을 안내해요\n• 그늘집은 무인으로 운영해요",
   "course_notes": null,
   "alert": null,

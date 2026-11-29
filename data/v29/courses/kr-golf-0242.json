@@ -111,7 +111,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -122,7 +122,7 @@
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0242",
@@ -252,7 +252,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.koscacc.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -267,7 +267,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 130000,
@@ -277,85 +277,13 @@
   }
  },
  "cancel": {
-  "cancel_policy": "• 비회원 기준 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금 전액 환불\n• 이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%\n• 경기 전 임의 취소: 50% 환불",
-  "open_cycle": "인터넷 24시간 실시간예약. 4주 전 월요일 9시에 해당 주 일요일까지 오픈, 1일 전 23:00까지 예약",
-  "notes": "인터넷으로 1일 3팀까지 예약 가능",
+  "cancel_policy": "비회원은 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요.\n• 그 뒤에는 주말 3~2일 전과 평일 2일 전 10%, 1일 전 20%, 당일·노쇼 30%를 내요\n• 경기 전 임의 취소는 50%를 돌려받아요",
+  "open_cycle": "인터넷으로 24시간 실시간 예약해요. 4주 전 월요일 9시에 해당 주 일요일까지 오픈하고, 1일 전 23시까지 예약할 수 있어요.",
+  "notes": "인터넷으로 하루 3팀까지 예약할 수 있어요.",
   "evidence": [
    "https://www.koscacc.kr/pagesite/use/penalty.asp"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "non_member",
-   "confidence": "medium",
-   "basis_text": [
-    "비회원 기준 주말·공휴일 4일 전",
-    "평일 3일 전까지 취소하면 예약금 전액 환불"
-   ],
-   "penalty_text": [
-    "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-    "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 1,
-     "weekday": null,
-     "time": "23:00",
-     "member": null,
-     "text": "1일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "인터넷 24시간 실시간예약. 4주 전 월요일 9시에 해당 주 일요일까지 오픈, 1일 전 23:00까지 예약"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -379,7 +307,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "4인승·8인승",
+   "value": "4인승과 8인승 카트를 운영해요.",
    "evidence": [
     "카트 종류 4인승·8인승"
    ],
@@ -397,7 +325,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "불가(연중 매트 없는 잔디 티박스)",
+   "value": "연중 매트 없이 잔디 티박스를 써요.",
    "evidence": [
     "충북 음성 보현산 자락 해발 250m에 자리한 대중제 27홀로, 전문건설공제조합이 조성하고 양용은 프로가 설계에 참여한 넓은 페어웨이와 큰 그린, 연중 매트 없는 잔디 티박스가 강점인 골프장입니다."
    ],
@@ -408,7 +336,7 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": "티오프 30분 전까지 내장 등록",
+   "value": "티오프 30분 전까지 내장 등록을 마쳐야 해요.",
    "evidence": [
     "디가 골프백을 싣는 것을 확인하여 주시기 바랍니다. 내장등록 원활한 팀 배치와 Tee-Off 준비를 위하여 Tee-Off 30분 전까지 내장 바랍니다. 내장등록 : 프론트에서 예약자명 및 예약시간 확인 후 방명록 서명 바랍니다. 내장 시 본인임을 식별할 수 있도록 방명록에 핸드폰 뒷"
    ],
@@ -418,7 +346,7 @@
    "checked_at": "2026-11-27"
   },
   "locker": {
-   "value": "락커룸 운영(사우나 병설)",
+   "value": "락카룸을 운영하고 사우나도 함께 있어요.",
    "evidence": [
     "사우나: 사우나 있음 락커룸/사우나"
    ],
@@ -465,7 +393,7 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": "운영 · 락커룸/사우나",
+   "value": "락카룸과 사우나를 운영해요.",
    "evidence": [
     "사우나 사우나 있음 락커룸/사우나"
    ],
@@ -479,7 +407,7 @@
    "evidence": []
   },
   "other": {
-   "value": "프로샵",
+   "value": "프로샵이 있어요.",
    "evidence": [
     "그 밖의 시설 프로샵"
    ],
@@ -493,7 +421,7 @@
    "evidence": []
   },
   "closed_days": {
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "third_party": null,
    "evidence": [
     "정기 휴장일 정기 휴장일 없음"
@@ -506,12 +434,20 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "사우나 있음 · 프로샵"
+   ],
+   "source_url": null,
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "빌릴 수 있어요",
   "full_set": 50000,
-  "fee_text": "50,000원 · 18홀",
+  "fee_text": "18홀 기준 50,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -522,8 +458,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -646,7 +582,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

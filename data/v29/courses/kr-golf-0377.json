@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -30,7 +30,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0377",
@@ -137,11 +137,13 @@
    "text": "100,000원/팀(4인 1대)"
   },
   "caddie": {
-   "value": null,
+   "value": 140000,
    "none": false,
-   "text": "공개 자료 기준 130,000원/팀이에요(공식 요금표에는 없어요)"
+   "text": "예약 앱 공지 기준 140,000원/팀이에요(공식 요금표에는 없어요)",
+   "source_url": "https://www.kakao.golf/golf/304",
+   "source": "카카오골프 공지"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0402/",
   "note": null,
   "sources": [
@@ -151,7 +153,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 105000,
    "weekend_min": 210000,
@@ -165,54 +167,18 @@
   "open_cycle": "비회원 주말 예약은 전주 수요일 09:00부터 잔여타임에 한해 정상요금으로 할 수 있어요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 6,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 6,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "6일 전 17:00까지 위약 없이 취소"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 1,
-     "weekday": "수",
-     "time": "09:00",
-     "member": "비회원",
-     "text": "전주 수요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "비회원 주말 예약은 전주 수요일 09:00부터 잔여타임에 한해 정상요금으로 할 수 있어요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": null,
-   "evidence": []
+   "value": "노캐디는 경험자에 한해 문의해 주세요",
+   "evidence": [
+    "- 노캐디는 경험자에 한해 골프장으로 문의 바랍니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/304",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "value": "어려워요 — 2인 플레이는 안 되고 3인부터예요",
@@ -304,8 +270,13 @@
    ]
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집을 운영해요",
+   "evidence": [
+    "저희 클럽에서는 통합스타트 하우스 그늘집을 운영하고 있습니다."
+   ],
+   "source_url": "https://www.bkcc.co.kr/sub3_3",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "locker_sauna": {
    "value": null,
@@ -349,8 +320,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -436,7 +407,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:33:21+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -453,9 +424,9 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.6,
-  "fee": 0.75,
-  "ops": 0.21,
-  "facility": 0.2,
+  "fee": 1.0,
+  "ops": 0.29,
+  "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
  }

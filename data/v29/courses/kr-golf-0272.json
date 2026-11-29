@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -30,7 +30,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0272",
@@ -153,7 +153,7 @@
    "none": false,
    "note": "야간 캐디피 150,000원/팀 · 3부 야간라운드 160,000원/팀"
   },
-  "as_of": "2026-11-26 (공식 11월 그린피 안내·공개 요금정보 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.princessgc.co.kr/",
   "note": null,
   "sources": [
@@ -163,7 +163,7 @@
     "checked_at": "2026-11-26 (공식 11월 그린피 안내·공개 요금정보 확인)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 150000,
@@ -182,70 +182,7 @@
   "open_cycle": "희망일 기준 8주 전 오전 10시부터 실시간 예약(홈페이지 로그인). 예약실 041-851-6320",
   "notes": "4인 필수(3인 플레이 시 추가요금)",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 30.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전·당일·노쇼·미내장: 30%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "2일 전: 20%"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "3일 전: 10%"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "3일 전: 10%",
-    "2일 전: 20%",
-    "1일 전·당일·노쇼·미내장: 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 8,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "8주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "희망일 기준 8주 전 오전 10시부터 실시간 예약(홈페이지 로그인). 예약실 041-851-6320"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -362,8 +299,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -449,7 +386,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:24:29+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

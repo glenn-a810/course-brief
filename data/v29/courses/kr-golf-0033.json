@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0033",
@@ -514,7 +514,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0475/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -528,7 +528,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -560,41 +560,19 @@
   "evidence": [
    "공식 예약안내에는 주중·주말 모두 예약 희망일 30일 전부터 인터넷 실시간 선착순으로 접수한다고 나와 있습니다. (https://parkgolfinfo.co.kr/지금-예약-전에-꼭-확인하세요-영암-아크로컨트리클/)"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 30,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "30일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약 희망일 30일 전부터 인터넷 실시간 선착순이에요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
-    "2인·노캐디 라운드를 할 수 있다는 이야기(2편)"
+    "- 3부는 노캐디 티타임으로 운영됩니다."
    ],
-   "value": "가능 — 노캐디 라운드",
-   "source_url": "https://everysearch.store/golf/아크로cc",
-   "source_type": "review_aggregator",
-   "confidence": "low",
-   "value_from": "user_batch5_2026_11_27(외부 검수본 재확인)",
-   "checked_at": "2026-11-27"
+   "value": "3부는 노캐디 티타임으로 운영해요",
+   "source_url": "https://www.kakao.golf/golf/351",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "evidence": [],
@@ -607,8 +585,15 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인은 4인 요금으로 내장해요",
+   "evidence": [
+    "- 선결제 4인필수 상품으로 예약 시, 3인내장 하셔도 4인요금을 지불하여야 합니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/351",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -731,8 +716,15 @@
    "프로샵 · 카페·라운지근거골프장 공식 홈페이지 시설 안내 · 2026"
   ],
   "proshop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "사우나 있음 · 퍼팅 연습 그린·벙커 연습 · 프로샵·카페·라운지"
+   ],
+   "value": "프로샵이 있어요",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -751,8 +743,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -828,7 +820,7 @@
    "url": "https://teepickgolf.com/course/%EC%95%84%ED%81%AC%EB%A1%9Ccc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 동계 그린피 안내, 2027년 연단체 모집하고 있어요\n• 3부는 노캐디 티타임으로 운영하고 있어요\n• 선결제 4인필수 상품은 3인 내장해도 4인 요금",
   "course_notes": null,
   "alert": null,
@@ -878,7 +870,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.6,
   "briefing": 0.75,
   "rental": 0.25

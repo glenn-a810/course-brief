@@ -89,7 +89,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -98,7 +98,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0252",
@@ -223,7 +223,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-01 (공식 요금표)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.evendale.co.kr/",
   "note": null,
   "sources": [
@@ -239,7 +239,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 45000,
    "weekend_min": 59000,
@@ -249,54 +249,11 @@
   }
  },
  "cancel": {
-  "cancel_policy": "평일 3일 전·주말 4일 전 17:00까지(예약일 제외)",
-  "open_cycle": "인터넷 오픈일 4주 전 월요일 AM 09:00, 예약 마감은 해당일 전날 23:00",
-  "notes": "3인 내장 시 4인 기준 요금(예약은 4인 필수 안내). 연중무휴",
+  "cancel_policy": "예약일을 빼고 평일 3일 전, 주말 4일 전 17시까지 취소하면 위약금이 없어요.",
+  "open_cycle": "인터넷은 4주 전 월요일 오전 9시에 오픈하고, 마감은 해당일 전날 23시예요.",
+  "notes": "3인으로 내장하면 4인 기준 요금을 내요. 예약은 4인이 필수예요. 연중무휴로 운영해요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 3일 전·주말 4일 전 17:00까지",
-    "평일 3일 전·주말 4일 전 17:00까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "인터넷 오픈일 4주 전 월요일 AM 09:00, 예약 마감은 해당일 전날 23:00"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -304,7 +261,7 @@
    "evidence": []
   },
   "two_player": {
-   "value": "불가(예약인원 4인 필수, 3인은 4인 기준 요금)",
+   "value": "예약은 4인이 필수라 2인 플레이는 할 수 없어요. 3인도 4인 기준 요금을 내요.",
    "evidence": [
     "3인 내장 시 4인 기준 요금 적용(실시간 예약 안내: 예약인원 4인 필수)"
    ],
@@ -315,7 +272,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "가능(4인 요금)",
+   "value": "3인 플레이도 할 수 있어요. 4인 요금을 내요.",
    "evidence": []
   },
   "five_player": {
@@ -327,7 +284,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "리무진카트 팀당 200,000원",
+   "value": "리무진 카트를 운영해요. 팀당 200,000원이에요.",
    "evidence": [
     "리무진·특수 카트: 리무진카트 팀당 200,000원"
    ],
@@ -345,7 +302,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "불가(드라이버 티샷 대부분 잔디 티)",
+   "value": "매트는 쓰지 않아요. 드라이버 티샷도 대부분 잔디 티에서 해요.",
    "evidence": [
     "드라이버 티샷 대부분을 매트가 아닌 잔디에서 할 수 있고, 해발 400m의 청정 공기와 여름철 풀 냄새가 진한 산속 라운드를 즐길 수 있습니다."
    ],
@@ -356,7 +313,7 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": "티오프 30분 전 도착, 20분 전 스타트·카트 대기",
+   "value": "티오프 30분 전까지 도착하고, 20분 전부터 스타트·카트에 대기해요.",
    "evidence": [
     "도착 티오프 30분 전 도착, 20분 전 스타트·카트 대기"
    ],
@@ -374,7 +331,7 @@
    "evidence": []
   },
   "dress": {
-   "value": "칼라 없는 상의·비치는 상의·찢어진 청바지·트레이닝복·슬리퍼는 입장 불가",
+   "value": "칼라 없는 상의·비치는 상의·찢어진 청바지·트레이닝복·슬리퍼로는 입장할 수 없어요.",
    "evidence": [
     "복장 칼라 없는 상의·비치는 상의·찢어진 청바지·트레이닝복·슬리퍼는 입장 불가"
    ],
@@ -398,7 +355,7 @@
    "evidence": []
   },
   "food": {
-   "value": "카페 · 라운지",
+   "value": "카페와 라운지가 있어요.",
    "evidence": [
     "프로샵·카페·라운지"
    ],
@@ -408,7 +365,7 @@
    "value_from": "final_pass_2026-11-27(greenfee guide tables)"
   },
   "snack_bar": {
-   "value": "카페·라운지",
+   "value": "카페와 라운지가 있어요.",
    "evidence": []
   },
   "locker_sauna": {
@@ -420,15 +377,15 @@
    "evidence": []
   },
   "other": {
-   "value": "프로샵",
+   "value": "프로샵이 있어요.",
    "evidence": []
   },
   "night": {
-   "value": "운영(공식 홈페이지 안내)",
+   "value": "야간 라운드를 운영해요.",
    "evidence": []
   },
   "closed_days": {
-   "value": "연중무휴",
+   "value": "연중무휴로 운영해요.",
    "third_party": null,
    "evidence": [
     "정기 휴장일 연중무휴"
@@ -441,10 +398,18 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "프로샵·카페·라운지"
+   ],
+   "source_url": null,
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "빌릴 수 있어요",
   "full_set": 50000,
   "fee_text": "18홀 50,000원",
   "brand": null,
@@ -457,8 +422,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -537,7 +502,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

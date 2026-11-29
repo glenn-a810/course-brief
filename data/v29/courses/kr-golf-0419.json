@@ -156,7 +156,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -167,7 +167,7 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0419",
@@ -275,7 +275,7 @@
    "none": false,
    "note": "2026년 10월 11일까지(10월 12일부터 1·2부만)\n• 3부(수~일) 17:08~18:36, 야간 3부 그린피 월~목 150,000원·금 170,000원·토·공휴일 180,000원·일 170,000원\n• 야간 라운드는 수~일 운영, 전 타임 노캐디·셀프라운드"
   },
-  "as_of": "2026-11-05(공식 12월 운영안내)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=674",
   "note": "12월 운영안내(2026-11-05) 기준 최고가 250,000원. '최대 27만원'은 극성수기(7·8월) 토·일·공휴일 요금. 전 타임 최소 3인, 5일 전 예약 5팀 미만 시 휴장.",
   "sources": [
@@ -292,7 +292,7 @@
   ],
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 122000,
    "weekend_min": 185000,
@@ -316,60 +316,7 @@
     "checked_at": "2026-11-27",
     "source_type": "third_party"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": 6,
-     "suspend_days": null,
-     "text": "3일 전 취소는 주말 10% 위약 또는 6개월 예약정지"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 3일 전·주말 4일 전까지 위약 없어요",
-    "평일 3일 전·주말 4일 전까지 위약 없어요"
-   ],
-   "penalty_text": [
-    "3일 전 취소는 주말 10% 위약 또는 6개월 예약정지"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "4주 전 월요일 09시부터 일주일 단위(월~일) 일괄 오픈"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -510,8 +457,14 @@
    "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
   },
   "other": {
-   "value": null,
-   "evidence": []
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "프로샵"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0251/",
+   "source_type": "greenfee_guide",
+   "confidence": "medium",
+   "checked_at": "2026-11-29"
   },
   "night": {
    "value": "2026-10-11까지 운영, 10-12부터 1·2부만. 3부 수~일 17:08~18:36",
@@ -552,8 +505,8 @@
   "nearby_delivery": {
    "region": "강원",
    "sido": "강원특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -652,7 +605,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T06:00:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -671,7 +624,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.29,
-  "facility": 0.5,
+  "facility": 0.6,
   "briefing": 0.75,
   "rental": 0.25
  }

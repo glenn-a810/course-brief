@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0186",
@@ -129,7 +129,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0008/"
   },
-  "as_of": "2026-08-22",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -139,7 +139,7 @@
     "checked_at": "2026-08-22"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 109000,
    "weekend_min": 160000,
@@ -155,91 +155,24 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "위약 없이 취소: 7일 전까지 / 기한 경과 시 위약금·예약 제한 적용",
+   "value": "7일 전까지 취소하면 위약금이 없어요. 기한이 지나면 위약금과 예약 제한이 적용돼요.",
    "source": "그린피가이드(공식 안내 인용)",
    "url": "https://greenfeeguide.com/course/gc-0008/"
   },
-  "open_cycle": "• 주말·공휴일: 매 4주 전 화요일 10:00(특별/정/우대) · 준·가족회원 4주 전 수요일 · 사이버회원 3주 전 화요일\n• 주중: 4주 전 월요일 월~금 동시 오픈(준·가족 4주 전 화요일, 사이버 3주 전 월요일)\n• 접수: 모바일·인터넷·전화",
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "open_cycle": "• 주말·공휴일은 4주 전 화요일 10시에 특별·정·우대회원이, 4주 전 수요일에 준·가족회원이, 3주 전 화요일에 사이버회원이 예약해요\n• 주중은 4주 전 월요일에 월~금을 함께 오픈하고, 준·가족회원은 4주 전 화요일, 사이버회원은 3주 전 월요일이에요\n• 모바일·인터넷·전화로 접수해요",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "“1일전 예약취소 예약정지 60일 2일전 예약취소 예약정지 50일 3일전 에약취소 예약정지 40일 4일전 예약취소 예약정지 30일 5일전 예약취소 예약정지 20일 6일전 예약취소 예약정지 10일 7일전 예약취소 없음”",
    "골프장 공식 홈페이지 안내(비회원 예약 기준) · 2026.11.25 확인 ·"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "위약 없이 취소: 7일 전까지 / 기한 경과 시 위약금·예약 제한 적용"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 4,
-     "weekday": "화",
-     "time": "10:00",
-     "member": null,
-     "text": "4주 전 화요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "수",
-     "time": null,
-     "member": "회원",
-     "text": "4주 전 수요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "화",
-     "time": null,
-     "member": "회원",
-     "text": "3주 전 화요일"
-    },
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 주말·공휴일: 매 4주 전 화요일 10:00(특별/정/우대) · 준·가족회원 4주 전 수요일 · 사이버회원 3주 전 화요일\n• 주중: 4주 전 월요일 월~금 동시 오픈(준·가족 4주 전 화요일, 사이버 3주 전…"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "이번에는 조금 특별하게 3인 플레이에 노캐디, 오후 5시 20분 티업으로 다녀왔어요."
    ],
-   "value": "라운드 가능(3인)",
+   "value": "3인은 노캐디로 라운드할 수 있어요.",
    "source_url": "https://blog.naver.com/aaallzz/224482408574",
    "source_type": "blog",
    "confidence": "medium",
@@ -250,7 +183,7 @@
    "evidence": [
     "팀 구성: 3~4인 라운딩 필수(2인·5인 플레이 및 갤러리 입장 불가). 3인 플레이 시 비회원 1만원 추가."
    ],
-   "value": "3~4인 라운딩 필수(2인·5인 플레이 및 갤러리 입장 불가). 3인 플레이 시 비회원 1만원 추가.",
+   "value": "3~4인으로 라운드해야 하고, 2인·5인 플레이와 갤러리 입장은 안 돼요. 3인 플레이 시 비회원은 1만 원을 더 내요.",
    "source_url": "https://wondergolf.co.kr/courses/kr-kakao-17110811",
    "source_type": "aggregator_wondergolf",
    "confidence": "medium",
@@ -258,7 +191,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "3~4인 라운딩 필수(2인·5인 플레이 및 갤러리 입장 불가). 3인 플레이 시 비회원 1만원 추가.",
+   "value": "3~4인으로 라운드해야 해요. 3인 플레이 시 비회원은 1만 원을 더 내요.",
    "evidence": [
     "팀 구성: 3~4인 라운딩 필수(2인·5인 플레이 및 갤러리 입장 불가). 3인 플레이 시 비회원 1만원 추가."
    ],
@@ -269,7 +202,7 @@
    "checked_at": "2026-11-27"
   },
   "five_player": {
-   "value": "3~4인 라운딩 필수(2인·5인 플레이 및 갤러리 입장 불가). 3인 플레이 시 비회원 1만원 추가.",
+   "value": "3~4인으로 라운드해야 해서 5인 플레이는 할 수 없어요.",
    "evidence": [
     "팀 구성: 3~4인 라운딩 필수(2인·5인 플레이 및 갤러리 입장 불가). 3인 플레이 시 비회원 1만원 추가."
    ],
@@ -287,7 +220,7 @@
    "evidence": [
     "\"이용자\"가 고의 또는 과실로 골프장의 그린, 페어웨이, 벙커, 건축물, 전동 및 수동카트, 대여 채, 등 각종 시설물과 비품을 훼손한 때에는 그 손해를 배상하여야 한다."
    ],
-   "value": "수동카트",
+   "value": "수동 카트를 운영해요.",
    "source_url": "https://www.hanwoncc.co.kr/Privacy/agree_in.html",
    "confidence": "low",
    "source_type": "official_site",
@@ -306,7 +239,7 @@
    "evidence": [
     "티박스는 매트도 있고 잔디도 있는데 원하는곳에서 치면 된다."
    ],
-   "value": "매트·잔디 티박스 중 선택 가능",
+   "value": "매트 티박스와 잔디 티박스 중에서 고를 수 있어요.",
    "source_url": "https://blog.naver.com/bbo-lab/224355473193",
    "source_type": "blog",
    "confidence": "medium",
@@ -321,7 +254,7 @@
    "evidence": [
     "시설안내 클럽하우스 로비&프론트 락커 스타트카페&스낵바 프로샵 대식당&연회실 그늘집"
    ],
-   "value": "락커실 운영",
+   "value": "락카실을 운영해요.",
    "source_url": "https://www.hanwoncc.co.kr/info/info.asp",
    "source_type": "official_site",
    "confidence": "medium",
@@ -340,7 +273,7 @@
    "evidence": [
     "지나친 지연 → 퇴장·입장 정지 (30일 정지)"
    ],
-   "value": "지나친 지연 → 퇴장·입장 정지 (30일 정지)",
+   "value": "지나치게 지연하면 퇴장되고 30일 입장 정지예요.",
    "source_url": "https://www.hanwoncc.co.kr/privacy/agree.asp",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -352,7 +285,7 @@
    "evidence": [
     "* 지나친 경기지연 행위 : 상습적 임박도착 및 경기출발지연, 투볼 플레이, 동반자 레슨, 라운드 중 어프로치 및 퍼팅연습, 유실수 수확, 로스트볼 수거 등으로 경기 를 지연 시키는 행위를 말함."
    ],
-   "value": "퍼팅연습그린",
+   "value": "퍼팅 연습 그린이 있어요.",
    "source_url": "https://www.hanwoncc.co.kr/Privacy/agree_in.html",
    "confidence": "low",
    "source_type": "official_site",
@@ -367,7 +300,7 @@
    "evidence": [
     "스타트카페 & 스낵바"
    ],
-   "value": "스낵바 · 카페",
+   "value": "스낵바와 카페가 있어요.",
    "source_url": "https://www.hanwoncc.co.kr/facility/shop.asp",
    "confidence": "medium",
    "source_type": "official_site",
@@ -387,7 +320,7 @@
    "evidence": []
   },
   "other": {
-   "value": "라운지",
+   "value": "라운지가 있어요.",
    "evidence": [
     "프로샵·카페·라운지"
    ],
@@ -398,7 +331,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "night": {
-   "value": "3부(야간) 티타임 판매 관측(공개 예약 채널, 최근 2건)",
+   "value": "3부 야간 라운드를 운영해요.",
    "evidence": [
     "3부(야간) 티타임 판매 관측(티픽, 최근 2건) — https://teepickgolf.com/course/%ED%95%9C%EC%9B%90"
    ],
@@ -412,7 +345,7 @@
     "연중무휴"
    ],
    "third_party": null,
-   "value": "연중무휴",
+   "value": "연중무휴로 운영해요.",
    "source_url": "https://www.hanwoncc.co.kr/Privacy/agree_in.html",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -433,7 +366,7 @@
    "evidence": [
     "프로샵·카페·라운지"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.hanwoncc.co.kr/facility/shop.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -445,7 +378,7 @@
  "rental": {
   "available": true,
   "full_set": 55000,
-  "fee_text": "55,000원 · 18홀",
+  "fee_text": "18홀 기준 55,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": 10000,
@@ -460,8 +393,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -530,7 +463,7 @@
    "url": "https://teepickgolf.com/course/%ED%95%9C%EC%9B%90"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 그린피 이벤트와 주중·주말 접수를 안내해요\n• 2027년 연단체 추가모집도 접수해요",
   "course_notes": null,
   "alert": null,

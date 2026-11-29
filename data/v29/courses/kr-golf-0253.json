@@ -95,7 +95,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -106,7 +106,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0253",
@@ -236,7 +236,7 @@
    "text": "일반캐디 150,000원/팀(1~9홀 80,000), 지정캐디 200,000원(회원 한정)",
    "none": false
   },
-  "as_of": "2026-11-26 공식 이용요금 확인",
+  "as_of": "2026-11-29",
   "source_url": "https://www.serenitycc.co.kr/guide/fee.asp",
   "note": "• 회원제 실크·리버 18홀 비회원·웹회원: 220,000(평일)/275,000(주말·공휴일)원\n• 3인 플레이: 1인 20,000원 추가\n• 비회원제 블루 9홀: 120,000/150,000원, 18홀 220,000/275,000원",
   "sources": [
@@ -252,7 +252,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 130000,
@@ -263,86 +263,19 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 평일·주말 모두 4일 전 17:00까지 취소 가능(단체는 8일 전 17:00)\n• 이후 웹회원·비회원: 2~3일 전 위약금 주중 30만·주말 50만원 + 3개월 예약·내장정지\n• 1일 전: 40만·60만원 + 3개월\n• 당일·노쇼: 60만·80만원 + 영구정지",
+   "value": "평일·주말 모두 4일 전 17시까지 취소할 수 있어요. 단체는 8일 전 17시까지예요.\n• 그 뒤 웹회원·비회원은 2~3일 전에 주중 30만 원, 주말 50만 원과 3개월 예약·내장정지예요\n• 1일 전은 40만·60만 원과 3개월이에요\n• 당일·노쇼는 60만·80만 원과 영구정지예요",
    "source": "공식 홈페이지",
    "url": "https://www.serenitycc.co.kr/reservation/reserGuide.asp",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "경기일 4주 전 매주 화요일 오픈: 정회원 09시, 주중회원 14시, 일반이용자(비·웹회원) 16시. PC·모바일 홈페이지 접수",
-  "notes": "3팀 이상 단체는 예약실 문의. 9홀 우선예약제, 9홀 추가 시 블루 또는 실크·리버 랜덤 배정",
+  "open_cycle": "경기일 4주 전 매주 화요일에 오픈해요. 정회원 9시, 주중회원 14시, 일반이용자 16시이고 PC·모바일 홈페이지로 접수해요.",
+  "notes": "3팀 이상 단체는 예약실에 문의해요. 9홀은 우선 예약제이고, 9홀을 더하면 블루나 실크·리버 코스로 랜덤 배정돼요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "1일 전: 40만·60만원 + 3개월"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "이후 웹회원·비회원: 2~3일 전 위약금 주중 30만·주말 50만원 + 3개월 예약·내장정지"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "non_member",
-   "confidence": "high",
-   "basis_text": [
-    "평일·주말 모두 4일 전 17:00까지 취소 가능"
-   ],
-   "penalty_text": [
-    "이후 웹회원·비회원: 2~3일 전 위약금 주중 30만·주말 50만원 + 3개월 예약·내장정지",
-    "1일 전: 40만·60만원 + 3개월"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "화",
-    "time": "09:00"
-   },
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "경기일 4주 전 매주 화요일 오픈: 정회원 09시, 주중회원 14시, 일반이용자(비·웹회원) 16시. PC·모바일 홈페이지 접수"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "가능(셀프, 팀당 40,000원 추가)",
+   "value": "노캐디 셀프 라운드가 가능해요. 팀당 40,000원을 더 내요.",
    "evidence": []
   },
   "two_player": {
@@ -350,7 +283,7 @@
    "evidence": []
   },
   "three_player": {
-   "value": "가능(1인 2만원 추가)",
+   "value": "3인 플레이도 할 수 있어요. 1인당 2만 원을 더 내요.",
    "evidence": []
   },
   "five_player": {
@@ -362,7 +295,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "5인승",
+   "value": "5인승 카트를 운영해요.",
    "evidence": [
     "카트 종류 5인승"
    ],
@@ -396,7 +329,7 @@
    "evidence": []
   },
   "dress": {
-   "value": "반바지·청바지·칼라 없는 상의·노출이 심한 옷은 복장 규정 위반",
+   "value": "반바지·청바지·칼라 없는 상의·노출이 심한 옷은 복장 규정에 어긋나요.",
    "evidence": [
     "복장 반바지·청바지·칼라 없는 상의·노출이 심한 옷은 복장 규정 위반"
    ],
@@ -406,7 +339,7 @@
    "checked_at": "2026-11-27"
   },
   "pace": {
-   "value": "18홀 4시간 20분 이내",
+   "value": "18홀 라운드를 4시간 20분 안에 마쳐야 해요.",
    "evidence": [
     "진행/경기시간 18홀 4시간 20분 이내"
    ],
@@ -418,7 +351,7 @@
  },
  "facilities": {
   "practice": {
-   "value": "퍼팅 연습 그린",
+   "value": "퍼팅 연습 그린이 있어요.",
    "evidence": []
   },
   "indoor_range": {
@@ -426,7 +359,7 @@
    "evidence": []
   },
   "food": {
-   "value": "레스토랑 운영(사전 예약제, 문의 1811-6689)",
+   "value": "레스토랑을 사전 예약제로 운영해요. 문의는 1811-6689로 해요.",
    "evidence": [
     "- 이용은 사전 예약제로 운영됩니다. / 문의 레스토랑 1811-6689 (+4)"
    ],
@@ -449,7 +382,7 @@
    "evidence": []
   },
   "other": {
-   "value": "퍼팅 연습 그린",
+   "value": "퍼팅 연습 그린이 있어요.",
    "evidence": [
     "퍼팅 연습 그린"
    ],
@@ -486,8 +419,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -573,7 +506,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

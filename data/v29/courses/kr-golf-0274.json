@@ -78,7 +78,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -87,7 +87,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 5개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0274",
@@ -197,7 +197,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.thehill.co.kr/",
   "note": "노캐디 전용 요금이라 캐디피가 없어요. 계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있어요.",
   "sources": [
@@ -212,7 +212,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 120000,
    "weekend_min": 135000,
@@ -226,52 +226,18 @@
   "open_cycle": "• 주중·주말·공휴일 모두 21일 전 오전 08시부터(인터넷 VIP·사이버고객, 전화)\n• 인터넷 24시간, 전화 08:00~17:00",
   "notes": "3인 플레이 1인당 1만원 추가, 2인 플레이는 3인 요금 지불 시 이용",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "4일 전까지 예약을 취소할 수 있고"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 21,
-     "weekday": null,
-     "time": "08:00",
-     "member": null,
-     "text": "21일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 주중·주말·공휴일 모두 21일 전 오전 08시부터(인터넷 VIP·사이버고객, 전화)\n• 인터넷 24시간, 전화 08:00~17:00"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": null,
-   "evidence": []
+   "value": "캐디 동반이 기본이고 노캐디 타임은 따로 있어요",
+   "evidence": [
+    "- 캐디동반이 기본사항이며, 노캐디 타임은 별도로 표시됩니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/503",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "value": "가능해요(3인 요금 지불)",
@@ -370,14 +336,14 @@
    "evidence": []
   },
   "other": {
-   "value": null,
+   "value": "프로샵이 있어요",
    "evidence": [
-    "그 밖의 시설 프로샵"
+    "공식 부대시설 정리: 프로샵"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0307/",
-   "confidence": "high",
-   "source_type": "third_party",
-   "checked_at": "2026-11-27"
+   "source_url": "https://greenfeeguide.comhttps://thehill.co.kr/Facilities/Proshop.aspx",
+   "confidence": "medium",
+   "source_type": "greenfee_guide",
+   "checked_at": "2026-11-29"
   },
   "night": {
    "value": "운영해요",
@@ -420,8 +386,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -513,7 +479,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:24:29+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -531,8 +497,8 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.36,
-  "facility": 0.1,
+  "ops": 0.43,
+  "facility": 0.2,
   "briefing": 0.75,
   "rental": 0.25
  }

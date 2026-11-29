@@ -35,7 +35,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -45,7 +45,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0245",
@@ -166,7 +166,7 @@
    "none": false,
    "note": "야간 캐디피 경력자 1·2부 150,000원 · 3부 야간 160,000원 · 3부 운영 때 3부에만 교육캐디 배치"
   },
-  "as_of": "2026-11-01 (공식 요금표)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.blackstoneresort.com/",
   "note": null,
   "sources": [
@@ -182,7 +182,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 30000,
    "weekend_min": 60000,
@@ -192,76 +192,13 @@
   }
  },
  "cancel": {
-  "cancel_policy": "• 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금 전액 환불(이용약관)\n• 이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%\n• 예보만으로 취소 불가",
-  "open_cycle": "이용약관상 이용 예정일 3주 전부터 인터넷·전화 예약 신청 가능",
-  "notes": "수시단체는 3팀 이상·팀당 4인 1팀 필수, 단체 변경·취소는 이용일 2주 전까지 유선",
+  "cancel_policy": "주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요.\n• 그 뒤에는 주말 3~2일 전과 평일 2일 전 10%, 1일 전 20%, 당일·노쇼 30%를 내요\n• 예보만으로는 취소할 수 없어요",
+  "open_cycle": "이용예정일 3주 전부터 인터넷·전화로 예약 신청할 수 있어요.",
+  "notes": "수시 단체는 3팀 이상이고 팀당 4인이 필수예요. 단체 변경·취소는 이용일 2주 전까지 전화로 알려야 해요.",
   "evidence": [
    "https://belleforetresort.com/content/golf_fee"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일 4일 전",
-    "평일 3일 전까지 취소하면 예약금 전액 환불"
-   ],
-   "penalty_text": [
-    "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-    "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용약관상 이용 예정일 3주 전부터 인터넷·전화 예약 신청 가능"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -297,7 +234,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "일부 홀 매트 티박스 운영",
+   "value": "일부 홀에 매트 티박스를 운영해요.",
    "evidence": [
     "아쉬운 점 수도권에서 먼 거리, 매트 티박스와 관리 편차, 계열 명문 코스 대비 소박한 클럽하우스가 아쉬운 점."
    ],
@@ -338,7 +275,7 @@
    "evidence": []
   },
   "food": {
-   "value": "클럽 레스토랑 운영",
+   "value": "클럽 레스토랑을 운영해요.",
    "evidence": [
     "https://belleforetresort.com/community_notice/544"
    ]
@@ -352,7 +289,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "블랙스톤 벨포레 리조트·콘도",
+   "value": "블랙스톤 벨포레 리조트와 콘도에서 묵을 수 있어요.",
    "evidence": []
   },
   "other": {
@@ -360,7 +297,7 @@
    "evidence": []
   },
   "night": {
-   "value": "운영(공식 홈페이지 안내)",
+   "value": "야간 라운드를 운영해요.",
    "evidence": []
   },
   "closed_days": {
@@ -369,13 +306,15 @@
    "evidence": []
   },
   "shuttle": {
-   "value": false,
+   "value": "셔틀버스는 운영하지 않아요",
    "evidence": [
-    "https://belleforetresort.com/community_notice/544"
-   ]
+    "셔틀버스 미운영 안내"
+   ],
+   "source_url": "https://belleforetresort.com/community_notice/544",
+   "checked_at": "2026-11-29"
   },
   "proshop": {
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "evidence": [
     "https://belleforetresort.com/community_notice/544"
    ]
@@ -395,8 +334,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -493,7 +432,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

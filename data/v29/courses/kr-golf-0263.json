@@ -103,7 +103,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -111,7 +111,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 6개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0263",
@@ -225,7 +225,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금표 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.starcc.net/Moonos",
   "note": "18홀 상시 요금표 기준 80,000(주중)/140,000(주말·공휴일)원. 3부·야간 요금은 별도 공지.",
   "sources": [
@@ -235,7 +235,7 @@
     "checked_at": "2026-11-26 (공식 요금표 확인)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 55000,
    "weekend_min": 80000,
@@ -245,54 +245,11 @@
   }
  },
  "cancel": {
-  "cancel_policy": "내장일 기준 1~3일 전 예약 취소 시 3개월 예약 정지(공식 공지). 우천은 예보만으로 취소 불가, 현장 도착 후 판단",
-  "open_cycle": "2026년 11월부터 경기일 기준 4주 전 토·일·월요일에 예약 진행(기존 3주 전). 공지 2026-09-23",
-  "notes": "주중·주말 4인 플레이 원칙",
+  "cancel_policy": "내장일 1~3일 전에 예약을 취소하면 3개월 예약 정지예요.\n• 비는 예보만으로 취소할 수 없고 현장에 도착한 뒤 판단해요",
+  "open_cycle": "2026년 11월부터 경기일 기준 4주 전 토·일·월요일에 예약을 받아요. 예전에는 3주 전이었어요.",
+  "notes": "주중·주말 모두 4인 플레이가 원칙이에요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "내장일 기준 1~3일 전 예약 취소 시 3개월 예약 정지 . 우천은 예보만으로 취소 불가"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "내장일 기준 1~3일 전 예약 취소 시 3개월 예약 정지 . 우천은 예보만으로 취소 불가"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "토",
-     "time": null,
-     "member": null,
-     "text": "4주 전 토"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "2026년 11월부터 경기일 기준 4주 전 토·일·월요일에 예약 진행(기존 3주 전). 공지 2026-09-23"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -300,7 +257,7 @@
    "evidence": []
   },
   "two_player": {
-   "value": "불가(4인 원칙)",
+   "value": "4인이 원칙이라 2인 플레이는 할 수 없어요.",
    "evidence": []
   },
   "three_player": {
@@ -316,7 +273,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "5인승카트",
+   "value": "5인승 카트를 운영해요.",
    "evidence": [
     "카트 종류 5인승카트"
    ],
@@ -346,7 +303,7 @@
    "evidence": []
   },
   "sauna": {
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "evidence": [
     "사우나 사우나 있음"
    ],
@@ -360,7 +317,7 @@
    "evidence": []
   },
   "pace": {
-   "value": "지나친 경기진행 지연 및 진행 비협조: 6개월 예약정지 (늦장 플레이 등 진행지연 사유는 위약과 동일 적용)",
+   "value": "경기 진행이 지나치게 늦거나 협조하지 않으면 6개월 예약 정지예요. 늦장 플레이 같은 지연 사유는 위약과 똑같이 적용해요.",
    "evidence": [
     "진행/경기시간 지나친 경기진행 지연 및 진행 비협조: 6개월 예약정지 (늦장 플레이 등 진행지연 사유는 위약과 동일 적용)"
    ],
@@ -372,7 +329,7 @@
  },
  "facilities": {
   "practice": {
-   "value": "퍼팅 연습 그린 지정된 연습그린",
+   "value": "지정된 퍼팅 연습 그린이 있어요.",
    "evidence": [
     "연습 시설 퍼팅 연습 그린 지정된 연습그린"
    ],
@@ -386,7 +343,7 @@
    "evidence": []
   },
   "food": {
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "evidence": [
     "플레이 준비를 하여 주시기 바랍니다. 프론트에서 예약자와 시간을 확인하시고 락커 번호를 받으시기 바랍니다. 그린피, 레스토랑, 그늘집 이용 비용은 Check-Out시 프론트에서 정산하시면 됩니다. (단 캐디피는 라운드 후 캐디에게 직접 주시면 됩니다.) 귀중품은 프론트에 보관하여 주시기"
    ],
@@ -396,7 +353,7 @@
    "checked_at": "2026-11-27"
   },
   "snack_bar": {
-   "value": "운영",
+   "value": "그늘집을 운영해요.",
    "evidence": [
     "플레이 준비를 하여 주시기 바랍니다. 프론트에서 예약자와 시간을 확인하시고 락커 번호를 받으시기 바랍니다. 그린피, 레스토랑, 그늘집 이용 비용은 Check-Out시 프론트에서 정산하시면 됩니다. (단 캐디피는 라운드 후 캐디에게 직접 주시면 됩니다.) 귀중품은 프론트에 보관하여 주시기"
    ],
@@ -406,15 +363,19 @@
    "checked_at": "2026-11-27"
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나가 있어요",
+   "evidence": [
+    "사우나 있음 · 퍼팅 연습 그린"
+   ],
+   "source_url": null,
+   "checked_at": "2026-11-29"
   },
   "lodging": {
    "value": null,
    "evidence": []
   },
   "other": {
-   "value": "퍼팅 연습 그린",
+   "value": "퍼팅 연습 그린이 있어요.",
    "evidence": [
     "사우나 있음 · 퍼팅 연습 그린"
    ],
@@ -451,8 +412,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -539,7 +500,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -558,7 +519,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.29,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
  }

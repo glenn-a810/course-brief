@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0149",
@@ -204,16 +204,16 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {}
  },
  "cancel": {
   "cancel_policy": {
-   "value": "P9(퍼블릭 9홀) 기준 — 평일·주말 모두 6일 전 17:00까지 취소 시 위약 없음\n• 이후 평일: 해당일 3인 그린피 및 카트비\n• 이후 주말: 해당일 3인 그린피 및 카트비",
+   "value": "퍼블릭 9홀은 평일·주말 모두 6일 전 17시까지 취소하면 위약금이 없어요.\n• 그 뒤 평일에는 그날 3인 그린피와 카트비를 내요\n• 그 뒤 주말에도 그날 3인 그린피와 카트비를 내요",
    "source": "예약 플랫폼(공개 정책·요금표)",
    "url": "https://www.golftopia.com/booking/main/introduce/introducePolicy.jsp",
    "checked_at": "2026-11-27"
@@ -223,34 +223,14 @@
   "evidence": [
    "빅토리아(P9) | 주중 취소·변경 시한 06일 전 17:00 | 주말 06일 전 17:00 | 주중 위약 해당일 3인 그린피 및 카트비 | 주말 위약 해당일 3인 그린피 및 카트비"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 6,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 6,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "P9 기준 — 평일·주말 모두 6일 전 17:00까지 취소 시 위약 없음"
-   ],
-   "penalty_text": []
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "빅토리아 선택 가능 —"
    ],
-   "value": "선택 가능",
+   "value": "노캐디를 선택할 수 있어요.",
    "source_url": "https://greenfeeguide.co.kr/guides/no-caddie-golf-course-guide/",
    "source_type": "official_site",
    "checked_at": "2026-11-27"
@@ -303,7 +283,7 @@
    "evidence": [
     "복장: 슬리퍼·노출이 심한 옷은 복장 규정 위반"
    ],
-   "value": "슬리퍼·노출이 심한 옷은 복장 규정 위반",
+   "value": "슬리퍼와 노출이 심한 옷은 복장 규정에 어긋나요.",
    "source_url": "https://greenfeeguide.co.kr/course/gc-0129/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -313,7 +293,7 @@
    "evidence": [
     "경기 시간: 9홀 2시간 8분"
    ],
-   "value": "9홀 2시간 8분",
+   "value": "9홀 라운드에 약 2시간 8분 걸려요.",
    "source_url": "https://greenfeeguide.co.kr/course/gc-0129/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -358,7 +338,7 @@
     "빅토리아 경기 여주시 정기 휴장일 없음"
    ],
    "third_party": null,
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "source_url": "https://greenfeeguide.co.kr/guides/golf-course-closing-day-guide/",
    "source_type": "greenfee_guide",
    "checked_at": "2026-11-27"
@@ -393,8 +373,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -478,7 +458,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "2027년 1~3월 예약 오픈일을 공지했어요\n• 12월·11월 하반기 그린피와 2027년 연단체 모집 안내도 함께 게시했어요",
   "course_notes": null,
   "alert": null,

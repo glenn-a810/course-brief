@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -55,7 +55,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0309",
@@ -170,7 +170,7 @@
    "text": "하우스캐디 140,000원/팀, 드라이빙(마샬)캐디 1·2부 90,000원·3부 100,000원",
    "none": false
   },
-  "as_of": "2026-11-25(공식 12월 요금 공지)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.legendgolf.co.kr/blt/notice_view",
   "note": "• 2026-10-02 18홀 오픈\n• 3인 플레이 시 1부(주중)·3부(주중·주말)는 4인 요금 미적용(10/23 공지)\n• 예약 오픈 3주 전 14:00",
   "sources": [
@@ -185,7 +185,7 @@
     "note": "공식 요금표(이미지 포함) 판독 + 공개 요금 사이트 보조"
    }
   ],
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -283,80 +283,7 @@
     "checked_at": "2026-11-27",
     "source_type": "public_info"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "위약 : 3일 전 주말 10%· 2일 전 10%· 1일 전 20%· 당일·노쇼 30%예요"
-    },
-    {
-     "day": "weekend",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "위약 : 3일 전 주말 10%· 2일 전 10%· 1일 전 20%· 당일·노쇼 30%예요"
-    },
-    {
-     "day": "weekend",
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "위약 : 3일 전 주말 10%· 2일 전 10%· 1일 전 20%· 당일·노쇼 30%예요"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "정상 취소: 평일 3일 전까지· 주말·공휴일 4일 전까지예요",
-    "정상 취소: 평일 3일 전까지· 주말·공휴일 4일 전까지예요"
-   ],
-   "penalty_text": [
-    "위약 : 3일 전 주말 10%· 2일 전 10%· 1일 전 20%· 당일·노쇼 30%예요",
-    "위약 : 3일 전 주말 10%· 2일 전 10%· 1일 전 20%· 당일·노쇼 30%예요",
-    "위약 : 3일 전 주말 10%· 2일 전 10%· 1일 전 20%· 당일·노쇼 30%예요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "14:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용예정일 3주 전 14:00 오픈"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -499,8 +426,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -576,7 +503,7 @@
    "url": "https://teepickgolf.com/course/%EC%95%88%EA%B0%95%EB%A0%88%EC%A0%84%EB%93%9CGC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": "2026-10-02에 18홀을 열었어요. 3인 플레이 시 1부(주중)·3부(주중·주말)는 4인 요금을 적용하지 않아요. 예약은 3주 전 14:00에 열어요.",
   "alert": {

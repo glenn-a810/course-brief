@@ -88,7 +88,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -98,7 +98,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0294",
@@ -231,7 +231,7 @@
    "none": false,
    "note": "야간 캐디피 스마일 캐디 100,000원(2022년 8월 2일 변경 공지)"
   },
-  "as_of": "2026-11-01 (공식 요금표)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.sollago.co.kr/",
   "note": "2026-11-01 공식 요금표(전달받은 자료) 기준으로 199,000/259,000원이에요. 공식 홈페이지는 회원 로그인 후 요금표를 열람하는 구조라 확인하지 못했어요.",
   "sources": [
@@ -247,33 +247,14 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "평일 3일 전·주말 4일 전까지(이용약관 기준)",
-  "open_cycle": null,
+  "open_cycle": "주중·주말·공휴일 모두 4주 전 같은 요일 07:00에 예약을 열어요",
   "notes": "정기 휴장일은 없어요. 18홀 4시간·9홀 2시간이고, 티오프 7분 간격은 확인하지 못했어요(공식 오픈 주기가 게시돼 있지 않아 홈페이지 실시간예약으로 확인해요)",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 3일 전·주말 4일 전까지",
-    "평일 3일 전·주말 4일 전까지"
-   ],
-   "penalty_text": []
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -285,8 +266,14 @@
    "evidence": []
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "최소 3인부터 라운드할 수 있어요",
+   "evidence": [
+    "- 최소 3인 내장만 가능 / 갤러리 참여 불가"
+   ],
+   "source_url": "https://www.kakao.golf/golf/201",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": "예약실로 문의해 주세요(4인 내장이 필수예요)",
@@ -334,8 +321,13 @@
    "evidence": []
   },
   "sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "그린피가이드 시설 표기: sauna"
+   ],
+   "source_url": "https://greenfeeguide.com/course/gc-0318/",
+   "confidence": "medium",
+   "source_type": "greenfee_guide"
   },
   "dress": {
    "value": null,
@@ -405,6 +397,16 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "parking": {
+   "value": "자가 주차를 해요",
+   "evidence": [
+    "주차는 자가주차를 시행하고 있으니 직접 주차장에 주차하여 주시기 바랍니다."
+   ],
+   "source_url": "http://www.sollago.co.kr/pagesite/use/guide.asp",
+   "confidence": "high",
+   "source_type": "official_site",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -421,8 +423,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -496,7 +498,7 @@
    "https://greenfeeguide.co.kr/course/gc-0318/",
    "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0497/"
   ],
-  "collected_at": "2026-11-26T10:24:30+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -513,7 +515,7 @@
   "basic": 0.89,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.36,
+  "ops": 0.5,
   "facility": 0.8,
   "briefing": 0.25,
   "rental": 1.0

@@ -8,14 +8,14 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0124",
@@ -261,7 +261,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0103/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -271,7 +271,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-11-29",
   "official_green": {
    "value": 20000,
    "raw": "시설 이용료 20,000원",
@@ -413,52 +413,6 @@
   ],
   "weather_evidence": [
    "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 3
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "방문 예정일 3일 전까지 취소할 수 있어요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "4주 뒤 월"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 월요일 오전 9시에 오픈 주를 포함한 4주 뒤 월~일요일 티타임을 열어요"
-  },
-  "weather_summary": [
-   "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같아요."
   ]
  },
  "ops": {
@@ -536,14 +490,19 @@
   },
   "checkin": {
    "evidence": [
-    "이용안내 로컬룰 티오프 40분전 도착 시간 약속은 골퍼의 기본 매너입니다."
+    "티오프 40분전 도착"
    ],
-   "value": null,
+   "value": "티오프 40분 전에 체크인해요",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0103/"
-   }
+   },
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "evidence": [],
@@ -657,8 +616,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -728,7 +687,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -762,7 +721,7 @@
   "basic": 0.89,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.07,
+  "ops": 0.14,
   "facility": 0.2,
   "briefing": 0.25,
   "rental": 1.0

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0194",
@@ -220,11 +220,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 100000,
@@ -239,7 +239,7 @@
  },
  "cancel": {
   "cancel_policy": null,
-  "open_cycle": "매주 수요일 09:00 인터넷 예약 오픈",
+  "open_cycle": "매주 수요일 9시에 인터넷 예약을 오픈해요.",
   "notes": null,
   "evidence": [],
   "weather_evidence": []
@@ -254,8 +254,12 @@
    "value": null
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 라운드하면 4인 그린피를 내야 해요",
+   "evidence": [
+    "4인 예약 후 3인 내장 시 4인 그린피 적용"
+   ],
+   "source_url": "https://www.kakao.golf/golf/86",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -269,7 +273,7 @@
    "evidence": [
     "- 싱글은 혼자 타고 페어웨이에 진입해 라운딩하는 1인승 카트입니다."
    ],
-   "value": "1인승",
+   "value": "1인승 카트를 운영해요.",
    "source_url": "https://www.bavista.co.kr/Public/Guide/Charge",
    "confidence": "low",
    "source_type": "official_site",
@@ -280,7 +284,7 @@
    "evidence": [
     "- 싱글은 혼자 타고 페어웨이에 진입해 라운딩하는 1인승 카트입니다."
    ],
-   "value": "가능",
+   "value": "카트가 페어웨이에 들어갈 수 있어요.",
    "source_url": "https://www.bavista.co.kr/Public/Guide/Charge",
    "confidence": "medium",
    "source_type": "official_site",
@@ -295,7 +299,7 @@
    "evidence": [
     "라운딩하면서 조금 아쉬웠던 부분 중 하나는 일부 구간에 매트가 있었다는 점 이에요. ... 모든 홀이 매트인 것은 아니고 일부 구간에서만 볼 수 있었습니다."
    ],
-   "value": "일부 구간 매트 티 운영",
+   "value": "일부 구간만 매트 티로 운영해요.",
    "source_url": "https://blog.naver.com/sh_goodday/224384654166",
    "source_type": "blog",
    "confidence": "medium",
@@ -306,7 +310,7 @@
    "evidence": [
     "TEE-OFF시간 30분 전까지는 도착하시어 여유있게 플레이 준비를 하여 주시기 바랍니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "source_url": "https://www.starcc.net/Mobile/View?ID=guide01",
    "confidence": "medium",
    "source_type": "official_site",
@@ -317,7 +321,7 @@
    "evidence": [
     "07 락커이용"
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "source_url": "https://www.starcc.net/Mobile/View?ID=guide01",
    "confidence": "medium",
    "source_type": "official_site",
@@ -328,7 +332,7 @@
    "evidence": [
     "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://www.bavista.co.kr/Public/Facilities/ClubHouse",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -340,7 +344,7 @@
    "evidence": [
     "슬리퍼·깃 없는 상의·노출이 심한 옷 금지, 클럽하우스·라운드 중 슬리퍼 금지"
    ],
-   "value": "슬리퍼·깃 없는 상의·노출이 심한 옷 금지, 클럽하우스·라운드 중 슬리퍼 금지",
+   "value": "슬리퍼·깃 없는 상의·노출이 심한 옷은 안 되고, 클럽하우스와 라운드 중에는 슬리퍼를 신을 수 없어요.",
    "source_url": "https://www.bavista.co.kr/Public/Guide/Term",
    "confidence": "high",
    "checked_at": "2026-10-16",
@@ -352,7 +356,7 @@
    "evidence": [
     "18홀 라운드 소요시간의 기준은 4시간 30분 이내 입니다. 기준시간을 초과하지 않도록 당부드립니다."
    ],
-   "value": "라운드 소요 4시간 30분",
+   "value": "라운드에 약 4시간 30분 걸려요.",
    "source_url": "https://www.starcc.net/Mobile/View?ID=guide01",
    "confidence": "medium",
    "source_type": "official_site",
@@ -365,7 +369,7 @@
    "evidence": [
     "퍼팅 연습은 지정된 연습그린에서 하고 어프러치 연습은 절대 금합니다."
    ],
-   "value": "퍼팅연습그린",
+   "value": "퍼팅 연습 그린이 있어요.",
    "source_url": "https://www.starcc.net/Mobile/View?ID=guide01",
    "confidence": "low",
    "source_type": "official_site",
@@ -380,7 +384,7 @@
    "evidence": [
     "그린피, 레스토랑, 그늘집 이용 비용은 Check-Out시 프론트에서 정산하시면 됩니다."
    ],
-   "value": "레스토랑 · 그늘집",
+   "value": "레스토랑과 그늘집이 있어요.",
    "source_url": "https://www.starcc.net/Mobile/View?ID=guide01",
    "confidence": "medium",
    "source_type": "official_site",
@@ -392,13 +396,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0082/"
+    "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0082/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -406,14 +410,14 @@
    "evidence": []
   },
   "other": {
-   "value": null,
+   "value": "주차 발렛 파킹이 있어요",
    "evidence": [
-    "other: 프로샵"
+    "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.com/course/gc-0082/",
    "source_type": "greenfee_guide",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "batch2_supplement"
   },
   "night": {
@@ -438,7 +442,7 @@
    "evidence": [
     "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.bavista.co.kr/Public/Facilities/ClubHouse",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -447,7 +451,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "parking": {
-   "value": "발렛 주차장",
+   "value": "발렛 주차장이 있어요.",
    "evidence": [
     "발렛 주차장"
    ],
@@ -475,8 +479,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -539,7 +543,7 @@
    "url": "https://teepickgolf.com/course/%EB%B9%84%EC%97%90%EC%9D%B4%EB%B9%84%EC%8A%A4%ED%83%80cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "3부 캐디피는 16만원이에요(10월 1일부터 인상했어요)\n• 3인 예약 후 4인으로 내장하면 1인 그린피를 현장에서 더 내고, 4인 예약 후 3인으로 내장하면 4인 그린피가 적용돼요\n• 3부 라운드는 5팀 미만이면 운영이 취소될 수 있어요",
   "course_notes": null,
   "alert": null,
@@ -580,8 +584,8 @@
   "basic": 0.89,
   "course": 0.8,
   "fee": 0.0,
-  "ops": 0.57,
-  "facility": 0.2,
+  "ops": 0.64,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 0.25
  }

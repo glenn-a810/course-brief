@@ -8,14 +8,15 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
-  "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영"
+  "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0159",
@@ -126,7 +127,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0138/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -136,7 +137,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 89000,
    "weekend_min": null,
@@ -438,12 +439,12 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "비회원 기준 주말·공휴일은 4일 전까지, 평일은 3일 전까지 취소 시 예약금 전액 환불. 당일 취소·무단 미내장은 팀별 이용요금의 30% 부과",
+   "value": "비회원은 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요. 당일 취소나 무단 미내장은 팀 이용요금 30%를 내요.",
    "source": "공식 홈페이지",
    "url": "https://www.castlepine.co.kr/pagesite/clause/guide.asp"
   },
-  "open_cycle": "인터넷회원 대상 주중 3주전 월요일, 주말 3주전 금요일 09시부터 선착순 예약",
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "open_cycle": "인터넷 회원은 주중 3주 전 월요일, 주말 3주 전 금요일 9시부터 선착순으로 예약해요.",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "“예약일을 제외한 3일전 17:00이전까지 홈페이지에서 취소가 가능합니다. (17:00이후 취소분은 익일로 취소처리 됨)”",
    "골프장 공식 홈페이지 안내(비회원 예약 기준) · 2026.10.08 확인 ·",
@@ -453,59 +454,6 @@
   "weather_evidence": [
    "캐디피 및 카트사용료 구 분 캐디피 카트사용료 18 홀 150,000원 100,000원 9 홀 75,000원 50,000원 악천후 정산안내 ※ 9홀 추가시 9홀 요금 적용 상황별요금 구분 1홀 티샷 1홀 종료 2~9홀 10~18홀 그린피 무료 홀별정산 카트비 무료 홀별정산 캐디피 40,000원 50,000원 75,000원 150,000원 ※ 상황별 요금은 강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 적용됩니다.",
    "강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 홀별 정산 적용"
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "team",
-   "scope": "non_member",
-   "confidence": "medium",
-   "basis_text": [
-    "비회원 기준 주말·공휴일은 4일 전까지",
-    "평일은 3일 전까지 취소 시 예약금 전액 환불. 당일 취소·무단 미내장은 팀별 이용요금의 30% 부과"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": null,
-     "member": "회원",
-     "text": "3주전 월요일"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 3,
-     "weekday": "금",
-     "time": "09:00",
-     "member": null,
-     "text": "3주전 금요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "인터넷회원 대상 주중 3주전 월요일, 주말 3주전 금요일 09시부터 선착순 예약"
-  },
-  "weather_summary": [
-   "강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 홀별 정산 적용"
   ]
  },
  "ops": {
@@ -513,7 +461,7 @@
    "evidence": [
     "노캐디: 17:00 이후 / 17:00 이후"
    ],
-   "value": "운영 · 시간 17:00 이후",
+   "value": "17:00 이후 티타임은 노캐디로 운영해요.",
    "source_url": "https://www.castlepine.co.kr/pagesite/use/charge.asp",
    "confidence": "high",
    "checked_at": "2026-10-13",
@@ -527,7 +475,7 @@
     "1팀 2인플레이 & 5인플레이는 허용되지 않습니다.",
     "· 1팀 2인플레이 & 5인플레이는 허용되지 않습니다."
    ],
-   "value": "불가",
+   "value": "2인 플레이는 할 수 없어요.",
    "third_party": {
     "two": null,
     "three": null,
@@ -541,7 +489,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "three_player": {
-   "value": "3인 가능(요금 추가)",
+   "value": "3인 플레이도 할 수 있어요. 요금이 더 붙어요.",
    "evidence": [
     "· 주중에 한하여 1팀 3인플레이 or 4인플레이 가능합니다.※주말·공휴일은 4인플레이 필수(3인내장 시 4인요금적용)"
    ],
@@ -552,7 +500,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "five_player": {
-   "value": "불가",
+   "value": "5인 플레이는 할 수 없어요.",
    "evidence": [
     "· 1팀 2인플레이 & 5인플레이는 허용되지 않습니다."
    ],
@@ -571,7 +519,7 @@
     "캐디피 및 카트사용료 구 분 캐디피 카트사용료 18 홀 150,000원 100,000원 9 홀 75,000원 50,000원 악천후 정산안내 ※ 9홀 추가시 9홀 요금 적용 상황별요금 구분 1홀 티샷 1홀 종료 2~9홀 10~18홀 그린피 무료 홀별정산 카트비 무료 홀별정산 캐디피 40,000원 50,000원 75,000원 150,000원 ※ 상황별 요금은 강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 적용됩니다.",
     "캐디 이외는 골프카트 운전 삼가"
    ],
-   "value": "캐디 이외는 골프카트 운전 삼가",
+   "value": "캐디가 아닌 사람은 골프카트를 운전하지 않는 것이 좋아요.",
    "source_url": "https://www.castlepine.co.kr/pagesite/use/guide.asp",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -589,7 +537,7 @@
    "evidence": [
     "티박스도 홀마다 달랐어요. 매트로 깔린 티박스가 꽤 있는 편이라, 잔디 위에서 친 홀과 매트 위에서 친 홀이 번갈아 나왔습니다."
    ],
-   "value": "매트 티박스 다수 운영(홀마다 잔디·매트 혼용)",
+   "value": "매트 티박스를 많이 운영해요. 홀마다 잔디와 매트를 섞어 써요.",
    "source_url": "https://blog.naver.com/hanu_theprince/224488069105",
    "source_type": "blog",
    "confidence": "medium",
@@ -600,7 +548,7 @@
    "evidence": [
     "· 티오프(Tee-off) 20분전 카트 대기선에 대기하셔야 합니다."
    ],
-   "value": "티오프 20분 전 도착",
+   "value": "티오프 20분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -617,7 +565,7 @@
     "락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금 3.",
     "2. 락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금"
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.castlepine.co.kr/pagesite/clause/guide.asp",
    "confidence": "low",
@@ -629,7 +577,7 @@
    "evidence": [
     "사우나 있음"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://castlepine.co.kr/pagesite/use/penalty.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -648,7 +596,7 @@
    "evidence": [
     "지나친 지연·진행 비협조 → 퇴장·예약 정지 (3개월 정지)"
    ],
-   "value": "지나친 지연·진행 비협조 → 퇴장·예약 정지 (3개월 정지)",
+   "value": "지나친 지연이나 진행 비협조가 있으면 퇴장과 3개월 예약 정지가 돼요.",
    "source_url": "https://castlepine.co.kr/pagesite/use/penalty.asp",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -662,7 +610,7 @@
     "수요일은 연습장정비로 인해 이용이 불가합니다.",
     "· 타석: 5개 , 거리: 135yd"
    ],
-   "value": "타석",
+   "value": "연습 타석이 있어요.",
    "source_url": "https://www.castlepine.co.kr/pagesite/use/charge.asp",
    "confidence": "low",
    "source_type": "official_site",
@@ -677,7 +625,7 @@
    "evidence": [
     "레스토랑 조식"
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://www.castlepine.co.kr/pagesite/use/charge.asp",
    "confidence": "low",
    "source_type": "official_site",
@@ -689,13 +637,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0138/"
+    "사우나 있음"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0138/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -716,7 +664,7 @@
    "evidence": [
     "야간 셀프라운드 운영(2026-03-17 공지)"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "https://www.castlepine.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -731,7 +679,7 @@
     "정기 휴장일 없음"
    ],
    "third_party": "정기 휴장일 없음잔디페어웨이",
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "source_url": "https://www.castlepine.co.kr/pagesite/clause/guide.asp",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -756,7 +704,7 @@
  "rental": {
   "available": true,
   "full_set": 30000,
-  "fee_text": "30,000원 · 18홀",
+  "fee_text": "18홀 기준 30,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -769,8 +717,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -894,7 +842,7 @@
    "url": "https://teepickgolf.com/course/%EC%BA%90%EC%8A%AC%ED%8C%8C%EC%9D%B8cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:54+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -929,7 +877,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.71,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.5,
   "rental": 1.0
  }

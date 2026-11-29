@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -78,7 +78,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0326",
@@ -177,7 +177,7 @@
    "url": "https://golf.gtc.co.kr/ANDONGLAKE/content/info-greenfee.asp",
    "none": false
   },
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -186,7 +186,7 @@
     "url": "https://golf.gtc.co.kr/ANDONGLAKE/content/info-greenfee.asp"
    }
   ],
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -244,93 +244,7 @@
     "checked_at": "2026-11-27",
     "source_type": "official_summary(greenfeeguide)"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "정상 취소: 경기 예정일 5일 전 17:00까지 온라인으로 해요"
-   ],
-   "penalty_text": [
-    "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요",
-    "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요",
-    "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "2주 후 월"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "10:00"
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 월요일 오전 10시에 2주 후 월~일요일(일주일분)을 예약할 수 있어요"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -354,8 +268,13 @@
    "evidence": []
   },
   "cart_type": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "전동카트 운행 시 전방에 진입하지 말아 주십시오."
+   ],
+   "value": "전동 카트를 운영해요",
+   "source_url": "https://golf.gtc.co.kr/ANDONGLAKE/content/info-use.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "cart_entry": {
    "evidence": [],
@@ -380,12 +299,22 @@
    "checked_at": "2026-11-27"
   },
   "locker": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "지하 1층은 스타트로비, 경기진행 및 진행도우미 관련 시설과 카트고 등의 운영을 위한 공간이며, 1층은 메인로비, 프로샵, 락카, 사우나, 사무실"
+   ],
+   "value": "락카를 운영해요",
+   "source_url": "https://golf.gtc.co.kr/ANDONGLAKE/content/facility-clubhouse.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "sauna": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "지하 1층은 스타트로비, 경기진행 및 진행도우미 관련 시설과 카트고 등의 운영을 위한 공간이며, 1층은 메인로비, 프로샵, 락카, 사우나, 사무실"
+   ],
+   "value": "사우나를 운영해요",
+   "source_url": "https://golf.gtc.co.kr/ANDONGLAKE/content/facility-clubhouse.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "dress": {
    "evidence": [],
@@ -411,16 +340,26 @@
    "evidence": []
   },
   "food": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "등이 위치하고 있으며, 2층은 골프코스가 한눈에 내려다보이는 전망좋은 식당, 단체룸 등이 위치하고 있습니다."
+   ],
+   "value": "식당을 운영해요",
+   "source_url": "https://golf.gtc.co.kr/ANDONGLAKE/content/facility-clubhouse.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "snack_bar": {
    "value": null,
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "락카와 사우나를 운영해요",
+   "evidence": [
+    "지하 1층은 스타트로비, 경기진행 및 진행도우미 관련 시설과 카트고 등의 운영을 위한 공간이며, 1층은 메인로비, 프로샵, 락카, 사우나, 사무실"
+   ],
+   "source_url": "https://golf.gtc.co.kr/ANDONGLAKE/content/facility-clubhouse.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "lodging": {
    "value": null,
@@ -478,8 +417,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -536,9 +475,9 @@
    "url": "https://teepickgolf.com/course/%EC%95%88%EB%8F%99%EB%A0%88%EC%9D%B4%ED%81%AC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 하반기 입장 요금 안내\n• 프리미엄 리무진카트 이벤트",
-  "course_notes": null,
+  "course_notes": "경북 안동시에 있는 대중제 18홀 골프장이에요. 최근접 IC는 남안동IC이고 거리는 약 16.9km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -570,9 +509,9 @@
   "basic": 0.89,
   "course": 0.2,
   "fee": 1.0,
-  "ops": 0.07,
-  "facility": 0.1,
-  "briefing": 0.75,
+  "ops": 0.29,
+  "facility": 0.3,
+  "briefing": 1.0,
   "rental": 1.0
  }
 }

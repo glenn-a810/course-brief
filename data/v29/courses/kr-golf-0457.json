@@ -198,7 +198,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -208,7 +208,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0457",
@@ -349,7 +349,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 공식 요금표 확인(겨울 11/1~12/13)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.alpensia.com/golf/trooncc/use-info.do",
   "note": "겨울 비수기(2026-11-01~12-13) 230,000/300,000 + 세금 21,500원 = 251,500/321,500. 3인 플레이 시 4인 요금 적용.",
   "sources": [
@@ -365,7 +365,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 70000,
@@ -379,25 +379,7 @@
   "open_cycle": null,
   "notes": "티오프 1시간 전 도착, 15분 전 스타트·카트 대기",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 10
-    },
-    "weekend": {
-     "days_before": 10
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "예약일 기준 10일 전까지"
-   ],
-   "penalty_text": []
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -510,8 +492,14 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나가 있어요(락커&사우나룸)",
+   "evidence": [
+    "있음 락커&사우나룸"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0245/",
+   "source_type": "greenfee_guide",
+   "confidence": "medium",
+   "checked_at": "2026-11-29"
   },
   "lodging": {
    "value": "홀리데이인 리조트 + 인터콘티넨탈 호텔",
@@ -538,14 +526,16 @@
    "evidence": []
   },
   "shuttle": {
-   "value": "횡계시외버스터미널에서 택시 약 15분 또는 횡계 시내순환버스(웰컴센터 경유)\n• 택시 약 10,000원·시내버스 1,000원",
+   "value": "KTX 진부역과 알펜시아를 오가는 무료 셔틀버스가 1일 2회 있어요(진부역 출발 11:00·14:10, 알펜시아 출발 10:30·13:40). 좌석 선착순이고 입석은 안 돼요\n• 횡계시외버스터미널에서는 택시로 약 15분(약 10,000원)이거나 횡계 시내순환버스를 타요",
    "evidence": [
-    "대중교통: 횡계시외버스터미널택시 약 15분 또는 횡계 시내순환버스(웰컴센터 경유) · 택시 약 10,000원·시내버스 1,000원"
+    "KTX 진부역 ↔ 알펜시아 · 1일 2회 — 진부역 출발 11:00·14:10, 알펜시아 출발 10:30·13:40 · 무료 · 좌석 선착순, 입석 불가",
+    "횡계시외버스터미널 · 택시 약 15분 또는 횡계 시내순환버스(웰컴센터 경유) · 택시 약 10,000원·시내버스 1,000원"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0245/",
-   "source_type": "public_info(greenfeeguide)",
-   "confidence": "medium",
-   "value_from": "final_pass_2026-11-27(greenfeeguide)"
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-shuttle-bus-guide/",
+   "source_type": "greenfee_guide",
+   "confidence": "high",
+   "value_from": "final_pass_2026-11-27(greenfeeguide)",
+   "checked_at": "2026-11-29"
   },
   "proshop": {
    "value": "운영해요",
@@ -573,8 +563,8 @@
   "nearby_delivery": {
    "region": "강원",
    "sido": "강원특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -680,7 +670,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T06:00:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -699,7 +689,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.57,
-  "facility": 0.5,
+  "facility": 0.6,
   "briefing": 0.5,
   "rental": 1.0
  }

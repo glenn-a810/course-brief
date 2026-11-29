@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0158",
@@ -264,7 +264,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0128/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -274,14 +274,14 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "official_green_evidence": [],
   "official_rental": null,
   "market": {}
  },
  "cancel": {
   "cancel_policy": null,
-  "open_cycle": "• 주중 오픈: 정회원 전월 1일 · 가족·CF 전월 5일 · 지명 전월 7일 · 웹회원(비회원) 전월 10일\n• 주말: 정회원·가족 전월 2~3일 접수 후 7일 배정, 비회원은 배정 후 잔여타임",
+  "open_cycle": "• 주중은 정회원이 전월 1일, 가족·CF회원이 전월 5일, 지명회원이 전월 7일, 웹회원(비회원)이 전월 10일에 오픈해요\n• 주말은 정회원·가족이 전월 2~3일에 접수해 7일에 배정받고, 비회원은 배정 뒤 남은 시간을 예약해요",
   "notes": null,
   "evidence": [],
   "weather_evidence": []
@@ -291,7 +291,7 @@
    "evidence": [
     "그렇게 정말 갑자기 자유CC OUT 코스 9홀, 노캐디로 첫 필드를 가게 됐다. ... 4. 2인 노캐디, AI카트도 처음"
    ],
-   "value": "라운드 가능(9홀·2인)",
+   "value": "9홀 2인은 노캐디로 라운드할 수 있어요.",
    "source_url": "https://blog.naver.com/ochul_oyuk/224422478622",
    "source_type": "blog",
    "confidence": "medium",
@@ -299,8 +299,12 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "2인필수(3~4인 불가)"
+   ],
+   "value": "2인만 예약할 수 있어요",
+   "source_url": "https://www.kakao.golf/golf/134",
+   "checked_at": "2026-11-29"
   },
   "three_player": {
    "value": null,
@@ -315,8 +319,12 @@
    "evidence": []
   },
   "cart_type": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "일반카트 : 120,000원 , 리무진카트 : 200,000원"
+   ],
+   "value": "리무진 카트를 운영해요",
+   "source_url": "https://www.kakao.golf/golf/134",
+   "checked_at": "2026-11-29"
   },
   "cart_entry": {
    "evidence": [],
@@ -330,7 +338,7 @@
    "evidence": [
     "매트가 없었던 자유CC 티잉 구역."
    ],
-   "value": "매트 없이 잔디 티박스 운영",
+   "value": "매트 없이 잔디 티박스로 운영해요.",
    "source_url": "https://blog.naver.com/jmingolf/224478413879",
    "source_type": "blog",
    "confidence": "medium",
@@ -342,12 +350,20 @@
    "value": null
   },
   "locker": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "락카 및 샤워시설 이용가능"
+   ],
+   "value": "락카를 이용할 수 있어요",
+   "source_url": "https://www.kakao.golf/golf/134",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "(사우나 이용 불가, 문신을 가릴 수 있는 복장 착용 필수)"
+   ],
+   "value": "사우나는 이용할 수 없어요",
+   "source_url": "https://www.kakao.golf/golf/134",
+   "checked_at": "2026-11-29"
   },
   "dress": {
    "evidence": [],
@@ -426,8 +442,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -485,7 +501,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "18홀은 4인 필수이고 예약자 본인이 내장해야 해요\n• 9홀은 3~11월 중순에 2인 필수이고 카트비가 포함돼요\n• 티오프 40분 전까지 내장하고 클럽 에티켓을 지켜야 해요",
   "course_notes": null,
   "alert": null,
@@ -526,7 +542,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.43,
   "facility": 0.0,
   "briefing": 0.25,
   "rental": 0.25

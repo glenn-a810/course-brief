@@ -2306,6 +2306,8 @@ function dayPrice(text?: string | null): number | null {
 }
 
 function isBookable(p: RentalProvider): boolean {
+  // 업체가 명시한 예약 가능 여부가 있으면 그 값을 먼저 믿는다(문구 해석보다 정확하다)
+  if (p.bookable === false) return false;
   return !/중단|불가|마감|sold\s*out/i.test(p.status ?? "");
 }
 
@@ -2354,11 +2356,13 @@ function renderRental(): void {
       <div class="rental-price">
         ${day != null
           ? `<span class="rental-price-k">1일 기준</span><span class="rental-price-v">${won(day)}</span>`
-          : visibleText(p.price)
-            ? `<span class="rental-price-k">요금</span><span class="rental-price-v is-text">${esc(visibleText(p.price))}</span>`
+          : visibleText(p.price_headline ?? p.price)
+            ? `<span class="rental-price-k">요금</span><span class="rental-price-v is-text">${esc(visibleText(p.price_headline ?? p.price))}</span>`
             : ""}
       </div>
       ${day != null && p.price ? `<p class="rental-price-raw">${esc(p.price)}</p>` : ""}
+      ${day == null && visibleText(p.price_detail ?? p.price) && visibleText(p.price_headline)
+        ? `<p class="rental-price-raw">${esc(visibleText(p.price_detail ?? p.price))}</p>` : ""}
       <dl class="rental-facts">
         ${p.brands ? `<div><dt>클럽</dt><dd>${esc(p.brands)}</dd></div>` : ""}
         ${p.delivery ? `<div><dt>배송·픽업</dt><dd>${esc(p.delivery)}</dd></div>` : ""}
@@ -2366,6 +2370,7 @@ function renderRental(): void {
         ${langs.length ? `<div><dt>언어</dt><dd>${langs.map((l) => `<span class="tag">${esc(l)}</span>`).join(" ")}</dd></div>` : ""}
         ${p.course_count ? `<div><dt>연결 구장</dt><dd>${p.course_count}곳</dd></div>` : ""}
       </dl>
+      ${p.caution ? `<p class="provider-caution">${esc(p.caution)}</p>` : ""}
       <div class="rental-actions">
         ${p.phone ? `<a class="btn btn-sm" href="tel:${esc(String(p.phone).replace(/[^\d+]/g, ""))}">${icon("phone")}${esc(p.phone)}</a>` : ""}
         ${p.url ? `<a class="btn btn-ghost btn-sm" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${icon("external")}홈페이지</a>` : ""}

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거"
+  "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0178",
@@ -124,7 +125,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0009/"
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -134,7 +135,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 160000,
@@ -217,12 +218,12 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "7일 전 17:00까지 정상 취소. 눈·우천 등으로 플레이에 지장이 있을 경우 당일 전화 취소 가능하며 위약 미적용",
+   "value": "7일 전 17시까지 취소하면 위약금이 없어요. 눈이나 비로 플레이가 어려우면 당일 전화로 취소할 수 있고 위약금은 붙지 않아요.",
    "source": "공식 홈페이지",
    "url": "https://www.pineresort.com/Reservation/Reservation.aspx"
   },
-  "open_cycle": "주중 및 주말 한 달 전 예약 가능(예약실 031-329-9500~3)",
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "open_cycle": "주중과 주말 모두 한 달 전부터 예약할 수 있어요. 예약실은 031-329-9500~3이에요.",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "4일전 취소 2개월 예약정지 2개월 예약정지 3일전 취소 3개월 예약정지 3개월 예약정지 또는이용요금 10% 2일전 취소 4개월 예약정지 또는이용요금 10% 4개월 예약정지 또는이용요금 10% 1일전 취소 6개월 예약정지 또는이용요금 20% 6개월 예약정지 또는이용요금 20% 당일취소(미내장) 1년 예약정지 또는이용요금 30% 1년 예약정지이용요금 30% ※ 7일전(17시) 까지 정상취소 가능합니다.",
    "“7일전(17시) 까지 정상취소 가능합니다.”",
@@ -232,27 +233,7 @@
   ],
   "weather_evidence": [
    "품목종류 보관일수 속옷 1주일 보관 후 미회수 시 폐기 의류, 신발, 클럽 3개월 보관 후 미회수 시 폐기 기타품목 3개월 보관 후 미회수 시 폐기 기 타 ※ 눈이나 우천 등으로 인하여 플레이에 심각한 지장을 줄 수 있을 경우에는 당일 전화로 예약 취소가 가능하며 위약 처리되지 않습니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 7,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "7일 전 17:00까지 정상 취소. 눈·우천 등으로 플레이에 지장이 있을 경우 당일 전화 취소 가능하며 위약 미적용"
-   ],
-   "penalty_text": []
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -260,7 +241,7 @@
     "시간 및 코스 선택 선택일자: 26년 11월 26일(목) 전체코스서코스남코스동코스 시간대07시대08시대10시대11시대12시대 경기진행 서비스 선택 ⓒ 경기보조(캐디) 서비스ⓓ 운전지원 서비스ⓢ 셀프 라운드ⓦ 워킹 라운드 (로봇 자율추종) 자세히 보기 코스 홀 시간 인원 일반가 경기진행 서비스 예약 현재 예약 가능한 시간이 없습니다.",
     "서비스 선택 안내 서비스명 카트 운전 경기진행 지원 카트 종류 요금 ⓒ 경기보조(캐디) 서비스 ● ● 5인승 150,000원 ⓓ 운전지원 서비스 ● X 5인승 80,000원 ⓢ 셀프 라운드 ●고객직접 자동 운전 X 5인승 - ⓦ 워킹 라운드 X X 1·2인승(walk) (미정) 경기보조(캐디) 서비스 : 처음 방문하시거나 편안하고 여유로운 라운드를 원하시는 고객님께 권해드립니다.운전지원 서비스 : 카트 운전 부담 없이, 합리적인 비용으로 라운드를 즐기고 싶으신 분께 적합합니다.(카트 이동만 도와주는 서비스)셀프 라운드 : 나만의 페"
    ],
-   "value": "선택 가능"
+   "value": "노캐디를 선택할 수 있어요."
   },
   "two_player": {
    "evidence": [
@@ -275,8 +256,12 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 라운드하면 4인 그린피를 내야 해요",
+   "evidence": [
+    "3인 내장시 4인 그린피 적용"
+   ],
+   "source_url": "https://www.kakao.golf/golf/79",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -292,7 +277,7 @@
     "퇴장 규정 경고 후 퇴장처리 (최대 무기한 예약 및 내장정지) 퇴장 내용 고의적인 경기 지연 및 도박행위 경기능력이 현저히 부족하여 진행에 심대한 지장을 초래하는 경우 코스 내 수목, 시설물, 그린을 고의로 훼손하는 경우 근무자에 대한 폭행, 성희롱, 언어폭력 및 직원의 정당한 요구에 불응하는 경우 금연구역 위반행위(코스 내 흡연 절대금지, 정지된 카트 및 지정된 장소에서만 흡연가능) 음주 등으로 정상적인 이용이 곤란한 경우 분실물 규정 당 클럽에서 습득된 분실물은 아래와 같이 처리되오니 반드시 확인하여 주시기 바랍니다.",
     "서비스명 카트 운전 경기진행 지원 카트 종류 요금 ⓒ 경기보조(캐디) 서비스 ● ● 5인승 150,000원 ⓓ 운전지원 서비스 ● X 5인승 80,000원 ⓢ 셀프 라운드 ● 고객직접 자동 운전"
    ],
-   "value": "5인승 카트(경기보조 캐디 서비스 150,000원 / 운전지원 80,000원, 셀프 라운드는 고객직접 운전)",
+   "value": "5인승 카트를 운영해요. 경기보조 캐디 서비스는 150,000원, 운전 지원은 80,000원이고 셀프 라운드는 직접 운전해요.",
    "source_url": "https://www.pineresort.com/Reservation/Reservation.aspx",
    "source_type": "official_site",
    "confidence": "medium",
@@ -311,7 +296,7 @@
    "evidence": [
     "티박스는 매트와 잔디 비율이 절반 정도인 듯"
    ],
-   "value": "티박스 매트 비중 높음(잔디와 절반 수준)",
+   "value": "티박스 매트 비중이 높아요. 잔디와 절반 수준이에요.",
    "source_url": "https://blog.naver.com/younging_320/224279436266",
    "source_type": "blog",
    "confidence": "medium",
@@ -324,7 +309,7 @@
     "A 체크인은 15:00시, 체크아웃은 익일 11:00시입니다.",
     "TEE-OFF 30분 전까지 프런트에 내장등록 후 10분 전까지 스타트광장으로 이동하여 주시기 바랍니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -340,7 +325,7 @@
    "evidence": [
     "이 밖에도 레스토랑, 연회실, 프로숍, 락커룸 등으로 이루어진 클럽하우스와 6개의 그늘집, 육각정 등의 부대 시설 등이 있습니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.pineresort.com/",
    "confidence": "medium",
@@ -354,7 +339,7 @@
     "속초 바닷가의 다양한 먹거리와 리조트 내 7가지 테마의 노천온천, 피로회복과 건강관리를 위한 실내 수영장, 그리고 찜질방을 한꺼번에 즐길 수 있는 복합시설인 [가든스파]에서 사계절 설악의 절경을 감상하면서 휴식과 건강을 모두 채울 수 있습니다.",
     "사우나 있음 · 프로샵·카페·라운지·편의점"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.pineresort.com/Golf/Facilities.aspx",
    "confidence": "high",
@@ -368,7 +353,7 @@
     "A 콘도 지하1층에 CU 편의점이 있으며,영업시간은 주중/주말 07:00~익일 01:00입니다.※ 문의전화 : CU(031-329-9421) Q (부대시설) 설악 가든스파 이용 시 착용 가능 복장은 무엇인가요?",
     "클럽 내장시 트레이닝복,슬리퍼,노출이 심한 복장은 삼가 하여 골퍼의 품위를 지켜주시기 바랍니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "value_previous": null,
    "source_url": "https://www.pineresort.com/Golf/UseInfo.aspx",
    "confidence": "medium",
@@ -380,7 +365,7 @@
    "evidence": [
     "지나친 지연·고의 지연·경기 능력 부족 → 경고·퇴장·예약 정지·입장 정지 (최대 무기한 정지)"
    ],
-   "value": "지나친 지연·고의 지연·경기 능력 부족 → 경고·퇴장·예약 정지·입장 정지 (최대 무기한 정지)",
+   "value": "지나친 지연이나 고의 지연, 경기 능력 부족이 있으면 경고·퇴장과 함께 예약·입장이 최대 무기한 정지돼요.",
    "source_url": "https://www.pineresort.com/Golf/UseInfo.aspx",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -393,7 +378,7 @@
    "evidence": [
     "파3 골프코스 및 골프연습장 개장"
    ],
-   "value": "운영",
+   "value": "연습장을 운영해요.",
    "source_url": "https://www.pineresort.com/Company/History.aspx",
    "confidence": "low",
    "source_type": "official_site",
@@ -409,7 +394,7 @@
     "이 밖에도 레스토랑, 연회실, 프로숍, 락커룸 등으로 이루어진 클럽하우스와 6개의 그늘집, 육각정 등의 부대 시설 등이 있습니다.",
     "지하1층, 지상3층 클럽하우스내의 레스토랑, 연회실, 프로샵, 쾌적한 남녀 라커룸에서 골퍼 여러분을 정성을 다하여 모십니다."
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://www.pineresort.com/Golf/Facilities.aspx",
    "confidence": "low",
    "source_type": "official_site",
@@ -421,17 +406,17 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0009/"
+    "사우나 있음 · 프로샵·카페·라운지·편의점"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0009/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
-   "value": "양지파인리조트 · 콘도",
+   "value": "양지파인리조트와 콘도에서 묵을 수 있어요.",
    "evidence": [
     "양지파인리조트 · 콘도"
    ],
@@ -443,7 +428,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "other": {
-   "value": "카페·라운지 · 편의점",
+   "value": "카페·라운지와 편의점이 있어요.",
    "evidence": [
     "사우나 있음 · 프로샵·카페·라운지·편의점"
    ],
@@ -457,7 +442,7 @@
    "evidence": [
     "전 슬로프 야간조명 시설로 심야에서 밤샘(새벽)까지 보다 오랜시간 안전하게 스키/보드를 즐길 수 있으며, 매니아층을 위한 모굴스키등도 갖추어져 있습니다."
    ],
-   "value": "전 홀 야간 조명 설치",
+   "value": "전 홀에 야간 조명을 설치해 야간 라운드를 할 수 있어요.",
    "source_url": "https://www.pineresort.com/",
    "confidence": "medium",
    "source_type": "official_site",
@@ -470,7 +455,7 @@
    "value": null
   },
   "shuttle": {
-   "value": "용인터미널·양지사거리(서울 고속·남부터미널 버스)",
+   "value": "용인터미널과 양지사거리 쪽에서 버스나 택시로 와요",
    "evidence": [
     "용인터미널·양지사거리(서울 고속·남부터미널 버스) — https://greenfeeguide.co.kr/course/gc-0009/"
    ],
@@ -490,7 +475,7 @@
    "evidence": [
     "사우나 있음 · 프로샵·카페·라운지·편의점"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.pineresort.com/Golf/Facilities.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -502,21 +487,21 @@
  "rental": {
   "available": false,
   "full_set": null,
-  "fee_text": null,
+  "fee_text": "골프채와 골프화를 빌릴 수 없어요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
-  "source_url": null,
+  "source_url": "https://greenfeeguide.co.kr/course/gc-0009/",
   "evidence": [],
   "official": null,
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -623,7 +608,7 @@
    "url": "https://teepickgolf.com/course/%EC%96%91%EC%A7%80%ED%8C%8C%EC%9D%B8cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:55+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -657,9 +642,9 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.57,
-  "facility": 0.6,
+  "ops": 0.64,
+  "facility": 0.7,
   "briefing": 0.5,
-  "rental": 0.5
+  "rental": 0.75
  }
 }

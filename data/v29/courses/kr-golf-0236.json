@@ -46,7 +46,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -56,7 +56,7 @@
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0236",
@@ -184,7 +184,7 @@
    "text": "일반 150,000원·지정/프로 170,000원·신입 100,000원",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금표 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.rainbowhills.co.kr/",
   "note": null,
   "sources": [
@@ -200,7 +200,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 195000,
    "weekend_min": 255000,
@@ -211,66 +211,15 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 주중·주말 7일 전 17:00까지: 정상 취소\n• 이후 위약: 주중·주말 모두 4인 그린피+카트비(취소 기간 외 취소 시 위약금 적용)",
+   "value": "주중·주말 모두 7일 전 17시까지는 정상 취소할 수 있어요.\n• 그 뒤에 취소하면 4인 그린피와 카트비를 위약금으로 내요",
    "source": "공개 예약 플랫폼",
    "url": "https://www.xgolf.com/booking/club_rule.asp",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "주중 5주 전 월요일 09:00, 주말·공휴일 5주 전 월요일 10:00부터 인터넷·모바일·전화 선착순(마감 전일 15시)",
-  "notes": "3인 플레이 시 1인당 주중 1만·주말 2만원 추가",
+  "open_cycle": "주중은 5주 전 월요일 9시, 주말·공휴일은 5주 전 월요일 10시부터 인터넷·모바일·전화로 선착순 예약해요. 마감은 전날 15시예요.",
+  "notes": "3인으로 플레이하면 1인당 주중 1만 원, 주말 2만 원을 더 내요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 7,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "주중·주말 7일 전 17:00까지: 정상 취소"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "5주 전 월요일"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 5,
-     "weekday": "월",
-     "time": "10:00",
-     "member": null,
-     "text": "5주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "주중 5주 전 월요일 09:00, 주말·공휴일 5주 전 월요일 10:00부터 인터넷·모바일·전화 선착순(마감 전일 15시)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -282,7 +231,7 @@
    "evidence": []
   },
   "three_player": {
-   "value": "가능(1인당 추가)",
+   "value": "3인 플레이도 할 수 있어요. 1인당 추가 요금이 붙어요.",
    "evidence": []
   },
   "five_player": {
@@ -326,7 +275,7 @@
    "evidence": []
   },
   "pace": {
-   "value": "경기 지연: 진행요원을 통한 3회 이상 경기진행 협조 요청 후 미 개선시 강제 퇴장 및 2개월 예약 정지",
+   "value": "진행요원이 세 번 이상 협조를 요청해도 나아지지 않으면 강제 퇴장되고 2개월 예약이 정지돼요.",
    "evidence": [
     "진행/경기시간 경기 지연: 진행요원을 통한 3회 이상 경기진행 협조 요청 후 미 개선시 강제 퇴장 및 2개월 예약 정지"
    ],
@@ -393,8 +342,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -479,7 +428,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

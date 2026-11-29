@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조"
+  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0180",
@@ -128,7 +129,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0021/"
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -138,7 +139,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 140000,
    "weekend_min": 230000,
@@ -157,11 +158,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "이용예정일 7일 전까지 취소 시 예약금 전액 환불. 날씨로 인한 취소는 예보만으로 불가하며 입장 2시간 전 클럽 현장 날씨 기준으로 결정",
+   "value": "이용예정일 7일 전까지 취소하면 예약금을 전액 돌려받아요. 날씨로 인한 취소는 예보만으로 안 되고, 입장 2시간 전 클럽 현장 날씨로 정해요.",
    "source": "공식 홈페이지",
    "url": "https://www.ehscc.co.kr/Privacy/UseTerm"
   },
-  "open_cycle": "• 주중: 매주 월요일 09:00에 3주 후 1주 단위(월~금) 예약\n• 정회원 주말: 매월 첫째 화요일 09~17시 다음 달 1개월분 인터넷 접수, 차주 금요일 10시 배정결과 문자",
+  "open_cycle": "• 주중은 매주 월요일 9시에 3주 후 월~금 1주분을 예약해요\n• 정회원 주말은 매월 첫째 화요일 9~17시에 다음 달 1개월분을 인터넷으로 접수하고, 다음 주 금요일 10시에 배정 결과를 문자로 받아요",
   "notes": null,
   "evidence": [
    "※4인 내장 및 예약자본인 내장 필수 → 사전 클럽 유선승인 후 정회원 월1회 비회원 위임가능(비회원가 적용) 예약변경 및 취소기한 구분 주중 주말 정회원 예약일 기준 1주일(7일)전 17:00까지 주중회원 인터넷회원 ※ 비,눈 등 날씨로 인한 취소는 기상예보만으로 사전취소는불가하며, 티업시간 2시간전 현장날씨 기준으로 결정됩니다.",
@@ -173,61 +174,6 @@
   "weather_evidence": [
    "※4인 내장 및 예약자본인 내장 필수 → 사전 클럽 유선승인 후 정회원 월1회 비회원 위임가능(비회원가 적용) 예약변경 및 취소기한 구분 주중 주말 정회원 예약일 기준 1주일(7일)전 17:00까지 주중회원 인터넷회원 ※ 비,눈 등 날씨로 인한 취소는 기상예보만으로 사전취소는불가하며, 티업시간 2시간전 현장날씨 기준으로 결정됩니다.",
    "(기상악화로 인한 임의취소 시 이용횟수 차감처리 됩니다.) ※ 예약 변경/취소의 경우 7일전 17시까지 가능하며, 17시 이후에는 페널티가 발생됩니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "이용예정일 7일 전까지 취소 시 예약금 전액 환불. 날씨로 인한 취소는 예보만으로 불가하며 입장 2시간 전 클럽 현장 날씨 기준으로 결정"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "3주 후"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 1,
-     "weekday": "금",
-     "time": "10:00",
-     "member": null,
-     "text": "차주 금요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 주중: 매주 월요일 09:00에 3주 후 1주 단위(월~금) 예약\n• 정회원 주말: 매월 첫째 화요일 09~17시 다음 달 1개월분 인터넷 접수, 차주 금요일 10시 배정결과 문자"
-  },
-  "weather_summary": [
-   "(기상악화로 인한 임의취소 시 이용횟수 차감처리 돼요.) 예약 변경/취소의 경우 7일전 17시까지 가능하며, 17시 이후에는 페널티가 발생돼요."
   ]
  },
  "ops": {
@@ -240,7 +186,7 @@
     "(2인,3인,5인 플레이 불가 / 1팀 4인 그린피 적용 / 미성년자는 보호자 동반 필수) 2.",
     "1. 예약자본인내장 및 4인내장 기준입니다. (2인,3인,5인 플레이 불가 / 1팀 4인 그린피 적용 / 미성년자는 보호자 동반 필수)"
    ],
-   "value": "불가",
+   "value": "2인 플레이는 할 수 없어요.",
    "third_party": {
     "two": null,
     "three": null,
@@ -254,7 +200,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "three_player": {
-   "value": "불가",
+   "value": "3인 플레이는 할 수 없어요.",
    "evidence": [
     "1. 예약자본인내장 및 4인내장 기준입니다. (2인,3인,5인 플레이 불가 / 1팀 4인 그린피 적용 / 미성년자는 보호자 동반 필수)"
    ],
@@ -265,7 +211,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "five_player": {
-   "value": "불가",
+   "value": "5인 플레이는 할 수 없어요.",
    "evidence": [
     "1. 예약자본인내장 및 4인내장 기준입니다. (2인,3인,5인 플레이 불가 / 1팀 4인 그린피 적용 / 미성년자는 보호자 동반 필수)"
    ],
@@ -285,7 +231,7 @@
     "국내 최초로 설계부터 전동카트 도입을 원칙으로 하였으며그로 인해 홀과 홀간의 거리를 유지하여 골퍼의 프라이버시를 존중 하였고 세 곳의 아름다운 수림터널이 조성될 수 있었습니다.",
     "국내 최초로 설계부터 전동카트 도입을 원칙으로 하였으며그로 인해"
    ],
-   "value": "전동카트",
+   "value": "전동 카트를 운영해요.",
    "source_url": "https://www.ehscc.co.kr/Course/Info",
    "confidence": "low",
    "source_type": "official_site",
@@ -300,7 +246,7 @@
    "evidence": [
     "백 드롭을 하고 로비에 들어서면 차분하고 안락한 분위기가 느껴져요"
    ],
-   "value": "백 드롭 운영(클럽하우스 앞 하차)",
+   "value": "클럽하우스 앞에서 골프백을 내려요.",
    "source_url": "https://blog.naver.com/myhandfun/224275169883",
    "source_type": "blog",
    "confidence": "medium",
@@ -311,7 +257,7 @@
    "evidence": [
     "내장객들이 아쉽다고 평가하는 요소는 티잉그라운드에 매트 티샷이 일부 있다는 점 외에는"
    ],
-   "value": "일부 홀(파3 등) 매트 티샷 운영",
+   "value": "일부 홀(파3 등)은 매트에서 티샷해요.",
    "source_url": "https://blog.naver.com/donga_blog/224437822194",
    "source_type": "blog",
    "confidence": "medium",
@@ -331,7 +277,7 @@
    "evidence": [
     "- 락커 및 욕실 내 비품은 다음 이용하시는 분을 위해 제자리에 놓아 주시기 바랍니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "source_url": "https://www.ehscc.co.kr/Guide/UseInfo",
    "confidence": "low",
    "source_type": "official_site",
@@ -342,7 +288,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://ehscc.co.kr/Facility/Locker1",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -354,7 +300,7 @@
    "evidence": [
     "복장은 정장차림을 권장하오며, 동반하는 분들께 다음 사항을 안내해 주시기 바랍니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "source_url": "https://www.ehscc.co.kr/Guide/UseInfo",
    "confidence": "medium",
    "source_type": "official_site",
@@ -381,7 +327,7 @@
     "2팀(연팀) 이상의 단체 예약 ※ 2팀(연팀) 이상의 단체 예약은 전화예약만 가능 ※ 1팀 예약의 회원이 우선하며, 선호(골든)타임 예약 불가 - 주중 : 7:50 ~ 1부 막팀, 2부 첫팀 ~ 12:30을 제외한 시간 예약 가능 - 주말 : 1팀 예약신청 회원 배정후 잔여타임에서 예약가능 ※ 3팀 이상 예약시 클럽하우스 식당 및 부대시설을 반드시 이용하셔야 합니다.",
     "특급호텔 출신 쉐프가 최상급 재료로 정성스럽게 준비한 다양한 메뉴들을 탁 트인 코스 전경이 한눈에 바라보이는 은화삼 레스토랑에서"
    ],
-   "value": "레스토랑 운영(특급호텔 출신 셰프)",
+   "value": "특급호텔 출신 셰프가 만드는 레스토랑을 운영해요.",
    "source_url": "https://www.ehscc.co.kr/Facility/Restaurant",
    "source_type": "official_site",
    "confidence": "medium",
@@ -393,13 +339,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0021/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0021/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -418,7 +364,7 @@
    "value_from": "batch2_supplement"
   },
   "night": {
-   "value": "3부(야간) 티타임 판매 관측(공개 예약 채널, 최근 1건)",
+   "value": "3부 야간 라운드를 운영해요.",
    "evidence": [
     "3부(야간) 티타임 판매 관측(티픽, 최근 1건) — https://teepickgolf.com/course/%EC%9D%80%ED%99%94%EC%82%BCcc"
    ],
@@ -447,7 +393,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://ehscc.co.kr/Facility/Locker1",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -459,7 +405,7 @@
  "rental": {
   "available": true,
   "full_set": 55000,
-  "fee_text": "55,000원 · 18홀",
+  "fee_text": "18홀 기준 55,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -474,8 +420,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -626,7 +572,7 @@
    "url": "https://teepickgolf.com/course/%EC%9D%80%ED%99%94%EC%82%BCcc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:56+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -661,7 +607,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.64,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0
  }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0073",
@@ -425,7 +425,7 @@
    "raw": "9홀 추가 라운드 시 캐디피 90,000원 적용됩니다.",
    "label": "180,000 / 190,000 / 240,000"
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -436,7 +436,7 @@
     "note": "캐디피 13~18홀 진행 기준 일반 160,000원/팀(신입 140,000원, 지정 180,000원, 외국어 190,000원)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 70000.0,
    "weekend_min": 120000.0,
@@ -482,48 +482,7 @@
    "예약 오픈 주기: 예약일 기준 2주 전 선착순 예약, 오전 9시부터 매일 요일별 오픈 (http://www.onetheclub.com/club72/reserve)",
    "평일 이용일 2일 전~당일, 주말·공휴일 3일 전~당일 취소 시 예약금 환불 불가 — http://www.onetheclub.com/club72/reserve"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 2
-    },
-    "weekend": {
-     "days_before": 3
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 이용일 2일 전~당일",
-    "주말·공휴일 3일 전~당일 취소는 예약금을 환불하지 않아요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "2주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약일 기준 2주 전 선착순 예약이고, 오전 9시부터 매일 요일별로 열어요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -563,15 +522,16 @@
    "value_from": "pass2_third_party"
   },
   "three_player": {
-   "value": "가능해요",
+   "value": "3인 라운드는 4인 그린피로 정산해요",
    "evidence": [
-    "2인 내장시 2인 요금, 3인 내장시 3인 요금, 4인 내장시 4인 요금 정산이 가능한 티타임입니다."
+    "- 3인 라운드 시 4인 그린피로 정산됩니다. (TW 티타임 제외)"
    ],
-   "source_url": "http://www.onetheclub.com/reservation/golf?sel=J5A",
-   "confidence": "medium",
-   "source_type": "official_site",
+   "source_url": "https://www.kakao.golf/golf/704",
+   "confidence": "high",
+   "source_type": "public_info(kakao_golf)",
    "page_label": "듄스코스",
-   "value_from": "capital_supplement(official_site)"
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": "4인 플레이 원칙",
@@ -746,8 +706,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -810,7 +770,7 @@
    "url": "https://teepickgolf.com/course/%ED%81%B4%EB%9F%BD72"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

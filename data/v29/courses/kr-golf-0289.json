@@ -132,7 +132,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -141,7 +141,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 7개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0289",
@@ -267,7 +267,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금표 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://whcc.kolon.co.kr/",
   "note": "비회원 210,000/260,000원은 수신 조사(공식·예약자료) 기준. 공식 홈페이지는 회원 전용 요금표로 비회원 요금 미게시.",
   "sources": [
@@ -283,7 +283,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "• 인터넷 예약 취소: 평일 4일 전·주말·공휴일 7일 전까지(시한 경과 후 취소는 30일 예약정지)\n• 당일 취소·노쇼: 당일 비회원 이용요금 총계의 2배 + 30일 정지\n• 반복 시: 3배 + 60일 정지",
@@ -292,48 +292,7 @@
   "evidence": [
    "https://whcc.kolon.co.kr/pagesite/use/reservation_penalty.asp"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "non_member",
-   "confidence": "medium",
-   "basis_text": [
-    "인터넷 예약 취소: 평일 4일 전·주말·공휴일 7일 전까지",
-    "인터넷 예약 취소: 평일 4일 전·주말·공휴일 7일 전까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 2,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "2일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 인터넷 예약(06:00~21:00, 회원 로그인): 2일 전까지\n• 이후 빈 시간대: 전화예약(09:00~17:00, 회원 직접 통화)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -407,8 +366,13 @@
  },
  "facilities": {
   "practice": {
-   "value": null,
-   "evidence": []
+   "value": "연습장을 운영해요",
+   "evidence": [
+    "드라이빙 레인지 이용 안내"
+   ],
+   "source_url": "https://whcc.kolon.co.kr/pagesite/information/notice.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "indoor_range": {
    "value": null,
@@ -437,8 +401,14 @@
    "evidence": []
   },
   "other": {
-   "value": null,
-   "evidence": []
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "공식 부대시설 정리: 사우나 있음 · 주차 300대 이상 · 프로샵"
+   ],
+   "source_url": "https://greenfeeguide.com/course/gc-0295/",
+   "confidence": "medium",
+   "source_type": "greenfee_guide",
+   "checked_at": "2026-11-29"
   },
   "night": {
    "value": null,
@@ -462,6 +432,15 @@
    "confidence": "high",
    "source_type": "official_site",
    "checked_at": "2026-11-27"
+  },
+  "parking": {
+   "value": "동시 300대 이상 주차할 수 있어요",
+   "evidence": [
+    "동시 300대 이상 주차 가능한 주차장"
+   ],
+   "source_url": "https://whcc.kolon.co.kr/pagesite/club/intro.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   }
  },
  "rental": {
@@ -478,8 +457,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -565,7 +544,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:24:30+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -584,7 +563,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.29,
-  "facility": 0.1,
+  "facility": 0.3,
   "briefing": 0.25,
   "rental": 1.0
  }

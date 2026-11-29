@@ -8,13 +8,13 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0145",
@@ -488,7 +488,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0126/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -498,7 +498,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-11-29",
   "official_green": {
    "value": 81364,
    "raw": "81,364원",
@@ -752,11 +752,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "이용 7일 전까지 취소 가능(이후 위약 규정 적용)",
+   "value": "이용 7일 전까지 취소할 수 있어요. 그 뒤에는 위약 규정이 적용돼요.",
    "source": "공식 홈페이지",
    "url": "https://greenfeeguide.co.kr/guides/golf-course-cancellation-guide/"
   },
-  "open_cycle": "4주 전 월요일 오전 9시",
+  "open_cycle": "4주 전 월요일 오전 9시에 오픈해요.",
   "notes": null,
   "evidence": [
    "예약 오픈 주기: 4주 전 월요일 오전 9시 (https://www.kccgolf.co.kr/common/operation/operation02.php)",
@@ -764,47 +764,7 @@
   ],
   "weather_evidence": [
    "* 임시공휴일, 대체휴일, 근로자의 날 주말요금 적용 대중제(동코스 9홀) 이용요금 구분 그린피 부가세 합계 주중 81,364원 8,136원 89,500원 주말, 공휴일 113,182원 11,318원 124,500원 회원제 우천, 폭설 등으로 인한 중간 정산 기준 구분 그린피 제세금 비고 1~2홀 10% 100% (21,120원) Tee-off 기준 3홀 17% 100% 4~6홀 33% 100% 7~9홀 50% 100% 10~12홀 67% 100% 13~15홀 83% 100% 16~18홀 100% 100% * 우천,폭설등 천재지변으"
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "이용 7일 전까지 취소 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "4주 전 월요일 오전 9시"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -856,7 +816,7 @@
    "evidence": [
     "티오프 시간 40분 전까지 내장해 주셔야 원활한 팀 배치와"
    ],
-   "value": "티오프 40분 전 도착",
+   "value": "티오프 40분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -876,7 +836,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://www.kccgolf.co.kr/common/facilities/facilities01.php",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -889,7 +849,7 @@
     "복장규정 클럽의 품격 유지를 위해 다른 고객님께 불쾌감을 드리지 않는 단정한 복장을 착용해 주시기 바랍니다.",
     "하절기 복장 안내문"
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "value_previous": null,
    "source_url": "https://www.kccgolf.co.kr/common/notice/notice01.php",
    "confidence": "medium",
@@ -909,7 +869,7 @@
     "더보기 West 서코스 탁 트인 전망과 아름다운 연못이 어우러져 시각적 즐거움과 편안함을 주는 코스 PAR 363,101M call_made South 남코스 병풍처럼 둘러싸인 침엽수림 속에서 자연의 숨결을 느낄 수 있는 코스 PAR 363,210M call_made East 동코스 아름다운 선형과 전략적 요소가 조화를 이루어 도전 본능을 자극하는 코스 PAR 363,082M call_made FACILITES 라운드의 즐거움에 여유를 더하는 클럽하우스, 레스토랑, 연습장 등 최상의 시설을 경험하세요.",
     "라운드의 즐거움에 여유를 더하는 클럽하우스, 레스토랑, 연습장 등 최상의 시설을 경험하세요."
    ],
-   "value": "운영",
+   "value": "연습장을 운영해요.",
    "source_url": "https://www.kccgolf.co.kr/",
    "confidence": "low",
    "source_type": "official_site",
@@ -925,7 +885,7 @@
     "더보기 West 서코스 탁 트인 전망과 아름다운 연못이 어우러져 시각적 즐거움과 편안함을 주는 코스 PAR 363,101M call_made South 남코스 병풍처럼 둘러싸인 침엽수림 속에서 자연의 숨결을 느낄 수 있는 코스 PAR 363,210M call_made East 동코스 아름다운 선형과 전략적 요소가 조화를 이루어 도전 본능을 자극하는 코스 PAR 363,082M call_made FACILITES 라운드의 즐거움에 여유를 더하는 클럽하우스, 레스토랑, 연습장 등 최상의 시설을 경험하세요.",
     "라운드의 즐거움에 여유를 더하는 클럽하우스, 레스토랑, 연습장 등 최상의 시설을 경험하세요."
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://www.kccgolf.co.kr/",
    "confidence": "low",
    "source_type": "official_site",
@@ -937,13 +897,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0126/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0126/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -971,7 +931,7 @@
     "8월~12월 매주 월요일"
    ],
    "third_party": null,
-   "value": "8월~12월 매주 월요일",
+   "value": "8월부터 12월까지 매주 월요일이 휴장일이에요.",
    "source_url": "https://www.kccgolf.co.kr/common/operation/operation01.php",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -994,19 +954,27 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.kccgolf.co.kr/common/facilities/facilities01.php",
    "confidence": "high",
    "checked_at": "2026-10-20",
    "source_type": "greenfee_guide",
    "reference": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
+  },
+  "parking": {
+   "value": "주차장에 직접 주차해요",
+   "evidence": [
+    "차량은 고객님께서 주차장에 직접 주차하여 주시기 바랍니다."
+   ],
+   "source_url": "https://www.kccgolf.co.kr/common/operation/operation01.php",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "빌릴 수 있어요",
   "full_set": 50000,
-  "fee_text": "50,000원",
+  "fee_text": "50,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -1027,8 +995,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -1195,7 +1163,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:53+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -1232,7 +1200,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.21,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.25,
   "rental": 1.0
  }

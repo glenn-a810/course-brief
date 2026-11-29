@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0142",
@@ -288,11 +288,11 @@
    "text": "5인승 220,000원"
   },
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 100000.0,
    "weekend_min": 150000.0,
@@ -308,11 +308,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "평일 5일 전·주말 7일 전 17:00까지(예약일 제외) 취소 시 위약 없음\n• 악천후: 당일 예약시간 2시간 전까지 전화 취소 가능\n• 예약자 미내장 시: 기예약 취소 및 3개월 예약정지",
+   "value": "예약일을 빼고 평일 5일 전, 주말 7일 전 17시까지 취소하면 위약금이 없어요.\n• 악천후에는 당일 예약시간 2시간 전까지 전화로 취소할 수 있어요\n• 예약자가 내장하지 않으면 기존 예약이 취소되고 3개월 예약정지예요",
    "source": "공식 홈페이지",
    "url": "https://greenfeeguide.co.kr/guides/golf-course-cancellation-guide/"
   },
-  "open_cycle": "주중·주말 모두 3주 전 오전 9시부터 예약",
+  "open_cycle": "주중·주말 모두 3주 전 오전 9시부터 예약할 수 있어요.",
   "notes": null,
   "evidence": [
    "360°컨트리클럽 MEMBERSHIP LOGIN INTRODUCTION 360˚ CC 소개 오시는길 날씨안내 COURSES OUT COURSE IN COURSE 잔디정보 CLUB HOUSE 레스토랑안내 SERVICE INFO 이용안내 요금안내 로컬룰 퇴장규정 위약기준 분실뮬규정 BOOKING 예약안내 예약하기 조인예약 단체문의 대기예약 예약확인 에바비치 예약신청 MEMBERSHIP 게시판 이벤트 조인하기 MEMBERSHIP 게시판 이벤트 조인하기 게시물제목 10 DOMODOMO Hawaii 그랜드 오픈 웹관리자 2025-11-16 ",
@@ -323,57 +323,14 @@
    "예약 오픈 주기: 주중·주말 모두 3주 전 오전 9시부터 예약 (https://www.360cc.co.kr/reservation/guide/reservation01.do)",
    "360도컨트리클럽 평일 5일 전 · 주말 7일 전 17:00까지(예약일 제외)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 7,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "평일 5일 전·주말 7일 전 17:00까지 취소 시 위약 없음",
-    "평일 5일 전·주말 7일 전 17:00까지 취소 시 위약 없음"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "주중·주말 모두 3주 전 오전 9시부터 예약"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "노캐디: 캐디 필수"
    ],
-   "value": "캐디 필수",
+   "value": "노캐디는 운영하지 않고 캐디가 꼭 배정돼요.",
    "source_url": "https://www.360cc.co.kr/mobile/reservation/guide/reservation01.do",
    "confidence": "high",
    "checked_at": "2026-10-13",
@@ -390,11 +347,15 @@
    "value": null
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인 플레이도 추가 비용 없이 할 수 있어요",
+   "evidence": [
+    "3인 플레이 시 추가 비용 없이 이용하실 수 있습니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/10",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
-   "value": "5인승 카트 운영(5인승 카트비 220,000원)",
+   "value": "5인승 카트로 플레이할 수 있어요. 카트비는 220,000원이에요.",
    "evidence": [
     "카트피 100,000원 / 5인승 220,000원"
    ],
@@ -413,7 +374,7 @@
     "프런트에서 락카 키를 수령하여 준비를 마친 후, tee-off 10분 전에 스타트하우스 앞 배정카트에서 대기하시면 됩니다.",
     "리무진 카트 220,000원"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://www.360cc.co.kr/mobile/subContents/use/guide_02.do",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -429,7 +390,7 @@
    "evidence": [
     "하차 후 주차장으로 이동하시면 됩니다. - 차량 키는 소지하여"
    ],
-   "value": "현관에서 백 하차 후 직접 주차(차량키 소지)",
+   "value": "현관에서 백을 내린 뒤 차 키를 들고 직접 주차해요.",
    "source_url": "https://www.360cc.co.kr/use/guide.do",
    "source_type": "official_site",
    "confidence": "medium",
@@ -446,7 +407,7 @@
     "이용안내 예약시간 30분 전에 도착하여 여유 있는 플레이 준비 부탁 드립니다.",
     "예약시간 30분 전에 도착하여 여유 있는 플레이 준비 부탁 드립니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "source_url": "https://www.360cc.co.kr/mobile/subContents/use/guide_01.do",
    "confidence": "medium",
    "source_type": "official_site",
@@ -457,7 +418,7 @@
    "evidence": [
     "프런트에서 락카 키를 수령하여 준비를 마친 후, tee-off 10분 전에 스타트하우스 앞 배정카트에서 대기하시면 됩니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.360cc.co.kr/mobile/subContents/use/guide_01.do",
    "confidence": "low",
@@ -473,7 +434,7 @@
    "evidence": [
     "청바지, 카라 없는 상의, 노출이 심한 복장으로 클럽입장은 불가능합니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "value_previous": null,
    "source_url": "https://www.360cc.co.kr/mobile/subContents/use/guide_01.do",
    "confidence": "medium",
@@ -485,7 +446,7 @@
    "evidence": [
     "18홀 4시간 20분(휴식시간을 제외) · 티오프 간격 7~8분 간격"
    ],
-   "value": "18홀 4시간 20분(휴식시간을 제외) · 티오프 7~8분 간격",
+   "value": "18홀 라운드에 약 4시간 20분 걸려요(휴식시간 제외). 티오프는 7~8분 간격이에요.",
    "source_url": "https://www.360cc.co.kr/mobile/subContents/use/guide_01.do",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -494,7 +455,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "cart_limousine": {
-   "value": "리무진 카트 220,000원",
+   "value": "리무진 카트는 220,000원이에요.",
    "evidence": [
     "리무진 카트 220,000원"
    ],
@@ -522,7 +483,7 @@
     "웹관리자 2023-09-28 8 론드리백 (Laundry Bag) 제공 중단 안내 수퍼관리자 2020-08-07 7 그늘집 무인 자판기 운영안내 수퍼관리자 2021-01-19 6 외부음식물 반입금지 안내 수퍼관리자 2021-04-19 5 셀프체크인 안내 수퍼관리자 2022-05-13 4 전기차 충전 운영안내 수퍼관리자 2023-04-14 3 예약 및 내장규정사항 안내 수퍼관리자 2023-04-25 2 셀프 체크인 이용방법 웹관리자 2021-01-06 1 예치금 반환 탈퇴 신청서 관리자 2018-12-21 1 COPYRIGHT ⓒ 3",
     "그늘집 무인 자판기 운영안내"
    ],
-   "value": "그늘집",
+   "value": "그늘집이 있어요.",
    "source_url": "https://www.360cc.co.kr/mobile/board/boardList.do?groupcode=NOTICE&mainMenuCd=reservation&subMenuCd=%2Fboard%2FboardView.do",
    "confidence": "low",
    "source_type": "official_site",
@@ -563,7 +524,7 @@
     "웹관리자 2023-09-28 8 론드리백 (Laundry Bag) 제공 중단 안내 수퍼관리자 2020-08-07 7 그늘집 무인 자판기 운영안내 수퍼관리자 2021-01-19 6 외부음식물 반입금지 안내 수퍼관리자 2021-04-19 5 셀프체크인 안내 수퍼관리자 2022-05-13 4 전기차 충전 운영안내 수퍼관리자 2023-04-14 3 예약 및 내장규정사항 안내 수퍼관리자 2023-04-25 2 셀프 체크인 이용방법 웹관리자 2021-01-06 1 예치금 반환 탈퇴 신청서 관리자 2018-12-21 1 COPYRIGHT ⓒ 3",
     "전기차 충전 운영안내"
    ],
-   "value": "운영",
+   "value": "전기차 충전기를 운영해요.",
    "source_url": "https://www.360cc.co.kr/mobile/board/boardList.do?groupcode=NOTICE&mainMenuCd=reservation&subMenuCd=%2Fboard%2FboardView.do",
    "confidence": "medium",
    "source_type": "official_site",
@@ -592,8 +553,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -720,7 +681,7 @@
    "url": "https://teepickgolf.com/course/360%EB%8F%84"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:53+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -758,7 +719,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 0.25,
-  "ops": 0.57,
+  "ops": 0.64,
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25

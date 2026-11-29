@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -80,7 +80,7 @@
   "user_supplement_batch6_2026_11_27": "2차(일반 사용자 자료) 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0345",
@@ -181,7 +181,9 @@
   "cart": {
    "evidence": "기준요금표 8월 그린피 할인안내 (적용기간 : 8.1~8.31) 구분 1부 2부 3부 open~07:28 07:35~08:31 11:04~13:31 16:54~18:32 월~목요일 110,000 110,000 110,000 90,000 금요일 110,000 토/공휴일 150,000 160,000 110,000 일요일 100,000 카트비,캐디피 별도 대여클럽 안내 구분 금액 비고 클럽세트 50,000 윌슨 클럽단품대여 10,000 홀별 정산 안내(임시 휴장, 악천후 등 / 표준 이용 약관 기준) 골프장 내 천재지변 등으로 라운드가 ",
    "url": "http://www.pohangcc.com/swp/clubCharge",
-   "source": "공식"
+   "source": "공식",
+   "value": 90000,
+   "text": "90,000원"
   },
   "caddie": {
    "value": 45000,
@@ -191,7 +193,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0266/",
   "note": null,
   "sources": [
@@ -208,7 +210,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 103000.0,
    "weekend_min": 163000.0,
@@ -405,93 +407,7 @@
    "기준요금표 8월 그린피 할인안내 (적용기간 : 8.1~8.31) 구분 1부 2부 3부 open~07:28 07:35~08:31 11:04~13:31 16:54~18:32 월~목요일 110,000 110,000 110,000 90,000 금요일 110,000 토/공휴일 150,000 160,000 110,000 일요일 100,000 카트비,캐디피 별도 대여클럽 안내 구분 금액 비고 클럽세트 50,000 윌슨 클럽단품대여 10,000 홀별 정산 안내(임시 휴장, 악천후 등 / 표준 이용 약관 기준) 골프장 내 천재지변 등으로 라운드가 ",
    "천재지변, 기상악화 등의 경우는 휴장여부를 확인하시고 취소여부를 결정해야 합니다."
   ],
-  "browser_official": null,
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "1일 전: 20% · 3개월 정지 · 당일·노쇼: 30%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "평일 2일 전 10% · 1일 전 20%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "평일 2일 전 10% · 1일 전 20%"
-    },
-    {
-     "day": "weekend",
-     "from_days": 3,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "주말·공휴일 3~2일 전: 10% · 2개월 정지"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "정상 취소: 라운드 4일 전 17:00까지"
-   ],
-   "penalty_text": [
-    "주말·공휴일 3~2일 전: 10% · 2개월 정지",
-    "1일 전: 20% · 3개월 정지 · 당일·노쇼: 30%",
-    "평일 2일 전 10% · 1일 전 20%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 21,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "21일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용일 21일 전까지 예약할 수 있어요(약관 기준)"
-  },
-  "weather_summary": [
-   "천재지변, 기상악화 등의 경우는 휴장여부를 확인하시고 취소여부를 결정해야 해요."
-  ]
+  "browser_official": null
  },
  "ops": {
   "nocaddie": {
@@ -568,9 +484,12 @@
   },
   "dress": {
    "evidence": [
-    "클럽의 품위를 위해 정해진 복장을 준수하여 주시기 바랍니다.(민소매, 청바지등 타인에게 불쾌감이나 혐오감을 주는 복장을 하시는 경우는 입장이 불가능합니다.) 경기진행 안내 코스진행은 클럽에서 달리 정하지 않는 한 클럽에서 정한 순서대로 진행합니다."
+    "클럽의 품위를 위해 정해진 복장을 준수하여 주시기 바랍니다."
    ],
-   "value": null
+   "value": "골프웨어 복장을 지켜 주세요",
+   "source_url": "http://www.pohangcc.com/swp/clubCharge",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "pace": {
    "evidence": [],
@@ -670,8 +589,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -743,9 +662,9 @@
    "url": "https://teepickgolf.com/course/%ED%8F%AC%ED%95%AD"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 그린피 안내\n• 시타행사 금지\n• 캐디피 인상\n• 2027 연단체 모집",
-  "course_notes": null,
+  "course_notes": "경북 포항시에 있는 대중제 18홀 골프장이에요. 최근접 IC는 남영덕하이패스IC이고 거리는 약 4.3km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -776,10 +695,10 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.2,
-  "fee": 0.75,
-  "ops": 0.14,
+  "fee": 1.0,
+  "ops": 0.21,
   "facility": 0.2,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 1.0
  }
 }

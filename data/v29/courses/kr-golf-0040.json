@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0040",
@@ -282,7 +282,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0474/",
    "none": false
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -296,7 +296,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 116000.0,
    "weekend_min": 151000.0,
@@ -328,48 +328,7 @@
   "evidence": [
    "기존 cancel_policy 값이 인접 안내 항목과 뒤섞여 있어(오류) 그린피가이드 원문 인용으로 정정 — 평일 3일 전 · 주말 4일 전까지 (출처: https://greenfeeguide.co.kr/course/gc-0474/, 2026-11 확인)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지",
-    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 60,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "D-60"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당일로부터 D-60 기준으로 예약을 열어요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -421,8 +380,15 @@
    "value": null
   },
   "bagdrop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "- 주차장 방면 백하차 장소에 카트 대기중입니다."
+   ],
+   "value": "현관에서 캐디백을 내려 드려요",
+   "source_url": "https://www.kakao.golf/golf/402",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "mat": {
    "evidence": [],
@@ -441,8 +407,15 @@
    }
   },
   "locker": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "- 카트 리모콘 제공, 락카 및 샤워시설 이용 가능 합니다."
+   ],
+   "value": "락카를 이용할 수 있어요",
+   "source_url": "https://www.kakao.golf/golf/402",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
    "evidence": [],
@@ -510,8 +483,15 @@
    "프로샵근거골프장 공식 홈페이지 시설 안내 · 2026"
   ],
   "proshop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "프로샵"
+   ],
+   "value": "프로샵이 있어요",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -530,8 +510,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -612,7 +592,7 @@
    "url": "https://teepickgolf.com/course/%EC%86%94%EB%9D%BC%EC%8B%9C%EB%8F%84"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027 솔라시도 패키지(1/1~1/31), 2027 연단체 모집하고 있어요\n• 2026 패키지 12월분(12/1~12/31) 판매하고 있어요\n• 3부 야간라운드 운영하고 있어요",
   "course_notes": null,
   "alert": null,
@@ -663,7 +643,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.36,
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 1.0

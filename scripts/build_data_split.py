@@ -24,6 +24,8 @@ from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import coverage_metric  # noqa: E402  (같은 디렉터리의 지표 정의)
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 KST = timezone(timedelta(hours=9))
 
 # 공개 저장소에 남기면 안 되는 문자열 치환 (내부 워크스페이스 경로·협업자 이름)
@@ -317,7 +319,22 @@ def index_record(course: dict) -> dict:
 
 
 def rental_providers(courses: list[dict]) -> dict:
-    """구장별 nearby_delivery.providers 를 업체 단위로 합치고, 조사 노트의 상세를 붙인다."""
+    """구장별 nearby_delivery.providers 를 업체 단위로 합치고, 조사 노트의 상세를 붙인다.
+
+    업체별 요금·배송·주의 문구는 `data/source/rental_providers_detail.json`(2026-11-29
+    재확인본)이 있으면 그 값을 쓴다. 합산값(권역·연결 구장 수·전화)은 이 함수가 다시 계산한다.
+    """
+    detail_path = os.path.join(ROOT, "data", "source", "rental_providers_detail.json")
+    detail: dict[str, dict] = {}
+    detail_meta: dict = {}
+    summary: str | None = None
+    if os.path.exists(detail_path):
+        with open(detail_path, encoding="utf-8") as f:
+            doc = json.load(f)
+        detail = {p["id"]: p for p in doc.get("providers") or [] if p.get("id")}
+        detail_meta = doc.get("dataset") or {}
+        summary = doc.get("summary")
+
     curated = {  # 조사 노트(data/v29/rental_deliveries.md) 기준 상세
         "theb": {"name": "더비 (The B)", "url": "https://clubrentaltheb.qshop.ai/",
                  "price": "12시간 79,000원 기준 (3일+ -15%, 5일+ -20%, 카드 VAT 별도)",
@@ -390,7 +407,7 @@ def rental_providers(courses: list[dict]) -> dict:
         status = " / ".join(sorted(e["statuses"])) or None
         if pid == "apioz":
             status = "2026-11 기준 예약 중단(Sold Out)"
-        out.append({
+        rec = {
             "id": pid,
             "name": cur.get("name") or sorted(e["names"])[0],
             "phone": sorted(e["phones"])[0] if e["phones"] else None,
@@ -403,12 +420,27 @@ def rental_providers(courses: list[dict]) -> dict:
             "languages": cur.get("languages"),
             "status": status,
             "course_count": e["courses"],
-        })
+        }
+        d = detail.get(pid)
+        if d:
+            # 재확인본의 문구·상태를 덮어쓴다(합산값은 위에서 계산한 값을 유지)
+            for k in ("name", "url", "price", "price_headline", "price_detail", "brands",
+                      "delivery", "languages", "status", "operating_status", "bookable",
+                      "bookable_reason", "caution", "checked_at", "verified_at"):
+                if k in d and d[k] is not None:
+                    rec[k] = d[k]
+            if d.get("phone"):
+                rec["phone"] = d["phone"]
+        out.append(rec)
+    dataset = {"name": "해외 골퍼용 골프채 렌탈·딜리버리 업체", "version": "v29",
+               "verified_at": "2026-11-26", "count": len(out),
+               "source": "data/v29/rental_deliveries.md (공개 웹 리서치)"}
+    if detail_meta:
+        dataset.update({k: v for k, v in detail_meta.items() if v is not None})
+    dataset["count"] = len(out)
     return {
-        "dataset": {"name": "해외 골퍼용 골프채 렌탈·딜리버리 업체", "version": "v29",
-                    "verified_at": "2026-11-26", "count": len(out),
-                    "source": "data/v29/rental_deliveries.md (공개 웹 리서치)"},
-        "summary": "공항 터미널 내 상주 렌탈 데스크는 사실상 없고, ① 수도권·부산 거점 24시간 무인픽업+퀵 배송형 ② 제주 전 지역 골프장 직배송형 ③ 골프장 자체 현장 대여(풀세트 중앙값 50,000원)로 나뉩니다. 한진택배·아이콘골프·하이캐디·짐캐리 등은 골프백 운송·보관 서비스이며 클럽 렌탈은 제공하지 않습니다.",
+        "dataset": dataset,
+        "summary": summary or "공항 터미널 내 상주 렌탈 데스크는 사실상 없고, ① 수도권·부산 거점 24시간 무인픽업+퀵 배송형 ② 제주 전 지역 골프장 직배송형 ③ 골프장 자체 현장 대여(풀세트 중앙값 50,000원)로 나뉩니다. 한진택배·아이콘골프·하이캐디·짐캐리 등은 골프백 운송·보관 서비스이며 클럽 렌탈은 제공하지 않습니다.",
         "providers": out,
     }
 

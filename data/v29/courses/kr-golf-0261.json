@@ -65,7 +65,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -74,7 +74,7 @@
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0261",
@@ -188,7 +188,7 @@
    "text": "하우스캐디 150,000원/팀(4인 이하), 5인 220,000원, 시니어 110,000원, 새싹 100,000원",
    "none": false
   },
-  "as_of": "2026-11-26 공식 11월 그린피 확인",
+  "as_of": "2026-11-29",
   "source_url": "https://www.mokacc.co.kr/info/fees.aspx",
   "note": "• 2026년 11월 일반: 주중 189,000원 · 토·공휴일 249,000원 · 일요일 239,000원\n• 12월: 블랙프라이스 패키지로 별도 운영\n• 인근지역(충북) 주민 할인 1만원",
   "sources": [
@@ -198,7 +198,7 @@
     "checked_at": "2026-11-26 (공식·공개 요금 확인)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 100000,
@@ -209,35 +209,10 @@
  },
  "cancel": {
   "cancel_policy": null,
-  "open_cycle": "매주 월요일 09:00에 4주 후(월~일) 오픈, 경기 당일 13:00 마감",
-  "notes": "5인 라운드의 별도 카트·캐디 요금은 공식 안내에 없어요(예약은 홈페이지·예약처에서 해요)",
+  "open_cycle": "매주 월요일 9시에 4주 후 월~일 티타임을 오픈하고, 경기 당일 13시에 마감해요.",
+  "notes": "5인 라운드의 별도 카트·캐디 요금은 공식 안내에 없어요. 예약은 홈페이지나 예약처에서 해요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "13:00",
-     "member": null,
-     "text": "4주 후"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 월요일 09:00에 4주 후(월~일) 오픈, 경기 당일 13:00 마감"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -249,11 +224,15 @@
    "evidence": []
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 내장하면 추가 요금이 있어요",
+   "evidence": [
+    "3인내장 추가 요금 안내"
+   ],
+   "source_url": "https://www.kakao.golf/golf/226",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
-   "value": "가능(카트 140,000·캐디 220,000원)",
+   "value": "5인 플레이도 할 수 있어요. 카트비 140,000원, 캐디비 220,000원이에요.",
    "evidence": []
   },
   "marshal_caddie": {
@@ -261,7 +240,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "일반카트",
+   "value": "일반 카트를 운영해요.",
    "evidence": []
   },
   "cart_entry": {
@@ -323,7 +302,7 @@
    "evidence": []
   },
   "other": {
-   "value": "대영베이스 패밀리(모카·대영베이스·대영힐스·알프스대영·보령베이스)",
+   "value": "대영베이스 패밀리로 모카·대영베이스·대영힐스·알프스대영·보령베이스가 있어요.",
    "evidence": []
   },
   "night": {
@@ -354,8 +333,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -453,7 +432,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -471,7 +450,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25

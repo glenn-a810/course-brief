@@ -76,7 +76,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -87,7 +87,7 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0396",
@@ -195,7 +195,7 @@
    "text": "150,000원/팀(3~4백), 2백 140,000원, 9홀 80,000원(캐디에게 직접 지급)",
    "none": false
   },
-  "as_of": "2021-08-01 적용 요금(2026-11-02 공식 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://jungmungolf.visitkorea.or.kr/swp/use",
   "note": null,
   "sources": [
@@ -212,7 +212,7 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 121000,
    "weekend_min": 140000,
@@ -226,56 +226,7 @@
   "open_cycle": "매월 1일 익월분 오픈(1일이 주말·공휴일이면 다음 날). 인터넷 09:00, 전화 10:00, 1인 월 2팀",
   "notes": "그린피·카트·클럽·신발 선불, 캐디피만 현장 지급",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "3일~1일 전: 전화로만 가능하고 2개월 예약정지예요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "예약일 4일 전까지 인터넷·전화로 취소하면 불이익이 없어요"
-   ],
-   "penalty_text": [
-    "3일~1일 전: 전화로만 가능하고 2개월 예약정지예요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [],
-   "monthly": [
-    {
-     "day": 1,
-     "weekday": null,
-     "time": null,
-     "scope": "both"
-    }
-   ],
-   "weekly": null,
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "매월 1일 익월분 오픈(1일이 주말·공휴일이면 다음 날). 인터넷 09:00, 전화 10:00, 1인 월 2팀"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -380,8 +331,13 @@
    "evidence": []
   },
   "other": {
-   "value": null,
-   "evidence": []
+   "value": "프로샵을 운영해요",
+   "evidence": [
+    "부대시설로 식당, 프로샵, 연습장이 있으며 임대 운영 중 입니다."
+   ],
+   "source_url": "https://jungmungolf.visitkorea.or.kr/swp/use",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "night": {
    "value": null,
@@ -427,8 +383,8 @@
   "nearby_delivery": {
    "region": "제주",
    "sido": "제주특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -554,7 +510,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T09:35:01+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -573,7 +529,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.29,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
  }

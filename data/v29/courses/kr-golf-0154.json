@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0154",
@@ -442,11 +442,11 @@
    "url": "https://www.onetheclub.com/reservation/golf",
    "none": false
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 80000.0,
    "weekend_min": 150000.0,
@@ -469,43 +469,21 @@
    "source": "공식 홈페이지",
    "url": "https://www.onetheclub.com/reservation/golf"
   },
-  "open_cycle": "라운드일 기준 4주 전 월요일 오전 9시부터 선착순 예약(1인 1일 1팀)",
+  "open_cycle": "라운드일 4주 전 월요일 오전 9시부터 선착순으로 예약해요. 1인 1일 1팀까지예요.",
   "notes": null,
   "evidence": [
    "원더클럽 주요 메뉴 바로가기 컨텐트 바로가기 원더클럽 예약하기 실시간예약 제휴골프장예약 조인하기 조인예약 조인예약확인 설정 골프장정보 클럽72CC 신라CC 파주CC 듄스코스 [제휴] 하이원 [제휴] 해피니스 [제휴] 파인힐스 [제휴] 세이지우드 [제휴] 아덴힐 [제휴] 사우스스프링스 해외 골프투어 이벤트/공지 진행중인 이벤트 공지사항 원더몰 일본 회원권 고객라운지 FAQ 고객의소리 전화번호 및 기타 안내 갤러리 My페이지 마이원더클럽 쿠폰함 예약조회/수정 연단체/임시단체 클럽72 VIP 리워드 스코어조회 내정보관리 멤버십안내 클럽7",
    "예 아니오 확인 Close 예약안내 확인 Close 예약안내 확인 Close 예약안내 확인 Close 알펜시아CC 예약안내 확인 Close 위약기간으로 예약취소 시 위약금이 발생합니다.",
    "위약금은 예약보증금에서 차감되며, 보유한 예약보증금이 500,000 원 이하인 경우 회원제 골프장 예약이 제한됩니다."
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "라운드일 기준 4주 전 월요일 오전 9시부터 선착순 예약(1인 1일 1팀)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "일몰까지 라운드를 진행하고, 이용한 홀 수만큼 요금을 지불하는 예약 예약자 핸드폰 - - 예약인원 셀프라운드(노캐디) 셀프타임 예약 시 안내사항 운전면허 소지자 1인 이상 동반 시 셀프라운드 가능(미성년자/학생선수 등 4인 셀프라운드 불가) 플레이어 개인별 핸디 23이하 시 셀프라운드 가능(단, 경기 진행에 협조 시 셀프라운드 가능) 노캐디 타임은 셀프라운드만 가능(노캐디팀 예약 후 캐디동반으로 변경 불가) 선불결제금액 인증번호 ← 화면에 보이는 인증번호 두 자리를 그대로 입력하세요."
    ],
-   "value": "선택 가능",
+   "value": "노캐디를 선택할 수 있어요.",
    "sources_alt": [
     {
      "value": "일부: 3부 야간",
@@ -536,7 +514,7 @@
    "value": null
   },
   "three_player": {
-   "value": "가능",
+   "value": "3인 플레이도 할 수 있어요.",
    "evidence": [
     "2인 내장시 2인 요금, 3인 내장시 3인 요금, 4인 내장시 4인 요금 정산이 가능한 티타임입니다."
    ],
@@ -547,7 +525,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "five_player": {
-   "value": "가능(전화 예약 필수·리무진 카트 선착순)",
+   "value": "5인 플레이도 할 수 있어요. 전화로 예약해야 하고 리무진 카트는 선착순이에요.",
    "evidence": [
     "처음으로 5인 플레이를 위해 이곳 저곳 찾아보다가 ... 5인 플레이 예약은 전화로만 예약이 가능합니다 리무진 카트가 몇대 없어서 선착순으로 예약"
    ],
@@ -567,7 +545,7 @@
     "클럽72 [클럽72] 하늘코스 리무진카트 운영 통합 안성 크리스밸리CC 예약서비스 신규 오픈!",
     "※ 9홀/18홀 수동 카트로 운영되며, 카트비는 무료입니다."
    ],
-   "value": "수동카트",
+   "value": "수동 카트를 운영해요.",
    "source_url": "https://www.onetheclub.com/reservation/golf?sel=J5A",
    "confidence": "low",
    "source_type": "official_site",
@@ -586,7 +564,7 @@
    "evidence": [
     "10월 초에도 일부 홀 티박스에 매트가 깔려 있었습니다."
    ],
-   "value": "일부 홀 매트 티박스 운영(10월 초 기준)",
+   "value": "일부 홀에 매트 티박스를 운영해요.",
    "source_url": "https://blog.naver.com/jaspers-log/224442582738",
    "source_type": "blog",
    "confidence": "medium",
@@ -597,7 +575,7 @@
    "evidence": [
     "원활한 경기 진행을 위하여 Tee-off 30분 전까지 시작 코스에 도착하셔야 합니다"
    ],
-   "value": "티오프 30분 전까지 시작 코스 도착",
+   "value": "티오프 30분 전까지 시작 코스에 도착해야 해요.",
    "source_url": "https://www.onetheclub.com/static/J53/NOTICE/20261008150518_17637.pdf",
    "source_type": "official_site",
    "confidence": "medium",
@@ -616,7 +594,7 @@
    "evidence": [
     "단정치 못한 용모와 복장은 입장불가(문신자 입욕금지) - 반바지 카라없는 티셔츠 샌들 등은 입장 금지조치 됩니다."
    ],
-   "value": "반바지·카라 없는 티셔츠·샌들 등 입장 금지, 단정치 못한 복장 입장 불가",
+   "value": "반바지·카라 없는 티셔츠·샌들로는 입장할 수 없고, 단정하지 못한 복장도 안 돼요.",
    "source_url": "http://vgolf.xgolf.com/booking/booking_calendar.asp?club_code=108",
    "source_type": "booking_platform",
    "confidence": "medium",
@@ -636,7 +614,7 @@
     "제목[클럽72] 하늘코스 X 연습장 패키지 이용안내 2025-03-27 06:03:02 Ⓒ 2023 ONETHECLUB.",
     "제목 [클럽72] 하늘코스 X 연습장 패키지 이용안내"
    ],
-   "value": "운영",
+   "value": "연습장을 운영해요.",
    "source_url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=5006",
    "confidence": "low",
    "source_type": "official_site",
@@ -654,7 +632,7 @@
     "원더클럽 주요 메뉴 바로가기 컨텐트 바로가기 원더클럽 예약하기 실시간예약 제휴골프장예약 조인하기 조인예약 조인예약확인 설정 골프장정보 클럽72CC 신라CC 파주CC 듄스코스 [제휴] 하이원 [제휴] 해피니스 [제휴] 파인힐스 [제휴] 세이지우드 [제휴] 아덴힐 [제휴] 사우스스프링스 해외 골프투어 이벤트/공지 진행중인 이벤트 공지사항 원더몰 일본 회원권 고객라운지 FAQ 고객의소리 전화번호 및 기타 안내 갤러리 My페이지 마이원더클럽 쿠폰함 예약조회/수정 연단체/임시단체 클럽72 VIP 리워드 스코어조회 내정보관리 멤버십안내 클럽7",
     "레스토랑 혜택 전 · 후 식사 시 커피 무료(리필 포함)"
    ],
-   "value": "레스토랑 운영(라운드 전·후 식사, 커피 무료 혜택)",
+   "value": "레스토랑을 운영해요. 라운드 전후로 식사할 수 있고 커피는 무료예요.",
    "source_url": "https://www.onetheclub.com/static/J53/NOTICE/20261008150518_17637.pdf",
    "source_type": "official_site",
    "confidence": "medium",
@@ -681,7 +659,7 @@
    "evidence": [
     "▶ 3부 야간은 노캐디 Self 라운드 운영으로 예약시간 30분전 입장하시여"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "https://sillacc.co.kr/swp/guideRes_Member",
    "confidence": "medium",
    "source_type": "official_site",
@@ -726,8 +704,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -790,7 +768,7 @@
    "url": "https://teepickgolf.com/course/%EC%8B%A0%EB%9D%BC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:54+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

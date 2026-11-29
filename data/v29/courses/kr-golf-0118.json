@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0118",
@@ -246,7 +246,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0037/",
    "none": false
   },
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -256,7 +256,7 @@
     "checked_at": "2026-11-03"
    }
   ],
-  "checked_at": "2026-11-03",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 230000.0,
    "weekend_min": null,
@@ -281,66 +281,7 @@
   "evidence": [
    "남서울 | 주중 취소·변경 시한 05일 전 16:00 | 주말 05일 전 16:00 | 주중 위약 • 4일전 취소 :1개월 정지 및 동반라운드 불가 • 3일전/2일전 취소 : 2개월 정지 및 동반라운드 불가 • 1일전, 당일 미내장 : 3개월 정지 및 동반라운드 불가 | 주말 위약 • 4일전 취소 :1개월 정지 및 동반라운드 불가 • 3일전/2일전 취소 : 2개월 정지 및 동반라운드 불가 • 1일전, 당일 미내장 : 3개월 정지 및 동반라운드 불가"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "1일 전·당일 미내장 3개월 정지 및 동반라운드 불가"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "3일 전·2일 전 2개월 정지 및 동반라운드 불가"
-    },
-    {
-     "day": "weekday",
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "평일: 4일 전 1개월 정지 및 동반라운드 불가"
-    },
-    {
-     "day": "weekend",
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "주말: 4일 전 1개월 정지 및 동반라운드 불가"
-    },
-    {
-     "day": null,
-     "from_days": 5,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "평일·주말 모두 5일 전 16:00까지 취소하면 위약이 없어요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "평일·주말 모두 5일 전 16:00까지 취소하면 위약이 없어요",
-    "평일: 4일 전 1개월 정지 및 동반라운드 불가",
-    "3일 전·2일 전 2개월 정지 및 동반라운드 불가"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -528,8 +469,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -592,7 +533,7 @@
    "url": "https://teepickgolf.com/course/%EB%82%A8%EC%84%9C%EC%9A%B8"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 선결제 상품은 악천후로 라운드 불가 시 100% 환불(홀 정산은 정상가 기준)\n• 예약 카드 변경은 취소 후 재예약(티타임 소진 가능)\n• 예약자 미내장·예약 양도 시 예약·이용정지\n• 4인 결제상품은 인원 변경 시 환불 어려워요",
   "course_notes": null,
   "alert": null,

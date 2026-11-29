@@ -221,7 +221,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -232,7 +232,7 @@
   "user_supplement_batch3_2026_11_27": "2차(일반 사용자 자료) 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0461",
@@ -371,7 +371,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 공식 요금/위약 안내 확인",
+  "as_of": "2026-11-29",
   "source_url": "https://www.phoenixhnr.co.kr/static/pyeongchang/golf/phoenix-reservation",
   "note": null,
   "sources": [
@@ -387,7 +387,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 150000,
    "weekend_min": 190000,
@@ -401,28 +401,7 @@
   "open_cycle": null,
   "notes": "2인은 주중 회원 동반 시에만 가능, 주말·공휴일 제한(별도 요금). 3·4인 기본",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 10,
-     "to_days": 10,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이용 10일 전 16:00 이전까지 취소·변경 가능해요 . 취소율 누적에 따른 위약 별도."
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "이용 10일 전 16:00 이전까지 취소·변경 가능해요 . 취소율 누적에 따른 위약 별도."
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -577,14 +556,15 @@
    "value_from": "final_pass_2026-11-27(greenfee guide tables)"
   },
   "shuttle": {
-   "value": "KTX 평창역·장평터미널(서울에서 KTX 약 1시간 30분), 동서울터미널에서 장평터미널행 시외버스",
+   "value": "전용 셔틀버스 안내는 없어요. 서울에서 KTX로 약 1시간 30분 걸려 KTX 평창역에 닿고, 동서울터미널에서는 장평터미널행 시외버스를 타요",
    "evidence": [
-    "대중교통: KTX 평창역·장평터미널서울에서 KTX 약 1시간 30분, 동서울터미널에서 장평터미널행 시외버스"
+    "KTX 평창역·장평터미널 · 서울에서 KTX 약 1시간 30분, 동서울터미널에서 장평터미널행 시외버스"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0243/",
-   "source_type": "public_info(greenfeeguide)",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-shuttle-bus-guide/",
+   "source_type": "greenfee_guide",
    "confidence": "medium",
-   "value_from": "final_pass_2026-11-27(greenfeeguide)"
+   "value_from": "final_pass_2026-11-27(greenfeeguide)",
+   "checked_at": "2026-11-29"
   },
   "proshop": {
    "value": "운영해요",
@@ -612,8 +592,8 @@
   "nearby_delivery": {
    "region": "강원",
    "sido": "강원특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -720,7 +700,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T06:00:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

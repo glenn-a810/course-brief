@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조"
+  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0216",
@@ -127,7 +128,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0116/"
   },
-  "as_of": "2026-11-05",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -137,7 +138,7 @@
     "checked_at": "2026-11-05"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 160000,
    "weekend_min": 160000,
@@ -355,11 +356,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 당일 취소·No-Show: 12개월 예약정지 및 팀별 이용요금 30%\n• 1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지\n• 4~5일 전 취소: 위약 없음",
+   "value": "당일 취소나 노쇼는 12개월 예약정지에 팀 이용요금 30%를 내요.\n• 1일 전은 6개월 정지와 20%, 2일 전은 3개월과 10%, 3일 전은 1개월 정지예요\n• 4~5일 전에 취소하면 위약금이 없어요",
    "source": "공식 홈페이지",
    "url": "https://www.foresthill.kr/html/guide03_5.asp"
   },
-  "open_cycle": "매주 화요일 17:30에 4주 후 해당 주(월~일) 예약분을 실시간 오픈(포레스트 6홀 코스 기준)",
+  "open_cycle": "매주 화요일 17시 30분에 4주 후 해당 주 월~일 예약분을 실시간으로 오픈해요. 포레스트 6홀 코스 기준이에요.",
   "notes": null,
   "evidence": [
    "② 이용자가 개인 사정의 변경이나 단순 변심 등 정당한 사유없이 예약을 취소하는 경우에는 취소일을 기준으로 다음과 같이 손해를 배상한다.",
@@ -370,84 +371,6 @@
   "weather_evidence": [
    "※ 시간대별 인원 제한 운영 ※ 지역할인(포천/남양주)은 주중에만 적용/2인플레이 적용제외/신분증제시필수 ※ 우대혜택은 타 할인 이벤트와 중복할인 불가 ※ 월별 그린피 참조 기상악화 요금 안내 강설, 폭우, 기타 천재지변 등으로 경기를 정상적으로 마치지 못하시는 경우 기상악화 요금이 적용됩니다.",
    "기상악화 요금은 공정거래위원회 골프장이용 표준약관 기준으로 산정됩니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5
-    },
-    "weekend": {
-     "days_before": 5
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": 6,
-     "suspend_days": null,
-     "text": "1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "4~5일 전 취소: 위약 없음"
-   ],
-   "penalty_text": [
-    "1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지",
-    "1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지",
-    "1일 전 6개월·20% · 2일 전 3개월·10% · 3일 전 1개월 정지"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 후"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "화",
-    "time": "17:30"
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 화요일 17:30에 4주 후 해당 주(월~일) 예약분을 실시간 오픈(포레스트 6홀 코스 기준)"
-  },
-  "weather_summary": [
-   "기상악화 요금은 공정거래위원회 골프장이용 표준약관 기준으로 산정돼요."
   ]
  },
  "ops": {
@@ -455,7 +378,7 @@
    "evidence": [
     "노캐디: FOREST 코스 6홀 / FOREST 코스 6홀"
    ],
-   "value": "FOREST 코스 6홀",
+   "value": "FOREST 코스 6홀은 노캐디로 운영해요.",
    "source_url": "https://www.foresthill.kr/html/guide02.asp",
    "confidence": "high",
    "checked_at": "2026-10-13",
@@ -468,7 +391,7 @@
     "※ 시간대별 인원 제한 운영 ※ 지역할인(포천/남양주)은 주중에만 적용/2인플레이 적용제외/신분증제시필수 ※ 우대혜택은 타 할인 이벤트와 중복할인 불가 ※ 월별 그린피 참조 기상악화 요금 안내 강설, 폭우, 기타 천재지변 등으로 경기를 정상적으로 마치지 못하시는 경우 기상악화 요금이 적용됩니다.",
     "2인 플레이: 2인 요금 별도, 시간대별 인원 제한"
    ],
-   "value": "2인 요금 별도, 시간대별 인원 제한",
+   "value": "2인 요금이 따로 있고, 시간대에 따라 인원이 제한돼요.",
    "third_party": {
     "two": null,
     "three": null,
@@ -483,7 +406,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "three_player": {
-   "value": "3인 요금 별도",
+   "value": "3인 요금이 따로 있어요.",
    "evidence": [
     "3인 플레이: 3인 요금 별도"
    ],
@@ -495,7 +418,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "five_player": {
-   "value": "불가",
+   "value": "5인 플레이는 할 수 없어요.",
    "evidence": [
     "셀프라운딩 예약시 5인플레이 및 갤러리입장 불가합니다."
    ],
@@ -515,7 +438,7 @@
     "카트이용안내 안전운행을 위하여 안전수칙을 준수하여 주시기 바랍니다.",
     "리무진 카트 운영안내"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://www.foresthill.kr/html/board/notice.asp?GotoPage=2&amp;strSearchWord=&amp;strSearchString=",
    "confidence": "low",
    "source_type": "official_site",
@@ -526,7 +449,7 @@
    "evidence": [
     "Forest코스: 코스 내 주행 시 카트도로 이탈 금지(역주행·추월 금지)"
    ],
-   "value": "진입 불가",
+   "value": "카트는 페어웨이에 들어갈 수 없어요.",
    "source_url": "https://www.foresthill.kr/html/guide04.asp",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -542,7 +465,7 @@
    "evidence": [
     "티잉구역 옆에는 FORESTHILL 표시가 박힌 매트 티가 따로 깔려 있었어요. 늦가을·겨울엔 잔디 보호를 위해 매트 티를 쓰는 홀이 있으니"
    ],
-   "value": "동계 매트 티 별도 운영",
+   "value": "겨울에는 매트 티를 따로 운영해요.",
    "source_url": "https://blog.naver.com/floggolfnote/224493267048",
    "source_type": "blog",
    "confidence": "medium",
@@ -553,7 +476,7 @@
    "evidence": [
     "여유있는 라운딩을 위하여 예약시간 30분 전에는 도착하여 10분전에는 출발지점에 대기하여 주시기 바랍니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -570,7 +493,7 @@
     "락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금 3.",
     "락카이용-과도한 문신이 있는분들의 입욕을 삼가해 주시기 바랍니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.foresthill.kr/html/guide01.asp",
    "confidence": "medium",
@@ -582,7 +505,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://www.foresthill.kr/html/company02.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -596,7 +519,7 @@
     "기타 복장-클럽의 품위를 위해 정해진 복장을 준수하여 주시기 바랍니다.",
     "복장규정 위반, 음식물 반입, 매너불량등 클럽이용수칙을 위반하는 행동을 삼가하여 주시기 바랍니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "value_previous": null,
    "source_url": "https://www.foresthill.kr/html/guide04.asp",
    "confidence": "medium",
@@ -623,7 +546,7 @@
    "evidence": [
     "해장국 메뉴 우거지 갈비 해장국(18,000원)"
    ],
-   "value": "해장국 메뉴 우거지 갈비 해장국(18,000원)",
+   "value": "식당에서 우거지 갈비 해장국을 18,000원에 팔아요.",
    "source_url": "https://www.foresthill.kr/html/food_menu.asp",
    "confidence": "high",
    "checked_at": "2026-10-21",
@@ -636,13 +559,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0116/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0116/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -664,7 +587,7 @@
    "evidence": [
     "야간 3부는 입장할 때 예약한 홀 수만큼 이용요금을 먼저 냄(선불 정산)"
    ],
-   "value": "야간 라운딩 운영(3부 야간 포함)",
+   "value": "야간 라운드를 운영해요. 3부 야간도 있어요.",
    "source_url": "https://www.foresthill.kr/html/guide03_2.asp",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -679,7 +602,7 @@
     "정기 휴장일 없음"
    ],
    "third_party": "정기 휴장일 없음카트페어웨이",
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "source_url": "https://www.foresthill.kr/html/guide03.asp",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -702,13 +625,21 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.foresthill.kr/html/company02.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
    "source_type": "greenfee_guide",
    "reference": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
+  },
+  "parking": {
+   "value": "셀프 주차를 해요",
+   "evidence": [
+    "포레스트힐은 셀프주차를 시행하고 있으며, 현관에서 백을 내리시면 직접 주차장에 주차하여 주시기 바랍니다."
+   ],
+   "source_url": "https://www.foresthill.kr/html/guide01.asp",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -727,8 +658,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -901,7 +832,7 @@
    "url": "https://teepickgolf.com/course/%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%ED%9E%90cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:59+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -936,7 +867,7 @@
   "course": 0.2,
   "fee": 1.0,
   "ops": 0.79,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 0.25
  }

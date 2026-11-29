@@ -8,14 +8,14 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0489",
@@ -250,7 +250,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0425/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -260,7 +260,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -561,59 +561,6 @@
   "weather_evidence": [
    "특별한 경우(천재지변, 불가항력, 예측하지 못한 기상변화, 사업자의 경영사정, 영업정책 등)에는 일정기간 휴장할 수 있다.",
    "단, 이용 중 기상변화 및 놀이공원시설의 이용이 불가하다고 인정되는 사유가 발생한 경우 놀이공원은 여러 상황을 고려하여 환불 및 티켓교체 등의 조치를 할 수 있다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 3
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "예약 변경은 이용일 3일 전까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "5주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "추첨제 — 주중은 5주 전·주말은 4주 전 월요일 09:00~목요일 17:00 신청, 금요일 10:00 추첨"
-  },
-  "weather_summary": [
-   "특별한 경우(천재지변, 불가항력, 예측하지 못한 기상변화, 사업자의 경영사정, 영업정책 등)에는 일정기간 휴장할 수 있어요.",
-   "단, 이용 중 기상변화 및 놀이공원시설의 이용이 불가하다고 인정되는 사유가 발생한 경우 놀이공원은 여러 상황을 고려하여 환불 및 티켓교체 등의 조치를 할 수 있어요."
   ]
  },
  "ops": {
@@ -783,8 +730,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전북특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -834,7 +781,7 @@
    "url": "https://teepickgolf.com/course/%EB%82%A8%EC%9B%90%EC%83%81%EB%A1%9D"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T06:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

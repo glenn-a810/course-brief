@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -67,7 +67,7 @@
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0266",
@@ -178,7 +178,7 @@
    "text": "1·2부 150,000원, 3부 160,000원",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://elevencc.co.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -193,7 +193,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 50000,
    "weekend_min": 70000,
@@ -203,90 +203,17 @@
   }
  },
  "cancel": {
-  "cancel_policy": "• 주중 3일 전·주말(공휴일) 4일 전까지: 위약 없이 취소\n• 이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%(4인 그린피 기준)\n• 위약금 미납 시 1~4개월 이용 제한\n• 예보만으로 취소 불가, 당일 전화 취소만 가능",
-  "open_cycle": "2~4주 전 예약 오픈(자세한 일정은 예약실 문의)",
-  "notes": "3인 내장 시 인당 추가비용, 3부 야간·골프텔 패키지는 4인 요금",
+  "cancel_policy": "주중 3일 전, 주말·공휴일 4일 전까지는 위약금 없이 취소할 수 있어요.\n• 그 뒤에는 3일 전 10%, 2일 전 10%, 1일 전 20%, 당일·노쇼 30%를 4인 그린피 기준으로 내요\n• 위약금을 내지 않으면 1~4개월 이용이 제한돼요\n• 예보만으로는 취소할 수 없고 당일 전화 취소만 돼요",
+  "open_cycle": "2~4주 전에 예약을 오픈해요. 자세한 일정은 예약실에 문의해요.",
+  "notes": "3인으로 내장하면 1인당 추가 비용이 붙어요. 3부 야간과 골프텔 패키지는 4인 요금이에요.",
   "evidence": [
    "https://elevencc.co.kr/swp/penalty"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중 3일 전·주말 공휴일 4일 전까지: 위약 없이 취소",
-    "주중 3일 전·주말 공휴일 4일 전까지: 위약 없이 취소"
-   ],
-   "penalty_text": [
-    "이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-    "이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-    "이후: 3일 전 10% · 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "2~4주 전 예약 오픈(자세한 일정은 예약실 문의)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "불가(노캐디 운영 안 함)",
+   "value": "노캐디는 운영하지 않아요.",
    "evidence": [
     "클럽하우스는 규모가 작아 락커룸과 샤워 시설이 컴팩트하며, 노캐디 운영은 하지 않습니다."
    ],
@@ -297,7 +224,7 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "value": "불가(팀 4인 조건, 3인은 인당 주중 2만·주말 4만원 추가)",
+   "value": "한 팀 4인이 조건이라 2인 플레이는 할 수 없어요. 3인은 1인당 주중 2만 원, 주말 4만 원을 더 내요.",
    "evidence": [
     "팀 4인 조건, 3인 내장 시 인당 추가비용(주중 2만원/주말·공휴일 4만원). 3부 야간라운드·골프텔 패키지는 4인 요금"
    ],
@@ -308,7 +235,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "가능(주중 2만·주말 4만원 추가)",
+   "value": "3인 플레이도 할 수 있어요. 1인당 주중 2만 원, 주말 4만 원을 더 내요.",
    "evidence": []
   },
   "five_player": {
@@ -320,7 +247,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "5인승 리무진 카트(2026-06-06 도입 공지)",
+   "value": "5인승 리무진 카트를 운영해요.",
    "evidence": [
     "리무진·특수 카트: 5인승 리무진 카트(2026-06-06 도입 공지)"
    ],
@@ -338,7 +265,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "일부 티박스 매트 병행",
+   "value": "일부 티박스는 매트를 함께 써요.",
    "evidence": [
     "잔디 티박스는 관리가 잘돼 있으나 일부 티박스는 잔디 교체 중이라 매트와 병행 운영됐습니다."
    ],
@@ -349,7 +276,7 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": "티오프 30분 전 도착, 10분 전 스타트·카트 대기",
+   "value": "티오프 30분 전까지 도착하고, 10분 전부터 스타트·카트에 대기해요.",
    "evidence": [
     "도착 티오프 30분 전 도착, 10분 전 스타트·카트 대기"
    ],
@@ -359,7 +286,7 @@
    "checked_at": "2026-11-27"
   },
   "locker": {
-   "value": "락커룸 운영(사우나 병설)",
+   "value": "락카룸을 운영하고 사우나도 함께 있어요.",
    "evidence": [
     "사우나: 사우나 있음 락카룸/사우나"
    ],
@@ -370,7 +297,7 @@
    "checked_at": "2026-11-27"
   },
   "sauna": {
-   "value": "운영 · 락카룸/사우나",
+   "value": "락카룸과 사우나를 운영해요.",
    "evidence": [
     "사우나 사우나 있음 락카룸/사우나"
    ],
@@ -398,23 +325,31 @@
    "evidence": []
   },
   "food": {
-   "value": null,
-   "evidence": []
+   "value": "레스토랑을 운영해요",
+   "evidence": [
+    "레스토랑 메뉴"
+   ],
+   "source_url": "https://elevencc.co.kr/",
+   "checked_at": "2026-11-29"
   },
   "snack_bar": {
    "value": null,
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나가 있어요",
+   "evidence": [
+    "사우나 있음 · 프로샵"
+   ],
+   "source_url": null,
+   "checked_at": "2026-11-29"
   },
   "lodging": {
-   "value": "골프텔",
+   "value": "골프텔에서 묵을 수 있어요.",
    "evidence": []
   },
   "other": {
-   "value": "프로샵",
+   "value": "프로샵이 있어요.",
    "evidence": [
     "그 밖의 시설 프로샵"
    ],
@@ -424,7 +359,7 @@
    "checked_at": "2026-11-27"
   },
   "night": {
-   "value": "3부(야간) 운영 — 3부 캐디피 160,000원",
+   "value": "3부 야간 라운드를 운영해요. 3부 캐디피는 160,000원이에요.",
    "evidence": []
   },
   "closed_days": {
@@ -435,6 +370,14 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "사우나 있음 · 프로샵"
+   ],
+   "source_url": null,
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -451,8 +394,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -537,7 +480,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -556,7 +499,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.57,
-  "facility": 0.3,
+  "facility": 0.5,
   "briefing": 0.25,
   "rental": 0.25
  }

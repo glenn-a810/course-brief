@@ -67,7 +67,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -77,7 +77,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0248",
@@ -189,7 +189,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 공시표 확인, 시행일 2024-03-01)",
+  "as_of": "2026-11-29",
   "source_url": "https://ananti.kr/ko/joongang",
   "note": null,
   "sources": [
@@ -205,48 +205,26 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
-  "cancel_policy": "이용약관상 구좌당 1개월 3건 이상 취소 시 페널티. 경기 전(티오프 이전) 임의 취소는 이용요금 50% 환불",
-  "open_cycle": "• 주중(정회원·준회원): 매월 첫째 월요일 10시 당월 17~31일분, 셋째 월요일 10시 익월 1~16일분 인터넷 실시간\n• 주말(정회원): 2주 전 화요일 9~12시 인터넷 추첨, 13시 이후 실시간 추가예약",
-  "notes": "주말 4인 플레이 기준(3인 플레이 시 점수 감점). 부득이한 2인 플레이는 1인 비회원가 적용 협의",
+  "cancel_policy": "구좌당 한 달에 3건 넘게 취소하면 약관상 페널티가 붙어요. 티오프 전에 임의로 취소하면 이용요금의 50%를 돌려받아요.",
+  "open_cycle": "• 주중은 정회원·준회원이 매월 첫째 월요일 10시에 당월 17~31일분을, 셋째 월요일 10시에 다음 달 1~16일분을 인터넷 실시간으로 예약해요\n• 주말은 정회원이 2주 전 화요일 9~12시에 인터넷 추첨으로 신청하고, 13시 이후 실시간 추가 예약을 해요",
+  "notes": "주말은 4인 플레이 기준이고, 3인으로 플레이하면 점수가 깎여요. 부득이한 2인 플레이는 1인 비회원가를 적용해 협의해요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 2,
-     "weekday": "화",
-     "time": null,
-     "member": null,
-     "text": "2주 전 화요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "• 주중(정회원·준회원): 매월 첫째 월요일 10시 당월 17~31일분, 셋째 월요일 10시 익월 1~16일분 인터넷 실시간\n• 주말(정회원): 2주 전 화요일 9~12시 인터넷 추첨, 13시 이후 실시간 추가예약"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "가능(셀프, 팀당 10,000원 추가)",
+   "value": "노캐디 셀프 라운드가 가능해요. 팀당 10,000원을 더 내요.",
    "evidence": []
   },
   "two_player": {
-   "value": "협의(1인 비회원가 적용)",
+   "value": "부득이한 경우에만 협의해서 2인으로 플레이할 수 있어요. 이때는 1인 비회원가를 적용해요.",
    "evidence": []
   },
   "three_player": {
-   "value": "가능(주말 점수 감점)",
+   "value": "3인 플레이도 할 수 있어요. 다만 주말에는 점수가 깎여요.",
    "evidence": []
   },
   "five_player": {
@@ -270,7 +248,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "티박스 매트 사용 홀 있음",
+   "value": "매트를 쓰는 티박스가 일부 있어요.",
    "evidence": [
     "3부까지 운영하면서 티박스 매트 사용 홀이 나오고 시즌에 따라 페어웨이·그린 상태가 들쭉날쭉했다는 후기가 있으며, 2026년 초여름에는 그린 보수 공사로 수리지 구간이 많았다는 언급도 있습니다."
    ],
@@ -281,7 +259,7 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": "티오프 30분 전 도착(1시간 전 내장 권장)",
+   "value": "티오프 30분 전까지 도착해야 해요. 1시간 전 내장을 권해요.",
    "evidence": [
     "도착 티오프 30분 전 도착(1시간 전 내장 권장)"
    ],
@@ -291,15 +269,15 @@
    "checked_at": "2026-11-27"
   },
   "locker": {
-   "value": "운영 · 남/여 사우나(피트니스)",
+   "value": "락카를 운영하고 남·여 사우나와 피트니스도 있어요.",
    "evidence": []
   },
   "sauna": {
-   "value": "락카·남/여 사우나(피트니스)",
+   "value": "락카와 남·여 사우나가 있고 피트니스도 있어요.",
    "evidence": []
   },
   "dress": {
-   "value": "내장 때 불쾌감을 주지 않는 복장, 플레이 때 소프트 스파이크 의무",
+   "value": "내장할 때 불쾌감을 주지 않는 복장을 갖추고, 플레이할 때는 소프트 스파이크를 신어야 해요.",
    "evidence": [
     "복장 내장 때 불쾌감을 주지 않는 복장, 플레이 때 소프트 스파이크 의무"
    ],
@@ -309,7 +287,7 @@
    "checked_at": "2026-11-27"
   },
   "pace": {
-   "value": "진행 지연: 앞 팀과의 간격이 원활하지 않는 경우 누적 2회 셀프 3개월 정지",
+   "value": "앞 팀과 간격이 원활하지 않은 경우가 두 번 쌓이면 3개월 예약 정지예요.",
    "evidence": [
     "진행/경기시간 진행 지연: 앞 팀과의 간격이 원활하지 않는 경우 누적 2회 셀프 3개월 정지"
    ],
@@ -329,15 +307,19 @@
    "evidence": []
   },
   "food": {
-   "value": null,
-   "evidence": []
+   "value": "더 레스토랑이 있어요",
+   "evidence": [
+    "더 레스토랑"
+   ],
+   "source_url": "https://ananti.kr/ko/joongang",
+   "checked_at": "2026-11-29"
   },
   "snack_bar": {
    "value": null,
    "evidence": []
   },
   "locker_sauna": {
-   "value": "운영 · 남/여 사우나(피트니스)",
+   "value": "락카와 남·여 사우나, 피트니스를 운영해요.",
    "evidence": []
   },
   "lodging": {
@@ -345,7 +327,7 @@
    "evidence": []
   },
   "other": {
-   "value": "피트니스·골프연습장",
+   "value": "피트니스와 골프연습장이 있어요.",
    "evidence": []
   },
   "night": {
@@ -376,8 +358,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -455,7 +437,7 @@
    "https://greenfeeguide.co.kr/course/gc-0257/",
    "https://wondergolf.co.kr/courses/ananti-joongang-gc"
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -473,7 +455,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.64,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.25,
   "rental": 0.25
  }

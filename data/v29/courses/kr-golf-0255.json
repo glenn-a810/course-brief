@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -54,7 +54,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 2개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0255",
@@ -174,7 +174,7 @@
    "text": "18홀 150,000원/팀, 9홀 75,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.ochangedincc.com",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -189,68 +189,26 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
-  "cancel_policy": "4일 전 17:00까지",
-  "open_cycle": "해당월 1일 오전 10시 → 3주 후 해당일 오전 10시 오픈(예: 1월 1일에 1월 22일 오픈, 31일까지 있는 달은 30·31일 동시 오픈)",
-  "notes": "18홀은 최소 3인(2인은 3인 그린피 적용), 9홀은 2인 가능",
+  "cancel_policy": "4일 전 17시까지 취소하면 위약금이 없어요.",
+  "open_cycle": "해당 월 1일 오전 10시에 3주 후 해당일 티타임을 오픈해요. 예를 들어 1월 1일에 1월 22일분이 열리고, 31일까지 있는 달은 30·31일분을 함께 오픈해요.",
+  "notes": "18홀은 최소 3인이어야 하고, 2인으로 하면 3인 그린피를 내요. 9홀은 2인도 가능해요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "4일 전 17:00까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "3주 후"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당월 1일 오전 10시 → 3주 후 해당일 오전 10시 오픈(예: 1월 1일에 1월 22일 오픈, 31일까지 있는 달은 30·31일 동시 오픈)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "가능(셀프 라운드)",
+   "value": "셀프 라운드로 노캐디 플레이를 할 수 있어요.",
    "evidence": []
   },
   "two_player": {
-   "value": "9홀 가능 / 18홀 불가(3인 그린피)",
+   "value": "9홀은 2인으로 플레이할 수 있지만 18홀은 3인 그린피를 내야 해요.",
    "evidence": []
   },
   "three_player": {
-   "value": "가능",
+   "value": "3인 플레이도 할 수 있어요.",
    "evidence": []
   },
   "five_player": {
@@ -262,11 +220,11 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "5인승 노캐디 1인 카트(페어웨이 주행 가능)·일반카트",
+   "value": "5인승 카트와 노캐디용 1인 카트를 운영해요. 1인 카트는 페어웨이를 주행할 수 있어요.",
    "evidence": []
   },
   "cart_entry": {
-   "value": "노캐디 1인 카트는 페어웨이 잔디 위 주행 가능(조건부)",
+   "value": "노캐디 1인 카트는 페어웨이 잔디 위를 달릴 수 있어요.",
    "evidence": []
   },
   "bagdrop": {
@@ -282,7 +240,7 @@
    "evidence": []
   },
   "locker": {
-   "value": "락커·샤워실",
+   "value": "락카와 샤워실이 있어요.",
    "evidence": []
   },
   "sauna": {
@@ -294,7 +252,7 @@
    "evidence": []
   },
   "pace": {
-   "value": "1홀 이상 홀을 비우는 등 경기를 지연시키면 퇴장",
+   "value": "1홀 이상 비우는 등 경기를 지연하면 퇴장돼요.",
    "evidence": [
     "진행/경기시간 1홀 이상 홀을 비우는 등 경기를 지연시키면 퇴장"
    ],
@@ -306,7 +264,7 @@
  },
  "facilities": {
   "practice": {
-   "value": "운영(드라이빙 레인지)",
+   "value": "드라이빙 레인지를 운영해요.",
    "evidence": []
   },
   "indoor_range": {
@@ -322,7 +280,7 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": "락커·샤워실",
+   "value": "락카와 샤워실이 있어요.",
    "evidence": []
   },
   "lodging": {
@@ -330,7 +288,7 @@
    "evidence": []
   },
   "other": {
-   "value": "프로샵",
+   "value": "프로샵이 있어요.",
    "evidence": []
   },
   "night": {
@@ -338,7 +296,7 @@
    "evidence": []
   },
   "closed_days": {
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "third_party": null,
    "evidence": [
     "정기 휴장일 정기 휴장일 없음"
@@ -351,6 +309,14 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "프로샵"
+   ],
+   "source_url": null,
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -367,8 +333,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -443,7 +409,7 @@
    "https://greenfeeguide.co.kr/course/gc-0275/",
    "https://wondergolf.co.kr/courses/kr-kakao-12411550"
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0165",
@@ -300,7 +300,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0016/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -310,7 +310,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -325,9 +325,9 @@
    "그린피 및 식음료 요금은 프론트에서 정산하고있습니다."
   ],
   "official_rental": {
-   "value": 5000,
-   "raw": "5,000원",
-   "label": "대여요금 / 골프화",
+   "value": 30000,
+   "raw": "골프채(SET) 30,000원 / 골프화 5,000원 / 골프채(퍼터) 5,000원",
+   "label": "대여요금",
    "url": "https://88countryclub.co.kr/Guide/Fees.aspx",
    "source": "공식 요금표"
   },
@@ -439,7 +439,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 경기 5일 전까지: 위약 없이 취소\n• 2일 전 17시까지: 취소 가능(이후 회원의 날 위약 적용)\n• 당일 취소·결장: 60일 예약정지(위약금 500,000원 납부 시 해제)",
+   "value": "경기 5일 전까지는 위약금 없이 취소할 수 있어요.\n• 2일 전 17시까지는 취소할 수 있고, 그 뒤에는 회원의 날 위약이 적용돼요\n• 당일 취소나 결장은 60일 예약정지이고, 위약금 500,000원을 내면 풀려요",
    "source": "공식 홈페이지",
    "url": "http://www.88countryclub.co.kr/Guide/ReserveGuide.aspx"
   },
@@ -452,30 +452,6 @@
   ],
   "weather_evidence": [
    "본인 내장후 기상 악화 등 운동불가 사유로 취소시는 예약정지 미적용 2."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "member",
-   "confidence": "medium",
-   "basis_text": [
-    "경기 5일 전까지: 위약 없이 취소",
-    "2일 전 17시까지: 취소 가능"
-   ],
-   "penalty_text": []
-  },
-  "weather_summary": [
-   "본인 내장후 기상 악화 등 운동불가 사유로 취소시는 예약정지 미적용 2."
   ]
  },
  "ops": {
@@ -483,7 +459,7 @@
    "evidence": [
     "노캐디(셀프) 시범 라운드 운영"
    ],
-   "value": "선택 가능",
+   "value": "노캐디를 선택할 수 있어요.",
    "source_url": "https://88countryclub.co.kr/Board/BoardList.aspx?cfgid=notice",
    "confidence": "medium",
    "source_type": "official_site",
@@ -491,7 +467,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "two_player": {
-   "value": "불가",
+   "value": "2인 플레이는 할 수 없어요.",
    "evidence": [
     "2인 또는 5인 플레이는 불가하며, 갤러리 입장 시 동일한 요금 적용됩니다."
    ],
@@ -505,7 +481,7 @@
    "evidence": []
   },
   "five_player": {
-   "value": "불가",
+   "value": "5인 플레이는 할 수 없어요.",
    "evidence": [
     "2인 또는 5인 플레이는 불가하며, 갤러리 입장 시 동일한 요금 적용됩니다."
    ],
@@ -522,7 +498,7 @@
    "evidence": [
     "6인승 리무진 카트"
    ],
-   "value": "리무진카트(6인승)",
+   "value": "6인승 리무진 카트를 운영해요.",
    "source_url": "https://88countryclub.co.kr/Board/BoardView.aspx?post=38408&amp;cfgid=notice&amp;page=1",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -546,7 +522,7 @@
    "evidence": [
     "프론트내장하시는 고객께서는 프론트에서 티오프시간 30분전에 등록을"
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "source_url": "https://88countryclub.co.kr/Course/Facility.aspx",
    "confidence": "medium",
    "source_type": "official_site",
@@ -559,7 +535,7 @@
     "락카룸 남성락카실은 1층에 위치, 넓고 쾌적하게 리모델링하여 여유롭게 이용하실 수 있으며, 여성락카실의 경우 2층에 위치하여 코스전경을 감상하며 즐기실 수 있는 욕실이 완비되어 있습니다.",
     "로비라운지에는 프론트, 용품샵, 휴게실, 락커룸이 있습니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://88countryclub.co.kr/Course/Facility.aspx",
    "confidence": "medium",
@@ -582,7 +558,7 @@
    "value": null
   },
   "cart_limousine": {
-   "value": "6인승 리무진 카트",
+   "value": "6인승 리무진 카트를 운영해요.",
    "evidence": [
     "6인승 리무진 카트"
    ],
@@ -599,7 +575,7 @@
    "evidence": [
     "최장거리 300m의 넓은 시야로 마음껏 기량을 연마할 수 있는 88컨트리클럽 골프연습장에서 타석 연습과 편안한 힐링을 느껴보세요."
    ],
-   "value": "운영",
+   "value": "연습장을 운영해요.",
    "source_url": "https://88countryclub.co.kr/Course/RangeInfo.aspx",
    "confidence": "low",
    "source_type": "official_site",
@@ -616,7 +592,7 @@
     "휴게실 휴게실은 정다운 분들과 담소를 즐기실 수 있도록 1층 로비라운지와 2층 레스토랑 옆에 마련되어 있습니다.",
     "해장국 메뉴 우거지해장국(25,000원)"
    ],
-   "value": "해장국 메뉴 우거지해장국(25,000원)",
+   "value": "식당에서 우거지 해장국을 25,000원에 팔아요.",
    "source_url": "https://88countryclub.co.kr/",
    "confidence": "high",
    "checked_at": "2026-10-21",
@@ -664,7 +640,7 @@
    "evidence": [
     "전기차 충전시설"
    ],
-   "value": "운영",
+   "value": "전기차 충전기를 운영해요.",
    "source_url": "https://88countryclub.co.kr/Course/Facility.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -677,7 +653,7 @@
    "evidence": [
     "전기차 충전 가능 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://88countryclub.co.kr/Course/Facility.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -686,7 +662,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "practice_fee": {
-   "value": "주중 19,000원 / 주말·공휴일 21,000원",
+   "value": "주중 19,000원, 주말·공휴일 21,000원이에요.",
    "evidence": [
     "주중 19,000원 / 주말·공휴일 21,000원"
    ],
@@ -699,9 +675,9 @@
   }
  },
  "rental": {
-  "available": "가능",
-  "full_set": 5000,
-  "fee_text": "5,000원",
+  "available": "빌릴 수 있어요",
+  "full_set": 30000,
+  "fee_text": "18홀 기준 30,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": 5000,
@@ -711,17 +687,17 @@
   "source_url": "https://88countryclub.co.kr/Guide/Fees.aspx",
   "evidence": [],
   "official": {
-   "value": 5000,
-   "raw": "5,000원",
-   "label": "대여요금 / 골프화",
+   "value": 30000,
+   "raw": "골프채(SET) 30,000원 / 골프화 5,000원 / 골프채(퍼터) 5,000원",
+   "label": "대여요금",
    "url": "https://88countryclub.co.kr/Guide/Fees.aspx",
    "source": "공식 요금표"
   },
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -819,7 +795,7 @@
    "url": "https://teepickgolf.com/course/88%20%EC%BB%A8%ED%8A%B8%EB%A6%AC%ED%81%B4%EB%9F%BD"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 비회원 그린피와 경기 시간 안내가 올라왔어요\n• 여성 락카·화장실 시설 이용 제한 안내도 함께 게시됐어요",
   "course_notes": null,
   "alert": null,

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0205",
@@ -236,11 +236,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 190000,
@@ -254,39 +254,17 @@
  },
  "cancel": {
   "cancel_policy": null,
-  "open_cycle": "해당일 3주 전 10시 예약 오픈. 전화예약 가능 시간 10시~18시",
+  "open_cycle": "해당일 3주 전 10시에 예약을 오픈해요. 전화 예약은 10시부터 18시까지 받아요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "phone",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당일 3주 전 10시 예약 오픈. 전화예약 가능 시간 10시~18시"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "특정 시간대에 노캐디 라운드도 가능해 셀프 플레이를"
    ],
-   "value": "특정 시간대 노캐디 라운드 가능",
+   "value": "정해진 시간대에는 노캐디로 라운드할 수 있어요.",
    "source_url": "https://blog.naver.com/goodday_note/224317666007",
    "source_type": "blog",
    "confidence": "medium",
@@ -325,7 +303,7 @@
    "evidence": [
     "미쁨코스 티박스 합격! 레드티도 인조매트 없이 모든 홀 촘촘한 잔디가 관리되어 있어요."
    ],
-   "value": "미쁨코스 레드티는 인조매트 없이 전 홀 잔디",
+   "value": "미쁨코스 레드티는 인조매트 없이 전 홀 잔디예요.",
    "source_url": "https://blog.naver.com/ggabie_today/224414283810",
    "source_type": "blog",
    "confidence": "medium",
@@ -421,8 +399,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -521,7 +499,7 @@
    "url": "https://teepickgolf.com/course/%EC%8A%A4%EB%A7%88%ED%8A%B8KU"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 1·2차 이용요금을 공지했어요\n• 2027년 신규 연단체 추가 모집과 그린 통기작업 안내도 게시했어요",
   "course_notes": null,
   "alert": null,

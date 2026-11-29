@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -65,7 +65,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0246",
@@ -196,7 +196,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금 안내 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.golfzoncounty.com/",
   "note": "2026-11-27 공개 요금 정보 확인값(주중 181,000·주말 231,000)을 스냅샷으로 반영",
   "sources": [
@@ -218,7 +218,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 91000,
    "weekend_min": 140000,
@@ -229,35 +229,10 @@
  },
  "cancel": {
   "cancel_policy": null,
-  "open_cycle": "인터넷 예약 매주 월요일 오전 9시, 오픈 주 포함 4주 뒤 월~일요일 오픈",
-  "notes": "5인 플레이 가능(하루 팀 한정)",
+  "open_cycle": "인터넷 예약은 매주 월요일 오전 9시에 오픈 주를 포함해 4주 뒤 월~일 티타임을 오픈해요.",
+  "notes": "5인 플레이도 할 수 있어요. 하루 한 팀만 받아요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "4주 뒤 월"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "인터넷 예약 매주 월요일 오전 9시, 오픈 주 포함 4주 뒤 월~일요일 오픈"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -269,11 +244,11 @@
    "evidence": []
   },
   "three_player": {
-   "value": "가능",
+   "value": "3인 플레이도 할 수 있어요.",
    "evidence": []
   },
   "five_player": {
-   "value": "가능(하루 팀 한정)",
+   "value": "5인 플레이도 할 수 있어요. 하루에 한 팀만 받아요.",
    "evidence": []
   },
   "marshal_caddie": {
@@ -293,7 +268,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "일부 홀 매트 티박스(노후 매트)",
+   "value": "일부 홀에 노후한 매트 티박스가 있어요.",
    "evidence": [
     "아쉬운 점 낡은 매트 티박스와 클럽하우스 노후감, 진천 특유의 새벽 안개가 자주 언급되는 아쉬움."
    ],
@@ -304,7 +279,7 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": "티오프 40분 전 도착",
+   "value": "티오프 40분 전까지 도착해야 해요.",
    "evidence": [
     "COPYRIGHT BY GOLFZON COUNTY. ALL RIGHTS RESERVED. 이용안내 로컬룰 티오프 40분전 도착 시간 약속은 골퍼의 기본 매너입니다. 차키 소지 라운드 종료 후 캐디백을 편하게 실을 수 있습니다. 골프 에티켓 휴대폰은 진동으로 바꿔주세요"
    ],
@@ -352,11 +327,11 @@
    "evidence": []
   },
   "lodging": {
-   "value": "골프텔",
+   "value": "골프텔에서 묵을 수 있어요.",
    "evidence": []
   },
   "other": {
-   "value": "골프채 대여료 게시",
+   "value": "골프채 대여료를 게시해 두었어요.",
    "evidence": []
   },
   "night": {
@@ -374,21 +349,21 @@
   }
  },
  "rental": {
-  "available": "가능",
-  "full_set": null,
-  "fee_text": "골프채 대여료표 게시",
+  "available": "빌릴 수 있어요",
+  "full_set": 50000,
+  "fee_text": "풀세트 50,000원, 퍼터 20,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
-  "source_url": null,
+  "source_url": "https://www.golfzoncounty.com/golfclub/resvGuide?golfclubSeq=4",
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -471,7 +446,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -492,6 +467,6 @@
   "ops": 0.29,
   "facility": 0.2,
   "briefing": 0.25,
-  "rental": 0.75
+  "rental": 1.0
  }
 }

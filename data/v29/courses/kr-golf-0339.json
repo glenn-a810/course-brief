@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -45,7 +45,7 @@
   "user_supplement_batch6_2026_11_27": "2차(일반 사용자 자료) 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0339",
@@ -152,7 +152,7 @@
    "text": "140,000원/팀(전 시간) — 홀별 정산 1홀 30,000·2~9홀 70,000·10~18홀 140,000원",
    "none": false
   },
-  "as_of": "2026-11(11월 특별할인 공지)",
+  "as_of": "2026-11-29",
   "source_url": "https://papahun.com/pentaview-cc-greenfee/",
   "note": "노캐디는 3회 이상 이용 회원이 1팀 1인 이상 조건으로 신청 가능(사전 서약·카트 안전교육, 40분 전 도착). 3인 플레이 가능(카트비 팀당).",
   "sources": [
@@ -167,7 +167,7 @@
     "note": "공식 요금표(이미지 포함) 판독 + 공개 요금 사이트 보조"
    }
   ],
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -254,28 +254,6 @@
    "cancel_rain": "악천후 취소는 당일 취소만 가능(당일 출발 전 프런트 1644-8053 문의). 당일 70% 이상 확률로 시간당 5mm 이상 강수 3시간 이상 예보 시 전화취소 가능, 라운드 5시간 내 누적 20mm 이상 예보 시 홀별 환불",
    "arbitrary_stop": "입장 후 경기 전 임의 취소 시설이용료+(이용요금-시설이용료)×50%, 1~9홀 중단 75%, 10~18홀 100%",
    "no_caddie": "주중 2인~5인 및 노캐디(셀프라운드) 선택 오픈 운영"
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "2주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용 예정일 2주 전부터 예약할 수 있어요"
   }
  },
  "ops": {
@@ -422,8 +400,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -514,7 +492,7 @@
    "url": "https://teepickgolf.com/course/%ED%8E%9C%ED%83%80%EB%B7%B0GC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "2·5인·노캐디(셀프) 예약은 예약실로 문의해 주세요(1644-8053)\n• 쿠폰·할인 이벤트는 중복 적용할 수 없어요\n• 선결제 4인 상품은 3인 내장이어도 4인 요금이에요",
   "course_notes": "노캐디는 3회 이상 이용 회원이 1팀 1인 이상 조건으로 신청 가능(사전 서약·카트 안전교육, 40분 전 도착). 3인 플레이 가능(카트비 팀당).",
   "alert": {

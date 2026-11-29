@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -32,7 +32,7 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0353",
@@ -158,7 +158,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0384/",
   "note": null,
   "sources": [
@@ -168,7 +168,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 138000,
    "weekend_min": 181000,
@@ -189,58 +189,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/new-gaya-cc"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "12:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "12:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "member",
-   "confidence": "medium",
-   "basis_text": [
-    "정규홀 예약 취소: 경기일 4일 전 12시까지 인터넷 주중"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "day",
-     "before": 13,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "13일 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "day",
-     "before": 1,
-     "weekday": null,
-     "time": "24:00",
-     "member": null,
-     "text": "1일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "• 회원제: 우대회원/정회원 경기일 15일 전 08:30 · 주중회원 14일 전 08:30\n• 비회원: 평일 13일 전·주말 14일 전 08:30 ~ 1일 전 24:00, 인터넷"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -287,8 +236,14 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": null,
-   "evidence": []
+   "value": "티오프 30분 전까지 도착해 주세요",
+   "evidence": [
+    "- 티오프 30분 전까지 내장 필수"
+   ],
+   "source_url": "https://www.kakao.golf/golf/289",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "value": null,
@@ -364,8 +319,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -490,7 +445,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-27T21:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -508,7 +463,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.75,
   "rental": 0.25

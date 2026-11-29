@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0220",
@@ -414,11 +414,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 150000,
@@ -434,133 +434,15 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 취소 기한(경기일 제외): 주중 5일 전·주말 7일 전까지 — 예약실 18시, 인터넷 24시\n• 위약(주중): 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월(또는 10%) · 1일 전 4개월(20%) · 당일 1년(30%)\n• 위약(주말): 5~6일 전 3개월 · 4일 전 4개월 · 3~2일 전 5개월(10%) · 1일 전 6개월(20%) · 당일 1년(30%)\n• 월 3회·연 10회 취소 시 3개월 정지",
+   "value": "경기일을 빼고 주중은 5일 전, 주말은 7일 전까지 취소할 수 있어요. 예약실은 18시, 인터넷은 24시까지예요.\n• 주중 위약은 4일 전 1개월, 3일 전 2개월, 2일 전 3개월(또는 10%), 1일 전 4개월(20%), 당일 1년(30%)이에요\n• 주말 위약은 5~6일 전 3개월, 4일 전 4개월, 3~2일 전 5개월(10%), 1일 전 6개월(20%), 당일 1년(30%)이에요\n• 한 달 3회나 연 10회 취소하면 3개월 정지예요",
    "source": "공식 홈페이지",
    "url": "https://www.purunsol.co.kr/Guide/PenaltyInfo.aspx",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "3주 전 화요일 09:00부터 인터넷·모바일 및 전화 실시간 예약",
+  "open_cycle": "3주 전 화요일 9시부터 인터넷·모바일과 전화로 실시간 예약할 수 있어요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년"
-    },
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 6,
-     "suspend_days": null,
-     "text": "위약 주말 : 5~6일 전 3개월 · 4일 전 4개월 · 3~2일 전 5개월 · 1일 전 6개월 · 당일 1년"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 5,
-     "suspend_days": null,
-     "text": "위약 주말 : 5~6일 전 3개월 · 4일 전 4개월 · 3~2일 전 5개월 · 1일 전 6개월 · 당일 1년"
-    },
-    {
-     "day": "weekday",
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년"
-    },
-    {
-     "day": "weekday",
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "위약 주말 : 5~6일 전 3개월 · 4일 전 4개월 · 3~2일 전 5개월 · 1일 전 6개월 · 당일 1년"
-    },
-    {
-     "day": "weekend",
-     "from_days": 5,
-     "to_days": 6,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "위약 주말 : 5~6일 전 3개월 · 4일 전 4개월 · 3~2일 전 5개월 · 1일 전 6개월 · 당일 1년"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소 기한 : 주중 5일 전·주말 7일 전까지 — 예약실 18시",
-    "취소 기한 : 주중 5일 전·주말 7일 전까지 — 예약실 18시"
-   ],
-   "penalty_text": [
-    "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년",
-    "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년",
-    "위약 주중 : 4일 전 1개월 · 3일 전 2개월 · 2일 전 3개월 · 1일 전 4개월 · 당일 1년"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "화",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 화요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "3주 전 화요일 09:00부터 인터넷·모바일 및 전화 실시간 예약"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -572,8 +454,12 @@
    "value": null
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 라운드하면 4인 그린피를 내야 해요",
+   "evidence": [
+    "선결제 4인필수 상품으로 예약 시, 3인내장 하셔도 4인요금을 지불하여야 합니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/40",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -587,7 +473,7 @@
    "evidence": [
     "리무진카트비 200,000원"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://www.purunsol.co.kr/Guide/ChargeInfo.aspx",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -615,7 +501,7 @@
    "evidence": [
     "2. 락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금"
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "source_url": "https://www.purunsol.co.kr/Policy/Service.aspx",
    "confidence": "low",
    "source_type": "official_site",
@@ -626,7 +512,7 @@
    "evidence": [
     "사우나 있음"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://www.purunsol.co.kr/Club/Facility.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -643,7 +529,7 @@
    "value": null
   },
   "cart_limousine": {
-   "value": "리무진카트비 200,000원",
+   "value": "리무진 카트비는 200,000원이에요.",
    "evidence": [
     "리무진카트비 200,000원"
    ],
@@ -668,7 +554,7 @@
    "evidence": [
     "디카페인 아메리카노"
    ],
-   "value": "카페",
+   "value": "카페가 있어요.",
    "source_url": "https://www.purunsol.co.kr/Guide/ChargeInfo.aspx",
    "confidence": "low",
    "source_type": "official_site",
@@ -680,13 +566,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0114/"
+    "사우나 있음"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0114/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -712,7 +598,7 @@
     "정기 휴장일 없음"
    ],
    "third_party": null,
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "source_url": "https://www.purunsol.co.kr/Policy/Service.aspx",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -737,7 +623,7 @@
  "rental": {
   "available": true,
   "full_set": 70000,
-  "fee_text": "70,000원 · 18홀",
+  "fee_text": "18홀 기준 70,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -752,8 +638,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -867,7 +753,7 @@
    "url": "https://teepickgolf.com/course/%ED%91%B8%EB%A5%B8%EC%86%94gc%ED%8F%AC%EC%B2%9C"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 인터넷·모바일 예약자 할인과 행운의 스크래치 이벤트를 11/23부터 12/31까지 진행해요\n• 12월 그린피와 2027년 연단체 모집 안내도 게시됐어요",
   "course_notes": null,
   "alert": null,
@@ -903,8 +789,8 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 0.0,
-  "ops": 0.21,
-  "facility": 0.2,
+  "ops": 0.29,
+  "facility": 0.3,
   "briefing": 0.75,
   "rental": 1.0
  }

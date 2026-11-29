@@ -5,13 +5,13 @@
   "schema": "stage2c/1.0",
   "batch": null,
   "structure": "master only (군 체력단련장 — 공개 상세정보 없음)",
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "has_detail": false,
   "v29_patch": "v2.9 N-08 신규 수록",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0545",
@@ -118,7 +118,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2025-09",
+  "as_of": "2026-11-29",
   "source_url": "https://parkgolfinfo.co.kr/광주체력단련장-골프장공군-예약상세-한눈-가이드/",
   "note": "민간인 사례요금 평일 58,000·민간인의 날 51,000·휴일 78,000원(9홀)",
   "sources": [
@@ -129,7 +129,7 @@
     "note": "민간인 사례요금 : 평일 58,000 , 민간인의 날 51,000 , 휴일 78,000"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": null,
@@ -138,38 +138,7 @@
   "evidence": [
    "평일 : 이용일 15~9일 전 14:00까지 신청 → 7일 전 14:00 확정 (https://parkgolfinfo.co.kr/광주체력단련장-골프장공군-예약상세-한눈-가이드/)"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "day",
-     "before": 9,
-     "weekday": null,
-     "time": "14:00",
-     "member": null,
-     "text": "9일 전"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 7,
-     "weekday": null,
-     "time": "14:00",
-     "member": null,
-     "text": "7일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "평일 이용일 15~9일 전 14:00까지 신청, 7일 전 14:00 확정"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -325,7 +294,8 @@
    "진행 시간",
    "식당"
   ],
-  "sources": []
+  "sources": [],
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": null,

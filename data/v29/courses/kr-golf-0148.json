@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0148",
@@ -254,7 +254,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.blueheron.co.kr/swp/information/use/rates"
   },
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-29",
   "source_url": "https://www.blueheron.co.kr/swp/information/use/rates",
   "note": null,
   "sources": [
@@ -270,7 +270,7 @@
     "note": "비회원 18홀 합계 주중 200,000원 / 주말 270,000원, 카트비 120,000원(18홀 이하·대당), 캐디피 150,000원(18홀 이하·팀당)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -285,11 +285,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "예약일 포함 5일 전 16시까지 취소해야 위약 없음(이후 취소는 위약 적용, 주중·주말 동일)",
+   "value": "예약일을 포함해 5일 전 16시까지 취소해야 위약금이 없어요. 그 뒤에는 주중·주말 모두 위약이 붙어요.",
    "source": "공식 홈페이지",
    "url": "https://www.blueheron.co.kr/swp/information/use/reservation"
   },
-  "open_cycle": "주중예약 정회원·주중회원 두 번째 목요일 9시, 주말예약 세 번째 목요일 9~11시 접수 후 추첨",
+  "open_cycle": "주중 예약은 정회원·주중회원이 두 번째 목요일 9시에, 주말 예약은 세 번째 목요일 9~11시에 접수해 추첨해요.",
   "notes": null,
   "evidence": [
    "블루헤런 주요 메뉴 바로가기 컨텐트 바로가기 블루헤런 메뉴 Hitejinro Championship Job Opening 코스 예약 로그인 닫기 블루헤런 로그인 회원가입 아이디/비밀번호 찾기 About 인사말 정도경영선언문 클럽개요 부대시설 오시는길 Course 코스개요 코스안내 reservation 예약방법 실시간예약 주말추첨신청 예약확인 및 변경/취소 Info 공지사항 이용안내 포토갤러리 자료실 Magazine 하이트진로 챔피언십 하이트진로 소속프로 Recruit 채용절차 채용공고 닫기 코스소개 전략성이 풍부한 블루헤런의 코스를",
@@ -297,27 +297,7 @@
    "블루헤런 주요 메뉴 바로가기 컨텐트 바로가기 블루헤런 메뉴 Hitejinro Championship Job Opening 코스 예약 로그인 닫기 블루헤런 로그인 회원가입 아이디/비밀번호 찾기 About 인사말 정도경영선언문 클럽개요 부대시설 오시는길 Course 코스개요 코스안내 reservation 예약방법 실시간예약 주말추첨신청 예약확인 및 변경/취소 Info 공지사항 이용안내 포토갤러리 자료실 Magazine 하이트진로 챔피언십 하이트진로 소속프로 Recruit 채용절차 채용공고 닫기 코스소개 전략성이 풍부한 블루헤런의 코스를",
    "* 예약일 포함 5일전 16시 까지, 이후 취소시 위약적용 (주중, 주말 구분없이 모두 적용)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "16:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "16:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일 포함 5일 전 16시까지 취소해야 위약 없음"
-   ],
-   "penalty_text": []
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -350,7 +330,7 @@
    "evidence": [
     "전동 카트 4Bag(5인승)"
    ],
-   "value": "전동카트 · 5인승",
+   "value": "5인승 전동 카트를 운영해요.",
    "source_url": "https://www.blueheron.co.kr/swp/course/outline",
    "confidence": "medium",
    "source_type": "official_site",
@@ -365,7 +345,7 @@
    "evidence": [
     "클럽하우스 도착 시 현관에서 골프 백을 하차한 후 직접 주차해 주시기 바랍니다."
    ],
-   "value": "현관에서 골프백 하차 후 직접 주차",
+   "value": "현관에서 골프백을 내린 뒤 직접 주차해요.",
    "source_url": "https://www.blueheron.co.kr/",
    "source_type": "official_site",
    "confidence": "medium",
@@ -382,7 +362,7 @@
     "경기 진행 원활한 경기 진행을 위하여 TEE/OFF 시간 30분 전까지 도착하여 체크인을 완료하여 주시고,TEE/OFF 시간 15분 전까지는 광장에서 대기하여 주시기 바랍니다.",
     "원활한 경기 진행을 위하여 TEE/OFF 시간 30분 전까지 도착하여 체크인을 완료하여 주시고,TEE/OFF 시간 15분 전까지는 광장에서 대기하여 주시기 바랍니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -408,7 +388,7 @@
     "(슬리퍼 착용 금지) 노출이 심하거나 비침이 많은 복장은 타인에게 불쾌감을 줄 수 있으니 삼가하여 주시기 바랍니다.",
     "노출이 심하거나 비침이 많은 복장은 타인에게 불쾌감을 줄 수 있으니 삼가하여 주시기 바랍니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "value_previous": null,
    "source_url": "https://www.blueheron.co.kr/swp/information/use/use",
    "confidence": "medium",
@@ -427,7 +407,7 @@
    "evidence": [
     "개장일 1992. 3. 9 연습장 12타석 클럽하우스 1,500평(B1F, 3F)"
    ],
-   "value": "12타석 운영",
+   "value": "12타석 연습장을 운영해요.",
    "source_url": "https://www.blueheron.co.kr/swp/about/overview",
    "source_type": "official_site",
    "confidence": "medium",
@@ -445,7 +425,7 @@
     "블루헤런 주요 메뉴 바로가기 컨텐트 바로가기 블루헤런 메뉴 Hitejinro Championship Job Opening 코스 예약 로그인 닫기 블루헤런 로그인 회원가입 아이디/비밀번호 찾기 About 인사말 정도경영선언문 클럽개요 부대시설 오시는길 Course 코스개요 코스안내 reservation 예약방법 실시간예약 주말추첨신청 예약확인 및 변경/취소 Info 공지사항 이용안내 포토갤러리 자료실 Magazine 하이트진로 챔피언십 하이트진로 소속프로 Recruit 채용절차 채용공고 닫기 코스소개 전략성이 풍부한 블루헤런의 코스를",
     "클럽하우스 레스토랑 메뉴 주중 주말 음료 및 주류 와인 10T/H 그늘집 메뉴"
    ],
-   "value": "클럽하우스 레스토랑·그늘집 운영",
+   "value": "클럽하우스 레스토랑과 그늘집을 운영해요.",
    "source_url": "https://www.blueheron.co.kr/swp/information/use/food",
    "source_type": "official_site",
    "confidence": "medium",
@@ -489,6 +469,14 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "현관에서 골프백을 내린 뒤 직접 주차해요",
+   "evidence": [
+    "클럽하우스 도착 시 현관에서 골프 백을 하차한 후 직접 주차해 주시기 바랍니다."
+   ],
+   "source_url": "https://www.blueheron.co.kr/swp/information/use/use",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -507,8 +495,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -582,7 +570,7 @@
    "url": "https://teepickgolf.com/course/%EB%B8%94%EB%A3%A8%ED%97%A4%EB%9F%B0"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 티오프 시간표를 공지했어요(본문은 이미지예요)\n• 여주시 골프장 상생바우처 지급 안내도 게시했어요",
   "course_notes": null,
   "alert": null,

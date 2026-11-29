@@ -8,14 +8,14 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0132",
@@ -125,7 +125,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.edenblue.co.kr/pagesite/use/charge.asp"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -141,7 +141,7 @@
     "note": "캐디피 1·2부 150,000원 / 야간 3부 160,000원, 카트비 100,000원(1대)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 60000.0,
    "weekend_min": 97000.0,
@@ -228,29 +228,6 @@
   ],
   "weather_evidence": [
    "기상악화 요금은 공정거래위원회 골프장이용 표준약관 기준으로 산정됩니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일을 제외한 5일 전 17시까지 홈페이지에서 위약 없이 취소할 수 있어요 . 이후 취소는 예약실 전화로 하고 위약 규정이 적용돼요"
-   ],
-   "penalty_text": []
-  },
-  "weather_summary": [
-   "기상악화 요금은 공정거래위원회 골프장이용 표준약관 기준으로 산정돼요."
   ]
  },
  "ops": {
@@ -387,14 +364,15 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0105/"
+    "사우나 있음 · 전기차 충전 가능 · 프로샵"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0105/",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
-   "value_from": "pass2_third_party"
+   "checked_at": "2026-11-29",
+   "value_from": "supplement_2026-11-29",
+   "source_type": "public_info(greenfeeguide)"
   },
   "lodging": {
    "value": null,
@@ -487,8 +465,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -637,7 +615,7 @@
    "url": "https://teepickgolf.com/course/%EC%97%90%EB%8D%B4%EB%B8%94%EB%A3%A8cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -682,7 +660,7 @@
   "course": 0.2,
   "fee": 1.0,
   "ops": 0.29,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 0.25
  }

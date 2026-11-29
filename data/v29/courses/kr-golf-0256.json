@@ -67,7 +67,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -77,7 +77,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0256",
@@ -192,7 +192,7 @@
    "text": "160,000원/팀(2026-05-01 적용)",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.adtgv.co.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -207,7 +207,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 45000,
    "weekend_min": 60000,
@@ -218,57 +218,19 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "주말·공휴일은 4일 전, 평일은 3일 전 16:00까지 취소(이후 페널티·위약금)",
+   "value": "주말·공휴일은 4일 전, 평일은 3일 전 16시까지 취소할 수 있어요. 그 뒤에는 페널티와 위약금이 붙어요.",
    "source": "블로그(공개 정리)",
    "url": "https://seoosport.com/%eb%96%bc%ec%a0%9c%eb%b2%a0cc-%ed%9a%8c%ec%9b%90%ea%b0%80%ec%9e%85-%ec%98%88%ec%95%bd-%ea%b7%b8%eb%a6%b0%ed%94%bc-%ec%bd%94%ec%8a%a4%eb%82%9c%ec%9d%b4%eb%8f%84-%ed%9b%84%ea%b8%b0%ec%b6%a9%eb%b6%81/",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "라운드 3주 전 월요일 09:00 선착순 오픈",
-  "notes": "예약 오픈 주기는 공식 안내에 없어요(홈페이지에서 실시간 예약으로 확인할 수 있어요)",
+  "open_cycle": "라운드 3주 전 월요일 9시에 선착순으로 오픈해요.",
+  "notes": "예약 오픈 주기는 공식 안내에 없어요. 홈페이지 실시간 예약에서 확인할 수 있어요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "16:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일은 3일 전 16:00까지 취소"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "라운드 3주 전 월요일 09:00 선착순 오픈"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "셀프 운영 가능",
+   "value": "셀프 라운드로 이용할 수 있어요.",
    "evidence": [
     "캐디 노캐디(셀프) 운영 가능"
    ],
@@ -279,7 +241,7 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "value": "할인공시가는 1팀 4인 조건, 3인 시 4인 요금 적용, 2인 플레이 불가",
+   "value": "할인 요금은 한 팀 4인이 조건이고, 3인이면 4인 요금을 내요. 2인 플레이는 안 돼요.",
    "evidence": [
     "팀 구성 — 할인공시가는 1팀 4인 조건, 3인 시 4인 요금 적용, 2인 플레이 불가"
    ],
@@ -289,7 +251,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "할인공시가는 1팀 4인 조건, 3인 시 4인 요금 적용, 2인 플레이 불가",
+   "value": "할인 요금은 한 팀 4인이 조건이에요. 3인이면 4인 요금을 내고, 2인 플레이는 안 돼요.",
    "evidence": [
     "팀 구성 — 할인공시가는 1팀 4인 조건, 3인 시 4인 요금 적용, 2인 플레이 불가"
    ],
@@ -400,8 +362,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -491,7 +453,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

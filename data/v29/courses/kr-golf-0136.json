@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0136",
@@ -218,7 +218,7 @@
    "url": "https://as.4wellcc.com/reserve/res_fee",
    "none": false
   },
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -227,7 +227,7 @@
     "url": "https://as.4wellcc.com/reserve/res_fee"
    }
   ],
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 69000,
    "weekend_min": 69000.0,
@@ -286,7 +286,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "평일 3일 전 17:00·주말 4일 전 17:00까지 취소 시 위약 없음\n• 평일: 2일 전 팀별요금 10%+5개월 정지 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지\n• 주말: 3일 전 10%+4개월 · 2일 전 10%+5개월 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지",
+   "value": "평일 3일 전 17시, 주말 4일 전 17시까지 취소하면 위약금이 없어요.\n• 평일은 2일 전 팀 요금 10%와 5개월 정지, 1일 전 20%와 6개월, 당일·노쇼 30%와 영구정지예요\n• 주말은 3일 전 10%와 4개월, 2일 전 10%와 5개월, 1일 전 20%와 6개월, 당일·노쇼 30%와 영구정지예요",
    "source": "예약 플랫폼(공개 정책·요금표)",
    "url": "https://www.golftopia.com/booking/main/introduce/introducePolicy.jsp",
    "checked_at": "2026-11-27"
@@ -296,69 +296,7 @@
   "evidence": [
    "포웰CC안성(구.루나힐스안성) | 주중 03일 전 17:00 | 주말 04일 전 17:00 | 2일전 취소 : 팀별요금의 10% + 예약/내장 정지 5개월 … 당일 취소 및 노쇼 : 팀별요금의 30% + 예약/내장 영구정지"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": 6,
-     "suspend_days": null,
-     "text": "평일: 2일 전 팀별요금 10%+5개월 정지 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": 5,
-     "suspend_days": null,
-     "text": "평일: 2일 전 팀별요금 10%+5개월 정지 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": 5,
-     "suspend_days": null,
-     "text": "주말: 3일 전 10%+4개월 · 2일 전 10%+5개월 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지"
-    },
-    {
-     "day": "weekend",
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "주말: 3일 전 10%+4개월 · 2일 전 10%+5개월 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "평일 3일 전 17:00·주말 4일 전 17:00까지 취소 시 위약 없음",
-    "평일 3일 전 17:00·주말 4일 전 17:00까지 취소 시 위약 없음"
-   ],
-   "penalty_text": [
-    "평일: 2일 전 팀별요금 10%+5개월 정지 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지",
-    "평일: 2일 전 팀별요금 10%+5개월 정지 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지",
-    "주말: 3일 전 10%+4개월 · 2일 전 10%+5개월 · 1일 전 20%+6개월 · 당일·노쇼 30%+영구정지"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -366,20 +304,32 @@
    "value": null
   },
   "two_player": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "2인플레이 불가"
+   ],
+   "value": "2인 플레이는 할 수 없어요",
+   "source_url": "https://www.kakao.golf/golf/12",
+   "checked_at": "2026-11-29"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 플레이하면 팀당 주중 6만 원, 주말 9만 원을 더 내요",
+   "evidence": [
+    "3인플레이 주중 팀당 6만원/ 주말 팀당 9만원 추가요금 발생"
+   ],
+   "source_url": "https://www.kakao.golf/golf/12",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
    "evidence": []
   },
   "marshal_caddie": {
-   "value": null,
-   "evidence": []
+   "value": "마샬 캐디를 운영해요",
+   "evidence": [
+    "3부 : 새싹캐디/ 마샬캐디 랜덤배치"
+   ],
+   "source_url": "https://www.kakao.golf/golf/12",
+   "checked_at": "2026-11-29"
   },
   "cart_type": {
    "evidence": [],
@@ -398,8 +348,12 @@
    "value": null
   },
   "checkin": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "체크인 방법: 키오스크 체크인"
+   ],
+   "value": "키오스크로 체크인해요",
+   "source_url": "https://www.kakao.golf/golf/12",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "evidence": [],
@@ -486,8 +440,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -586,7 +540,7 @@
    "url": "https://teepickgolf.com/course/%ED%8F%AC%EC%9B%B0%20%EC%95%88%EC%84%B1"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 그린피와 혹한기 팀이용권(윈터패스)을 판매하고, 2027년 연단체 추가모집도 접수해요",
   "course_notes": null,
   "alert": null,
@@ -631,7 +585,7 @@
   "basic": 0.89,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.0,
+  "ops": 0.29,
   "facility": 0.0,
   "briefing": 0.75,
   "rental": 0.25

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0096",
@@ -105,11 +105,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "official_green_evidence": [],
   "official_rental": null,
   "market": {}
@@ -126,50 +126,7 @@
   "evidence": [],
   "weather_evidence": [
    "영업시간 및 휴장일 구분 주중 주말 영업시간 05:00 ~ 24:00(계절에 따라 시간 변동이 있을 수 있습니다.) 휴장일 기상상황 악화 또는 시설물 점검 등 별도공지 기타안내 연습장 이용 종료 후 프론트에 배정표 제출시 사우나 락카 사용가능.(회원 무료 1일 1회 / 일일회원 2,000원) 코스 내장객에 따라 사우나 사용이 제한될 수 있으니 이 점 양지해 주시기 바랍니다."
-  ],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": 15,
-     "text": "2일 전은 15일 정지예요. 2일 이전 취소가 3회면 강제탈퇴 예요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "2일 전은 15일 정지예요. 2일 이전 취소가 3회면 강제탈퇴 예요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약일 기준 4주 전 오전 9시에 열어요(같은 요일 4주 전 09시)"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -348,14 +305,15 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0003/"
+    "사우나 있음 · 숏게임 연습장·드라이빙 레인지 · 프로샵"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0003/",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
-   "value_from": "pass2_third_party"
+   "checked_at": "2026-11-29",
+   "value_from": "supplement_2026-11-29",
+   "source_type": "public_info(greenfeeguide)"
   },
   "lodging": {
    "value": null,
@@ -441,8 +399,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -521,7 +479,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -575,7 +533,7 @@
   "course": 0.2,
   "fee": 0.0,
   "ops": 0.79,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.25,
   "rental": 0.25
  }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0191",
@@ -446,7 +446,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0091/"
   },
-  "as_of": "2026-11-04",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -456,7 +456,7 @@
     "checked_at": "2026-11-04"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 127000,
    "weekend_min": 200000,
@@ -506,12 +506,12 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 예약 취소: 8일 전 17:00까지 위약 없이 가능(이후 취소분은 익일 처리)\n• 눈·우천으로 플레이에 지장이 있으면 당일 전화 취소 가능하며 위약 미적용",
+   "value": "8일 전 17시까지는 위약금 없이 취소할 수 있어요. 그 뒤 취소는 다음 날 처리돼요.\n• 눈이나 비로 플레이가 어려우면 당일 전화로 취소할 수 있고 위약금은 붙지 않아요",
    "source": "공식 홈페이지",
    "url": "http://www.thecrosbygc.co.kr/Guide/ReservationInfo.aspx"
   },
-  "open_cycle": "3주 전 월요일 9시, 월요일~일요일 일괄 오픈. 홈페이지 무료회원가입 후 인터넷 실시간 예약 및 전화예약, 당일예약은 예약실 전화",
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "open_cycle": "3주 전 월요일 9시에 월~일 티타임을 한꺼번에 오픈해요. 홈페이지 무료회원으로 가입하면 인터넷 실시간 예약과 전화 예약을 할 수 있고, 당일 예약은 예약실로 전화해요.",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "QUICK MENU 실시간예약 예약확인/취소 앱 다운로드 TOP 휴대폰번호 입력하고 SMS로 App설치 URL받기 안드로이드 아이폰 010 011 016 017 018 019 전송 닫기 현재 처리 중 입니다.잠시만 기다려주시기 바랍니다.",
    "“예약취소는 예약일 제외 8일 전 17시까지 취소하셔야 위약 처리 없습니다. (이후 취소분은 익일로 처리)”",
@@ -522,49 +522,7 @@
   "weather_evidence": [
    "더크로스비골프클럽 실시간예약 인터넷예약 예약확인/취소 내장현황 위약현황 클럽소개 클럽소개 부대시설 오시는 길 이용안내 이용안내 이용요금 예약안내 위약안내 경기중단 기준안내 코스소개 코스소개 코스공략도 코스갤러리 커뮤니티 공지사항 자료실 조인게시판 연단체 로그인 회원가입 오늘 하루 보지 않기 닫기 2026 11 이전 다음 일 월 화 수 목 금 토 예약 123456789101112131415161718192021222324252627282930 선택한 날짜 잔여타임 0팀 이벤트THE CROSBY GC Event 더크로스비GC의 새로운 ",
    "더크로스비골프클럽 실시간예약 인터넷예약 예약확인/취소 내장현황 위약현황 클럽소개 클럽소개 부대시설 오시는 길 이용안내 이용안내 이용요금 예약안내 위약안내 경기중단 기준안내 코스소개 코스소개 코스공략도 코스갤러리 커뮤니티 공지사항 자료실 조인게시판 연단체 로그인 회원가입 이용요금 GUIDE 이용안내 이용요금 예약안내 위약안내 경기중단 기준안내 1."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 8,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 8,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약 취소: 8일 전 17:00까지 위약 없이 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "3주 전 월요일 9시, 월요일~일요일 일괄 오픈. 홈페이지 무료회원가입 후 인터넷 실시간 예약 및 전화예약, 당일예약은 예약실 전화"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -607,7 +565,7 @@
    "evidence": [
     "백 드롭을 마치면 바로 앞에 지상주차장이 보인다. Bag Drop 후 바로 주차 가능한 주차장"
    ],
-   "value": "백 드롭 운영(백 드롭장 인접 주차장)",
+   "value": "백 드롭장 옆에 주차장이 있어요.",
    "source_url": "https://blog.naver.com/ssirveescore/224393207818",
    "source_type": "blog",
    "confidence": "medium",
@@ -625,7 +583,7 @@
     "서울에서 40분, 동서남북 4개의 IC 지정학적 최고의 위치 동쪽으로 이천IC, 서쪽으로 덕평IC, 남쪽으로 남이천IC, 북쪽으로 서이천IC 가 위치해 있으며, 각 IC에서 더크로스비GC까지 10여분만에 도착이 가능한 접근성은 더크로스비GC만의 장점입니다.",
     "TEE-OFF 30분 전까지 프런트에 내장 등록 후 10분 전까지 스타트 광장으로 이동하여 주시기 바랍니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -642,7 +600,7 @@
     "락커룸아늑한 분위기의 락커룸은 구획화된 설계로 단체에게 독립공간을 보장해 줍니다.",
     "락커룸 아늑한 분위기의 락커룸은 구획화된 설계로 단체에게 독립공간을 보장해 줍니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "http://www.thecrosbygc.co.kr/Club/Facility.aspx",
    "confidence": "medium",
@@ -655,7 +613,7 @@
     "사우나편안하게 피로를 풀 수 있도록 넓고 다양한 이벤트 탕이 마련되어 있습니다.",
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.thecrosbygc.co.kr/Club/Facility.aspx",
    "confidence": "high",
@@ -669,7 +627,7 @@
     "고객 협조 사항 클럽 내장 시 트레이닝복, 슬리퍼, 노출이 심한 복장은 삼가 하여 골퍼의 품위를 지켜주시기 바랍니다.",
     "클럽 내장 시 트레이닝복, 슬리퍼, 노출이 심한 복장은 삼가 하여 골퍼의 품위를 지켜주시기 바랍니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "value_previous": null,
    "source_url": "http://www.thecrosbygc.co.kr/Guide/UseGuide.aspx",
    "confidence": "medium",
@@ -681,7 +639,7 @@
    "evidence": [
     "지나친 지연·고의 지연·경기 능력 부족 → 퇴장"
    ],
-   "value": "지나친 지연·고의 지연·경기 능력 부족 → 퇴장",
+   "value": "지나친 지연이나 고의 지연, 경기 능력 부족이 있으면 퇴장돼요.",
    "source_url": "https://www.thecrosbygc.co.kr/Guide/UseGuide.aspx",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -703,7 +661,7 @@
     "레스토랑울창한 자연을 조망하며 여유로운 식사를 즐기실 수 있습니다.",
     "레스토랑 울창한 자연을 조망하며 여유로운 식사를 즐기실 수 있습니다."
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "http://www.thecrosbygc.co.kr/Club/Facility.aspx",
    "confidence": "low",
    "source_type": "official_site",
@@ -715,13 +673,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0091/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0091/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -765,7 +723,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.thecrosbygc.co.kr/Club/Facility.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -790,8 +748,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -927,7 +885,7 @@
    "url": "https://teepickgolf.com/course/%EB%8D%94%ED%81%AC%EB%A1%9C%EC%8A%A4%EB%B9%84"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:57+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -962,7 +920,7 @@
   "course": 1.0,
   "fee": 1.0,
   "ops": 0.43,
-  "facility": 0.1,
+  "facility": 0.2,
   "briefing": 0.5,
   "rental": 0.25
  }

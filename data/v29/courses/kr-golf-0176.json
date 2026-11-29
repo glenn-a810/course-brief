@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0176",
@@ -288,7 +288,7 @@
    "url": "https://greenfeeguide.com/course/gc-0034/",
    "note": "2026년 11월에도 운영\n• 3부: 16시 이후\n• 야간 그린피 3부: 주중 135,000~175,000원 · 토 165,000~185,000원 · 일·공휴일 155,000~175,000원\n• 야간 캐디피: 주간 150,000원 · 야간 160,000원\n• 2026년 10·11월 요금표 기준, 인터넷 회원가입 조건 요금(이하 원문 생략)"
   },
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -298,7 +298,7 @@
     "checked_at": "2026-11-03"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 105000,
    "weekend_min": 185000,
@@ -332,11 +332,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 라운드일 8일 전 17:00까지: 정상 취소\n• 이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지\n• 월 3회·연 8회 누적 취소 시 3개월 예약정지",
+   "value": "라운드일 8일 전 17시까지는 정상 취소할 수 있어요.\n• 그 뒤에는 6~7일 전 1개월, 5~4일 전 2개월, 3일 전 3개월 예약정지예요\n• 한 달 3회나 연 8회를 쌓아 취소하면 3개월 예약정지예요",
    "source": "공식 홈페이지",
    "url": "https://sunningpoint.com/guide/penalty.asp"
   },
-  "open_cycle": "이용자는 이용 예정일로부터 30일 전까지 예약할 수 있음(이용약관 제5조)",
+  "open_cycle": "이용예정일 30일 전까지 예약할 수 있어요.",
   "notes": null,
   "evidence": [
    "- 예약자가 라운드일로 부터 8일 전 오후 5시 이전까지 예약을 취소하는 경우 정상 취소 가능합니다.",
@@ -345,81 +345,7 @@
   ],
   "weather_evidence": [
    "- 고객님 사정으로 인한 경기 중단은 18홀 그린피가 적용 됩니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 8,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 8,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지"
-    },
-    {
-     "day": null,
-     "from_days": 5,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지"
-    },
-    {
-     "day": null,
-     "from_days": 6,
-     "to_days": 7,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "라운드일 8일 전 17:00까지: 정상 취소"
-   ],
-   "penalty_text": [
-    "이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지",
-    "이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지",
-    "이후: 6~7일 전 1개월 · 5~4일 전 2개월 · 3일 전 3개월 예약정지"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 30,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "30일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용자는 이용 예정일로부터 30일 전까지 예약할 수 있음(이용약관 제5조)"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -437,8 +363,12 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 라운드하면 4인 그린피를 내야 해요",
+   "evidence": [
+    "2. 4인 내장 필수 : 3인 라운드 시, 4인 그린피로 정산됩니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/7",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -454,7 +384,7 @@
     "이용요금 (2026년 12월) 구분 주중 주말 카트이용료 캐디피 토요일 일요일, 공휴일 일반 리무진 주간 야간 이용료(원) 이용료(원) 이용료(원) 1부(7시~9시대) 125,000~155,000 215,000~245,000 195,000~215,000 100,000 150,000 150,000 160,000 2부(11시~14시대) 125,000~155,000 215,000~245,000 195,000~215,000 유의사항 ※ 외국어 가능 캐디: 200,000원※ 이용 요금은 인터넷 회원가입 조건으로, 미가입 시 1만원 추가됩니다",
     "리무진 카트 운영"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://sunningpoint.com",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -474,7 +404,7 @@
    "evidence": [
     "화이트티 기준 파3 홀을 제외하고는 모두 잔디 티샷이었습니다. 파3 홀 전체가 매트 티샷으로 운영되는 점은 살짝 아쉽지만"
    ],
-   "value": "파3 홀 매트 티샷 운영",
+   "value": "파3 홀은 매트에서 티샷해요.",
    "source_url": "https://blog.naver.com/kimchambeau/224480728521",
    "source_type": "blog",
    "confidence": "medium",
@@ -487,7 +417,7 @@
     "60% 이상의 강수확률* 위 세 가지 취소 기준 모두 부합 시 정상 취소 가능 위약 안내 : 취소 기준에 부합되지 않는 강수예보로 미내장 및 취소 시 위약 적용 지연 도착 - 예약자 및 동반자가 TEE-OFF 시간 보다 지연 도착 시 홀 패스하셔야 합니다.",
     "- TEE-OFF 40분전까지 도착하여 여유로운 PLAY 준비를 하시기 바랍니다."
    ],
-   "value": "티오프 40분 전 도착",
+   "value": "티오프 40분 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -505,7 +435,7 @@
     "락카 - 사용 전의 락카는 오픈 되어 있습니다.",
     "- 락카룸의 비품은 사용 후, 지정된 위치에 놓아주시기 바랍니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://sunningpoint.com/guide/obey.asp",
    "confidence": "medium",
@@ -519,7 +449,7 @@
     "클럽하우스 레스토랑 메뉴 그늘집 메뉴 로비 락커룸 파우더룸 사우나 레스토랑 연회장 스타트하우스 프로샵 교육시설 써닝리더십센터 레스토랑 Club House 정갈하면서도 맛있는 음식과함께 언제나 최상의 서비스로늘 기분 좋음을 선사합니다.",
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "value_previous": null,
    "source_url": "https://sunningpoint.com/club/facility_0104.asp",
    "confidence": "high",
@@ -538,7 +468,7 @@
   },
   "grass": "페어웨이 한국잔디",
   "cart_limousine": {
-   "value": "리무진 카트 운영",
+   "value": "리무진 카트를 운영해요.",
    "evidence": [
     "리무진 카트 운영"
    ],
@@ -566,7 +496,7 @@
     "레스토랑 메뉴보기 연회장 세련된 서비스를 통해 안락한 휴식과 담소를 취할 수 있습니다.",
     "그늘집은 라운딩 중 식 음료를 제공하는"
    ],
-   "value": "그늘집",
+   "value": "그늘집이 있어요.",
    "source_url": "https://sunningpoint.com/club/facility_0201.asp",
    "confidence": "low",
    "source_type": "official_site",
@@ -578,13 +508,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0034/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0034/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -608,7 +538,7 @@
     "용인시 백암면의 40만평 부지위에, 18개의 홀(전홀 라이트설치)이 울창한 수목과화사한 화초의 아름다움과 어우려져각각의 개성을 뽐내며 남북으로 시원스럽게 펼쳐져 있습니다.",
     "2026년 11월에도 운영 · 3부 16시 이후 · 야간 그린피 3부 주중 135,000~175,000원 · 토 165,000~185,000원 · 일·공휴일 155,000~175,000원 · 야간 캐디피 주간 150,000원 · 야간 160,000원 · 2026년 10·11월 요금표 기준, 인터넷 회원가입 조건 요금(미가입 시 1만원 추가)"
    ],
-   "value": "야간 라운딩 운영(3부 야간 포함)",
+   "value": "야간 라운드를 운영해요. 3부 야간도 있어요.",
    "source_url": "https://sunningpoint.com/guide/guide.asp",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -638,7 +568,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://sunningpoint.com/club/facility_0104.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -650,7 +580,7 @@
  "rental": {
   "available": true,
   "full_set": 50000,
-  "fee_text": "50,000원 · 18홀",
+  "fee_text": "18홀 기준 50,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -663,8 +593,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -800,7 +730,7 @@
    "url": "https://teepickgolf.com/course/%EC%8D%A8%EB%8B%9D%ED%8F%AC%EC%9D%B8%ED%8A%B8cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:55+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -834,8 +764,8 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.36,
-  "facility": 0.2,
+  "ops": 0.43,
+  "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0
  }
