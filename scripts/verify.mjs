@@ -153,6 +153,9 @@ let marketCount = 0;
 let marketPriced = 0;
 let i18nCount = 0;
 let i18nBroken = 0;
+let ratingCount = 0;
+let ratingBad = 0;
+let legacyRating = 0;
 /** 번역 잎의 경로가 한국어 원문에 실제로 있는가 — 없는 경로는 화면에 아무 일도 하지 않는다 */
 function resolves(base, path) {
   let cur = base;
@@ -189,7 +192,18 @@ for (const f of files) {
     i18nCount++;
     i18nBroken += scanI18n(obj, obj.i18n.en) + scanI18n(obj, obj.i18n.jp);
   }
+  // 평점은 5점 만점(구글맵) — 0 초과 5 이하만, 옛 10점 필드는 남아 있으면 안 된다
+  const rv = obj.briefing?.review;
+  if (rv?.score_5 != null) {
+    ratingCount++;
+    if (!(typeof rv.score_5 === "number" && rv.score_5 > 0 && rv.score_5 <= 5)) ratingBad++;
+  }
+  if (rv?.score_10 != null) legacyRating++;
 }
+ok(ratingCount >= 500, `구글맵 평점(5점 만점) ${ratingCount}곳 ≥ 500`);
+ok(ratingBad === 0, `평점 범위 0 < score_5 ≤ 5 (위반 ${ratingBad}건)`);
+ok(legacyRating === 0, `10점 만점 잔여 필드 없음 (${legacyRating}건)`);
+ok(courses.every((c) => c.rating == null || (c.rating > 0 && c.rating <= 5)), "index rating 도 0 < 값 ≤ 5");
 ok(marketCount >= 500, `관측최저가 fee.market ${marketCount}곳 ≥ 500`);
 ok(marketPriced >= 370, `관측최저가 값 보유 ${marketPriced}곳 ≥ 370`);
 ok(i18nCount >= 530, `구장 본문 번역 i18n.en/jp ${i18nCount}곳 ≥ 530`);

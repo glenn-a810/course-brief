@@ -65,7 +65,7 @@ export interface CourseIndexItem {
   caddie?: number;
   /** 카드 배지 코드 — n=노캐디 2=2인 y=야간 s=사우나 l=숙박 h=셔틀 p=연습장 f=식당 */
   tags?: string;
-  /** 라운더 평가(10점 만점) */
+  /** 라운더 평가(5점 만점, 구글맵 평점) */
   rating?: number;
   /** 평가 집계 건수 */
   reviews?: number;
@@ -672,12 +672,18 @@ export interface Notices {
 }
 
 export interface ReviewSummary {
+  /** 5점 만점 평점(구글맵) */
+  score_5?: number | null;
+  /** @deprecated 10점 만점 시절 값 — 5점 데이터로 대체됨 */
   score_10?: number | null;
   count?: number | null;
   note?: string;
   source?: string;
   url?: string | null;
   url_former?: string;
+  /** 평점 출처 이름(관리자 화면 전용) */
+  place_name?: string;
+  collected_at?: string;
 }
 
 export interface AlertPeriod {
