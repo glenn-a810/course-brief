@@ -136,6 +136,34 @@ def main() -> int:
     by["kr-golf-0017"]["fee"]["official_rental"] = None
     touch("kr-golf-0017")
 
+    # 11) 화면에 나가는 값의 구분자 통일 — 목록·타일이 " / " 와 "·" 를 섞어 쓰지 않게
+    for course in doc["courses"]:
+        cid = course["course_id"]
+        touched_course = False
+        for sec in ("ops", "facilities"):
+            for key, field in (course.get(sec) or {}).items():
+                if isinstance(field, dict) and isinstance(field.get("value"), str):
+                    v = field["value"]
+                    if " / " in v:
+                        nv = v.replace(" / ", " · ")
+                        if nv == "풀세트 50,000원 · 퍼터 20,000원":
+                            nv = "풀세트 50,000원, 퍼터 20,000원이에요"
+                        field["value"] = nv
+                        touched_course = True
+        rt = course.get("rental") or {}
+        for key in ("fee_text", "brand", "nine_hole", "reservation", "range_finder", "available"):
+            v = rt.get(key)
+            if isinstance(v, str) and " / " in v:
+                nv = v.replace(" / ", " · ")
+                if nv == "풀세트 50,000원 · 퍼터 20,000원":
+                    nv = "풀세트 50,000원, 퍼터 20,000원이에요"
+                if nv == "18홀 50,000원 · 골프채 대여료를 안내해요":
+                    nv = "18홀 기준 50,000원이에요"
+                rt[key] = nv
+                touched_course = True
+        if touched_course:
+            changed.append(cid)
+
     print(f"교정 {len(set(changed))}곳: {', '.join(sorted(set(changed)))}")
     if not args.apply:
         print("(미리보기 — --apply 로 실제 반영)")
