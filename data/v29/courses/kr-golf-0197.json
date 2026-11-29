@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0197",
@@ -133,7 +133,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0079/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -143,7 +143,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -156,78 +156,17 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "주중·주말 모두 7일 전까지 무위약 취소, 이후 공식 위약 규정 적용",
+   "value": "주중·주말 모두 7일 전까지는 위약금 없이 취소할 수 있고, 그 뒤에는 공식 위약 규정이 적용돼요.",
    "source": "블로그(공개 정리글)",
    "url": "https://blog.naver.com/telleverything/224388458387",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "• 정회원 주중: 4주 전 해당 요일 9시 실시간 예약\n• 정회원 주말·공휴일: 4주 전 화요일 9~17시 온라인 배정 신청, 수요일 15시 확정\n• 온라인회원: 3주 전 해당 요일 9시 실시간 예약",
+  "open_cycle": "• 정회원 주중은 4주 전 해당 요일 9시에 실시간 예약해요\n• 정회원 주말·공휴일은 4주 전 화요일 9~17시에 온라인으로 신청하고 수요일 15시에 확정돼요\n• 온라인회원은 3주 전 해당 요일 9시에 실시간 예약해요",
   "notes": null,
   "evidence": [
    "주중·주말 모두 7일 전까지 무위약 취소가 가능하며 이후에는 공식 위약 규정이 적용됩니다."
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 7,
-     "to_days": 7,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "주중·주말 모두 7일 전까지 무위약 취소"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "주중·주말 모두 7일 전까지 무위약 취소"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": "정회원",
-     "text": "4주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 4,
-     "weekday": "화",
-     "time": null,
-     "member": "정회원",
-     "text": "4주 전 화요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "09:00",
-     "member": "회원",
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 정회원 주중: 4주 전 해당 요일 9시 실시간 예약\n• 정회원 주말·공휴일: 4주 전 화요일 9~17시 온라인 배정 신청, 수요일 15시 확정\n• 온라인회원: 3주 전 해당 요일 9시 실시간 예약"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -245,7 +184,7 @@
    }
   },
   "three_player": {
-   "value": "주중/주말 4인 플레이 원칙(3인 플레이 가능). 예약 이용일 1일 1팀",
+   "value": "4인 플레이가 원칙이지만 3인도 할 수 있어요. 예약은 이용일 하루에 한 팀만 받아요.",
    "evidence": [
     "팀 구성: 주중/주말 4인 플레이 원칙(3인 플레이 가능). 예약 이용일 1일 1팀"
    ],
@@ -267,7 +206,7 @@
    "evidence": [
     "5인승·6인승"
    ],
-   "value": "5인승 · 6인승",
+   "value": "5인승과 6인승 카트를 운영해요.",
    "source_url": "https://www.h1club.co.kr/html/guide02.asp",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -312,7 +251,7 @@
    "evidence": [
     "티오프 간격 7분 간격"
    ],
-   "value": "티오프 7분 간격",
+   "value": "티오프는 7분 간격이에요.",
    "source_url": "https://www.h1club.co.kr/html/guide05.asp",
    "confidence": "medium",
    "checked_at": "2026-10-14",
@@ -377,7 +316,7 @@
  "rental": {
   "available": true,
   "full_set": 70000,
-  "fee_text": "70,000원 · 18홀",
+  "fee_text": "18홀 기준 70,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -390,8 +329,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -470,7 +409,7 @@
    "url": "https://teepickgolf.com/course/H1%20CLUB"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "10~11월에는 새 공지가 없고, 최신은 KLPGA 대회 일정 관련 예약안내와 단부제 운영 안내예요\n• 코스 안에서는 금연이에요",
   "course_notes": null,
   "alert": {

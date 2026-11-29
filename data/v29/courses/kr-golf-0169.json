@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0169",
@@ -535,7 +535,7 @@
    "url": "https://greenfeeguide.com/course/gc-0012/",
    "note": "야간 캐디피 야간(18홀) 160,000원/팀 (주간 150,000원)"
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -545,7 +545,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": 169000,
@@ -562,78 +562,17 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "이용예정일 7일 전까지 취소 시 예약금 전액 환불(표준약관). 이후 취소·무단결장은 위약 규정에 따라 위약금 또는 예약정지",
+   "value": "이용예정일 7일 전까지 취소하면 예약금을 전액 돌려받아요. 그 뒤 취소나 무단결장은 위약금이나 예약정지가 적용돼요.",
    "source": "공식 홈페이지",
    "url": "https://taekwangcc.co.kr/standard-terms"
   },
-  "open_cycle": "회원제 정회원·평일회원 4주 전 추첨 신청(수요일 12시 이전 배정), 잔여타임은 정회원 4주 전 목요일·사이버 등급별 3주 전 월·수·목 8시부터",
+  "open_cycle": "회원제 정회원·평일회원은 4주 전에 추첨 신청하고 수요일 12시 이전에 배정돼요. 남은 타임은 정회원이 4주 전 목요일, 사이버회원이 등급별로 3주 전 월·수·목 8시부터 예약해요.",
   "notes": null,
   "evidence": [
    "① 이용자가 주말이나 공휴일인 이용예정일로부터 7일전까지, 평일인 이용예정일로부터 7일전까지 예약을 취소한 경우에는 예약금의 전액을 환불하여야 한다.",
    "이용자가 이용예정일 당일 예약을 취소하거나 아무런 통보 없이 이용예정일에 골프장을 이용하지 않을 경우 : 팀별 이용요금의 30%"
   ],
   "weather_evidence": [
-   "강설, 폭우, 안개 등 천재지변으로 임시휴장 시 예약금 환불"
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "이용예정일 7일 전까지 취소 시 예약금 전액 환불 . 이후 취소·무단결장은 위약 규정에 따라 위약금 또는 예약정지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": "회원",
-     "text": "4주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "목",
-     "time": null,
-     "member": "정회원",
-     "text": "4주 전 목요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "08:00",
-     "member": null,
-     "text": "3주 전 월"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "회원제 정회원·평일회원 4주 전 추첨 신청(수요일 12시 이전 배정), 잔여타임은 정회원 4주 전 목요일·사이버 등급별 3주 전 월·수·목 8시부터"
-  },
-  "weather_summary": [
    "강설, 폭우, 안개 등 천재지변으로 임시휴장 시 예약금 환불"
   ]
  },
@@ -643,7 +582,7 @@
    "value": null
   },
   "two_player": {
-   "value": "2인 예약 가능(조인, 2주 전 오픈)",
+   "value": "2인 예약도 할 수 있어요. 다른 팀과 조인하며 2주 전에 오픈해요.",
    "evidence": [
     "2인 예약과 9홀 예약은 2주 전 동일한 요일 자정 00시부터"
    ],
@@ -657,7 +596,7 @@
    "evidence": []
   },
   "five_player": {
-   "value": "5인 가능(리무진 카트 예약 필수)",
+   "value": "5인 플레이도 할 수 있어요. 리무진 카트를 미리 예약해야 해요.",
    "evidence": [
     "(5人 내장 시 리무진 카트 예약 필수)"
    ],
@@ -674,7 +613,7 @@
    "evidence": [
     "5인 내장 시 리무진 카트 예약 필수"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://taekwangcc.co.kr/reservation/guide",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -694,7 +633,7 @@
    "evidence": [
     "단점은 아직 매트가 깔려 있다는.."
    ],
-   "value": "일부 홀 매트 티박스 운영",
+   "value": "일부 홀에 매트 티박스를 운영해요.",
    "source_url": "https://blog.naver.com/jasonyaho/224236597066",
    "source_type": "blog",
    "confidence": "medium",
@@ -705,7 +644,7 @@
    "evidence": [
     "(단, 반바지 착용은 가능합니다.)- 골프백과 보스턴백의 혼동 및 분실 방지를 위해 네임 택을 부착해 주시기 바랍니다.- 귀중품은 프런트 보관함에 맡겨 주시고 보관하지 않은 귀중품의 도난 및 분실 시 당 클럽에서는 책임을 지지 않습니다.- 프런트에서 락카 키를 수령하여 준비를 마치신 후, 티오프 15분 전에 스타트 광장에서 대기해 주시기 바랍니다.- 9홀 그늘집은 전반 9홀 종료 후에 이용하실 수 있습니다.동선 안내원활한 라운딩을 위해 다음과 같이 고객님의 동선이 진행됩니다.Step."
    ],
-   "value": "티업 15분 전 티박스 도착",
+   "value": "티업 15분 전까지 티박스에 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -722,7 +661,7 @@
     "(단, 반바지 착용은 가능합니다.)- 골프백과 보스턴백의 혼동 및 분실 방지를 위해 네임 택을 부착해 주시기 바랍니다.- 귀중품은 프런트 보관함에 맡겨 주시고 보관하지 않은 귀중품의 도난 및 분실 시 당 클럽에서는 책임을 지지 않습니다.- 프런트에서 락카 키를 수령하여 준비를 마치신 후, 티오프 15분 전에 스타트 광장에서 대기해 주시기 바랍니다.- 9홀 그늘집은 전반 9홀 종료 후에 이용하실 수 있습니다.동선 안내원활한 라운딩을 위해 다음과 같이 고객님의 동선이 진행됩니다.Step.",
     "서명하신 후 락카 키가 지급 됨은 물론 캐디 배치가 이루어지므로 사전에 동반하시는 분들께 팀의 예약자명과 시간을 정확하게 안내해주시기 바랍니다.요금정산안내그린피 및 식대 등 모든 요금은 라운딩 후 일괄 결제로 진행됩니다.요금은 팀별, 개인별 결제가 가능하며, 내장 시 개인별 선불 정산도 가능합니다.경기 진행캐디 : 캐디는 3~4인 팀 기준 1명의 캐디로 운영하고 있습니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://taekwangcc.co.kr/reservation/guide",
    "confidence": "low",
@@ -735,7 +674,7 @@
     "7사우나 이용Step.",
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "value_previous": null,
    "source_url": "https://taekwangcc.co.kr/reservation/guide",
    "confidence": "high",
@@ -748,7 +687,7 @@
    "evidence": [
     "- 청바지, 슬리퍼, 트레이닝복 또는 노출이 심한 복장 은 입장이 제한될 수 있습니다. (단, 반바지 착용은 가능합니다. )"
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "source_url": "https://taekwangcc.co.kr/reservation/guide",
    "confidence": "medium",
    "source_type": "official_site",
@@ -759,7 +698,7 @@
    "evidence": [
     "18홀 4시간 30분 · 티오프 간격 7분 간격"
    ],
-   "value": "18홀 4시간 30분 · 티오프 7분 간격",
+   "value": "18홀 라운드에 약 4시간 30분 걸리고, 티오프는 7분 간격이에요.",
    "source_url": "https://taekwangcc.co.kr/reservation/guide",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -769,7 +708,7 @@
   },
   "grass": null,
   "cart_limousine": {
-   "value": "5인 내장 시 리무진 카트 예약 필수",
+   "value": "5인으로 내장하면 리무진 카트를 미리 예약해야 해요.",
    "evidence": [
     "5인 내장 시 리무진 카트 예약 필수"
    ],
@@ -794,7 +733,7 @@
    "evidence": [
     "(단, 반바지 착용은 가능합니다.)- 골프백과 보스턴백의 혼동 및 분실 방지를 위해 네임 택을 부착해 주시기 바랍니다.- 귀중품은 프런트 보관함에 맡겨 주시고 보관하지 않은 귀중품의 도난 및 분실 시 당 클럽에서는 책임을 지지 않습니다.- 프런트에서 락카 키를 수령하여 준비를 마치신 후, 티오프 15분 전에 스타트 광장에서 대기해 주시기 바랍니다.- 9홀 그늘집은 전반 9홀 종료 후에 이용하실 수 있습니다.동선 안내원활한 라운딩을 위해 다음과 같이 고객님의 동선이 진행됩니다.Step."
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://taekwangcc.co.kr/introduction/course",
    "confidence": "low",
    "source_type": "official_site",
@@ -806,13 +745,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0012/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0012/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -834,7 +773,7 @@
    "evidence": [
     "야간 캐디피 야간(18홀) 160,000원/팀 (주간 150,000원)"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "https://taekwangcc.co.kr/reservation/fee",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -864,7 +803,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://taekwangcc.co.kr/reservation/guide",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -889,8 +828,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -953,7 +892,7 @@
    "url": "https://teepickgolf.com/course/%ED%83%9C%EA%B4%91"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "당일 예약·취소는 3부 야간 라운드만 가능해요(1·2부는 당일 예약을 받지 않아요)\n• 취소는 골프장으로 문의해 주세요\n• 특가·이벤트 상품은 18홀을 끝내야 적용되고 중복 할인은 안 돼요",
   "course_notes": null,
   "alert": null,
@@ -993,7 +932,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.64,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.5,
   "rental": 0.25
  }

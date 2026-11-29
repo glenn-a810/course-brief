@@ -16,11 +16,24 @@ export interface RentalProvider {
   coverage?: Partial<Record<RentalRegion, RentalCoverageMark>>;
   /** 대표 요금(업체 공개 기준) */
   price?: string | null;
+  /** 요금 한 줄 요약(카드 상단에 크게) */
+  price_headline?: string | null;
+  /** 요금 상세(브랜드별·기간별) */
+  price_detail?: string | null;
   brands?: string | null;
   delivery?: string | null;
   languages?: string | null;
   /** 영업 상태(예: 2026-11 기준 예약 중단) */
   status?: string | null;
+  /** 예약 가능 여부 — 있으면 status 문구보다 우선한다 */
+  bookable?: boolean | null;
+  bookable_reason?: string | null;
+  /** 영업 상태 한 줄(예: 정상 영업하고 있어요) */
+  operating_status?: string | null;
+  /** 예약 전에 알아 둘 조건(보증금·취소·요금 함정) */
+  caution?: string | null;
+  checked_at?: string | null;
+  verified_at?: string | null;
   /** 이 업체가 권역 매핑된 구장 수 */
   course_count?: number | null;
   note?: string | null;

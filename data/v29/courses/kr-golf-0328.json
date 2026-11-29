@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -112,7 +112,7 @@
   "batch6_supplement_2026_11_27": "누락 필드 보완 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0328",
@@ -222,7 +222,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0361/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://parkgolfinfo.co.kr/영덕-오션비치cc-골프장-27홀-가이드-이용방법-안내/",
   "note": null,
   "sources": [
@@ -238,7 +238,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 111000.0,
    "weekend_min": 161000.0,
@@ -339,55 +339,6 @@
     "checked_at": "2026-11-27",
     "source_type": "official_summary(greenfeeguide)"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소: 평일 3일 전·주말 4일 전 17:00까지",
-    "취소: 평일 3일 전·주말 4일 전 17:00까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "화",
-     "time": null,
-     "member": null,
-     "text": "4주 뒤 화"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "화",
-    "time": "09:00"
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 화요일 오전 9시, 오픈일 기준 4주 뒤 화~월요일분(주말 포함) 오픈"
-  },
-  "weather_summary": [
-   "'3부 야간 경기시' 우천으로 인한 9홀 이후 환불은 불가해요."
   ]
  },
  "ops": {
@@ -399,14 +350,19 @@
    "value": "선택할 수 있어요"
   },
   "two_player": {
-   "evidence": [],
-   "value": null,
+   "evidence": [
+    "오션비치 골프&리조트 혹서기 2인 라운드 운영 안내"
+   ],
+   "value": "혹서기에 2인 라운드를 운영해요",
    "third_party": {
     "two": null,
     "three": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0361/"
-   }
+   },
+   "source_url": "https://www.oceanbeachcc.com/Board/BoardList.asp",
+   "confidence": "medium",
+   "source_type": "notice"
   },
   "three_player": {
    "value": null,
@@ -507,8 +463,13 @@
    "checked_at": "2026-11-27"
   },
   "indoor_range": {
-   "value": null,
-   "evidence": []
+   "value": "실내 연습장을 운영해요",
+   "evidence": [
+    "오션비치 골프&리조트는 객실에서도 웅대한 일출을 바라볼 수 있는 58객실의 최고급 콘도미니엄, 200석의 컨벤션센터, 대 연회장, 단체룸, 수영장, 실내 스크린골프장을 갖춘 대규모 리조트입니다."
+   ],
+   "source_url": "https://www.oceanbeachcc.com/About/Greeting.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "food": {
    "evidence": [
@@ -523,8 +484,13 @@
    "checked_at": "2026-11-27"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "스타트하우스를 운영해요",
+   "evidence": [
+    "간단한 식사와 음료서비스를 이용할 수 있는 스타트하우스에서 라운딩의 준비와 전반 9홀 Play 후 긴장감을 해소하실 수 있습니다."
+   ],
+   "source_url": "https://www.oceanbeachcc.com/Facilities/StartHouse.asp",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "locker_sauna": {
    "value": null,
@@ -605,8 +571,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -771,9 +737,9 @@
    "url": "https://teepickgolf.com/course/%EC%98%A4%EC%85%98%EB%B9%84%EC%B9%98cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T10:28:34+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
-  "course_notes": null,
+  "course_notes": "경북 영덕군에 있는 대중제 27홀 골프장이에요. 최근접 IC는 영덕IC이고 거리는 약 5.0km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -801,9 +767,9 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.36,
-  "facility": 0.6,
-  "briefing": 0.5,
+  "ops": 0.43,
+  "facility": 0.8,
+  "briefing": 0.75,
   "rental": 0.25
  }
 }

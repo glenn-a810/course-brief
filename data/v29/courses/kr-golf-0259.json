@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0259",
@@ -158,7 +158,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.dongchongc.co.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -173,7 +173,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 125000,
@@ -183,42 +183,11 @@
   }
  },
  "cancel": {
-  "cancel_policy": "취소는 월 2회까지(2회 이상 시 2개월 예약정지), 변경은 월 1회. 17시 이후 취소는 익일 처리",
-  "open_cycle": "3~11월 4주 전 월요일 13시, 12~2월 3주 전 월요일 13시 오픈. 홈페이지·모바일·전화, 일 2팀 제한",
-  "notes": "1팀 4인 기준. 3인 라운드는 주중 1만·주말/공휴일 2만원 추가(카트·캐디는 4인 요금)",
+  "cancel_policy": "취소는 한 달에 2회까지 할 수 있고, 2회를 넘으면 2개월 예약정지예요. 변경은 한 달에 1회까지예요. 17시 이후 취소는 다음 날 처리돼요.",
+  "open_cycle": "3~11월에는 4주 전 월요일 13시, 12~2월에는 3주 전 월요일 13시에 오픈해요. 홈페이지·모바일·전화로 받고 하루 2팀까지예요.",
+  "notes": "한 팀 4인 기준이에요. 3인으로 라운드하면 1인당 주중 1만 원, 주말·공휴일 2만 원을 더 내고, 카트·캐디는 4인 요금이에요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "13:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "13:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "3~11월 4주 전 월요일 13시, 12~2월 3주 전 월요일 13시 오픈. 홈페이지·모바일·전화, 일 2팀 제한"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -230,7 +199,7 @@
    "evidence": []
   },
   "three_player": {
-   "value": "가능(추가요금)",
+   "value": "3인 플레이도 할 수 있어요. 추가 요금이 붙어요.",
    "evidence": []
   },
   "five_player": {
@@ -280,7 +249,7 @@
  },
  "facilities": {
   "practice": {
-   "value": "연습 그린",
+   "value": "연습 그린이 있어요.",
    "evidence": []
   },
   "indoor_range": {
@@ -288,7 +257,7 @@
    "evidence": []
   },
   "food": {
-   "value": "운영 · 베버리지바·부뚜막",
+   "value": "베버리지바와 부뚜막을 운영해요.",
    "evidence": []
   },
   "snack_bar": {
@@ -304,7 +273,7 @@
    "evidence": []
   },
   "other": {
-   "value": "대여 클럽",
+   "value": "대여 클럽이 있어요.",
    "evidence": []
   },
   "night": {
@@ -322,9 +291,9 @@
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "빌릴 수 있어요",
   "full_set": null,
-  "fee_text": "대여 클럽",
+  "fee_text": "골프채 대여료표를 게시해 두었어요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -335,8 +304,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -419,7 +388,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

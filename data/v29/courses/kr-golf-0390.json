@@ -71,7 +71,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -81,7 +81,7 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0390",
@@ -211,7 +211,7 @@
    "text": "150,000원(4인) / 210,000원(5인, 캐디 2명)",
    "none": false
   },
-  "as_of": "2026-03 공식 이용요금 기준",
+  "as_of": "2026-11-29",
   "source_url": "https://volcanocc.co.kr",
   "note": "• 2026-03 공식 요금표 기준 비도민 정상가예요\n• 공식 이용요금 페이지에는 10·11월 도민 요금(주중 100,000·주말 120,000)만 게시돼 있고, 비도민은 예약실 전화예약으로 안내해요\n• 현재 비도민 그린피는 유선으로 확인해 주세요",
   "sources": [
@@ -232,69 +232,15 @@
    "source": "공개 예약 채널 실거래 관측(티픽)",
    "url": "https://teepickgolf.com/",
    "note": "공시가 아닌 최근 관측 실거래 최저가"
-  }
+  },
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "• 5일 전까지 무료로 취소할 수 있어요\n• 4~1일 전: 1개월 예약정지 또는 당일 그린피·카트비를 적용해요(4인 기준)\n• 당일·노쇼: 2개월 정지 또는 그린피·카트비를 적용해요",
   "open_cycle": "인터넷 예약(회원가입). 이용권 고객 8주 전 매주 월요일 10:00~17:00 접수. 1인 1일 1팀",
   "notes": "2025년부터 예약 취소를 포함한 이용약관을 개정할 예정이라는 안내가 있어요",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5
-    },
-    "weekend": {
-     "days_before": 5
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "4~1일 전: 1개월 예약정지 또는 당일 그린피·카트비를 적용해요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "5일 전까지 무료로 취소할 수 있어요"
-   ],
-   "penalty_text": [
-    "4~1일 전: 1개월 예약정지 또는 당일 그린피·카트비를 적용해요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 8,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "8주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "10:00"
-   },
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "인터넷 예약(회원가입). 이용권 고객 8주 전 매주 월요일 10:00~17:00 접수. 1인 1일 1팀"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -418,8 +364,8 @@
   "nearby_delivery": {
    "region": "제주",
    "sido": "제주특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -542,7 +488,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T09:35:01+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

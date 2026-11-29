@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0046",
@@ -504,7 +504,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0467/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -514,7 +514,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": 156000.0,
@@ -670,29 +670,7 @@
    "- 예약, 예약확인.취소를 모두 온라인상에서 하실 수 있습니다.",
    "2일전취소 (출처: https://www.hwasuncc.co.kr/mobile/guide/penalty.asp, 2026-11-27 확인)"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "비회원은 4주 전, 주중회원은 3주 전부터 인터넷·전화로 예약해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -754,17 +732,31 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "evidence": [],
-   "value": null,
+   "evidence": [
+    "- 티오프시간 30분전 내장 부탁드립니다."
+   ],
+   "value": "티오프 30분 전에 체크인해요",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0467/"
-   }
+   },
+   "source_url": "https://www.kakao.golf/golf/346",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "locker": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "- 입장시 프론트에서 예약시간을 확인하신 후 방명록에 서명하시고 락카번호표를 받아 가십시오."
+   ],
+   "value": "락카를 이용할 수 있어요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
    "evidence": [
@@ -845,6 +837,17 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "주차장이 있어요",
+   "evidence": [
+    "백하차 및 주차장 이용 - 주차장 입구에 경기도우미가 대기중"
+   ],
+   "source_url": "https://www.hwasuncc.co.kr/guide/guide.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -853,7 +856,7 @@
   "fee_text": null,
   "brand": null,
   "left_handed": null,
-  "shoes": null,
+  "shoes": true,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
@@ -863,8 +866,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -930,7 +933,7 @@
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%88%9C"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내, 2027년 단체 연부킹 접수하고 있어요\n• 붕어빵 이벤트 진행하고 있어요",
   "course_notes": null,
   "alert": null,
@@ -981,7 +984,7 @@
   "basic": 1.0,
   "course": 1.0,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.36,
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25

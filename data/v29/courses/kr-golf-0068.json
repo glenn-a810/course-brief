@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0068",
@@ -293,7 +293,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-05",
+  "as_of": "2026-11-29",
   "source_url": "https://parkgolfinfo.co.kr/%ea%b3%a8%ed%94%84%ec%a1%b4%ec%b9%b4%ec%9a%b4%ed%8b%b0-%ec%86%a1%eb%8f%84-%ec%98%88%ec%95%bd-%ec%a0%84-%ea%bc%ad-%ed%99%95%ec%9d%b8-%ed%98%84%ec%9e%ac-%ec%9a%b4%ec%98%81%eb%aa%85%c2%b718%ed%99%80/",
   "note": "2026-05 월별 안내 기준 주중 1부 최저가예요. 1부 139,000~199,000원·3부 129,000~179,000원이에요",
   "sources": [
@@ -304,7 +304,7 @@
     "note": "2026년 5월 안내 스니펫 기준 주중 1부는 139,000원~199,000원, 2부는 199,000원~239,000원, 3부는 129,000원~179,000원"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 109000.0,
    "weekend_min": 259000.0,
@@ -455,65 +455,6 @@
   ],
   "weather_evidence": [
    "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같다."
-  ],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 5,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요"
-    },
-    {
-     "day": "weekend",
-     "from_days": 7,
-     "to_days": 7,
-     "pct": 30.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요",
-    "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "4주 뒤 월"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 월요일 오전 9시에 오픈 주를 포함한 4주 뒤 월~일요일 티타임을 열어요"
-  },
-  "weather_summary": [
-   "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같아요."
   ]
  },
  "ops": {
@@ -565,9 +506,14 @@
   },
   "checkin": {
    "evidence": [
-    "이용안내 로컬룰 티오프 40분전 도착 시간 약속은 골퍼의 기본 매너입니다."
+    "티오프 40분전 도착"
    ],
-   "value": null
+   "value": "티오프 40분 전에 체크인해요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "evidence": [],
@@ -671,8 +617,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -747,7 +693,7 @@
    "url": "https://teepickgolf.com/course/%EA%B3%A8%ED%94%84%EC%A1%B4%20%EC%86%A1%EB%8F%84(%EA%B5%AC%20%EC%98%A4%EB%A0%8C%EC%A7%80%EB%93%84%EC%8A%A4)"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -784,7 +730,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 0.75,
-  "ops": 0.07,
+  "ops": 0.14,
   "facility": 0.1,
   "briefing": 0.25,
   "rental": 1.0

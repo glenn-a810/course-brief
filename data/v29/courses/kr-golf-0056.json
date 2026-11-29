@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -32,7 +32,7 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0056",
@@ -140,7 +140,7 @@
    "none": false,
    "text": "공식 요금표에 없어요(공개 정보 사이트 기준 140,000원)"
   },
-  "as_of": "2026-10-21",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0159/",
   "note": null,
   "sources": [
@@ -150,7 +150,7 @@
     "checked_at": "2026-10-21"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 108000,
    "weekend_min": 147000,
@@ -167,67 +167,7 @@
    "https://haeundaecc.co.kr/Guide/ReservationGuide.aspx",
    "https://wondergolf.co.kr/courses/kr-mcst-332"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "5일 전 17시까지 인터넷·모바일로 취소할 수 있어요. 예약취소는 월 2회까지이고"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 10,
-     "weekday": null,
-     "time": null,
-     "member": "회원",
-     "text": "10일 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "day",
-     "before": 9,
-     "weekday": null,
-     "time": "09:00",
-     "member": "준회원",
-     "text": "9일 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 1,
-     "weekday": "화",
-     "time": "14:00",
-     "member": null,
-     "text": "전주 화요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "• 평일·공휴일: 회원 10일 전, 준회원 9일 전(공휴일 제외) 09:00~17:00\n• 주말: 전주 화요일 14:00~17:00(회원만 예약할 수 있어요)\n• 홈페이지 및 모바일로 접수해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -321,8 +261,15 @@
    "evidence": []
   },
   "dress": {
-   "value": null,
-   "evidence": []
+   "value": "복장 규정이 있어요",
+   "evidence": [
+    "17. 내장객 복장 규정"
+   ],
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "pace": {
    "value": "경기지연: 앞팀과 1홀 이상 벌어지면 시정요구, 3회 요청에도 시정되지 않으면 퇴장",
@@ -391,8 +338,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -431,11 +378,22 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://haeundaecc.co.kr/Board/BoardList.aspx?cfgid=notice",
+   "items": [
+    {
+     "title": "매주 월요일 샷건 운영 안내",
+     "date": "2026-11-25",
+     "url": "https://haeundaecc.co.kr/"
+    },
+    {
+     "title": "12월 그린피 안내",
+     "date": "2026-11-09",
+     "url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4924&cfgid=notice"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피와 식당 요금 안내를 게시했어요",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 매주 월요일은 샷건 방식으로 운영해요(2026-11-25 공지)\n• 12월 그린피를 안내했어요(2026-11-09 공지)",
   "course_notes": "2005년 9월에 개장했어요. 세 코스 모두 자연 암반과 지형을 살렸고, 로얄은 원지형 페어웨이·벙커, 실크·골드는 호수와 벙커를 배치했어요",
   "review": null,
   "fee_change": null,
@@ -475,7 +433,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -493,9 +451,9 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 0.75,
-  "ops": 0.64,
+  "ops": 0.71,
   "facility": 0.4,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  }
 }

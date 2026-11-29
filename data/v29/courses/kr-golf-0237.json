@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,7 @@
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0237",
@@ -142,7 +142,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금표·요금 안내 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://monarchcc.co.kr/",
   "note": null,
   "sources": [
@@ -158,106 +158,24 @@
    "source": "공개 예약 채널 실거래 관측(티픽)",
    "url": "https://teepickgolf.com/",
    "note": "공시가 아닌 최근 관측 실거래 최저가"
-  }
+  },
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 예약일 제외 5일 전 17:00까지 정상 취소(월 3회 취소 시 6개월 예약정지)\n• 4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6개월·30%",
+   "value": "예약일을 빼고 5일 전 17시까지는 정상 취소할 수 있어요. 한 달에 3회 취소하면 6개월 예약정지예요.\n• 4일 전 1개월, 3일 전 2개월과 10%, 2일 전 3개월과 10%, 1일 전 4개월과 20%, 당일·노쇼는 6개월과 30%예요",
    "source": "공식 홈페이지",
    "url": "https://monarchcc.co.kr/guide/reservation-guide",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "예약 신청 4주 전 오전 9시, 예약 범위는 주간 단위(월~일) 오픈. 인터넷·모바일웹",
-  "notes": "1일 1인 1팀, 4인 내장 필수(비수기 1·2·7·8·12월 예외). 5인은 예약실 문의, 3팀 이상 단체는 유선",
+  "open_cycle": "4주 전 오전 9시에 신청을 받고, 월~일 주 단위로 오픈해요. 인터넷과 모바일웹으로 예약해요.",
+  "notes": "1인 1일 1팀까지이고 4인 내장이 필수예요. 비수기인 1·2·7·8·12월은 예외예요. 5인은 예약실에, 3팀 이상 단체는 전화로 문의해요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": 4,
-     "suspend_days": null,
-     "text": "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6…"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6…"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6…"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6…"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일 제외 5일 전 17:00까지 정상 취소"
-   ],
-   "penalty_text": [
-    "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6개월·30%",
-    "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6개월·30%",
-    "4일 전 1개월 정지 · 3일 전 2개월 정지·10% · 2일 전 3개월·10% · 1일 전 4개월·20% · 당일·노쇼 6개월·30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약 신청 4주 전 오전 9시, 예약 범위는 주간 단위(월~일) 오픈. 인터넷·모바일웹"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "셀프 운영 가능",
+   "value": "셀프 라운드로 이용할 수 있어요.",
    "evidence": [
     "캐디 노캐디(셀프) 운영 가능"
    ],
@@ -268,7 +186,7 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "value": "불가(4인 내장 필수, 비수기 1·2·7·8·12월 예외)",
+   "value": "4인 내장이 필수라 2인 플레이는 할 수 없어요. 다만 비수기인 1·2·7·8·12월은 예외예요.",
    "evidence": [
     "1일 1인 1팀, 4인 내장 필수(비수기 1·2·7·8·12월 예외). 5인 플레이는 예약실 문의, 단체(3팀 이상) 유선 문의"
    ],
@@ -279,11 +197,15 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인은 라운드할 수 없어요",
+   "evidence": [
+    "(3인 플레이 불가)"
+   ],
+   "source_url": "https://www.kakao.golf/golf/677",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
-   "value": "예약실 문의",
+   "value": "5인 플레이는 예약실에 문의해요.",
    "evidence": []
   },
   "marshal_caddie": {
@@ -303,7 +225,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "파3 홀 매트 티샷 운영",
+   "value": "파3 홀은 매트에서 티샷해요.",
    "evidence": [
     "화이트 티가 옐로우 박스 위치에 놓여 남성 골퍼는 드라이버 뒤 웨지만 남는다는 불만이 있고, 파3는 매트 티샷으로 운영됩니다."
    ],
@@ -314,11 +236,15 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": null,
-   "evidence": []
+   "value": "키오스크로 체크인해요",
+   "evidence": [
+    "키오스크로 셀프체크인 해주시기 바랍니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/677",
+   "checked_at": "2026-11-29"
   },
   "locker": {
-   "value": "운영(4자리 비밀번호 잠금장치, 사용 전 락카문 닫고 설정)",
+   "value": "락카를 운영해요. 4자리 비밀번호 잠금장치가 있고, 쓰기 전에 락카문을 닫고 비밀번호를 설정해요.",
    "evidence": [
     "· 사용 전 오픈되어 있는 락카문을 닫으신 후 비밀번호 4자리 설정 후, 다시 비밀번호 4자리 누르시면 문이 열립니다."
    ],
@@ -398,8 +324,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -487,7 +413,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -504,7 +430,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.36,
+  "ops": 0.5,
   "facility": 0.0,
   "briefing": 0.25,
   "rental": 0.25

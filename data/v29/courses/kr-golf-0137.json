@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0137",
@@ -110,7 +110,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0104/"
   },
   "caddie": null,
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0104/",
   "note": null,
   "sources": [
@@ -121,12 +121,12 @@
     "note": "주중 130000원 / 주말 150000원 (비회원 18홀 기준, 2026-11-01 확인)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {}
  },
  "cancel": {
   "cancel_policy": {
-   "value": "평일·주말 모두 5일 전 17:00까지 취소 시 위약 없음\n• 평일: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지\n• 주말: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지\n• 2인 플레이 시 추가 요금 발생",
+   "value": "평일·주말 모두 5일 전 17시까지 취소하면 위약금이 없어요.\n• 평일은 3~4일 전 1개월, 1~2일 전 2개월, 취소·노쇼는 5개월 예약정지예요\n• 주말도 3~4일 전 1개월, 1~2일 전 2개월, 취소·노쇼는 5개월 예약정지예요\n• 2인 플레이에는 추가 요금이 붙어요",
    "source": "예약 플랫폼(공개 정책·요금표)",
    "url": "https://www.golftopia.com/booking/main/introduce/introducePolicy.jsp",
    "checked_at": "2026-11-27"
@@ -136,59 +136,7 @@
   "evidence": [
    "한림안성 | 주중 취소·변경 시한 05일 전 17:00 | 주말 05일 전 17:00 | 주중 위약 3~4일전 : 1개월 예약정지 1~2일전 : 2개월 예약정지 취소 및 노쇼 : 5개월 예약 정지 *(2인 플레이시 추가 요금 발생) | 주말 위약 3~4일전 : 1개월 예약정지 1~2일전 : 2개월 예약정지 취소 및 노쇼 : 5개월 예약 정지 *(2인 플레이시 추가 요금 발생)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "평일: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지"
-    },
-    {
-     "day": "weekday",
-     "from_days": 3,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "평일: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지"
-    },
-    {
-     "day": "weekend",
-     "from_days": 3,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "주말: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "평일·주말 모두 5일 전 17:00까지 취소 시 위약 없음"
-   ],
-   "penalty_text": [
-    "평일: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지",
-    "평일: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지",
-    "주말: 3~4일 전 1개월 예약정지 · 1~2일 전 2개월 예약정지 · 취소 및 노쇼 5개월 예약정지"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -316,8 +264,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -401,7 +349,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "매달 그린피를 공지해요(최신은 12월 그린피예요)\n• 9홀 운영 안내도 게시했어요",
   "course_notes": null,
   "alert": null,

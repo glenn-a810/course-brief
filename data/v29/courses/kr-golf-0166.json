@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0166",
@@ -274,7 +274,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0019/"
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -284,7 +284,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -298,9 +298,9 @@
    "그린피 클럽개요 구분 회원 비회원 평일 90,000원 260,000원 주말 100,000원 320,000원 서비스 사용 요금 클럽개요 캐디피 일반캐디피 : 170,000원 베스트, 언어지정 : 200,000원 카트 사용료 120,000원 대여화 15,000원 대여채 80,000원 | 100,000원 (2종류) 요금 정산 안내 그린피 외 모든 요금은 플레이를 마치신 후 돌아가실 때 일괄적으로 정산을 하실 수 있으며, 원하실 경우 내장 시 FRONT에 미리 말씀하여 주시면 선불 및 개인별 정산도 가능합니다."
   ],
   "official_rental": {
-   "value": 15000,
-   "raw": "15,000원",
-   "label": "대여화",
+   "value": 80000,
+   "raw": "80,000원·100,000원(2종류)",
+   "label": "대여채",
    "url": "https://www.namboocc.co.kr/reservation/usingCharge.do",
    "source": "공식 요금표"
   },
@@ -394,78 +394,15 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "예약일 7일 전 16시까지 취소 가능\n• 6~5일 전: 예약 1개월 정지 또는 마일리지 200점\n• 4일 전 400점 · 3일 전 600점 · 2일 전 800점 · 1일 전 1,000점\n• 당일 1,400점 · 무연락 미내장 1,500점",
+   "value": "예약일 7일 전 16시까지 취소할 수 있어요.\n• 6~5일 전은 1개월 예약정지나 마일리지 200점이에요\n• 4일 전 400점, 3일 전 600점, 2일 전 800점, 1일 전 1,000점이에요\n• 당일은 1,400점, 무연락 미내장은 1,500점이에요",
    "source": "공식 홈페이지",
    "url": "https://www.namboocc.co.kr/reservation/guide/reservation.do",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "• 주중 회원: 4주 전 해당요일 9시부터 실시간 예약\n• 주말·주중공휴일 회원: 4주 전 화요일 9시부터 접수 후 추첨배정(목요일부터 잔여시간 실시간)",
+  "open_cycle": "• 주중 회원은 4주 전 해당 요일 9시부터 실시간 예약해요\n• 주말·주중 공휴일 회원은 4주 전 화요일 9시부터 접수해 추첨 배정하고, 목요일부터 남은 시간을 실시간으로 예약해요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7,
-     "time": "16:00"
-    },
-    "weekend": {
-     "days_before": 7,
-     "time": "16:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 6,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "6~5일 전: 예약 1개월 정지 또는 마일리지 200점"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일 7일 전 16시까지 취소 가능"
-   ],
-   "penalty_text": [
-    "6~5일 전: 예약 1개월 정지 또는 마일리지 200점"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": "회원",
-     "text": "4주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "화",
-     "time": "09:00",
-     "member": "회원",
-     "text": "4주 전 화요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "• 주중 회원: 4주 전 해당요일 9시부터 실시간 예약\n• 주말·주중공휴일 회원: 4주 전 화요일 9시부터 접수 후 추첨배정(목요일부터 잔여시간 실시간)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -525,7 +462,7 @@
    "evidence": [
     "문의처 I 남자락카룸 : 031-280-4153 여자락카룸 : 031-280-4154"
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.namboocc.co.kr/facilities/locker.do",
    "confidence": "medium",
@@ -541,7 +478,7 @@
    "evidence": [
     "내장 때 재킷 착용 원칙, 점퍼·운동화·샌들·반바지 금지, 운동할 때도 반바지·트레이닝복 불가"
    ],
-   "value": "내장 때 재킷 착용 원칙, 점퍼·운동화·샌들·반바지 금지, 운동할 때도 반바지·트레이닝복 불가",
+   "value": "내장할 때 재킷을 입는 것이 원칙이에요. 점퍼·운동화·샌들·반바지는 안 되고, 운동할 때도 반바지와 트레이닝복은 입을 수 없어요.",
    "source_url": "https://www.namboocc.co.kr/reservation/guide.do",
    "confidence": "high",
    "checked_at": "2026-10-16",
@@ -553,7 +490,7 @@
    "evidence": [
     "18홀 4시간 20분 · 티오프 간격 7~8분 간격"
    ],
-   "value": "18홀 4시간 20분 · 티오프 7~8분 간격",
+   "value": "18홀 라운드에 약 4시간 20분 걸리고, 티오프는 7~8분 간격이에요.",
    "source_url": "https://www.namboocc.co.kr/reservation/guide.do",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -578,7 +515,7 @@
    "evidence": [
     "연회장(홀) 안쪽은 아늑한 분위기를 만끽하실 수 있는 느낌으로 연출하였습니다."
    ],
-   "value": "연회장",
+   "value": "연회장이 있어요.",
    "source_url": "https://www.namboocc.co.kr/facilities/banquet.do",
    "confidence": "low",
    "source_type": "official_site",
@@ -611,7 +548,7 @@
     "겨울 휴장: 12월 28일부터 휴장 예정"
    ],
    "third_party": null,
-   "value": "겨울(동계) 휴장: 12월 28일부터 휴장 예정",
+   "value": "12월 28일부터 동계휴장에 들어가요.",
    "source_url": "https://www.namboocc.co.kr/reservation/guide/reservation.do",
    "confidence": "medium",
    "checked_at": "2026-11-23",
@@ -632,7 +569,7 @@
    "evidence": [
     "프런트 안내전화(이용요금, 프로샵 상품, 복장안내 등)"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.namboocc.co.kr/facilities/front.do",
    "confidence": "medium",
    "source_type": "official_site",
@@ -641,9 +578,9 @@
   }
  },
  "rental": {
-  "available": "가능",
-  "full_set": 15000,
-  "fee_text": "15,000원",
+  "available": "빌릴 수 있어요",
+  "full_set": 80000,
+  "fee_text": "대여채는 80,000원부터예요. 2종류를 운영해요",
   "brand": null,
   "left_handed": null,
   "shoes": 15000,
@@ -655,17 +592,17 @@
    "그린피 클럽개요 구분 회원 비회원 평일 90,000원 260,000원 주말 100,000원 320,000원 서비스 사용 요금 클럽개요 캐디피 일반캐디피 : 170,000원 베스트, 언어지정 : 200,000원 카트 사용료 120,000원 대여화 15,000원 대여채 80,000원 | 100,000원 (2종류) 요금 정산 안내 그린피 외 모든 요금은 플레이를 마치신 후 돌아가실 때 일괄적으로 정산을 하실 수 있으며, 원하실 경우 내장 시 FRONT에 미리 말씀하여 주시면 선불 및 개인별 정산도 가능합니다."
   ],
   "official": {
-   "value": 15000,
-   "raw": "15,000원",
-   "label": "대여화",
+   "value": 80000,
+   "raw": "80,000원·100,000원(2종류)",
+   "label": "대여채",
    "url": "https://www.namboocc.co.kr/reservation/usingCharge.do",
    "source": "공식 요금표"
   },
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -866,10 +803,24 @@
    "url": "https://teepickgolf.com/course/%EB%82%A8%EB%B6%80"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:55+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계 휴장 2026-12-28부터",
+   "detail": "12월 28일부터 동계휴장에 들어가요.\n• 재개장 일정은 공식 공지로 확인해 주세요",
+   "period": {
+    "from": "2026-12-28",
+    "to": null,
+    "reopen": null
+   },
+   "checked_at": "2026-11-29",
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0019/",
+   "source_file": "공식 홈페이지 영업 기간 안내(그린피가이드 정리)"
+  },
   "unconfirmed": [
    "취소·위약 규정 미확인: 공식 사이트가 SPA(자바스크립트)로 요금·취소 페이지 수집 불가"
   ],

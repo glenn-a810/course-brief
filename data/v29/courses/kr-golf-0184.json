@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0184",
@@ -358,7 +358,7 @@
    "url": "https://greenfeeguide.com/course/gc-0011/",
    "note": "야간 캐디피 일반 150,000원(야간 160,000원) · 리무진 170,000원(야간 180,000원), 팀당"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -368,7 +368,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 140000,
    "weekend_min": 220000,
@@ -381,68 +381,22 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "예약 취소는 주중 4일 전, 주말 7일 전까지 가능",
+   "value": "예약은 주중 4일 전, 주말 7일 전까지 취소할 수 있어요.",
    "source": "공식 홈페이지",
    "url": "http://www.plazacc.co.kr/plzcc/irsweb/golf2/guideline/yongin/operationGuide_tab1.do",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "• 2·4번째 일요일: 1개월 전 동일 일자 오픈\n• 그 외 주말·공휴일: 해당일 3주 전 월요일 오픈\n• 3대 국경일: 1개월 전 오픈\n• 예약 접수: 오전 10시",
+  "open_cycle": "• 2·4번째 일요일은 1개월 전 같은 날짜에 오픈해요\n• 그 밖의 주말·공휴일은 해당일 3주 전 월요일에 오픈해요\n• 3대 국경일은 1개월 전에 오픈해요\n• 예약 접수는 오전 10시예요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말 7일 전까지 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "month",
-     "before": 1,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "1개월 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "3주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 2·4번째 일요일: 1개월 전 동일 일자 오픈\n• 그 외 주말·공휴일: 해당일 3주 전 월요일 오픈\n• 3대 국경일: 1개월 전 오픈\n• 예약 접수: 오전 10시"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "노캐디: 일부: 오전 2인 플레이"
    ],
-   "value": "선택 가능",
+   "value": "노캐디를 선택할 수 있어요.",
    "source_url": "https://www.plazacc.co.kr/plzcc/irsweb/golf2/guideline/jeju/jeju_operationGuide_tab2.do",
    "confidence": "high",
    "checked_at": "2026-10-13",
@@ -454,7 +408,7 @@
    "evidence": [
     "- 오전 시간대 2인 플레이만 가능하며, 1인용 전통 셀프카트 이용으로 승차가 불가합니다. (워킹 라운드)"
    ],
-   "value": "가능",
+   "value": "2인 플레이도 할 수 있어요.",
    "third_party": {
     "two": null,
     "three": null,
@@ -476,7 +430,7 @@
    "evidence": []
   },
   "marshal_caddie": {
-   "value": "100,000원(오후·야간 시간대)",
+   "value": "마샬 캐디는 오후·야간 시간대에 100,000원이에요.",
    "evidence": [
     "마샬 캐디 100,000원(오후·야간 시간대)"
    ],
@@ -491,7 +445,7 @@
    "evidence": [
     "리무진카트 200,000원/팀"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://www.plazacc.co.kr/plzcc/irsweb/golf2/guideline/yongin/operationGuide_tab2.do",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -511,7 +465,7 @@
    "evidence": [
     "티잉그라운드 매트가 많고 잔디 상태도 그저 그렇습니다."
    ],
-   "value": "티잉그라운드 매트 다수 운영",
+   "value": "티잉그라운드에 매트를 많이 운영해요.",
    "source_url": "https://blog.naver.com/happysfamily79/224486014442",
    "source_type": "blog",
    "confidence": "medium",
@@ -545,7 +499,7 @@
   },
   "grass": null,
   "cart_limousine": {
-   "value": "리무진카트 200,000원/팀",
+   "value": "리무진 카트는 팀당 200,000원이에요.",
    "evidence": [
     "리무진카트 200,000원/팀"
    ],
@@ -570,7 +524,7 @@
    "evidence": [
     "레스토랑 운영시간안내(11/10~)"
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://www.plazacc.co.kr/plzcc/irsweb/golf2/customer/notice/list.do",
    "confidence": "low",
    "source_type": "official_site",
@@ -597,7 +551,7 @@
    "evidence": [
     "야간 캐디피 일반 150,000원(야간 160,000원) · 리무진 170,000원(야간 180,000원), 팀당"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "https://www.plazacc.co.kr/plzcc/irsweb/golf2/guideline/yongin/operationGuide_tab2.do",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -640,8 +594,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -740,7 +694,7 @@
    "url": "https://teepickgolf.com/course/%EC%9A%A9%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 1일 시스템 정기점검으로 온라인 서비스를 중단해요\n• 용인 12월 그린피와 레스토랑 운영시간(12/1~)을 안내해요\n• 제주 그릴 동절기 운영(12/1~)과 2027년 연단체 접수도 함께 게시했어요",
   "course_notes": null,
   "alert": null,

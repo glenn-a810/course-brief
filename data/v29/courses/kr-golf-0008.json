@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "data_correction_2026_11_27": "홈페이지 보완: gygc.kr(광양컨트리클럽) 확인, 전화 061-817-0707 일치",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0008",
@@ -110,11 +110,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -135,38 +135,7 @@
   "open_cycle": null,
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 20%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 이용 3일 전",
-    "주말·공휴일 4일 전까지 취소하면 예약금을 전액 환불해요. 이후에는 2일 전 10%"
-   ],
-   "penalty_text": [
-    "1일 전 20%"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -174,8 +143,15 @@
    "value": null
   },
   "two_player": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "주중 2인플레이 가능"
+   ],
+   "value": "2인 플레이가 가능해요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "three_player": {
    "value": null,
@@ -228,8 +204,15 @@
  },
  "facilities": {
   "practice": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "골프연습장이용요금"
+   ],
+   "value": "연습장이 있어요",
+   "source_url": "http://www.gygc.kr/",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "indoor_range": {
    "value": null,
@@ -294,8 +277,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -361,7 +344,7 @@
    "url": "https://teepickgolf.com/course/%EA%B4%91%EC%96%91CC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 주중 2인 플레이 가능해요\n• 2026년 5월 이후 그린피·운영 공지 없어요",
   "course_notes": null,
   "alert": null,
@@ -413,8 +396,8 @@
   "basic": 0.89,
   "course": 0.2,
   "fee": 0.0,
-  "ops": 0.0,
-  "facility": 0.0,
+  "ops": 0.07,
+  "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25
  }

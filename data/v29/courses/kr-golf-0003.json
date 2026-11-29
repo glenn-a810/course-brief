@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0003",
@@ -445,7 +445,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-11",
+  "as_of": "2026-11-29",
   "source_url": "https://golfjang.kr/courses/dbegl-597-광주/",
   "note": "공식 정상가는 평일 160,000원·주말 200,000원이에요",
   "sources": [
@@ -456,7 +456,7 @@
     "note": "공식 정상가 평일 16만원 / 주말 20만원"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": 156000.0,
@@ -527,87 +527,6 @@
   "weather_evidence": [
    "비가오거나 눈이 내리는 날에도 지역별로 기상 상황이 다르므로 예약시간에 맞춰서 골프장에 도착하여 골프장의 기상여건을 보시고 티업여부를 결정해 주시기 바랍니다.",
    "우천.설천일과 안개낀날, 회원님.고객님께서 코스에 내장하신 이후의 경기진행에 대하여는 회사의 결정에 따라 주시기 바랍니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 3일 전·주말 4일 전까지 취소할 수 있어요",
-    "평일 3일 전·주말 4일 전까지 취소할 수 있어요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": "09:00",
-     "member": "정회원",
-     "text": "5주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": "회원",
-     "text": "4주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "5주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": "정회원",
-     "text": "4주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "09:00",
-     "member": "회원",
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 평일: 정회원은 5주 전 같은 요일 09:00, 모든 회원은 4주 전 같은 요일 09:00\n• 주말·공휴일: VVIP 5주 전, VIP·정회원 4주 전, 모든 회원 3주 전 같은 요일 09:00에 열어요\n• 인…"
-  },
-  "weather_summary": [
-   "비가오거나 눈이 내리는 날에도 지역별로 기상 상황이 다르므로 예약시간에 맞춰서 골프장에 도착하여 골프장의 기상여건을 보시고 티업여부를 결정해 주시기 바라요.",
-   "우천.설천일과 안개낀날, 회원님.고객님께서 코스에 내장하신 이후의 경기진행에 대하여는 회사의 결정에 따라 주시기 바라요."
   ]
  },
  "ops": {
@@ -616,8 +535,15 @@
    "value": null
   },
   "two_player": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "■ 2인 플레이 불가"
+   ],
+   "value": "2인 플레이는 안 돼요",
+   "source_url": "https://www.kakao.golf/golf/348",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "three_player": {
    "value": null,
@@ -669,10 +595,14 @@
   },
   "locker": {
    "evidence": [
-    "락카실은 프론트에서 부여받을 번호에서 사용하시고 라운드 종료후 혼동을 막기위해 비밀번호와 락카번호를 꼭 기억하시기 바랍니다.",
-    "귀중품은 분실 및 도난방지를 위해 락카실에 보관하시기 바랍니다."
+    "락카실은 프론트에서 부여받을 번호에서 사용하시고 라운드 종료후 혼동을 막기위해 비밀번호와 락카번호를 꼭 기억하시기 바랍니다."
    ],
-   "value": null
+   "value": "락카를 이용할 수 있어요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
    "evidence": [
@@ -719,8 +649,15 @@
    "value": "레스토랑"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집이 있어요",
+   "evidence": [
+    "레스토랑,T/H 및 그늘집 이용료 : 레스토랑 후불 계산"
+   ],
+   "source_url": "https://www.kjcc.co.kr/html/guide02.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "locker_sauna": {
    "value": "운영해요",
@@ -744,10 +681,14 @@
   },
   "night": {
    "evidence": [
-    "동악 코스HOLE 7PAR 4 HDCP 8 거리 : 336m (367YD) 코스공략법 좌측으로 굽은 도그렉홀로 티그라운드 방향이 우측으로 자리잡아 OB위험이 있으니 방향에 주의를 요하며 훼어웨이 중앙 소나무 IP 전방 조명탑을 보고 공략하면 티샷이 용이하고 세컨샷 시 그린 후방 엣지가 없어 클럽 선택시 주의가 요구되는 홀이다.",
     "야간조명 시설이 동악코스, 설산코스는 6.7.8.9 홀과 섬진코스는 5.6.7.8.9 홀에 설치되어 있습니다."
    ],
-   "value": null
+   "value": "야간 라운드가 가능해요",
+   "source_url": "https://www.kjcc.co.kr/html/guide01.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "closed_days": {
    "evidence": [],
@@ -764,8 +705,15 @@
   },
   "gf_facilities": null,
   "proshop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "프로샵 이용료 : 프로샵 선불계산"
+   ],
+   "value": "프로샵이 있어요",
+   "source_url": "https://www.kjcc.co.kr/html/guide02.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -774,7 +722,7 @@
   "fee_text": "클럽대여료 : 100,000원",
   "brand": null,
   "left_handed": null,
-  "shoes": null,
+  "shoes": true,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
@@ -790,8 +738,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -882,7 +830,7 @@
    "url": "https://teepickgolf.com/course/%EA%B4%91%EC%A3%BC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -912,8 +860,8 @@
   "basic": 0.89,
   "course": 0.6,
   "fee": 0.75,
-  "ops": 0.21,
-  "facility": 0.4,
+  "ops": 0.36,
+  "facility": 0.6,
   "briefing": 0.25,
   "rental": 1.0
  }

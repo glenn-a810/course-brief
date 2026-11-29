@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,7 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0080",
@@ -156,7 +156,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0187/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0187/",
   "note": null,
   "sources": [
@@ -166,7 +166,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 141000,
    "weekend_min": null,
@@ -188,58 +188,7 @@
    "https://wondergolf.co.kr/courses/bora-cc",
    "예약취소 : 해당일 5일전 17시까지 인터넷,팩스,전화 이용"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "이용일 5일 전 17시까지 인터넷·팩스·전화로 취소할 수 있어요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "day",
-     "before": 21,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "21일 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "day",
-     "before": 17,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "17일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "• 주중 1·2부: 해당일 21일 전(정회원 09:00~, 가족·지정회원 14:00~)\n• 주말: 토요일 기준 17일 전(전전 주 수요일) 09:00부터\n• 홈페이지 인터넷으로 예약해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -258,8 +207,15 @@
    "evidence": []
   },
   "three_player": {
-   "value": "가능해요",
-   "evidence": []
+   "value": "비회원 3인 이상은 예약 그린피로 라운드할 수 있어요",
+   "evidence": [
+    "- 비회원 3인이상 내장 시 예약그린피 적용 및 라운드 가능합니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/299",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -363,6 +319,17 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "사우나 있음 · 프로샵"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -379,8 +346,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "울산광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -494,7 +461,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-27T21:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

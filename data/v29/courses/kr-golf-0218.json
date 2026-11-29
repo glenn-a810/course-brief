@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0218",
@@ -132,11 +132,11 @@
    "source": "공식 요금표"
   },
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "official_green": {
    "value": 0,
    "raw": "[ 9시이전 1+1이벤트 정상가적용 (정상가 65.000원)]",
@@ -194,11 +194,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 예약 날짜·취소·시간 변경: 3일 전까지 가능\n• 인원 변경: 1일 전까지 가능\n• 인터넷 취소: 3일 전 24:00까지 가능, 이후는 위약 적용(당일 취소 시 3~6개월 예약정지)",
+   "value": "예약 날짜와 시간 변경, 취소는 3일 전까지 할 수 있어요.\n• 인원 변경은 1일 전까지 가능해요\n• 인터넷 취소는 3일 전 24시까지 할 수 있고, 그 뒤에는 위약이 붙어요. 당일 취소는 3~6개월 예약정지예요",
    "source": "공식 홈페이지",
    "url": "https://www.adoniscc.co.kr/public/booking/guide"
   },
-  "open_cycle": "라운드일 3주 전 같은 요일 00시부터 예약 가능(2인·9홀 예약은 2주 전 동일 요일 00시부터)",
+  "open_cycle": "라운드일 3주 전 같은 요일 0시부터 예약할 수 있어요. 2인·9홀 예약은 2주 전 같은 요일 0시부터예요.",
   "notes": null,
   "evidence": [
    "예약 날짜 및 취소, 시간 변경은 3일 전까지 가능하며 인원 변경은 1일 전까지 가능합니다.",
@@ -208,50 +208,7 @@
   "weather_evidence": [
    "카트요금 - 아도니스 컨트리클럽 회원제 퍼블릭 호텔 퍼블릭 전화 031) 530-9140 로그인 회원가입 SITEMAP ADONIS RESORT FAMILY SITE  아도니스 호텔 A-ONE CC 드비치 GC 아도니스 퍼블릭 퍼블릭 소개 찾아오시는 길 코스소개 코스공략도 스코어카드 퍼블릭 예약 퍼블릭 예약 카트요금 예약안내 예약확인/취소 무인내장 안내 1:1문의 이용요금/이벤트 이용요금/이벤트 조인게시판 분실물안내 기상정보 실시간 영상(기상정보) 마이페이지 카트요금 진행상 1인 1카트가 의무 사용입니다.",
    "예약안내 - 아도니스 컨트리클럽 회원제 퍼블릭 호텔 퍼블릭 전화 031) 530-9140 로그인 회원가입 SITEMAP ADONIS RESORT FAMILY SITE  아도니스 호텔 A-ONE CC 드비치 GC 아도니스 퍼블릭 퍼블릭 소개 찾아오시는 길 코스소개 코스공략도 스코어카드 퍼블릭 예약 퍼블릭 예약 카트요금 예약안내 예약확인/취소 무인내장 안내 1:1문의 이용요금/이벤트 이용요금/이벤트 조인게시판 분실물안내 기상정보 실시간 영상(기상정보) 마이페이지 예약안내 예약방법 취소 및 위약처리 규정 퍼블릭 준수사항 퇴장규정 환불규"
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "24:00"
-    },
-    "weekend": {
-     "days_before": 3,
-     "time": "24:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "예약 날짜·취소·시간 변경: 3일 전까지 가능",
-    "인원 변경: 1일 전까지 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "00:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "라운드일 3주 전 같은 요일 00시부터 예약 가능(2인·9홀 예약은 2주 전 동일 요일 00시부터)"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -263,7 +220,7 @@
     "(단, 온라인상으로 사전에 예약 조인이 안 될 경우 라운딩 당일날 전화 예약으로 오신 고객님 및 선착순(walk-in) 고객님들과 조인되므로 예약시간이 재조정될 수 있습니다.) 3인, 4인 18홀 예약은 3주 전 동일한 요일 자정 00시부터 하루 전 24:00분까지 실시간으로 예약 가능합니다.ex) 7월 01일 월요일에 예약할 경우 3주 전 6월 10일 월요일 00시부터 예약 가능.",
     "평일, 주말 및 공휴일 국경일 예약은 2인~4인 모두 가능하며 1인 예약은 하루 전부터 전화 예약으로만 가능합니다."
    ],
-   "value": "2인 가능(평일·주말·공휴일 2~4인 예약, 1인은 하루 전 전화 예약만)",
+   "value": "2인 플레이도 할 수 있어요. 평일·주말·공휴일 모두 2~4인으로 예약하고, 1인은 하루 전에 전화로만 예약할 수 있어요.",
    "source_url": "https://www.adoniscc.co.kr/public/booking/guide",
    "source_type": "official_site",
    "confidence": "medium",
@@ -312,7 +269,7 @@
     "락카, 카트 선택 락카사용, 락카성별, 카트선택 후 'QR CODE 생성' 클릭해주세요.",
     "락카사용, 락카성별, 카트선택 후 'QR CODE 생성' 클릭해주세요."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.adoniscc.co.kr/public/booking/unmanned-entrance/guide",
    "confidence": "low",
@@ -357,7 +314,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "아도니스 호텔",
+   "value": "아도니스 호텔에서 묵을 수 있어요.",
    "evidence": [
     "아도니스 호텔"
    ],
@@ -381,7 +338,7 @@
     "겨울 휴장: 혹한기 동계휴장(일정은 홈페이지 공지)"
    ],
    "third_party": null,
-   "value": "겨울(동계) 휴장: 혹한기 동계휴장(일정은 홈페이지 공지)",
+   "value": "혹한기 동계휴장이 있어요. 일정은 홈페이지 공지로 안내해요.",
    "source_url": "https://www.adoniscc.co.kr/standard-terms",
    "confidence": "medium",
    "checked_at": "2026-11-23",
@@ -406,7 +363,7 @@
  "rental": {
   "available": true,
   "full_set": 100000,
-  "fee_text": "80,000~100,000원 · 남성용, 브랜드별 · 18홀",
+  "fee_text": "브랜드에 따라 80,000~100,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -421,8 +378,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -600,7 +557,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "26년 12월 이벤트와 11~12월 스팟 그린피(11/26~12/06) 수정본을 게시했어요\n• 2027년도 연단체도 모집 중이에요",
   "course_notes": null,
   "alert": null,

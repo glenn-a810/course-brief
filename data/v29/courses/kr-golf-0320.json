@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -46,7 +46,7 @@
   "user_supplement_batch6_2026_11_27": "2차(일반 사용자 자료) 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0320",
@@ -147,7 +147,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0338/",
    "none": false
   },
-  "as_of": "2026-11-04",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -157,7 +157,7 @@
     "checked_at": "2026-11-04"
    }
   ],
-  "checked_at": "2026-11-04",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -264,54 +264,6 @@
     "checked_at": "2026-11-27",
     "source_type": "official_summary(greenfeeguide)"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소: 4일 전 17:00까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "3주 이후"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 월요일 9시에 3주 이후의 티가 1주일 단위로 오픈(주중/주말 인터넷 예약)"
-  },
-  "weather_summary": [
-   "폭우나 폭설로 인하여 경기가 중단될 경우에는 당사 운영규칙에 의거 악천후 및 이상기후 이용료를 적용해요."
   ]
  },
  "ops": {
@@ -484,8 +436,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -650,9 +602,9 @@
    "url": "https://teepickgolf.com/course/%EC%95%A0%ED%94%8C%EB%B0%B8%EB%A6%ACCC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T10:28:34+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
-  "course_notes": null,
+  "course_notes": "경북 김천시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 추풍령IC이고 거리는 약 5.6km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -681,7 +633,7 @@
   "fee": 1.0,
   "ops": 0.29,
   "facility": 0.0,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  }
 }

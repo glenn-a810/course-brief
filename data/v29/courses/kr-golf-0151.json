@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0151",
@@ -129,7 +129,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://sophiagreen.co.kr/swp/charge"
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -140,7 +140,7 @@
     "note": "카트 대여료 100,000원(18홀), 캐디피 150,000원(18홀)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 100000.0,
    "weekend_min": 160000.0,
@@ -156,71 +156,25 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "2026년 4월 1일부터 주중 티타임도 취소 기일이 8일 전으로 주말·공휴일과 동일. 임박 취소·당일 임의 취소는 위약(예: 6개월 예약정지) 적용",
+   "value": "2026년 4월 1일부터는 주중도 주말·공휴일처럼 8일 전까지 취소해야 해요. 그 뒤에 취소하거나 당일 임의로 취소하면 6개월 예약정지 같은 위약이 붙어요.",
    "source": "공식 홈페이지",
    "url": "https://sophiagreen.co.kr/swp/reserve_penalty"
   },
-  "open_cycle": "• 주중분: 매월 1일·16일 15:00 선착순 오픈(당월 16~31일, 익월 1~15일)\n• 주말·공휴일분: 매월 2일·17일 15:00 선착순 오픈\n• 취소타임: 매일 08:00~18:00 1시간 단위 오픈",
+  "open_cycle": "• 주중분은 매월 1일·16일 15시에 선착순으로 오픈해요. 당월 16~31일과 다음 달 1~15일분이에요\n• 주말·공휴일분은 매월 2일·17일 15시에 선착순으로 오픈해요\n• 취소된 타임은 매일 8시부터 18시까지 1시간 단위로 풀려요",
   "notes": null,
   "evidence": [
    "2026년 4월 1일 부터 모든 주중 티타임의 취소기일이 8일전으로 주말·공휴일과 동일하게 적용됩니다",
    "일기예보 상황에 의한 당일 임의취소는 6개월 예약정지 위약 페널티가 적용되니 유의바랍니다.",
    "예약오픈일 매월 1일, 16일 15시 (월2회) … 주말·공휴일 예약오픈일 매월 2일, 17일 15시 (월2회) … 취소타임 재예약 오픈 시간 매일 08:00 ~ 18:00(1시간 단위 오픈) (https://www.sophiagreen.co.kr/swp/internet_guide)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 8,
-     "to_days": 8,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "2026년 4월 1일부터 주중 티타임도 취소 기일이 8일 전으로 주말·공휴일과 동일. 임박 취소·당일 임의 취소는 위약 적용"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "2026년 4월 1일부터 주중 티타임도 취소 기일이 8일 전으로 주말·공휴일과 동일. 임박 취소·당일 임의 취소는 위약 적용"
-   ]
-  },
-  "parsed_open": {
-   "rules": [],
-   "monthly": [
-    {
-     "day": 1,
-     "weekday": null,
-     "time": null,
-     "scope": "weekday"
-    },
-    {
-     "day": 2,
-     "weekday": null,
-     "time": null,
-     "scope": "weekend"
-    }
-   ],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "• 주중분: 매월 1일·16일 15:00 선착순 오픈(당월 16~31일, 익월 1~15일)\n• 주말·공휴일분: 매월 2일·17일 15:00 선착순 오픈\n• 취소타임: 매일 08:00~18:00 1시간 단위 오픈"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "카트운행 및 타구사고 등에 대한 우려로 현재는 셀프라운드가 불가합니다."
    ],
-   "value": "셀프(노캐디) 라운드 불가",
+   "value": "노캐디 셀프 라운드는 할 수 없어요.",
    "source_url": "https://sophiagreen.co.kr/swp/qna",
    "source_type": "official_site",
    "confidence": "medium",
@@ -232,7 +186,7 @@
    "value": null
   },
   "three_player": {
-   "value": "3인 — 회원 유형별 추가요금",
+   "value": "3인 플레이 시 회원 유형에 따라 추가 요금이 붙어요.",
    "evidence": [
     "3인 플레이: 회원 유형별 추가요금"
    ],
@@ -244,7 +198,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "five_player": {
-   "value": "시즌별 5인 플레이 가능(2캐디·2카트 필요, 캐디봉사료·카트대여료 추가)",
+   "value": "시즌에 따라 5인 플레이가 가능해요. 캐디 2명과 카트 2대가 필요하고, 캐디비와 카트비가 추가로 붙어요.",
    "evidence": [
     "시즌별 5인 플레이 가능여부는 별도 문의 바랍니다. 5인 플레이가 가능한 시기에는 2캐디 2카트를 이용하셔야 하며, 관련 캐디봉사료 및 카트대여료가 추가 발생합니다."
    ],
@@ -278,7 +232,7 @@
    "evidence": [
     "티오프시간 40분전까지는 프런트에 도착하여 방명절차를 완료하여 주시기 바랍니다."
    ],
-   "value": "티오프 40분 전 도착",
+   "value": "티오프 40분 전까지 도착해야 해요.",
    "source_url": "https://sophiagreen.co.kr/swp/use_guide",
    "confidence": "medium",
    "source_type": "official_site",
@@ -297,7 +251,7 @@
    "evidence": [
     "라운드 시 노출이 과도하거나 다른 분들에게 불편함을 줄 수 있는 복장은 삼가하여 주시기 바랍니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "source_url": "https://sophiagreen.co.kr/swp/use_guide",
    "confidence": "medium",
    "source_type": "official_site",
@@ -308,7 +262,7 @@
    "evidence": [
     "9홀 1시간 50분(앞 팀으로 인한 정체시간을 제외)"
    ],
-   "value": "9홀 1시간 50분(앞 팀으로 인한 정체시간을 제외)",
+   "value": "9홀 라운드에 약 1시간 50분 걸려요(앞 팀 때문에 막힌 시간 제외).",
    "source_url": "https://sophiagreen.co.kr/swp/use_guide",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -331,7 +285,7 @@
     "소피아그린 컨트리클럽 주요 메뉴 바로가기 컨텐트 바로가기 소피아그린 소중한 사람과의 즐거운 라운드 추억, 소피아그린이 늘 함께하겠습니다.",
     "레스토랑 이용요금"
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://sophiagreen.co.kr/swp/charge",
    "confidence": "low",
    "source_type": "official_site",
@@ -351,7 +305,7 @@
    "evidence": []
   },
   "other": {
-   "value": "카페·라운지",
+   "value": "카페와 라운지가 있어요.",
    "evidence": [
     "프로샵·카페·라운지"
    ],
@@ -383,7 +337,7 @@
    "evidence": [
     "프로샵·카페·라운지"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://sophiagreen.co.kr/swp/facil_house",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -408,8 +362,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -478,7 +432,7 @@
    "url": "https://teepickgolf.com/course/%EC%86%8C%ED%94%BC%EC%95%84%EA%B7%B8%EB%A6%B0"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 상반기 그린피를 안내해요\n• 2027년 연단체 추가모집과 선발단체 등록 절차를 안내해요\n• 클럽하우스 대식당 ‘하나 더 드림’ 이벤트도 진행해요",
   "course_notes": null,
   "alert": null,

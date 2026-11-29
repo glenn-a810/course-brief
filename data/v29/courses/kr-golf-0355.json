@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -53,7 +53,7 @@
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0355",
@@ -188,7 +188,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-08-11",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0386/",
   "note": null,
   "sources": [
@@ -198,7 +198,7 @@
     "checked_at": "2026-08-11"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": {
@@ -212,76 +212,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/kr-kakao-8060635"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "12:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "12:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "member",
-   "confidence": "medium",
-   "basis_text": [
-    "회원 예약취소는 예약일 5일 전 12시까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 2,
-     "weekday": "월",
-     "time": "10:00",
-     "member": "정회원",
-     "text": "2주 전 월요일"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 2,
-     "weekday": "수",
-     "time": "10:00",
-     "member": null,
-     "text": "2주 전 수요일"
-    },
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 2,
-     "weekday": "화",
-     "time": "10:00",
-     "member": "회원",
-     "text": "2주 전 화요일"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 1,
-     "weekday": null,
-     "time": "17:00",
-     "member": null,
-     "text": "1일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 정회원: 평일/공휴일 해당일 2주 전 월요일 10:00 · 주말 2주 전 수요일 10:00\n• 기타회원(평일): 2주 전 화요일 10:00\n• 예약은 해당일 1일 전 17:00까지"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -426,8 +357,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -505,7 +436,7 @@
    "https://www.rankue.co.kr/golf/course/김해정산컨트리클럽",
    "https://wondergolf.co.kr/courses/kr-kakao-8060635"
   ],
-  "collected_at": "2026-11-26T10:33:21+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

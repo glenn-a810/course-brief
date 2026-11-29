@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0012",
@@ -240,7 +240,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0454/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -250,7 +250,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 105000.0,
    "weekend_min": 150000.0,
@@ -275,56 +275,19 @@
   ],
   "weather_evidence": [
    "기상악화(악천후 등)으로 인한 홀 정산 요금은 기본 요금을 제외한 1홀~18홀 홀별 정산."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일 이용예정일 4일 전",
-    "평일 이용예정일 3일 전까지 취소하면 예약금을 전액 환불해요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 25,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "25일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 회원제: 정회원 30일 전, 비회원 25일 전\n• 대중제: 30일 전부터 열어요\n• 모든 예약은 인터넷으로만 할 수 있어요"
-  },
-  "weather_summary": [
-   "기상악화(악천후 등)으로 인한 홀 정산 요금은 기본 요금을 제외한 1홀~18홀 홀별 정산."
   ]
  },
  "ops": {
   "nocaddie": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "-3부 티타임은 노캐디로 운영됩니다."
+   ],
+   "value": "3부 티타임을 노캐디로 운영해요",
+   "source_url": "https://www.kakao.golf/golf/321",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "evidence": [
@@ -341,8 +304,15 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인은 4인 요금으로 내장해요",
+   "evidence": [
+    "- 선결제 '4인 필수' 상품은 3인 내장 시에도 '4인 요금'이 적용됩니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/321",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": "주말·공휴일 5인 플레이 사전예약 가능(리무진카트 또는 2카트 2캐디)",
@@ -391,10 +361,14 @@
   },
   "locker": {
    "evidence": [
-    "\"기본 요금\"이란 락커,샤워실,주차장,골프클럽 상하차 서비스 등 골프장 내장시 제공 받는 물적,인적 서비스에 대한 기본요금.",
-    "로그인 회원가입 클럽소개 인사말 클럽소개 부대시설 오시는길 인터넷예약 골프예약 골프호텔예약 예약조회/취소 예약규정 조인게시판 대기예약 코스안내 코스소개 코스공략 골프호텔 골프호텔소개 이용안내 객실안내 요금안내 이용안내 이용요금 위약안내 분양안내 로컬룰 정보마당 공지사항 자료실 명예의전당 포토갤러리 해피니스 뉴스 오픈채팅방 1부,2부 조인방 3부(야간) 조인방 패키지 조인방 골프대회 아마추어 대회 KLPGA 대회 happiness 클럽소개 인터넷예약 클럽소개 코스안내 골프호텔 이용안내 정보마당 인사말 클럽소개 부대시설 오시는길 클럽하"
+    "락커에 입장 하신 후 부여받으신 번호표로 락커번호를 확인 하신 후 옷장에 부여된 전자키 사용안내를 참고 하십시오."
    ],
-   "value": null
+   "value": "락카를 이용할 수 있어요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
    "evidence": [
@@ -493,6 +467,17 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "주차장이 있어서 직접 주차해요",
+   "evidence": [
+    "주차장 입구에서 안내요원의 수신호에 따라 자가주차하여 주시고, 차량키를 소지하여 주십시오."
+   ],
+   "source_url": "https://www.happinesscc.com/html/guide01.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -501,7 +486,7 @@
   "fee_text": null,
   "brand": null,
   "left_handed": null,
-  "shoes": null,
+  "shoes": true,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
@@ -511,8 +496,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -586,7 +571,7 @@
    "url": "https://teepickgolf.com/course/%ED%95%B4%ED%94%BC%EB%8B%88%EC%8A%A4"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -626,7 +611,7 @@
   "basic": 0.89,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.5,
   "facility": 0.6,
   "briefing": 0.5,
   "rental": 0.25

@@ -89,7 +89,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -98,7 +98,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0279",
@@ -208,7 +208,7 @@
    "none": false,
    "note": "야간 캐디피 하우스캐디 1·2부·3부(야간) 모두 150,000원"
   },
-  "as_of": "2026-11(2026-11-26 조회 기준 적용 월 정상가)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&page=1&postidx=3152",
   "note": "• 대영베이스 계열(모카CC·대영힐스·알프스대영)이에요\n• 보령베이스 콘도가 함께 있어요\n• 3인은 주중 1만·주말 1만5천원을 더하고, 5인은 전화로 문의해 주세요",
   "sources": [
@@ -310,45 +310,14 @@
   },
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요",
   "open_cycle": null,
   "notes": "• 캐디 1팀(4명)에 1캐디예요\n• 5인 플레이는 전화로 문의해 주세요\n• 3인 플레이 주중 1만원·주말 1만5천원 추가는 확인하지 못했어요(공식 예약 오픈 주기가 게시돼 있지 않아 홈페이지·예약처 실시간 예약으로 확인해요)",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요",
-    "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -440,8 +409,13 @@
    "evidence": []
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "스타트하우스에서 간단한 음식과 음료를 판매해요",
+   "evidence": [
+    "보령베이스 스타트하우스에서는 차와 음료, 분식 등 간단한 식사와 함께 휴식을 즐기실 수 있도록 준비되어 있습니다."
+   ],
+   "source_url": "https://www.boryeongbase.co.kr/Golf/Facility.aspx",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "locker_sauna": {
    "value": null,
@@ -483,8 +457,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -573,7 +547,7 @@
    "https://www.boryeongbase.co.kr/Board/List.aspx?cfgid=notice",
    "https://www.boryeongbase.co.kr/Golf/UseInfo.aspx"
   ],
-  "collected_at": "2026-11-26T10:24:30+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -591,7 +565,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.57,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
  }

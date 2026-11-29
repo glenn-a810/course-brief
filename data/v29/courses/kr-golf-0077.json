@@ -89,7 +89,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -97,7 +97,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 5개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0077",
@@ -215,7 +215,7 @@
    "text": "1·2부 150,000원/팀, 3부 160,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 (공개 요금 안내 확인, 적용기간 2026-02-28~12-31)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.yscc.co.kr/",
   "note": null,
   "sources": [
@@ -231,7 +231,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": null,
@@ -248,29 +248,7 @@
     "checked_at": "2026-11-27",
     "source_type": "third_party"
    }
-  ],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "5주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당일 5주 전에 열어요. 회원 인터넷은 09:00, 비회원은 13:00(인터넷 예약만)이고, 전화 예약은 09:00~18:00이에요"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -395,6 +373,17 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "드라이빙 레인지 · 프로샵"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -411,8 +400,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "대전광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -503,7 +492,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

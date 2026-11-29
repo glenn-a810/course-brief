@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0019",
@@ -360,7 +360,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0464/",
    "none": false
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -374,7 +374,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 91000.0,
    "weekend_min": 160000.0,
@@ -698,48 +698,7 @@
    "기존 cancel_policy 값이 인접 안내 항목과 뒤섞여 있어(오류) 그린피가이드 원문 인용으로 정정 — 평일 3일 전 · 주말 4일 전까지 (출처: https://greenfeeguide.co.kr/course/gc-0464/, 2026-11 확인)",
    "예약은 공식 FAQ 기준 주중·주말 모두 4주 전(28일 전) 오전 10시부터 인터넷이나 전화로 가능합니다. (https://parkgolfinfo.co.kr/가기-전에-꼭-확인하세요-보성컨트리클럽-골프강습/)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지",
-    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "라운드일 4주 전(28일 전) 오전 10시부터 인터넷·전화로 예약해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -748,16 +707,20 @@
   },
   "two_player": {
    "evidence": [
-    "7~8월·1~3월만 (출처: https://greenfeeguide.co.kr/course/gc-0464/, 2026-11-27 확인)",
-    "12월 2박3일 골프스테이 패키지 12월-1월 2인플레이 패키지 이벤트 안내 1월 골프 패키지 이벤트 안내!"
+    "※2인플레이 희망시 카트비의 경우 그린피 2인발생 1팀기준 9만원 발생하며,카트비면제가 불가합니다."
    ],
-   "value": "7~8월·1~3월만",
+   "value": "2인 플레이가 가능하지만 카트비 9만 원이 붙고, 3인으로 예약한 뒤 2인만 내장할 수는 없어요",
    "third_party": {
     "two": null,
     "three": "가능",
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0464/"
-   }
+   },
+   "source_url": "https://www.kakao.golf/golf/318",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "three_player": {
    "value": "가능해요",
@@ -816,7 +779,12 @@
    "evidence": [
     "락카실은 프론트에서 부여받은 번호만 사용하시고 라운딩 종료 후 혼동을 막기 위해 비밀번호를 기억하세요."
    ],
-   "value": null
+   "value": "락카를 이용할 수 있어요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "sauna": {
    "evidence": [
@@ -908,8 +876,15 @@
    "프로샵 · 편의점참고편의점은 호텔 다향 건물 내근거골프장 공식 홈페이지 시설 안내 · 2026"
   ],
   "proshop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "사우나 있음 · 프로샵·편의점"
+   ],
+   "value": "프로샵이 있어요",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -936,8 +911,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -1066,7 +1041,7 @@
    "url": "https://teepickgolf.com/course/%EB%B3%B4%EC%84%B1cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월 2박3일 골프스테이 패키지와 1월 1박2일·1박18홀 골프패키지 안내가 올라왔어요(2026-11-23)\n• 보성CC 27년 연단체 모집안내와 동절기 2인플레이 패키지 이벤트 안내도 있어요",
   "course_notes": null,
   "alert": null,
@@ -1105,7 +1080,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.43,
+  "ops": 0.5,
   "facility": 0.6,
   "briefing": 0.75,
   "rental": 1.0

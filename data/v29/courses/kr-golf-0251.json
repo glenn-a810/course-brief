@@ -67,7 +67,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -78,7 +78,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0251",
@@ -215,7 +215,7 @@
    "text": "150,000원/팀, 5인플레이 1카트 1캐디 220,000원",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금표 확인, 시행일 2026-05-16)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.grandgolf.co.kr/",
   "note": null,
   "sources": [
@@ -225,7 +225,7 @@
     "checked_at": "2026-11-26 (공식 요금표 확인, 시행일 2026-05-16)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 109000,
    "weekend_min": 120000,
@@ -235,116 +235,17 @@
   }
  },
  "cancel": {
-  "cancel_policy": "• 비회원 기준 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금 전액 환불\n• 이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%\n• 경기 전 임의 취소 50% · 9홀까지 25% 환불",
-  "open_cycle": "• 정회원 평일: 3주 전부터 인터넷 실시간 선착순(전일 17:00 마감)\n• 정회원 주말: 2주 전 금요일~1주 전 월요일 17:00 신청, 1주 전 화요일 12:00 이후 배정 확인\n• 사이버회원: 정회원 배정 후 잔여시간 1주 전 화요일 14:00부터",
-  "notes": "1팀 4인 원칙(내장 인원이 예약 인원에 못 미치면 입장 불가). 5인 플레이 요금 별도 공시",
+  "cancel_policy": "비회원은 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요.\n• 그 뒤에는 주말 3~2일 전과 평일 2일 전 10%, 1일 전 20%, 당일·노쇼 30%를 내요\n• 경기 전에 임의로 취소하면 50%, 9홀까지는 25%를 돌려받아요",
+  "open_cycle": "• 정회원 평일은 3주 전부터 인터넷 실시간 선착순이고, 전날 17시에 마감해요\n• 정회원 주말은 2주 전 금요일부터 1주 전 월요일 17시까지 신청하고 1주 전 화요일 12시 이후 배정을 확인해요\n• 사이버회원은 정회원 배정 뒤 남은 시간을 1주 전 화요일 14시부터 예약해요",
+  "notes": "한 팀 4인이 원칙이고, 내장 인원이 예약 인원보다 적으면 입장할 수 없어요. 5인 플레이 요금은 따로 안내해요.",
   "evidence": [
    "https://www.grandgolf.co.kr/html/member/terms.asp"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "non_member",
-   "confidence": "medium",
-   "basis_text": [
-    "비회원 기준 주말·공휴일 4일 전",
-    "평일 3일 전까지 취소하면 예약금 전액 환불"
-   ],
-   "penalty_text": [
-    "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-    "이후: 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": null,
-     "member": "정회원",
-     "text": "3주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 2,
-     "weekday": "금",
-     "time": null,
-     "member": "정회원",
-     "text": "2주 전 금요일"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 1,
-     "weekday": "월",
-     "time": "17:00",
-     "member": "회원",
-     "text": "1주 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 1,
-     "weekday": "화",
-     "time": "12:00",
-     "member": null,
-     "text": "1주 전 화요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 1,
-     "weekday": "화",
-     "time": "14:00",
-     "member": "정회원",
-     "text": "1주 전 화요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "• 정회원 평일: 3주 전부터 인터넷 실시간 선착순(전일 17:00 마감)\n• 정회원 주말: 2주 전 금요일~1주 전 월요일 17:00 신청, 1주 전 화요일 12:00 이후 배정 확인\n• 사이버회원: 정회원 배정…"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "3부 운영",
+   "value": "3부는 노캐디로 운영해요.",
    "evidence": [
     "2026년 초 후기 기준 넓은 페어웨이와 밝은 조명, 준수한 그린 관리가 호평받지만, 매트 티박스 비중과 3부 노캐디 운영 방식, 시기별 잔디 편차에 대한 불만도 있습니다."
    ],
@@ -355,7 +256,7 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "value": "불가(1팀 4인 원칙, 인원 미달 시 입장 불가)",
+   "value": "2인 플레이는 할 수 없어요. 한 팀 4인이 원칙이고, 인원이 모자라면 입장할 수 없어요.",
    "evidence": [
     "1팀 4인 원칙(내장인원이 예약인원 미달 시 입장 불가). 5인플레이 요금 별도 공시"
    ],
@@ -370,7 +271,7 @@
    "evidence": []
   },
   "five_player": {
-   "value": "가능(1카트 1캐디 220,000원)",
+   "value": "5인 플레이도 할 수 있어요. 카트 1대와 캐디 1명에 220,000원이에요.",
    "evidence": []
   },
   "marshal_caddie": {
@@ -390,7 +291,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "매트 티박스 비중 있음",
+   "value": "매트 티박스가 일부 있어요.",
    "evidence": [
     "2026년 초 후기 기준 넓은 페어웨이와 밝은 조명, 준수한 그린 관리가 호평받지만, 매트 티박스 비중과 3부 노캐디 운영 방식, 시기별 잔디 편차에 대한 불만도 있습니다."
    ],
@@ -401,19 +302,23 @@
    "checked_at": "2026-11-27"
   },
   "checkin": {
-   "value": null,
-   "evidence": []
+   "value": "키오스크로 체크인해요",
+   "evidence": [
+    "키오스크안내"
+   ],
+   "source_url": "https://www.grandgolf.co.kr/",
+   "checked_at": "2026-11-29"
   },
   "locker": {
-   "value": "운영 · 사우나",
+   "value": "락카와 사우나를 운영해요.",
    "evidence": []
   },
   "sauna": {
-   "value": "운영 · 락카룸",
+   "value": "락카룸을 운영해요.",
    "evidence": []
   },
   "dress": {
-   "value": "민소매·청바지 등 타인에게 불쾌감을 주는 복장 입장 불가",
+   "value": "민소매나 청바지처럼 다른 사람에게 불쾌감을 주는 복장으로는 입장할 수 없어요.",
    "evidence": [
     "경과 시는 Tee Off 할 수 없습니다. 클럽의 품위를 위해 정해진 복장을 준수하여 주시기 바랍니다. (민소매, 청바지등 타인에게 불쾌감이나 혐오감을 주는 복장을 하시는 경우는 입장이 불가합니다.) 경기진행안내 코스진행은 클럽에서 달리 정하지 않는 한 클럽에서 정한 순서대로 진행"
    ],
@@ -423,7 +328,7 @@
    "checked_at": "2026-11-27"
   },
   "pace": {
-   "value": "고의적인 경기 지연 및 도박행위: 1차 경고 조치, 2차 경고 조치, 3차 퇴장",
+   "value": "고의로 지연하거나 도박하면 1·2차는 경고, 3차는 퇴장이에요.",
    "evidence": [
     "진행/경기시간 고의적인 경기 지연 및 도박행위: 1차 경고 조치, 2차 경고 조치, 3차 퇴장"
    ],
@@ -443,15 +348,15 @@
    "evidence": []
   },
   "food": {
-   "value": "클럽하우스 대식당·티하우스",
+   "value": "클럽하우스 대식당과 티하우스가 있어요.",
    "evidence": []
   },
   "snack_bar": {
-   "value": "티하우스",
+   "value": "티하우스가 있어요.",
    "evidence": []
   },
   "locker_sauna": {
-   "value": "운영 · 사우나",
+   "value": "락카와 사우나를 운영해요.",
    "evidence": []
   },
   "lodging": {
@@ -459,12 +364,16 @@
    "evidence": []
   },
   "other": {
-   "value": "1박2일 리무진 운영",
+   "value": "1박 2일 리무진을 운영해요.",
    "evidence": []
   },
   "night": {
-   "value": null,
-   "evidence": []
+   "value": "27홀 모두 라이트가 있어 야간 라운드를 해요",
+   "evidence": [
+    "27홀 전홀 라이트 시설 환상적인 야간 라운딩"
+   ],
+   "source_url": "https://www.grandgolf.co.kr/html/company/company_01.asp",
+   "checked_at": "2026-11-29"
   },
   "closed_days": {
    "value": null,
@@ -476,7 +385,7 @@
    "evidence": []
   },
   "proshop": {
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "evidence": [
     "재지 충북 청주시 청원구 오창읍 꽃화산길 51-20 업종 골프장 개장 1989년 9월 부대시설 클럽하우스, 락카룸/사우나, 레스토랑, 스타트하우스, 프로샵 대표번호 043) 212 - 7111 면적 53만평 전장 6,158m 홀수 27Hole Par 108 코스설계 加藤俊輔(가토 슌스케) 특징 2"
    ],
@@ -500,8 +409,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -626,7 +535,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -644,8 +553,8 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.57,
-  "facility": 0.4,
+  "ops": 0.64,
+  "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25
  }

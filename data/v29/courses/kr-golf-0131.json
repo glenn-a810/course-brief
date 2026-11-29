@@ -8,14 +8,14 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0131",
@@ -209,7 +209,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-29",
   "source_url": "https://www.ansungcc.co.kr/Guide/Fees.aspx",
   "note": null,
   "sources": [
@@ -225,7 +225,7 @@
     "note": "비회원 그린피 평일 220,000원 / 주말·공휴일 280,000원, 캐디피 15~18홀 150,000원(팀), 카트비 10~18홀 100,000원(팀)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "official_green": {
    "value": 50000,
    "raw": "1~5홀 50,000원6~9홀 80,000원10~14홀 120,000원15~18홀 150,000원",
@@ -440,50 +440,7 @@
    "① 주중/주말 및 공휴일 정회원4일전까지, 비회원(사이버회원,배우자포함)7일전까지 취소 및 이동 또는 변경시 위약처리 없음",
    "예약 오픈 주기: 4주 전 월요일 오전 9시~16시 선착순 접수 (https://www.ansungcc.co.kr/Reservation/Guide.aspx)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 7,
-     "to_days": 7,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "비회원 은 7일 전까지 취소·이동·변경하면 위약이 없어요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "non_member",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "비회원 은 7일 전까지 취소·이동·변경하면 위약이 없어요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "4주 전 월요일 오전 9시~16시에 선착순으로 접수해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -505,8 +462,15 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "4인을 기준으로 예약해요",
+   "evidence": [
+    "예약팀수 : 3팀 이상(1팀 4인 PLAY 기준)"
+   ],
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -592,10 +556,14 @@
   },
   "dress": {
    "evidence": [
-    "클럽소개 클럽안내 주요연락처 연혁 오시는 길 안성CC 사계 인터넷예약 예약안내 인터넷예약 예약확인취소 코스소개 코스소개 코스공략도 코스갤러리 스코어카드 시설안내 락커 및 파우더룸 호반식당 프로샵 스타트하우스 그늘집 이용안내 이용안내 이용요금안내 위약규정 로컬룰 고객센터 공지사항 명예의전당 고객의말씀 조인게시판 포토갤러리 분실물센터 자주묻는질문 이용안내 이용요금안내 위약규정 로컬룰 Home 이용안내 이용안내 이용안내 내장 및 복장 Tee Off시간 40분 전까지 내장하여 프론트에서 내장 등록을 해주시고 15분 전까지 카트탑승준비완료를",
-    "(보관하지 않은 물품 분실 시 당 클럽에서는 일절 책임지지 않습니다.) 복장은 타인에게 혐오감을 주지 않는 복장으로 착용하여 주시기 바랍니다."
+    "복장은 타인에게 혐오감을 주지 않는 복장으로 착용하여 주시기 바랍니다."
    ],
-   "value": null
+   "value": "복장 규정이 있어요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "pace": {
    "evidence": [],
@@ -638,8 +606,15 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나가 있어요",
+   "evidence": [
+    "남자사우나실"
+   ],
+   "source_url": "https://www.ansungcc.co.kr/Facilities/Sauna.aspx",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "lodging": {
    "value": null,
@@ -694,10 +669,21 @@
    "source_type": "greenfee_guide",
    "reference": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
+  },
+  "parking": {
+   "value": "주차장이 있어요",
+   "evidence": [
+    "백 하차 및 주차장 이용 - 하차 후 차량은 고객님께서 직접 주차"
+   ],
+   "source_url": "https://www.ansungcc.co.kr/Guide/Guide.aspx",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
-  "available": null,
+  "available": true,
   "full_set": null,
   "fee_text": null,
   "brand": null,
@@ -706,7 +692,7 @@
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
-  "source_url": null,
+  "source_url": "https://www.ansungcc.co.kr/Guide/Guide.aspx",
   "evidence": [
    "예약시 골프채 대여 요청을 하지 못한 분은 프론트 내장 등록 시 요청하여 주십시오."
   ],
@@ -714,8 +700,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -943,7 +929,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -979,9 +965,9 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.36,
-  "facility": 0.2,
+  "ops": 0.5,
+  "facility": 0.3,
   "briefing": 0.25,
-  "rental": 0.25
+  "rental": 0.5
  }
 }

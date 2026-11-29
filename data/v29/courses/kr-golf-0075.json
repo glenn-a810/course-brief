@@ -92,7 +92,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -102,7 +102,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0075",
@@ -222,7 +222,7 @@
    "text": "• 18홀 150,000원/팀(1·2부), 3부 160,000원/팀, 9홀 80,000원\n• 홀별 정산: 1~3홀 35,000원 ~ 16~18홀 150,000원(3부 40,000~160,000원)",
    "none": false
   },
-  "as_of": "2026-11-26 공식 공지·수신 요금표(적용 2025-08-01) 확인",
+  "as_of": "2026-11-29",
   "source_url": "http://www.hanmircc.com/",
   "note": "9홀 코스로 그린피는 일자·시간·기후별로 차등이 있어요(예약 페이지에서 확인). 카트·캐디피는 2025-08-01 적용 요금표 기준이고 홀별 정산표를 운영해요.",
   "sources": [
@@ -232,7 +232,7 @@
     "checked_at": "2026-11-26 (공식 이용요금·공지 확인, 요금표 적용일 2025-08-01)"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "• 취소할 수 있어요: 6일 전까지(단체예약은 5일 전부터 위약 적용)\n• 5일 전부터 위약 규정이 적용돼요\n• 당일 취소·노쇼: 팀별 이용요금의 30%와 영구정지예요\n• 1일 전 취소: 20%와 1년 예약·내장 금지예요",
@@ -241,47 +241,7 @@
   "evidence": [
    "https://www.hanmircc.com/Reservation/ReservInfo"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 6
-    },
-    "weekend": {
-     "days_before": 6
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 취소: 20%와 1년 예약·내장 금지예요"
-    },
-    {
-     "day": null,
-     "from_days": 5,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "5일 전부터 위약 규정이 적용돼요"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소할 수 있어요: 6일 전까지"
-   ],
-   "penalty_text": [
-    "5일 전부터 위약 규정이 적용돼요",
-    "1일 전 취소: 20%와 1년 예약·내장 금지예요"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -315,8 +275,15 @@
    "evidence": []
   },
   "bagdrop": {
-   "value": null,
-   "evidence": []
+   "value": "현관에서 캐디백을 내려 드려요",
+   "evidence": [
+    "티오프 30분전 도착하여, 현관에서 차량 트렁크를 열어주면 캐디백을 내려드립니다."
+   ],
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "mat": {
    "value": null,
@@ -410,6 +377,17 @@
    "confidence": "high",
    "source_type": "official_site",
    "checked_at": "2026-11-27"
+  },
+  "parking": {
+   "value": "주차장이 있어서 직접 주차해요",
+   "evidence": [
+    "백을 내리신 뒤, 주차장에 직접 주차 부탁드립니다."
+   ],
+   "source_url": "https://www.hanmircc.com/Club/UseInfo",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -426,8 +404,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "대전광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -555,7 +533,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -573,7 +551,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 0.5,
-  "ops": 0.36,
+  "ops": 0.43,
   "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.75

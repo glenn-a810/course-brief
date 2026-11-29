@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -45,7 +45,7 @@
   "batch6_supplement_2026_11_27": "누락 필드 보완 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0314",
@@ -256,7 +256,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -266,7 +266,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -492,52 +492,7 @@
     "checked_at": "2026-11-27",
     "source_type": "official_summary(greenfeeguide)"
    }
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소: 4일 전 17:00까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "2주후 월"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": "phone",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매주 월요일 오전 9시 일괄 오픈, 2주후 월~일요일분 접수(전화는 월요일 10시부터)"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -598,13 +553,19 @@
    "value": null
   },
   "checkin": {
-   "evidence": [],
-   "value": null,
+   "evidence": [
+    "- 티오프 30분 전까지 내장 필수"
+   ],
+   "value": "티오프 30분 전까지 도착해 주세요",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0367/"
-   }
+   },
+   "source_url": "https://www.kakao.golf/golf/289",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "evidence": [
@@ -663,18 +624,23 @@
    "evidence": []
   },
   "other": {
-   "value": null,
+   "value": "카페·라운지가 있어요",
    "evidence": [
-    "그 밖의 시설: 카페·라운지"
+    "공식 부대시설 정리: 카페·라운지"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0367/",
+   "source_url": "https://greenfeeguide.com/course/gc-0367/",
    "confidence": "medium",
-   "source_type": "official_summary(greenfeeguide)",
-   "checked_at": "2026-11-27"
+   "source_type": "greenfee_guide",
+   "checked_at": "2026-11-29"
   },
   "night": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "1,2,3부 가능"
+   ],
+   "value": "야간 라운드를 운영해요",
+   "source_url": "http://www.daegayacc.com/Info/PayInfo.aspx",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "closed_days": {
    "evidence": [],
@@ -713,8 +679,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -875,9 +841,9 @@
    "url": "https://teepickgolf.com/course/%EB%8C%80%EA%B0%80%EC%95%BCcc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T10:28:34+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
-  "course_notes": null,
+  "course_notes": "경북 고령군에 있는 대중제 9홀 골프장이에요. 최근접 IC는 고령IC이고 거리는 약 2.0km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -904,9 +870,9 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.14,
-  "facility": 0.1,
-  "briefing": 0.25,
+  "ops": 0.21,
+  "facility": 0.3,
+  "briefing": 0.5,
   "rental": 0.25
  }
 }

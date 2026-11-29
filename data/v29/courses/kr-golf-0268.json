@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,7 @@
   "checked_at": "2026-11-27",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0268",
@@ -142,7 +142,7 @@
    "text": "150,000~230,000원",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.joongwongolf.co.kr/index.asp",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -157,7 +157,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 60000,
    "weekend_min": 100000,
@@ -168,59 +168,17 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "예약일 4일 전 17시 이전까지 취소·변경 가능, 주말 당일 취소는 팀별 이용요금의 30%",
+   "value": "예약일 4일 전 17시까지 취소·변경할 수 있어요. 주말 당일 취소는 팀 이용요금 30%를 내요.",
    "source": "공개 자료",
    "url": "https://magumini.tistory.com/265",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "4주 전(28일 전) 해당 요일 인터넷 홈페이지 예약 오픈, 인터넷 회원 가입 후 예약 가능",
-  "notes": "1일 1팀만 예약 가능(2팀 이상은 별도 유선 문의)",
+  "open_cycle": "4주 전(28일 전) 해당 요일에 홈페이지에서 예약을 오픈해요. 인터넷 회원으로 가입해야 예약할 수 있어요.",
+  "notes": "하루 1팀만 예약할 수 있어요. 2팀 이상은 따로 전화로 문의해요.",
   "evidence": [
    "중원골프클럽은 예약일 4일 전 17시 이전까지 취소·변경이 가능하고, 주말 당일 취소는 팀별 이용요금의 30%예요."
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "예약일 4일 전 17시 이전까지 취소·변경 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "4주 전(28일 전) 해당 요일 인터넷 홈페이지 예약 오픈, 인터넷 회원 가입 후 예약 가능"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -337,8 +295,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -428,7 +386,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

@@ -8,14 +8,15 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
-  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조"
+  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0221",
@@ -133,7 +134,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0106/"
   },
-  "as_of": "2026-11-04",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -143,7 +144,7 @@
     "checked_at": "2026-11-04"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 110000,
    "weekend_min": 130000,
@@ -256,12 +257,12 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 주중·주말 6일 전 17:00까지 취소해야 패널티 없음\n• 10팀 이상 단체 전체 취소는 예약일 포함 30일 전까지\n• 14일 이내 팀 축소 시 1팀당 300,000원 위약금",
+   "value": "주중·주말 모두 6일 전 17시까지 취소해야 패널티가 없어요.\n• 10팀 이상 단체가 전체 취소할 때는 예약일을 포함해 30일 전까지 알려야 해요\n• 14일 안에 팀을 줄이면 1팀당 300,000원 위약금이 붙어요",
    "source": "공식 홈페이지",
    "url": "https://www.philosgc.com/Reservation/Reservation.aspx"
   },
-  "open_cycle": "주중은 라운드일 4주 전, 주말·공휴일은 3주 전 목요일 오전 9시 온라인 오픈",
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "open_cycle": "주중은 라운드일 4주 전에, 주말·공휴일은 3주 전 목요일 오전 9시에 온라인으로 오픈해요.",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "“예약취소는 주중,주말 6일전 17:00 이전까지 취소하셔야 패널티가 적용되지 않습니다.”",
    "골프장 공식 홈페이지 안내(비회원 예약 기준) · 2026.10.08 확인 ·",
@@ -271,60 +272,6 @@
   "weather_evidence": [
    "Powered by moonos I 날씨자료제공 : 기상청",
    "필로스CC 필로스 ☆ 즐겨찾기 회원가입로그인ID / PW 찾기 인터넷예약 실시간예약 예약확인 및 취소 예약 이용내역 예약 취소내역 실시간조인 클럽소개 필로스 소개 회사개요 오시는 길 코스갤러리 코스소개 동 코스 서 코스 남 코스 코스갤러리 클럽하우스 로비 레스토랑 레스토랑메뉴 프로샵 락카사우나 그늘집 단체실 이용안내 이용요금 예약안내 위약 처리규정 이용총칙 이용수칙 악천후 시 이용요금 공지&이벤트 공지사항 연단체 이벤트 요금공지 자주묻는 질문 고객의 소리 이용요금예약안내위약 처리규정이용총칙이용수칙악천후 시 이용요금 강설, 폭우, 기"
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 6,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 6,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "주중·주말 6일 전 17:00까지 취소해야 패널티 없음"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 3,
-     "weekday": "목",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 목요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "주중은 라운드일 4주 전, 주말·공휴일은 3주 전 목요일 오전 9시 온라인 오픈"
-  },
-  "weather_summary": [
-   "Powered by moonos I 날씨자료제공 : 기상청"
   ]
  },
  "ops": {
@@ -332,7 +279,7 @@
    "evidence": [
     "노캐디 가능 6건 야간 라운드 9건"
    ],
-   "value": "가능",
+   "value": "노캐디로 라운드할 수 있어요.",
    "source_url": "https://teepickgolf.com/course/필로스cc",
    "source_type": "teepick",
    "confidence": "low",
@@ -350,7 +297,7 @@
    }
   },
   "three_player": {
-   "value": "3인 가능(1인당 3만원 추가)",
+   "value": "3인 플레이도 할 수 있어요. 1인당 3만 원을 더 내요.",
    "evidence": [
     "인원수는 3, 4인 플레이 가능 합니다. Q2 : 3인 라운드 진행 시 요금 적용은 어떻게 되나요? A : 주중,주말 상관없이 가능하며 예약 그린피에서 1인당 3만원씩 추가됩니다."
    ],
@@ -393,7 +340,7 @@
     "원활한 체크인을 위해 조편성 접수 시 3팀 이상 단체는 전원 연락처와 성별 구분 필요 티오프 시간 지각으로 인한 불이익은 책임지지 않습니다.",
     "30분 전 도착"
    ],
-   "value": "30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "third_party": {
     "value": "30분 전",
     "source": "그린피가이드",
@@ -417,7 +364,7 @@
     "홀 별 정산 금액 : (해당일 이용요금 - 기본 요금) X 이용한 홀 수 / 18홀+기본요금 이용 요금 : 그린피 +카트비 기본 요금 : 2만원(락커,샤워실등 클럽하우스 시설이용에 부과되는 요금)- 필로스 방문 시 받으시는 모든 서비스 비용 및 제세공과금(락카 및 사우나 시설 이용, 백드롭, 식사 등) 기상악화 요금은 공정거래위원회 골프장이용 표준약관 기준으로 산정됩니다.",
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.philosgc.com/Facilities/ClubHouse.aspx",
    "confidence": "high",
@@ -434,7 +381,7 @@
    "evidence": [
     "9홀 2시간 이내(첫팀 기준)"
    ],
-   "value": "9홀 2시간 이내(첫팀 기준)",
+   "value": "첫 팀 기준으로 9홀 라운드를 2시간 안에 마쳐야 해요.",
    "source_url": "https://www.philosgc.com/Guide/Panelty.aspx",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -457,7 +404,7 @@
    "evidence": [
     "로비레스토랑레스토랑메뉴프로샵락카사우나그늘집단체실"
    ],
-   "value": "레스토랑 · 그늘집",
+   "value": "레스토랑과 그늘집이 있어요.",
    "source_url": "https://www.philosgc.com/Facilities/ClubHouse.aspx",
    "confidence": "medium",
    "source_type": "official_site",
@@ -469,13 +416,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0106/"
+    "사우나 있음 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0106/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -498,7 +445,7 @@
     "티샷 시 그린뒤 2번째 라이트 좌측으로 공략하는 것이 좋으며, 그린이 비교적 단단한 편이므로 그린오버하지 않도록 짧게 공략하세요.",
     "2026년 야간 라운딩 개장(2026-02-27 공지)"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "https://www.philosgc.com/Board/BoardView.aspx?post=6465&amp;cfgid=notice",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -526,7 +473,7 @@
    "evidence": [
     "사우나 있음 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.philosgc.com/Facilities/ClubHouse.aspx",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -538,7 +485,7 @@
  "rental": {
   "available": true,
   "full_set": 50000,
-  "fee_text": "50,000원 · 18홀",
+  "fee_text": "18홀 기준 50,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -551,8 +498,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -629,7 +576,7 @@
    "url": "https://teepickgolf.com/course/%ED%95%84%EB%A1%9C%EC%8A%A4cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:59+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -664,7 +611,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.36,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0
  }

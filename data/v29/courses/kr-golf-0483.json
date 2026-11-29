@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0483",
@@ -646,7 +646,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0417/",
    "none": false
   },
-  "as_of": "2026-10-05",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -660,7 +660,7 @@
     "checked_at": "2026-10-05"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 120000.0,
    "weekend_min": 150000.0,
@@ -693,38 +693,7 @@
   "open_cycle": null,
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 20%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 이용일 3일 전",
-    "주말·공휴일 4일 전까지 취소 시 위약 없어요. 이후 2일 전 10%"
-   ],
-   "penalty_text": [
-    "1일 전 20%"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -849,9 +818,13 @@
   },
   "shuttle": {
    "evidence": [
-    "군산 시외버스터미널·익산역(KTX·SRT) (출처: https://greenfeeguide.co.kr/course/gc-0417/, 2026-11-27 확인)"
+    "군산 시외버스터미널·익산역(KTX·SRT) · 택시 약 25분(터미널)·약 40분(익산역) · 택시 약 15,000원·약 40,000원"
    ],
-   "value": "군산 시외버스터미널·익산역(KTX·SRT)"
+   "value": "전용 셔틀버스 안내는 없어요. 군산 시외버스터미널에서 택시로 약 25분(약 15,000원), 익산역(KTX·SRT)에서 약 40분(약 40,000원) 걸려요",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-shuttle-bus-guide/",
+   "source_type": "greenfee_guide",
+   "confidence": "medium",
+   "checked_at": "2026-11-29"
   },
   "ev_charge": {
    "evidence": [
@@ -865,6 +838,16 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "클럽하우스 전면에 500여 대 수용 가능한 대형 주차장이 마련되어 있어요",
+   "evidence": [
+    "클럽하우스 전면에 500여 대 수용 가능한 대형 주차장이 마련되어 있습니다"
+   ],
+   "source_url": "https://www.gunsancc.net:443/main/directions",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -883,8 +866,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전북특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -945,7 +928,7 @@
    "url": "https://teepickgolf.com/course/%EA%B5%B0%EC%82%B0"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T06:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 LOVE PKG 전체 일정 오픈\n• 2027 시즌 무기명 주중 이용 25% 할인 쿠폰 판매\n• 2027년 연단체 모집\n• 폭설로 인한 임시 휴장 안내, 아모르아티제 영업시간 변경",
   "course_notes": null,
   "alert": null,

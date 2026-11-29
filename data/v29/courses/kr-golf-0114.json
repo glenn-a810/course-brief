@@ -8,14 +8,14 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0114",
@@ -125,7 +125,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0051/",
    "none": false
   },
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -135,13 +135,13 @@
     "checked_at": "2026-11-03"
    }
   ],
-  "checked_at": "2026-11-03",
+  "checked_at": "2026-11-29",
   "official_green_evidence": [],
   "official_rental": {
-   "value": 10000,
-   "raw": "1개월 사용료 : 10,000원(선납)",
-   "label": "락카대여료",
-   "url": "https://www.visionhillscc.co.kr/driving/driving03.asp",
+   "value": 70000,
+   "raw": "◎ 대여채 : 7만원",
+   "label": "대여채",
+   "url": "https://www.visionhillscc.co.kr/guide/guide02.asp",
    "source": "공식 요금표"
   },
   "official_table": {
@@ -330,29 +330,7 @@
    "Learn More > 예약 조회 및 취소 RESERVATION & CANCEL 비전힐스의 예약확인 과 취소를빠르게 확인하실수 있습니다.",
    "예약 오픈 주기: 이용 4주 전(단체팀 1개월 전)부터 예약 (https://www.visionhillscc.co.kr/guide/guide0301.asp)"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용 4주 전(단체팀 1개월 전)부터 예약해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -432,9 +410,14 @@
   },
   "dress": {
    "evidence": [
-    "Learn More > 공지사항 더보기 → 예약일자 안내 복장규정안내 2026.04.23 리무진 카트 운용안내 2025.09.27 비전힐스 연습장PAR3홀 정규홀 수준의 시설 및 잔디관리로 편안한 라운딩을 보장합니다.잘 가꾸어진 A급 코스와 함께 퍼팅 연습장 까지 있어서 기다리는 시간도 즐겁습니다."
+    "복장규정안내"
    ],
-   "value": null
+   "value": "복장 규정이 있어요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "pace": {
    "evidence": [],
@@ -543,27 +526,27 @@
  "rental": {
   "available": true,
   "full_set": 70000,
-  "fee_text": "락카 대여료 10,000원(1개월, 선납) 표기 — 클럽(골프채) 렌탈 정보가 아니에요.",
+  "fee_text": "18홀 대여채 기준 70,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0051/",
+  "source_url": "https://www.visionhillscc.co.kr/guide/guide02.asp",
   "evidence": [],
   "official": {
-   "value": 10000,
-   "raw": "1개월 사용료 : 10,000원(선납)",
-   "label": "락카대여료",
-   "url": "https://www.visionhillscc.co.kr/driving/driving03.asp",
+   "value": 70000,
+   "raw": "◎ 대여채 : 7만원",
+   "label": "대여채",
+   "url": "https://www.visionhillscc.co.kr/guide/guide02.asp",
    "source": "공식 요금표"
   },
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -633,7 +616,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -680,7 +663,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 1.0

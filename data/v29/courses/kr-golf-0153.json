@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거"
+  "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0153",
@@ -299,11 +300,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 100000.0,
    "weekend_min": 160000.0,
@@ -319,11 +320,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "골프장 이용 표준약관(표준약관 제10033호) 제6조 예약불이행 위약금 기준 적용 — 3~2일 전 10%, 1일 전 20%, 당일·No-show 30%",
+   "value": "골프장 이용 표준약관 제6조에 따라 3~2일 전 취소는 10%, 1일 전은 20%, 당일·노쇼는 30% 위약금을 내요.",
    "source": "공식 홈페이지",
    "url": "https://greenfeeguide.co.kr/guides/golf-course-cancellation-guide/"
   },
-  "open_cycle": "대중제(레이크·마운틴 코스)는 4주 전 해당일 09:00 실시간 오픈, 선착순 확정",
+  "open_cycle": "대중제 레이크·마운틴 코스는 4주 전 해당일 9시에 실시간으로 오픈하고 선착순으로 확정돼요.",
   "notes": null,
   "evidence": [
    "스파 프로샵 가든하임 인포메이션 스카이빌리지 밸리빌리지 A 밸리빌리지 B 이용가이드 이용안내 요금안내 예약안내 고객센터 공지사항 이벤트 자료실 포토갤러리 입찰정보 대표번호 : 031)880-8800 실시간 예약 메뉴 레이어 닫기 본문 내용 영역 home 이용가이드 예약안내 예약안내 이용안내 요금안내 예약안내 예약 유의 사항 안내 ▪ 예약실 운영 : 09:00 ~ 17:00 까지 | 예약 및 취소는 인터넷 또는 모바일 가능 ▪ 골프, 가든하임-객실 예약 문의 : 031.",
@@ -333,60 +334,7 @@
   "weather_evidence": [
    "스카이밸리 컨트리클럽 주요 메뉴 바로가기 컨텐트 바로가기 메뉴열기 메뉴CLOSE 주 메뉴 영역 Today 날씨 그린 스피드 전체메뉴 로그인 회원가입 스카이밸리 스카이밸리 소개 인사말 윤리헌장 및 강령 오시는길 기상정보 코스소개 코스개요 스카이 코스 밸리 코스 레이크 코스 마운틴 코스 명예의전당 클럽하우스 프론트 ·",
    "스카이밸리 컨트리클럽 주요 메뉴 바로가기 컨텐트 바로가기 메뉴열기 메뉴CLOSE 주 메뉴 영역 Today 날씨 그린 스피드 전체메뉴 로그인 회원가입 스카이밸리 스카이밸리 소개 인사말 윤리헌장 및 강령 오시는길 기상정보 코스소개 코스개요 스카이 코스 밸리 코스 레이크 코스 마운틴 코스 명예의전당 클럽하우스 프론트 ·"
-  ],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 20%"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "골프장 이용 표준약관 제6조 예약불이행 위약금 기준 적용 — 3~2일 전 10%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "골프장 이용 표준약관 제6조 예약불이행 위약금 기준 적용 — 3~2일 전 10%",
-    "1일 전 20%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "대중제(레이크·마운틴 코스)는 4주 전 해당일 09:00 실시간 오픈, 선착순 확정"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -398,8 +346,12 @@
    "value": null
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인은 내장할 수 없고, 3인으로 오면 추가금이 붙을 수 있어요",
+   "evidence": [
+    "티타임은 3인 내장 불가 하며, 3인 내장 시 추가금 발생될 수 있습니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/129",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -425,7 +377,7 @@
    "evidence": [
     "티잉 구역도 매트 없이 모두 잔디였습니다. 파3에서도 매트가 아닌 잔디 위에서 티샷할 수 있다는 점은 만족스러웠습니다"
    ],
-   "value": "매트 없음 — 화이트·레이디 티 모두 잔디 티잉구역",
+   "value": "매트는 없고 화이트·레이디 티 모두 잔디 티잉구역이에요.",
    "source_url": "https://damdam-note.tistory.com/entry/skyvalley-golf",
    "source_type": "blog",
    "confidence": "medium",
@@ -436,7 +388,7 @@
    "evidence": [
     "20분 전 프런트 등록"
    ],
-   "value": "20분 전 프런트 등록",
+   "value": "티오프 20분 전까지 프런트에 등록해야 해요.",
    "source_url": "https://www.skyvalley.co.kr/skyvalley/swp/reserve_guide",
    "confidence": "high",
    "checked_at": "2026-10-17",
@@ -450,7 +402,7 @@
     "로비 레스토랑 연회장 락커 ·",
     "락커·스파"
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "http://www.skyvalley.co.kr/skyvalley/main",
    "confidence": "low",
@@ -462,7 +414,7 @@
    "evidence": [
     "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://www.skyvalley.co.kr/skyvalley/main",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -474,7 +426,7 @@
    "evidence": [
     "클럽 입장 및 라운드 시 삼가하셔야 할 복장을 알려드립니다."
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "source_url": "https://www.skyvalley.co.kr/skyvalley/swp/use_guide",
    "confidence": "medium",
    "source_type": "official_site",
@@ -485,7 +437,7 @@
    "evidence": [
     "앞 팀과 1홀 이상 벌어짐·지나친 지연 → 경고·예약 정지·입장 정지 (3개월 정지)"
    ],
-   "value": "앞 팀과 1홀 이상 벌어짐·지나친 지연 → 경고·예약 정지·입장 정지 (3개월 정지)",
+   "value": "앞 팀과 1홀 이상 벌어지거나 지나치게 지연하면 경고와 3개월 예약·입장 정지가 돼요.",
    "source_url": "https://www.skyvalley.co.kr/skyvalley/swp/reserve_guide",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -508,7 +460,7 @@
     "스카이밸리 컨트리클럽 주요 메뉴 바로가기 컨텐트 바로가기 메뉴열기 메뉴CLOSE 주 메뉴 영역 Today 날씨 그린 스피드 전체메뉴 로그인 회원가입 스카이밸리 스카이밸리 소개 인사말 윤리헌장 및 강령 오시는길 기상정보 코스소개 코스개요 스카이 코스 밸리 코스 레이크 코스 마운틴 코스 명예의전당 클럽하우스 프론트 ·",
     "레스토랑 (현재 페이지)"
    ],
-   "value": "레스토랑",
+   "value": "레스토랑이 있어요.",
    "source_url": "https://www.skyvalley.co.kr/skyvalley/swp/restaurant",
    "confidence": "low",
    "source_type": "official_site",
@@ -520,17 +472,17 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0136/"
+    "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0136/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
-   "value": "가든하임 · 숙박동",
+   "value": "가든하임과 숙박동을 운영해요.",
    "evidence": [
     "가든하임 · 숙박동"
    ],
@@ -542,14 +494,15 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "other": {
-   "value": null,
+   "value": "주차 발렛 파킹이 있어요",
    "evidence": [
-    "그 밖의 시설: 프로샵"
+    "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0136/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
-   "value_from": "final_pass_2026-11-27(greenfeeguide)"
+   "value_from": "final_pass_2026-11-27(greenfeeguide)",
+   "checked_at": "2026-11-29"
   },
   "night": {
    "evidence": [],
@@ -573,7 +526,7 @@
    "evidence": [
     "사우나 있음 · 주차 발렛 파킹 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.skyvalley.co.kr/skyvalley/main",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -582,7 +535,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "parking": {
-   "value": "컨시어즈&발렛",
+   "value": "컨시어즈와 발렛 주차를 해요.",
    "evidence": [
     "컨시어즈&발렛"
    ],
@@ -610,8 +563,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -674,7 +627,7 @@
    "url": "https://teepickgolf.com/course/%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B0%B8%EB%A6%ACcc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:54+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -713,8 +666,8 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 0.0,
-  "ops": 0.43,
-  "facility": 0.2,
+  "ops": 0.5,
+  "facility": 0.4,
   "briefing": 0.25,
   "rental": 0.25
  }

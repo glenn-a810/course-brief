@@ -22,14 +22,14 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
   "v29_patch": "v2.8 2차 재검증 N-01~N-11 반영(폐업·개칭·이름·주소·코드)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0050",
@@ -151,7 +151,7 @@
    "none": false,
    "note": "야간 캐디피 주간·야간 모두 150,000원 (평일·주말)"
   },
-  "as_of": "2026-10-05",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0156/",
   "note": null,
   "sources": [
@@ -161,7 +161,7 @@
     "checked_at": "2026-10-05"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "경기 4일 전 12:00까지 취소할 수 있고, 이후 취소·노쇼 시 위약금은 평일 200,000원·주말 300,000원이에요",
@@ -170,27 +170,7 @@
   "evidence": [
    "https://www.bscc.co.kr/reservation/guide"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "12:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "12:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "경기 4일 전 12:00까지 취소할 수 있고"
-   ],
-   "penalty_text": []
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -198,12 +178,26 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "2인 플레이는 안 돼요",
+   "evidence": [
+    "■ 2인플레이 불가 안내"
+   ],
+   "source_url": "https://www.kakao.golf/golf/284",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "1·2부는 3인 이상 라운드가 가능하고, 3부는 4인이 필수라 3인일 때 7만 원이 더 붙어요",
+   "evidence": [
+    "- 1,2부 3인이상 라운딩 가능"
+   ],
+   "source_url": "https://www.kakao.golf/golf/284",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": null,
@@ -317,8 +311,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -399,7 +393,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -417,7 +411,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.43,
   "facility": 0.3,
   "briefing": 0.25,
   "rental": 1.0

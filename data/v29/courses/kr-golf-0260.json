@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -32,7 +32,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0260",
@@ -153,7 +153,7 @@
    "text": "1·2부 150,000원/팀, 3부 노캐디(무료)·새싹캐디 100,000원·실버캐디 120,000원·하우스캐디 150,000원",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.royalforet.com/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -168,7 +168,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 59000,
@@ -179,68 +179,27 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "주중 3일 전, 주말·공휴일 4일 전까지 위약 없이 취소(이후 시점별 위약금)",
+   "value": "주중 3일 전, 주말·공휴일 4일 전까지 취소하면 위약금이 없어요. 그 뒤에는 시점별로 위약금이 붙어요.",
    "source": "알데이골프(운영사) 예약 안내",
    "url": "https://www.alldaygolf.co.kr/",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "평일·휴일 모두 31일 전 오픈(올데이 통합 예약안내 표기)",
-  "notes": "할인공시가는 1팀 4인 조건, 3인은 4인 요금, 2인 플레이 불가",
+  "open_cycle": "평일·휴일 모두 31일 전에 오픈해요.",
+  "notes": "할인 요금은 한 팀 4인이 조건이고, 3인은 4인 요금을 내요. 2인 플레이는 안 돼요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중 3일 전",
-    "주말·공휴일 4일 전까지 위약 없이 취소"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 31,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "31일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "평일·휴일 모두 31일 전 오픈(올데이 통합 예약안내 표기)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "value": "가능(3부 노캐디)",
+   "value": "3부는 노캐디로 라운드할 수 있어요.",
    "evidence": []
   },
   "two_player": {
-   "value": "불가",
+   "value": "2인 플레이는 할 수 없어요.",
    "evidence": []
   },
   "three_player": {
-   "value": "가능(4인 요금)",
+   "value": "3인 플레이도 할 수 있어요. 4인 요금을 내요.",
    "evidence": []
   },
   "five_player": {
@@ -264,7 +223,7 @@
    "evidence": []
   },
   "mat": {
-   "value": "일부 매트 티박스",
+   "value": "일부 홀에 매트 티박스가 있어요.",
    "evidence": [
     "아쉬운 점 그린 관리와 배수 구간의 잔디, 매트 티박스, 라운드 중 코스 작업이 반복적으로 지적되는 부분."
    ],
@@ -321,11 +280,11 @@
    "evidence": []
   },
   "other": {
-   "value": "올데이 그룹 통합 예약",
+   "value": "올데이 그룹 통합 예약을 해요.",
    "evidence": []
   },
   "night": {
-   "value": "3부 노캐디 운영(3부는 노캐디/새싹캐디 선택)",
+   "value": "3부는 노캐디로 운영해요. 새싹캐디를 고를 수도 있어요.",
    "evidence": []
   },
   "closed_days": {
@@ -352,8 +311,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -439,7 +398,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0177",
@@ -371,7 +371,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0022/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -381,7 +381,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -396,48 +396,17 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "입장 후 경기 전 임의 취소 시 기본요금과 그린피 50% 징수, 경기 개시 후 중단·취소 시 그린피 100% 징수",
+   "value": "입장한 뒤 경기 전에 임의로 취소하면 기본요금과 그린피 50%를 내요. 경기를 시작한 뒤 중단·취소하면 그린피 100%를 내요.",
    "source": "공식 홈페이지",
    "url": "https://www.asianacc.co.kr/about_us/information2.asp",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "[회원 예약 기준] 정회원은 희망일 기준 6주 전 금요일 09:00, 주중회원은 5주 전 화요일부터 평일 티타임 신청",
+  "open_cycle": "회원 기준으로 정회원은 희망일 6주 전 금요일 9시, 주중회원은 5주 전 화요일부터 평일 티타임을 신청해요.",
   "notes": null,
   "evidence": [
    "정회원은 희망일 기준 6주 전 금요일 오전 9시부터 예약할 수 있으며, 주중회원은 5주 전 화요일부터 평일 티타임을 신청할 수 있습니다. (https://blog.naver.com/happy_hhk_/224399379833)"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 6,
-     "weekday": "금",
-     "time": "09:00",
-     "member": "정회원",
-     "text": "6주 전 금요일"
-    },
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": "화",
-     "time": null,
-     "member": "주중회원",
-     "text": "5주 전 화요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "[회원 예약 기준] 정회원은 희망일 기준 6주 전 금요일 09:00, 주중회원은 5주 전 화요일부터 평일 티타임 신청"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -457,7 +426,7 @@
    "evidence": []
   },
   "marshal_caddie": {
-   "value": "경기보조원(캐디)이 카트 운전, 진행 안내원 운영",
+   "value": "경기보조원이 카트를 운전하고 진행 안내원을 운영해요.",
    "evidence": [
     "골프카트는 경기보조원만이 운전할 수 있으며, 이용자는 어떠한 사유로도 골프카트를 운전해서는 아니된다."
    ],
@@ -471,7 +440,7 @@
    "evidence": [
     "리무진카트"
    ],
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "source_url": "https://www.asianacc.co.kr/about_us/fee.asp",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -507,7 +476,7 @@
    "evidence": [
     "하절기 라운드 복장 안내"
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "source_url": "https://www.asianacc.co.kr/about_us/news.asp?code=01",
    "confidence": "medium",
    "source_type": "official_site",
@@ -518,7 +487,7 @@
    "evidence": [
     "경기 능력이 현저히 부족하여 타인의 경기에 큰 방해가 된다고 객관적으로 판단될 때. (앞 팀과 1홀 이상 진행이 되지 않을때 벌점 20점 부과)"
    ],
-   "value": "앞 팀과 1홀 이상 진행이 되지 않으면 벌점 20점 부과(진행 지연 제재)",
+   "value": "앞 팀과 1홀 이상 차이가 나면 벌점 20점이 부과돼요.",
    "source_url": "https://www.asianacc.co.kr/about_us/information2.asp",
    "source_type": "official_site",
    "confidence": "medium",
@@ -526,7 +495,7 @@
    "checked_at": "2026-11-27"
   },
   "cart_limousine": {
-   "value": "리무진카트",
+   "value": "리무진 카트를 운영해요.",
    "evidence": [
     "리무진카트"
    ],
@@ -606,8 +575,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -676,7 +645,7 @@
    "url": "https://teepickgolf.com/course/%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "동절기 휴장 안내를 게시했어요 — 휴장 기간은 공지 본문에서 확인해 주세요",
   "course_notes": null,
   "alert": null,

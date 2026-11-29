@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거"
+  "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0208",
@@ -135,11 +136,11 @@
    "url": "https://www.onetheclub.com/reservation/golf",
    "none": false
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 150000,
@@ -159,66 +160,25 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "평일은 2일 전~이용일 당일, 주말·공휴일은 3일 전~이용일 당일 취소 시 예약금 환불 불가(위약금은 예약보증금에서 차감)",
+   "value": "평일은 2일 전부터 이용일 당일까지, 주말·공휴일은 3일 전부터 당일까지 취소하면 예약금을 돌려받지 못해요. 위약금은 예약보증금에서 빼요.",
    "source": "공식 홈페이지",
    "url": "https://www.onetheclub.com/reservation/golfPartner"
   },
-  "open_cycle": "예약일 기준 4주전 월요일 오전 9시부터 선착순 예약(원더클럽 통합회원)",
+  "open_cycle": "예약일 4주 전 월요일 오전 9시부터 선착순으로 예약해요. 원더클럽 통합회원 기준이에요.",
   "notes": null,
   "evidence": [
    "예 아니오 확인 Close 예약안내 확인 Close 예약안내 확인 Close 예약안내 확인 Close 알펜시아CC 예약안내 확인 Close 위약기간으로 예약취소 시 위약금이 발생합니다.",
    "위약금은 예약보증금에서 차감되며, 보유한 예약보증금이 500,000 원 이하인 경우 회원제 골프장 예약이 제한됩니다.",
    "※ 평일 : 2일전~이용일 당일, 주말 및 공휴일: 3일전~이용일 당일 취소 시 예약금은 환불되지 않습니다."
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 2
-    },
-    "weekend": {
-     "days_before": 3
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일은 2일 전~이용일 당일",
-    "주말·공휴일은 3일 전~이용일 당일 취소 시 예약금 환불 불가"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "예약일 기준 4주전 월요일 오전 9시부터 선착순 예약(원더클럽 통합회원)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "일몰까지 라운드를 진행하고, 이용한 홀 수만큼 요금을 지불하는 예약 예약자 핸드폰 - - 예약인원 셀프라운드(노캐디) 셀프타임 예약 시 안내사항 운전면허 소지자 1인 이상 동반 시 셀프라운드 가능(미성년자/학생선수 등 4인 셀프라운드 불가) 플레이어 개인별 핸디 23이하 시 셀프라운드 가능(단, 경기 진행에 협조 시 셀프라운드 가능) 노캐디 타임은 셀프라운드만 가능(노캐디팀 예약 후 캐디동반으로 변경 불가) 선불결제금액 인증번호 ← 화면에 보이는 인증번호 두 자리를 그대로 입력하세요."
    ],
-   "value": "선택 가능",
+   "value": "노캐디를 선택할 수 있어요.",
    "sources_alt": [
     {
      "value": "셀프(노캐디) 라운드 운영",
@@ -248,7 +208,7 @@
    "value": null
   },
   "three_player": {
-   "value": "가능",
+   "value": "3인 플레이도 할 수 있어요.",
    "evidence": [
     "2인 내장시 2인 요금, 3인 내장시 3인 요금, 4인 내장시 4인 요금 정산이 가능한 티타임입니다."
    ],
@@ -272,7 +232,7 @@
     "클럽72 [클럽72] 하늘코스 리무진카트 운영 통합 안성 크리스밸리CC 예약서비스 신규 오픈!",
     "※ 9홀/18홀 수동 카트로 운영되며, 카트비는 무료입니다."
    ],
-   "value": "수동카트",
+   "value": "수동 카트를 운영해요.",
    "source_url": "https://www.onetheclub.com/reservation/golf?sel=J5A",
    "confidence": "low",
    "source_type": "official_site",
@@ -291,7 +251,7 @@
    "evidence": [
     "티박스가 매트라는 점, 홀 사이 나무로 OB가 잦다는 점이 아쉬운 부분으로 꼽혀요."
    ],
-   "value": "티박스 매트 운영(이용 후기 기준)",
+   "value": "티박스를 매트로 운영해요.",
    "source_url": "https://teepickgolf.com/course/파주cc",
    "source_type": "teepick_review",
    "confidence": "low",
@@ -310,7 +270,7 @@
    "evidence": [
     "2021년에는 진입로 조경과 포토존 광장, 사우나 개선 같은 손질로 '명품 퍼블릭'이라는 소개를 받았습니다."
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://teepickgolf.com/course/파주cc",
    "source_type": "teepick",
    "confidence": "low",
@@ -325,7 +285,7 @@
    "evidence": [
     "지나친 지연·도박성 내기·경기 능력 부족·진행 비협조 → 퇴장·예약 정지·입장 정지 (영구 정지)"
    ],
-   "value": "지나친 지연·도박성 내기·경기 능력 부족·진행 비협조 → 퇴장·예약 정지·입장 정지 (영구 정지)",
+   "value": "지나친 지연이나 도박성 내기, 경기 능력 부족, 진행 비협조가 있으면 퇴장되고 예약·입장이 영구 정지돼요.",
    "source_url": "https://www.onetheclub.com/paju/penalty_clause",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -340,7 +300,7 @@
     "제목[클럽72] 하늘코스 X 연습장 패키지 이용안내 2025-03-27 06:03:02 Ⓒ 2023 ONETHECLUB.",
     "제목 [클럽72] 하늘코스 X 연습장 패키지 이용안내"
    ],
-   "value": "운영",
+   "value": "연습장을 운영해요.",
    "source_url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=5006",
    "confidence": "low",
    "source_type": "official_site",
@@ -364,7 +324,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "가능(객실 운영)",
+   "value": "객실을 운영해요.",
    "evidence": [
     "떼제베 1박2일 패키지예약"
    ],
@@ -409,7 +369,7 @@
    "evidence": [
     "프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.onetheclub.com/paju/facil_proshop",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -434,8 +394,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -498,7 +458,7 @@
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%A3%BCcc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:58+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

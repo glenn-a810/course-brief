@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0229",
@@ -377,7 +377,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0043/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -387,7 +387,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": 200000,
@@ -677,11 +677,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월 예약 제한\n• 예약 변경: 이용일 3일 전까지",
+   "value": "취소하면 5일 전 1개월, 4일 전 2개월, 3일 전 3개월, 2일 전 5개월, 당일 취소·노쇼는 6개월 예약 제한이에요.\n• 예약 변경은 이용일 3일 전까지 할 수 있어요",
    "source": "공식 홈페이지",
    "url": "https://www.sangnokresort.co.kr/M150201"
   },
-  "open_cycle": "추첨제 — 주중은 5주 전·주말은 4주 전 월요일 09:00~목요일 17:00 신청, 금요일 10:00 추첨",
+  "open_cycle": "추첨제예요. 주중은 5주 전, 주말은 4주 전 월요일 9시부터 목요일 17시까지 신청하고 금요일 10시에 추첨해요.",
   "notes": null,
   "evidence": [
    "당일 취소 및 No Show 시 6개월 예약불가 1일 전 취소 시 : 3개월 예약불가 2일 전 취소 시 : 1개월 예약불가 객실 이용요금 구분 형태 온돌/패밀리(2인) 트윈(2인) 디럭스트윈(2인) 퀸트윈(2인) 스위트(5인) 성수기(7월 25일 ~ 8월 16일) 일반 190,000원 190,000원 190,000원 190,000원 340,000원 회원 95,000원 95,000원 95,000원 95,000원 170,000원 비수기(성수기 외 기간) 일반 172,000원 172,000원 172,000원 172,000원 320,000",
@@ -693,100 +693,6 @@
   "weather_evidence": [
    "특별한 경우(천재지변, 불가항력, 예측하지 못한 기상변화, 사업자의 경영사정, 영업정책 등)에는 일정기간 휴장할 수 있다.",
    "단, 이용 중 기상변화 및 놀이공원시설의 이용이 불가하다고 인정되는 사유가 발생한 경우 놀이공원은 여러 상황을 고려하여 환불 및 티켓교체 등의 조치를 할 수 있다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 3
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 5,
-     "suspend_days": null,
-     "text": "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월…"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월…"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월…"
-    },
-    {
-     "day": null,
-     "from_days": 5,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월…"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "예약 변경: 이용일 3일 전까지"
-   ],
-   "penalty_text": [
-    "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월 예약 제한",
-    "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월 예약 제한",
-    "취소 위약: 5일 전 1개월 · 4일 전 2개월 · 3일 전 3개월 · 2일 전 5개월 · 당일 취소·No-Show 6개월 예약 제한"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "5주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "4주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "추첨제 — 주중은 5주 전·주말은 4주 전 월요일 09:00~목요일 17:00 신청, 금요일 10:00 추첨"
-  },
-  "weather_summary": [
-   "특별한 경우(천재지변, 불가항력, 예측하지 못한 기상변화, 사업자의 경영사정, 영업정책 등)에는 일정기간 휴장할 수 있어요.",
-   "단, 이용 중 기상변화 및 놀이공원시설의 이용이 불가하다고 인정되는 사유가 발생한 경우 놀이공원은 여러 상황을 고려하여 환불 및 티켓교체 등의 조치를 할 수 있어요."
   ]
  },
  "ops": {
@@ -841,7 +747,7 @@
     "락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금 3.",
     "락카룸은 고객께서 편리하게 이용할 수 있도록 최첨단 전자도어를 갖추었고, 파우더룸과 샤워실은 효율적이면서도 고급스러운 공간으로 만들었습니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.sangnokresort.co.kr/M040301",
    "confidence": "medium",
@@ -869,7 +775,7 @@
    "evidence": [
     "골프연습장"
    ],
-   "value": "운영",
+   "value": "연습장을 운영해요.",
    "source_url": "https://www.sangnokresort.co.kr/M040301",
    "confidence": "low",
    "source_type": "official_site",
@@ -887,7 +793,7 @@
     "시설정보 컨벤션센터 대식당 좌석 : 272석, 위치 : 컨벤션센터 1층 호텔 한식당(소담) 좌석 : 150석, 위치 : 호텔별관 1층, 영업시간 : 오전 07:00 ~ 오후 21:00 공원 대식당 좌석 : 400석, 위치 : 공원단지내 1층 커피숍 위치 : 호텔본관 1층.",
     "그늘집은 라운드 중 잠깐의 휴식을 위해 커피, 음료, 간단한 간식류가 마련되어 있습니다. 보다 좋은 라운드가 될 수 있도록 준비하겠습니다."
    ],
-   "value": "그늘집",
+   "value": "그늘집이 있어요.",
    "source_url": "https://www.sangnokresort.co.kr/M040301",
    "confidence": "low",
    "source_type": "official_site",
@@ -903,7 +809,7 @@
    "evidence": []
   },
   "lodging": {
-   "value": "가능(객실 운영)",
+   "value": "객실을 운영해요.",
    "evidence": [
     "객실요금은 홈페이지에 별도 공지한다."
    ],
@@ -934,7 +840,7 @@
     "상록골프장의 정기 휴장일은 설, 추석 명절 당일로 한다."
    ],
    "third_party": null,
-   "value": "상록골프장의 정기 휴장일은 설, 추석 명절 당일로 해요",
+   "value": "설·추석 명절 당일이 휴장일이에요.",
    "source_url": "https://www.sangnokresort.co.kr/M150201",
    "confidence": "medium",
    "source_type": "official_site",
@@ -954,7 +860,7 @@
    "evidence": [
     "프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.sangnokresort.co.kr/M050301",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -979,8 +885,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -1043,7 +949,7 @@
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%84%B1%EC%83%81%EB%A1%9D"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "카트 포함 상품은 4인 필수예요(3인 내장 시 카트 별도)\n• 과도한 문신은 락카·샤워실 이용이 제한돼요",
   "course_notes": null,
   "alert": null,

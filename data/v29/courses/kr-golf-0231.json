@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -67,7 +67,7 @@
   "batch4_supplement_2026_11_27": "누락 필드 보완 배치4(충청권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0231",
@@ -184,7 +184,7 @@
    "text": "18홀 150,000원, 3부 170,000원(오늘골프) / 공개 요금정보는 140,000원, 15시 이후 160,000원",
    "none": false
   },
-  "as_of": "2026-11-26 (공식 요금 안내 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.daehocc.co.kr/",
   "note": null,
   "sources": [
@@ -194,7 +194,7 @@
     "checked_at": "2026-11-26 (공식 요금 안내 확인)"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 60000,
    "weekend_min": 110000,
@@ -204,76 +204,13 @@
   }
  },
  "cancel": {
-  "cancel_policy": "• 주말·공휴일 4일 전·평일 3일 전까지 취소 시 예약금 전액 환불\n• 이후(팀별 이용요금 기준): 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-  "open_cycle": "예약기간 이용 예정일 5주 전 09:00 ~ 티오프 3시간 전까지",
+  "cancel_policy": "주말·공휴일 4일 전과 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요.\n• 그 뒤에는 팀 이용요금 기준으로 주말 3~2일 전과 평일 2일 전 10%, 1일 전 20%, 당일·노쇼 30%를 내요",
+  "open_cycle": "이용예정일 5주 전 9시부터 티오프 3시간 전까지 예약할 수 있어요.",
   "notes": null,
   "evidence": [
    "https://www.daehocc.co.kr/pagesite/use/penalty.asp"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": "weekday",
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후 : 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후 : 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일 4일 전·평일 3일 전까지 취소 시 예약금 전액 환불",
-    "주말·공휴일 4일 전·평일 3일 전까지 취소 시 예약금 전액 환불"
-   ],
-   "penalty_text": [
-    "이후 : 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%",
-    "이후 : 주말 3~2일 전·평일 2일 전 10% · 1일 전 20% · 당일·노쇼 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "5주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약기간 이용 예정일 5주 전 09:00 ~ 티오프 3시간 전까지"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -281,7 +218,7 @@
    "evidence": []
   },
   "two_player": {
-   "value": "조건부 가능(시기에 따라 2인 라운드 운영, 3인 가능)",
+   "value": "시기에 따라 2인 라운드를 운영해요. 3인도 가능해요.",
    "evidence": [
     "3인 플레이가 가능하고 시기에 따라 2인·3부 라운드도 운영해 소규모 팀에게 편리합니다."
    ],
@@ -292,7 +229,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "3인 이상 내장 가능, 5인 플레이는 예약실 문의",
+   "value": "3인 이상 내장할 수 있고, 5인 플레이는 예약실에 문의해요.",
    "evidence": [
     "https://www.daehocc.co.kr/GolfRes/onepage/real_reservation.asp"
    ]
@@ -306,7 +243,7 @@
    "evidence": []
   },
   "cart_type": {
-   "value": "캐디 이외의 골프카트 운전 삼가",
+   "value": "캐디가 아닌 사람은 골프카트를 운전하지 않는 것이 좋아요.",
    "evidence": [
     "캐디 이외의 골프카트 운전 삼가"
    ],
@@ -332,7 +269,7 @@
    "evidence": []
   },
   "locker": {
-   "value": "락커룸 운영(사우나 병설)",
+   "value": "락카룸을 운영하고 사우나도 함께 있어요.",
    "evidence": [
     "사우나: 사우나 있음 락카(사우나)"
    ],
@@ -343,7 +280,7 @@
    "checked_at": "2026-11-27"
   },
   "sauna": {
-   "value": "운영 · 락카(사우나)",
+   "value": "락카와 사우나를 운영해요.",
    "evidence": [
     "사우나 사우나 있음 락카(사우나)"
    ],
@@ -357,7 +294,7 @@
    "evidence": []
   },
   "pace": {
-   "value": "18홀 4시간 이내",
+   "value": "18홀 라운드를 4시간 안에 마쳐야 해요.",
    "evidence": [
     "진행/경기시간 18홀 4시간 이내"
    ],
@@ -377,7 +314,7 @@
    "evidence": []
   },
   "food": {
-   "value": "대식당 운영",
+   "value": "대식당을 운영해요.",
    "evidence": [
     "https://www.daehocc.co.kr/pagesite/reservation/guide.asp"
    ]
@@ -387,13 +324,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": "락커·샤워실 운영",
+   "value": "락카와 샤워실을 운영해요.",
    "evidence": [
     "https://www.daehocc.co.kr/pagesite/reservation/guide.asp"
    ]
   },
   "lodging": {
-   "value": "루시다호텔",
+   "value": "루시다호텔에서 묵을 수 있어요.",
    "evidence": [
     "숙박 루시다호텔"
    ],
@@ -403,13 +340,13 @@
    "checked_at": "2026-11-27"
   },
   "other": {
-   "value": "세미나룸",
+   "value": "세미나룸이 있어요.",
    "evidence": [
     "https://www.daehocc.co.kr/pagesite/reservation/guide.asp"
    ]
   },
   "night": {
-   "value": "3부(야간) 운영 — 캐디피 3부 170,000원",
+   "value": "3부 야간 라운드를 운영해요. 3부 캐디피는 170,000원이에요.",
    "evidence": []
   },
   "closed_days": {
@@ -436,8 +373,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -520,7 +457,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

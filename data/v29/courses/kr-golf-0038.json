@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0038",
@@ -128,7 +128,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0479/"
   },
   "caddie": null,
-  "as_of": "2026-10-05",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -142,7 +142,7 @@
     "checked_at": "2026-10-05"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 100000.0,
    "weekend_min": 141000.0,
@@ -179,34 +179,19 @@
    "함평 엘리체 컨트리클럽 로그인 회원가입 CEO 인사말 클럽소개 골프장개요 코스개요 찾아오시는길 예약하기 예약확인/취소 회원서비스 이용안내 이용요금 예약안내 Local Rule 골프텔 이용안내 회원약관 코스공략법 클럽하우스 소개 클럽하우스 메뉴 공지사항 조인예약 골프자료실 분실물센터 포토갤러리 회원정보변경 이용내역 이용안내 이용안내 이용요금 예약안내 Local Rule 골프텔 이용안내 회원약관 골프장이용 표준약관 > 이용안내 > 이용안내 이러한 기회를 함평엘리체컨트리클럽이 선도해 나갈 것이며, 페어웨이를 따라 반짝거리며 흐르고 있는 ",
    "1일전 예약취소 (출처: https://www.hpelichecc.co.kr/hampyeong/html/guide/guide03.asp, 2026-11-27 확인)"
   ],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "예약 희망일 4주 전에 예약해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "■노캐디 안내"
+   ],
+   "value": "노캐디 라운드를 운영해요",
+   "source_url": "https://www.kakao.golf/golf/320",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "evidence": [
@@ -223,8 +208,15 @@
    }
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인은 4인 요금으로 내장해요",
+   "evidence": [
+    "- '4인 필수' 상품은 3인 내장 시에도 '4인 요금'이 적용됩니다."
+   ],
+   "source_url": "https://www.kakao.golf/golf/320",
+   "source_type": "public_info(kakao_golf)",
+   "confidence": "high",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": "5인 플레이는 2캐디·2카트 원칙, 예약실 사전 문의",
@@ -361,8 +353,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -401,8 +393,14 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.hpelichecc.co.kr/hampyeong/html/info/info02.asp",
+   "items": [
+    {
+     "title": "26년12월그린피",
+     "date": "2026-11-12",
+     "url": "https://www.hpelichecc.co.kr/hampyeong/html/info/info02_view.asp?b_idx=220"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -412,8 +410,8 @@
    "url": "https://teepickgolf.com/course/%ED%95%A8%ED%8F%89%EC%97%98%EB%A6%AC%EC%B2%B4cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 모든 티타임이 회원가입 기준 금액(미가입 시 비회원 요금)\n• 4인 필수 상품은 3인 내장 시에도 4인 요금\n• 노캐디팀 카트 세팅비 1만원",
+  "collected_at": "2026-11-29T10:35:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2026년 12월 그린피를 안내했어요(2026-11-12 공지)\n• 모든 티타임이 회원가입 기준 금액이고, 4인 필수 상품은 3인 내장 시에도 4인 요금이에요\n• 노캐디팀은 카트 세팅비 1만 원이 붙어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -452,9 +450,9 @@
   "basic": 1.0,
   "course": 0.2,
   "fee": 0.75,
-  "ops": 0.07,
+  "ops": 0.21,
   "facility": 0.3,
-  "briefing": 0.25,
+  "briefing": 0.5,
   "rental": 1.0
  }
 }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,7 @@
   "user_supplement_batch6_2026_11_27": "2차(일반 사용자 자료) 배치6(대구·경북) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0341",
@@ -258,7 +258,7 @@
    "url": "https://www.sevenvalley.co.kr/guide/fee",
    "none": false
   },
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -267,7 +267,7 @@
     "url": "https://www.sevenvalley.co.kr/guide/fee"
    }
   ],
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -307,46 +307,6 @@
   "browser_official": {
    "cancel": "패널티 산정은 입장료+카트비 합계 기준, 17시까지만 취소 가능(17시 이후는 익일분리). 당일 취소·노쇼 30%(주중 246,000/주말 306,000), 1일 전 20%(164,000/204,000), 2일 전 10%(82,000/102,000), 3~4일 전 정상 취소. 2024-12-01 적용",
    "group": "단체(3팀 이상) 전체 취소는 30일 전까지, 팀 수 조정은 14일 전까지"
-  },
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전: 20%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "2일 전: 10%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "3~4일 전: 정상 취소예요"
-   ],
-   "penalty_text": [
-    "1일 전: 20%",
-    "2일 전: 10%"
-   ]
   }
  },
  "ops": {
@@ -387,8 +347,14 @@
    "value": null
   },
   "checkin": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "- 티오프 40분전 까지"
+   ],
+   "value": "티오프 40분 전까지 도착해 주세요",
+   "source_url": "https://www.kakao.golf/golf/258",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-11-29"
   },
   "locker": {
    "evidence": [],
@@ -485,8 +451,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -557,9 +523,9 @@
    "url": "https://teepickgolf.com/course/%EC%84%B8%EB%B8%90%EB%B0%B8%EB%A6%AC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "월 3회 이상 취소 시 2개월 예약정지, 재발 시 영구정지\n• 내장객 전원 홈페이지 회원가입 필수(미가입 시 비회원 그린피 주중 16만·주말 20만원)\n• 티오프 40분 전 내장, 15분 전 카트 탑승",
-  "course_notes": null,
+  "course_notes": "경북 칠곡군에 있는 대중제 18홀 골프장이에요. 최근접 IC는 왜관IC이고 거리는 약 5.3km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -596,9 +562,9 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.0,
+  "ops": 0.07,
   "facility": 0.1,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  }
 }

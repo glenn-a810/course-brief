@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -77,7 +77,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0343",
@@ -178,7 +178,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0369/",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "요금표상 팀당 카트비·캐디피 합계 220,000원",
   "sources": [
@@ -192,7 +192,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -242,25 +242,6 @@
   "browser_official": {
    "cancel": "기상 임의취소: 경기 전 정상요금 50% 환불, 1~9홀 (이용요금-시설이용료-제세공과금)×25% 환불, 10~18홀 환불 없음. 캐디피 경기 전 미징수·1~9홀 70,000·10~18홀 140,000",
    "refund_unit": "팀 단위로만 취소·환불 가능, 팀원 일부 취소 불가"
-  },
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소: 평일 3일 전·주말 4일 전까지",
-    "취소: 평일 3일 전·주말 4일 전까지"
-   ],
-   "penalty_text": []
   }
  },
  "ops": {
@@ -333,11 +314,11 @@
   },
   "sauna": {
    "evidence": [
-    "사우나: 사우나 있음락커룸&사우나"
+    "그린피가이드 시설 표기: sauna"
    ],
-   "value": null,
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0369/",
-   "source_type": "public_info(greenfeeguide)",
+   "value": "사우나를 운영해요",
+   "source_url": "https://greenfeeguide.com/course/gc-0369/",
+   "source_type": "greenfee_guide",
    "confidence": "medium",
    "value_from": "final_pass_2026-11-27(greenfeeguide)"
   },
@@ -454,8 +435,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -532,9 +513,9 @@
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EB%AF%B8%ED%9E%90%EC%8A%A4CC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T22:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "남코스 그늘집 화장실 환경개선 공사를 해요\n• 남코스 스타트하우스 운영을 중단해요\n• 캐디피가 인상됐어요\n• 2027년 1부 신규 단체팀을 모집해요",
-  "course_notes": null,
+  "course_notes": "경북 칠곡군에 있는 회원제 36홀 골프장이에요. 최근접 IC는 왜관IC이고 거리는 약 3.1km예요.",
   "alert": null,
   "unconfirmed": [],
   "sources": [
@@ -566,9 +547,9 @@
   "basic": 0.89,
   "course": 0.2,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.36,
   "facility": 0.2,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  }
 }

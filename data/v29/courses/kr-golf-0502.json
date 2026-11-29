@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0502",
@@ -109,7 +109,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -123,7 +123,7 @@
    "url": "https://golf.jjss.or.kr/reservation_guide.jsp",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -156,49 +156,6 @@
   "cancel": {
    "value": "1일 전 취소 1개월, 예약자 불참 2개월, 당일 취소 4개월, 무단 불참 6개월, 명의도용 1년 예약정지",
    "evidence": []
-  },
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "1일 전 취소 1개월"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "1일 전 취소 1개월"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당 주 2~3주 전(14~21일 전): 평일은 월요일 10:00부터 2주치(10일), 주말은 월요일 11:00부터 2주치(4일) 물량 예약"
   }
  },
  "ops": {
@@ -338,8 +295,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전북특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -400,7 +357,7 @@
    "url": "https://teepickgolf.com/course/%EC%A0%84%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B3%A8%ED%94%84%EC%9E%A5"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T06:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": "동절기(12월~2027년 2월) 운영시간 안내 게시\n• 그린 백핀 깃발 색상 변경\n• 페어웨이 배토 작업 일정, 인라인마라톤 개최에 따른 운영 조정",
   "course_notes": null,

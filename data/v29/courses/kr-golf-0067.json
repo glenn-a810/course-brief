@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0067",
@@ -129,7 +129,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.incheongrand.cc/pagesite/use/charge.asp"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "표시 값은 공식 요금표의 시간대별 최저가예요(주중 3부 13만·주말 일요일 3부 12만). 1부 기준으로는 주중 13만·주말 22만부터 시작해요.",
   "sources": [
@@ -150,7 +150,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 140000.0,
    "weekend_min": 199000.0,
@@ -224,48 +224,7 @@
    "연누적 취소횟수 9회 초과시 1년 예약정지",
    "공식 예약가이드에 따르면 매일 오전 9시에 4주 후 날짜의 예약이 열립니다 … 인터넷 예약 마감: 해당 티타임 1시간 전 (https://www.hunnytip.kr/%ec%9d%b8%ec%b2%9c%ea%b7%b8%eb%9e%9c%eb%93%9ccc-%ec%98%88%ec%95%bd%ea%b3%bc-%ec%9d%b4%ec%9a%a9%ec%9a%94%ea%b8%88-%ec%b4%9d%ec%a0%95%eb%a6%ac/)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5
-    },
-    "weekend": {
-     "days_before": 10
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중 5일 전·주말 10일 전까지 취소해야 위약이 없어요. 월 누적취소가 2회를 넘으면 3개월",
-    "주중 5일 전·주말 10일 전까지 취소해야 위약이 없어요. 월 누적취소가 2회를 넘으면 3개월"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "4주 후"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "매일 오전 9시에 4주 후 라운딩 날짜 예약이 열려요(공식 홈페이지 실시간 예약이고, 인터넷 예약 마감은 티타임 1시간 전이에요)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -415,18 +374,26 @@
    "value_from": "capital_supplement(official_site)"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집이 있어요",
+   "evidence": [
+    "그늘집을 포함한 클럽하우스를 이용하신 식,음료대는 클럽하우스 2층 대식당에서 후불 정산합니다."
+   ],
+   "source_url": "https://www.incheongrand.cc/pagesite/use/guide.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0172/"
+    "락커룸/사우나"
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0172/",
+   "source_url": "https://www.incheongrand.cc/pagesite/club/facilities/front.asp",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
-   "value_from": "pass2_third_party"
+   "checked_at": "2026-11-29",
+   "value_from": "supplement_2026-11-29",
+   "source_type": "official_site"
   },
   "lodging": {
    "value": null,
@@ -502,8 +469,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -711,7 +678,7 @@
    "url": "https://teepickgolf.com/course/%EC%9D%B8%EC%B2%9C%20%EA%B7%B8%EB%9E%9C%EB%93%9Ccc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -758,7 +725,7 @@
   "course": 0.2,
   "fee": 1.0,
   "ops": 0.43,
-  "facility": 0.2,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
  }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0201",
@@ -241,7 +241,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0061/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -251,7 +251,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -266,57 +266,14 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 취소: 4일 전 17시까지 인터넷으로 가능, 이후 취소건은 위약규정 적용\n• 변경: 4일 전 17시까지 1회 가능\n• 문의: 당사 대표번호 031-950-7777\n• 예약 확정 후 위약 시 위약 규정에 따라 위약금 또는 페널티 적용",
+   "value": "4일 전 17시까지 인터넷으로 취소할 수 있고, 그 뒤 취소는 위약 규정이 적용돼요.\n• 변경은 4일 전 17시까지 한 번 할 수 있어요\n• 문의는 대표번호 031-950-7777로 해요\n• 예약을 확정한 뒤 위약하면 위약금이나 페널티가 붙어요",
    "source": "공식 홈페이지",
    "url": "https://www.bestvalleygc.com/Info/ReservationInfo"
   },
-  "open_cycle": "인터넷 홈페이지·모바일 앱·전화(09:00~17:30). 3주 전 예약 가능(자정 0시 오픈)",
+  "open_cycle": "인터넷 홈페이지·모바일 앱·전화(9~17시 30분)로 예약해요. 3주 전부터 가능하고 자정 0시에 오픈해요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소: 4일 전 17시까지 인터넷으로 가능",
-    "변경: 4일 전 17시까지 1회 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "인터넷 홈페이지·모바일 앱·전화(09:00~17:30). 3주 전 예약 가능(자정 0시 오픈)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -327,7 +284,7 @@
    "evidence": [
     "2인 플레이: 3인 요금, 전화 예약 필수"
    ],
-   "value": "2인 — 3인 요금, 전화 예약 필수",
+   "value": "2인으로 플레이하면 3인 요금을 내고, 전화로만 예약할 수 있어요.",
    "third_party": {
     "two": null,
     "three": null,
@@ -342,7 +299,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "three_player": {
-   "value": "3인 — 1인 2만 원 추가",
+   "value": "3인으로 플레이하면 1인당 2만 원을 더 내요.",
    "evidence": [
     "3인 플레이: 1인 2만 원 추가"
    ],
@@ -365,7 +322,7 @@
    "evidence": [
     "6인승 리무진 골프카트 운영"
    ],
-   "value": "6인승",
+   "value": "6인승 카트를 운영해요.",
    "source_url": "https://www.bestvalleygc.com/Board/BoardList?board_idx=1",
    "confidence": "low",
    "source_type": "official_site",
@@ -384,7 +341,7 @@
    "evidence": [
     "파3 는 다 매트티샷이고 레드티는 없었는데 지나가면서 보니 화이트티는 파4.5 매트티샷 한두개 정도 있었어요"
    ],
-   "value": "파3 전 홀 매트 티샷(파4·5는 일부)",
+   "value": "파3은 전 홀 매트에서 티샷하고, 파4·5는 일부만 매트예요.",
    "source_url": "https://blog.naver.com/nana850901/224439464906",
    "source_type": "blog",
    "confidence": "medium",
@@ -404,7 +361,7 @@
    "evidence": [
     "락카 이용시에는 공중도덕을 준하여 주시기 바라며 전염병 환자, 문신자는 입욕을 금합니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "source_url": "https://www.bestvalleygc.com/Info/Fees",
    "confidence": "medium",
    "source_type": "official_site",
@@ -430,7 +387,7 @@
    "evidence": [
     "드라이빙 레인지 · 프로샵"
    ],
-   "value": "드라이빙레인지",
+   "value": "드라이빙 레인지가 있어요.",
    "source_url": "https://www.bestvalleygc.com/Info/Fees",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -446,7 +403,7 @@
    "evidence": [
     "해장국 메뉴 사골우거지해장국(18,000원)"
    ],
-   "value": "해장국 메뉴 사골우거지해장국(18,000원)",
+   "value": "식당에서 사골 우거지 해장국을 18,000원에 팔아요.",
    "source_url": "https://www.bestvalleygc.com/Club/Facilities",
    "confidence": "high",
    "checked_at": "2026-10-21",
@@ -467,21 +424,21 @@
    "evidence": []
   },
   "other": {
-   "value": null,
+   "value": "드라이빙 레인지가 있어요",
    "evidence": [
-    "other: 프로샵"
+    "드라이빙 레인지 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.com/course/gc-0061/",
    "source_type": "greenfee_guide",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "batch2_supplement"
   },
   "night": {
    "evidence": [
     "2017년 LED 조명 설치"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "https://www.bestvalleygc.com/",
    "confidence": "high",
    "checked_at": "2026-10-12",
@@ -509,7 +466,7 @@
    "evidence": [
     "드라이빙 레인지 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.bestvalleygc.com/Info/Fees",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -518,7 +475,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "practice_fee": {
-   "value": "주중 15,000원 / 주말·공휴일 17,000원",
+   "value": "주중 15,000원, 주말·공휴일 17,000원이에요.",
    "evidence": [
     "주중 15,000원 / 주말·공휴일 17,000원"
    ],
@@ -533,7 +490,7 @@
  "rental": {
   "available": true,
   "full_set": 30000,
-  "fee_text": "30,000원 · 18홀",
+  "fee_text": "18홀 기준 30,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -546,8 +503,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -639,7 +596,7 @@
    "url": "https://teepickgolf.com/course/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EB%B0%B8%EB%A6%AC"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "12월 그린피와 2027년 연단체 모집 안내를 게시했어요",
   "course_notes": null,
   "alert": null,
@@ -679,7 +636,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.36,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
  }

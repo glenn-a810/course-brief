@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,7 @@
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0366",
@@ -147,7 +147,7 @@
    "text": "150,000원/팀(18홀), 27홀 230,000원",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://www.tanicc.co.kr/",
   "note": null,
   "sources": [
@@ -157,7 +157,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "예약일 기준 5일 전 17:00까지 정상 취소, 이후 예약통제·위약금 규정 적용(당일 취소·미내장 시 3개월 예약정지 등)",
@@ -166,67 +166,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/kr-kakao-9941492"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일 기준 5일 전 17:00까지 정상 취소"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekend",
-     "unit": "day",
-     "before": 21,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "21일 전"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 19,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "19일 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 20,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "20일 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "• 주중·주중 공휴일: 경기일 21일 전(해당일 3주 전 오전 9시)\n• 토요일: 경기일 19일 전 월요일 오전 9시\n• 일요일: 경기일 20일 전 월요일 오전 9시\n• 실시간 확정"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -283,8 +223,13 @@
    "evidence": []
   },
   "sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "특전 및 혜택 : 사우나 시설 이용 (객실 이용시 2인 무료입장)"
+   ],
+   "source_url": "http://tanicc.co.kr/?bct=05&mct=02&sct=01",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "dress": {
    "value": "정장 등 점잖은 복장을 착용해야 하고, 금지 복장 규정이 있어요",
@@ -370,8 +315,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -456,7 +401,7 @@
    "http://tanicc.co.kr/?bct=04&mct=01",
    "https://wondergolf.co.kr/courses/kr-kakao-9941492"
   ],
-  "collected_at": "2026-11-26T10:33:21+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -473,7 +418,7 @@
   "basic": 0.89,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.5,
+  "ops": 0.57,
   "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25

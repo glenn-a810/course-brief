@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-27T14:40:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조"
+  "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0202",
@@ -239,7 +240,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0056/"
   },
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -249,7 +250,7 @@
     "checked_at": "2026-11-03"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "official_green": {
    "value": 105000,
    "raw": "105,000원",
@@ -259,9 +260,9 @@
   },
   "official_green_evidence": [],
   "official_rental": {
-   "value": 120000,
-   "raw": "120,000원",
-   "label": "드라이버 대여료 / 골프화 대여료 / 캐디피",
+   "value": 80000,
+   "raw": "골프클럽대여 Full Set 80,000원 / 퍼터 20,000원 / 드라이버 20,000원 / 골프화 5,000원",
+   "label": "골프클럽대여(Full Set)",
    "url": "http://www.seoseoul.co.kr/html/reservation/reservation_03.asp",
    "source": "공식 요금표"
   },
@@ -439,84 +440,17 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 주중·주말 모두 7일 전까지: 무위약 취소 가능, 이후는 위약제재 기준 적용\n• 당일 우천 시 티오프 1시간 30분 전 판단, 3mm 미만이면 취소 불가(미내장 시 6개월 예약정지 또는 위약금 500,000원)",
+   "value": "주중·주말 모두 7일 전까지는 위약금 없이 취소할 수 있고, 그 뒤에는 위약 기준이 적용돼요.\n• 당일 비는 티오프 1시간 30분 전에 판단하고, 시간당 3mm 미만이면 취소할 수 없어요. 미내장하면 6개월 예약정지나 위약금 500,000원이에요",
    "source": "공식 홈페이지",
    "url": "https://www.seoseoul.co.kr/html/guide/guide_01.asp"
   },
-  "open_cycle": "• 정회원: 6주 전 해당요일 9시 실시간 예약(주중)\n• 주중회원: 5주 전 해당요일 9시 실시간 예약(주중)\n• 주말·공휴일: 6주 전 월요일 9시~화요일 17시 온라인 배정 신청, 수요일 15시 확정\n• 온라인회원: 4주 전 해당요일 9시 실시간 예약",
-  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전 확인 필요",
+  "open_cycle": "• 정회원은 주중 6주 전 해당 요일 9시에 실시간 예약해요\n• 주중회원은 주중 5주 전 해당 요일 9시에 실시간 예약해요\n• 주말·공휴일은 6주 전 월요일 9시부터 화요일 17시까지 온라인으로 신청하고 수요일 15시에 확정돼요\n• 온라인회원은 4주 전 해당 요일 9시에 실시간 예약해요",
+  "notes": "최종 취소·위약 조건은 예약 채널 공지와 다를 수 있으니 예약 전에 확인해 주세요.",
   "evidence": [
    "주중, 주말 7일전 무위약 취소 가능하며 이후 취소는 위약제재 기준에 준함",
    "3mm 미만일 경우 취소불가 / 미내장 시 6개월 예약, 동반내장 정지 또는 위약금 50만원"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중·주말 모두 7일 전까지: 무위약 취소 가능"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 6,
-     "weekday": null,
-     "time": "09:00",
-     "member": "정회원",
-     "text": "6주 전"
-    },
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": null,
-     "time": "09:00",
-     "member": "주중회원",
-     "text": "5주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 6,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "6주 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "09:00",
-     "member": "회원",
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "• 정회원: 6주 전 해당요일 9시 실시간 예약(주중)\n• 주중회원: 5주 전 해당요일 9시 실시간 예약(주중)\n• 주말·공휴일: 6주 전 월요일 9시~화요일 17시 온라인 배정 신청, 수요일 15시 확정\n• 온라…"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -534,7 +468,7 @@
    }
   },
   "three_player": {
-   "value": "주중/주말 4인 플레이 원칙(3인 플레이 가능). 예약 이용일 1일 1팀",
+   "value": "4인 플레이가 원칙이지만 3인도 할 수 있어요. 예약은 이용일 하루에 한 팀만 받아요.",
    "evidence": [
     "팀 구성: 주중/주말 4인 플레이 원칙(3인 플레이 가능). 예약 이용일 1일 1팀"
    ],
@@ -558,7 +492,7 @@
     "카트도로에 볼이 떨어져 굴러 내려올 경우 최초 낙구된 지점에서 도로 밖으로 1클럽 이내 드롭해야 한다.",
     "5인승(4Bag)·6인승(사전예약 필수)"
    ],
-   "value": "5인승 · 6인승",
+   "value": "5인승과 6인승 카트를 운영해요.",
    "source_url": "https://www.seoseoul.co.kr/html/reservation/reservation_03.asp",
    "confidence": "high",
    "checked_at": "2026-10-22",
@@ -574,7 +508,7 @@
    "evidence": [
     "백드롭존의 편안한 발레파킹부터 프런트 직원분들의 친절한 응대"
    ],
-   "value": "백 드롭존 운영(발레파킹)",
+   "value": "백 드롭존이 있고 발렛 파킹을 해요.",
    "source_url": "https://blog.naver.com/golfandfood/224431592697",
    "source_type": "blog",
    "confidence": "medium",
@@ -585,7 +519,7 @@
    "evidence": [
     "동계시즌 매트티 사용 안내"
    ],
-   "value": "매트샷 사용",
+   "value": "매트에서 티샷해요.",
    "source_url": "http://www.seoseoul.co.kr/html/community/community_01_list.asp",
    "confidence": "medium",
    "source_type": "official_site",
@@ -607,7 +541,7 @@
    "evidence": [
     "부대시설 락커룸, 레스토랑, 연회룸, 프로샵, 퍼팅 연습그린"
    ],
-   "value": "락커룸 운영",
+   "value": "락카룸을 운영해요.",
    "source_url": "https://www.seoseoul.co.kr/html/introduce/introduce_01.asp",
    "source_type": "official_site",
    "confidence": "medium",
@@ -626,7 +560,7 @@
    "evidence": [
     "티오프 간격 7분 간격"
    ],
-   "value": "티오프 7분 간격",
+   "value": "티오프는 7분 간격이에요.",
    "source_url": "https://www.seoseoul.co.kr/html/guide/guide_02.asp",
    "confidence": "medium",
    "checked_at": "2026-10-14",
@@ -641,7 +575,7 @@
    "evidence": [
     "퍼팅 연습 그린 · 주차 279대 · 프로샵"
    ],
-   "value": "퍼팅연습그린",
+   "value": "퍼팅 연습 그린이 있어요.",
    "source_url": "https://www.seoseoul.co.kr/html/introduce/introduce_01.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -657,7 +591,7 @@
    "evidence": [
     "부대시설 락커룸, 레스토랑, 연회룸, 프로샵, 퍼팅 연습그린"
    ],
-   "value": "레스토랑·연회룸 운영",
+   "value": "레스토랑과 연회룸을 운영해요.",
    "source_url": "https://www.seoseoul.co.kr/html/introduce/introduce_01.asp",
    "source_type": "official_site",
    "confidence": "medium",
@@ -677,14 +611,14 @@
    "evidence": []
   },
   "other": {
-   "value": null,
+   "value": "퍼팅 연습 그린와 주차 279대가 있어요",
    "evidence": [
-    "other: 프로샵"
+    "퍼팅 연습 그린 · 주차 279대 · 프로샵"
    ],
    "source_url": "https://greenfeeguide.com/course/gc-0056/",
    "source_type": "greenfee_guide",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "batch2_supplement"
   },
   "night": {
@@ -692,7 +626,7 @@
     "특히,전 홀에 라이트 시설이 되어있어 야간 라운딩의 묘미를 한껏 느낄 수 있으며 코스 내에 내장객의 안전을 위하여 국내 골프장 최초로 정전하분산방식[DAS(Dissipation Array System)]의 고신뢰성 낙뢰방지 시스템을 18홀 전지역에 설치하여 운영 중에 있습니다.",
     "특히,전 홀에 라이트 시설이 되어있어 야간 라운딩의 묘미를 한껏 느낄 수 있으며 코스 내에"
    ],
-   "value": "야간 라운딩 운영",
+   "value": "야간 라운드를 운영해요.",
    "source_url": "http://www.seoseoul.co.kr/html/course/course_01.asp",
    "confidence": "medium",
    "source_type": "official_site",
@@ -704,7 +638,7 @@
     "정기 휴장일 없음"
    ],
    "third_party": "정기 휴장일 없음개장",
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "source_url": "https://www.seoseoul.co.kr/html/etc/etc_01.asp",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -727,7 +661,7 @@
    "evidence": [
     "퍼팅 연습 그린 · 주차 279대 · 프로샵"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.seoseoul.co.kr/html/introduce/introduce_01.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -736,7 +670,7 @@
    "value_from": "capital_supplement(greenfee_guide)"
   },
   "parking": {
-   "value": "279대 주차",
+   "value": "279대까지 주차할 수 있어요.",
    "evidence": [
     "279대 주차"
    ],
@@ -749,9 +683,9 @@
   }
  },
  "rental": {
-  "available": "가능",
+  "available": "빌릴 수 있어요",
   "full_set": 80000,
-  "fee_text": "120,000원",
+  "fee_text": "18홀 풀세트 기준 80,000원이에요(퍼터·드라이버 20,000원, 골프화 5,000원은 따로)",
   "brand": null,
   "left_handed": null,
   "shoes": 5000,
@@ -761,17 +695,17 @@
   "source_url": "http://www.seoseoul.co.kr/html/reservation/reservation_03.asp",
   "evidence": [],
   "official": {
-   "value": 120000,
-   "raw": "120,000원",
-   "label": "드라이버 대여료 / 골프화 대여료 / 캐디피",
+   "value": 80000,
+   "raw": "골프클럽대여 Full Set 80,000원 / 퍼터 20,000원 / 드라이버 20,000원 / 골프화 5,000원",
+   "label": "골프클럽대여(Full Set)",
    "url": "http://www.seoseoul.co.kr/html/reservation/reservation_03.asp",
    "source": "공식 요금표"
   },
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -942,7 +876,7 @@
   },
   "review": null,
   "fee_change": null,
-  "collected_at": "2026-11-26T09:51:58+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -977,7 +911,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.43,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.25,
   "rental": 1.0
  }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0206",
@@ -135,11 +135,11 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 140000,
@@ -216,11 +216,11 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 위약금: 당일 취소·결장 500,000원 · 1일 전 400,000원 · 2일 전 300,000원 · 3일 전 200,000원\n• 표준약관상 주말·공휴일 4일 전, 평일 3일 전까지 취소 시 예약금 전액 환불",
+   "value": "위약금은 당일 취소·결장 500,000원, 1일 전 400,000원, 2일 전 300,000원, 3일 전 200,000원이에요.\n• 표준약관상 주말·공휴일 4일 전, 평일 3일 전까지 취소하면 예약금을 전액 돌려받아요",
    "source": "공식 홈페이지",
    "url": "https://www.tigercc.co.kr/guide/terms.asp"
   },
-  "open_cycle": "3주 전 월요일 10:00 해당 주차 일주일 일괄 오픈",
+  "open_cycle": "3주 전 월요일 10시에 해당 주차 일주일분을 한꺼번에 오픈해요.",
   "notes": null,
   "evidence": [
    "당일 캔슬 또는 결장일 경우 50만원 1일전 캔슬 40만원 2일전 캔슬 30만원 3일전캔슬 20만원에 위약금이 적용됩니다.",
@@ -229,50 +229,6 @@
   "weather_evidence": [
    "예약오픈 - 3주전 월요일 오전 10시 해당주차 일주일 일괄 오픈 악천후 취소 규정 종류 구분 적용량 적용량 폭 우 코스강우량 시간당 3mm 이상 코스관리 폭 설 그린적설량 2cm 이상 연습그린 폭 염 온도 영상 36도 이상 광장기온 한 파 온도 영하 10도 이하 광장기온 기 타 경기 진행이 어렵다고 판단하여 경기 중단을 선언하는 경우 ※ 티업 시간 2시간 전부터 취소 가능 우천 시 홀아웃 요금 규정 홀 그린피 카트비 캐디피 1~9홀 이용홀 수 X (당일 그린피 ÷ 18홀) 이용홀 수 X (카트료 ÷ 18홀) 80,000원 10~1",
    "※ 낙뢰, 폭우, 강설 등 불가항력적인 천재지변으로 인하여 경기를 계속 할 수 없다고 골프장에서 선언한 경우에 적용됩니다.(안개제외) ※ 우천시 홀아웃 후 비가 그칠시 재경기 불가합니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "표준약관상 주말·공휴일 4일 전",
-    "평일 3일 전까지 취소 시 예약금 전액 환불"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "10:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "3주 전 월요일 10:00 해당 주차 일주일 일괄 오픈"
-  },
-  "weather_summary": [
-   "낙뢰, 폭우, 강설 등 불가항력적인 천재지변으로 인하여 경기를 계속 할 수 없다고 골프장에서 선언한 경우에 적용돼요.(안개제외) 우천시 홀아웃 후 비가 그칠시 재경기 불가해요."
   ]
  },
  "ops": {
@@ -282,7 +238,7 @@
     "예약오픈 - 3주전 월요일 오전 10시 해당주차 일주일 일괄 오픈 악천후 취소 규정 종류 구분 적용량 적용량 폭 우 코스강우량 시간당 3mm 이상 코스관리 폭 설 그린적설량 2cm 이상 연습그린 폭 염 온도 영상 36도 이상 광장기온 한 파 온도 영하 10도 이하 광장기온 기 타 경기 진행이 어렵다고 판단하여 경기 중단을 선언하는 경우 ※ 티업 시간 2시간 전부터 취소 가능 우천 시 홀아웃 요금 규정 홀 그린피 카트비 캐디피 1~9홀 이용홀 수 X (당일 그린피 ÷ 18홀) 이용홀 수 X (카트료 ÷ 18홀) 80,000원 10~1",
     "위약내용 기준 패널티 위약해지금 7일전 3개월 예약 정지 없음 6일전 5일전 4개월 예약 정지 4일전 3일전 5개월 예약 정지 팀별 이용요금 10% (주말/공휴일) 2일전 팀별 이용요금 10% 1일전 영구정지 팀별 이용요금 20% 당일 팀별 이용요금 30% 카트비 : 캐디팀 10만원 / 노캐디 11만원 캐디피 : 15만원 인원선택 : 선택 2인 3인 4인 위약 사항을 모두 확인하였으며, 이에 동의합니다."
    ],
-   "value": "선택 가능",
+   "value": "노캐디를 선택할 수 있어요.",
    "sources_alt": [
     {
      "value": "노캐디 운영 시간 3부",
@@ -308,7 +264,7 @@
    "evidence": [
     "타이거CC는 3부 2인 노캐디 플레이 가능! ... 2인 플레이 가능, 노캐디 플레이 가능"
    ],
-   "value": "3부 2인 플레이 가능(노캐디)",
+   "value": "3부는 노캐디로 2인 플레이도 할 수 있어요.",
    "source_url": "https://blog.naver.com/bowanna/224403186908",
    "source_type": "blog",
    "confidence": "medium",
@@ -341,8 +297,12 @@
    "value": null
   },
   "bagdrop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "백 하차 및 주차장 이용"
+   ],
+   "value": "현관에서 백을 내리고 직접 주차해요",
+   "source_url": "https://www.tigercc.co.kr/reservation/reserUser.asp",
+   "checked_at": "2026-11-29"
   },
   "mat": {
    "evidence": [
@@ -354,7 +314,7 @@
    "evidence": [
     "- 티업 시간 30분 전까지 내장하여 프론트에서 내장 등록 해주시고 10분전까지 TEE OFF 준비를 해주시기 바랍니다."
    ],
-   "value": "티오프 30분 전 도착",
+   "value": "티오프 30분 전까지 도착해야 해요.",
    "source_url": "https://www.tigercc.co.kr/reservation/reserUser.asp",
    "confidence": "medium",
    "source_type": "official_site",
@@ -367,7 +327,7 @@
     "락카 이용 - 락카에 입장하셔서 배정 받은 락카 번호를 확인한 후 비밀번호를 설정하여 안전하게 이용해 주시기 바랍니다.",
     "- 락카에 입장하셔서 배정 받은 락카 번호를 확인한 후 비밀번호를 설정하여 안전하게 이용해 주시기 바랍니다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "value_previous": null,
    "source_url": "https://www.tigercc.co.kr/reservation/reserUser.asp",
    "confidence": "low",
@@ -389,7 +349,7 @@
    "evidence": [
     "도박성 내기·경기 능력 부족·진행 비협조 → 퇴장"
    ],
-   "value": "도박성 내기·경기 능력 부족·진행 비협조 → 퇴장",
+   "value": "도박성 내기나 경기 능력 부족, 진행 비협조가 있으면 퇴장돼요.",
    "source_url": "https://www.tigercc.co.kr/reservation/reserUser.asp",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -411,7 +371,7 @@
    "evidence": [
     "해장국 메뉴 가마솥 해장국(19,000원)"
    ],
-   "value": "해장국 메뉴 가마솥 해장국(19,000원)",
+   "value": "식당에서 가마솥 해장국을 19,000원에 팔아요.",
    "source_url": "https://www.tigercc.co.kr/restaurant/restaurant.asp",
    "confidence": "high",
    "checked_at": "2026-10-21",
@@ -436,7 +396,7 @@
    "evidence": []
   },
   "night": {
-   "value": "3부(야간) 티타임 판매 관측(공개 예약 채널, 최근 7건)",
+   "value": "3부 야간 라운드를 운영해요.",
    "evidence": [
     "3부(야간) 티타임 판매 관측(티픽, 최근 7건) — https://teepickgolf.com/course/%ED%83%80%EC%9D%B4%EA%B1%B0cc"
    ],
@@ -462,6 +422,14 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "현관에서 백을 내린 뒤 직접 주차해요",
+   "evidence": [
+    "주차 - 현관에 안내 직원이 대기 중이며 백 하차후 본인이 직접 주차 하여야 합니다."
+   ],
+   "source_url": "https://www.tigercc.co.kr/reservation/reserUser.asp",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -480,8 +448,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -544,7 +512,7 @@
    "url": "https://teepickgolf.com/course/%ED%83%80%EC%9D%B4%EA%B1%B0cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "3인 이상 라운드할 수 있어요(2인으로 내장하면 3인 요금)\n• 1~2부 캐디 진행 시 카트비 10만원·캐디피 15만원이고, 티오프 30분 전까지 내장해야 해요\n• 월요일에는 3부가 없고, 주중 1·2부는 노캐디 선택제예요(5회 이상 방문 고객·하루 10팀·카트비 11만원)",
   "course_notes": null,
   "alert": null,
@@ -578,7 +546,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 0.5,
-  "ops": 0.36,
+  "ops": 0.43,
   "facility": 0.2,
   "briefing": 0.5,
   "rental": 0.25

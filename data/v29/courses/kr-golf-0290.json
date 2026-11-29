@@ -80,7 +80,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -90,7 +90,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0290",
@@ -217,7 +217,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-26 공식 요금안내 확인(적용 2024-03-01)",
+  "as_of": "2026-11-29",
   "source_url": "https://www.sangnokresort.com/M040201",
   "note": "• 일반인 155,000원(주중) / 200,000원(주말·공휴일)\n• 회원(공무원·연금수급자 등) 90,000/120,000원\n• 만 75세 이상 실버 150,000/190,000원\n• 탄력요금제(평시)는 별도 운영해요",
   "sources": [
@@ -233,7 +233,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 59000,
    "weekend_min": null,
@@ -247,97 +247,7 @@
   "open_cycle": "추첨예약\n• 주중: 5주 전 월요일 09:00~목요일 17:00 신청 → 5주 전 금요일 10:00 추첨\n• 주말·공휴일: 4주 전 월~목 신청 → 4주 전 금요일 10:00 추첨",
   "notes": "추첨 후 마이페이지에서 예약확정. 리조트 시설(호텔·사우나) 별도",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "1일 전은 3개월"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "2일 전은 1개월 예약 제한이에요"
-    },
-    {
-     "day": null,
-     "from_days": 6,
-     "to_days": 6,
-     "pct": null,
-     "suspend_months": 6,
-     "suspend_days": null,
-     "text": "이용예정일 6일 전까지 취소할 수 있어요 . 당일 취소·노쇼는 6개월"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "이용예정일 6일 전까지 취소할 수 있어요 . 당일 취소·노쇼는 6개월",
-    "1일 전은 3개월",
-    "2일 전은 1개월 예약 제한이에요"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 5,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "5주 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 5,
-     "weekday": "금",
-     "time": "10:00",
-     "member": null,
-     "text": "5주 전 금요일"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 4,
-     "weekday": "월",
-     "time": null,
-     "member": null,
-     "text": "4주 전 월"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 4,
-     "weekday": "금",
-     "time": "10:00",
-     "member": null,
-     "text": "4주 전 금요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "추첨예약\n• 주중: 5주 전 월요일 09:00~목요일 17:00 신청 → 5주 전 금요일 10:00 추첨\n• 주말·공휴일: 4주 전 월~목 신청 → 4주 전 금요일 10:00 추첨"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -395,8 +305,13 @@
    "evidence": []
   },
   "locker": {
-   "value": null,
-   "evidence": []
+   "value": "락카를 운영해요",
+   "evidence": [
+    "락커, 샤워실 등 클럽하우스 시설 이용에 부과되는 요금"
+   ],
+   "source_url": "https://www.sangnokresort.com/M150201",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "sauna": {
    "value": "운영해요(시설이용 요금)",
@@ -468,8 +383,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -555,7 +470,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:24:30+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -573,7 +488,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.36,
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 1.0

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0074",
@@ -156,11 +156,11 @@
    "url": "https://www.onetheclub.com/reservation/golf",
    "none": false
   },
-  "as_of": null,
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 70000.0,
    "weekend_min": 130000.0,
@@ -192,48 +192,7 @@
    "평일 이용일 2일 전~당일, 주말·공휴일 3일 전~당일 취소 시 예약금 환불 불가 — http://www.onetheclub.com/club72/reserve",
    "하늘 | 예약일 기준 4주전 추첨 예약 오전 10시부터 17시까지 매일 요일별 신청 가능 신청 익일 추첨 및 배정 시 신청자 알림 수신 (https://www.onetheclub.com/club72/reserve)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 2
-    },
-    "weekend": {
-     "days_before": 3
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 이용일 2일 전~당일",
-    "주말·공휴일 3일 전~당일 취소는 예약금을 환불하지 않아요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 4,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "4주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "하늘코스는 예약일 기준 4주 전 추첨 예약이에요. 오전 10시부터 17시까지 매일 요일별로 신청받고, 신청 익일에 추첨·배정한 뒤 신청자에게 알려드려요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -277,15 +236,16 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "가능해요",
+   "value": "3인 라운드는 4인 그린피로 정산해요",
    "evidence": [
-    "2인 내장시 2인 요금, 3인 내장시 3인 요금, 4인 내장시 4인 요금 정산이 가능한 티타임입니다."
+    "- 3인 라운드 시 4인 그린피로 정산됩니다"
    ],
-   "source_url": "https://www.onetheclub.com/reservation/golf?sel=J5A",
-   "confidence": "medium",
-   "source_type": "official_site",
+   "source_url": "https://www.kakao.golf/golf/705",
+   "confidence": "high",
+   "source_type": "public_info(kakao_golf)",
    "page_label": "듄스코스",
-   "value_from": "capital_supplement(official_site)"
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "five_player": {
    "value": "4인 플레이 원칙",
@@ -320,8 +280,15 @@
    "value": null
   },
   "bagdrop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "현관 캐디백 하차 후 셀프주차 이용"
+   ],
+   "value": "현관에서 캐디백을 내려 드려요",
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "mat": {
    "evidence": [],
@@ -400,8 +367,15 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나가 있어요",
+   "evidence": [
+    "락카(사우나)"
+   ],
+   "source_url": "https://www.onetheclub.com/swp/contact",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "lodging": {
    "value": null,
@@ -441,6 +415,17 @@
   "proshop": {
    "evidence": [],
    "value": null
+  },
+  "parking": {
+   "value": "주차장이 있어요",
+   "evidence": [
+    "차량의 주차 및 관리는 이용자 책임이며, 당클럽의 귀책사유가 없는 한 책임지지 않습니다."
+   ],
+   "source_url": "https://www.onetheclub.com/swp/contact",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -459,8 +444,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -523,7 +508,7 @@
    "url": "https://teepickgolf.com/course/%ED%81%B4%EB%9F%BD72(%ED%95%98%EB%8A%98)"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -571,8 +556,8 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 0.25,
-  "ops": 0.5,
-  "facility": 0.3,
+  "ops": 0.57,
+  "facility": 0.4,
   "briefing": 0.0,
   "rental": 0.25
  }

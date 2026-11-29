@@ -90,7 +90,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -101,7 +101,7 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0389",
@@ -219,7 +219,7 @@
    "text": "150,000원/팀(2~4인 1캐디), 5인 300,000원, 캐디 지정 180,000원",
    "none": false
   },
-  "as_of": "2026-10-06 공식 요금표 확인",
+  "as_of": "2026-11-29",
   "source_url": "https://www.lotteskyhill.com/reservation?bizCd=31",
   "note": null,
   "sources": [
@@ -230,7 +230,7 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 105000,
    "weekend_min": 160000,
@@ -248,29 +248,7 @@
   "open_cycle": "인터넷·전화 예약 60일 전부터(정회원·준회원 회원제 70일 전). 인터넷 1일 1회 선착순",
   "notes": "혼용 코스를 이용하면 대중제 그린피와 개별소비세를 적용해요",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 60,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "60일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "인터넷·전화 예약 60일 전부터(정회원·준회원 회원제 70일 전). 인터넷 1일 1회 선착순"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -311,8 +289,13 @@
    "checked_at": "2026-11-27"
   },
   "cart_entry": {
-   "value": null,
-   "evidence": []
+   "value": "카트가 페어웨이에 진입할 수 있어요",
+   "evidence": [
+    "싱글 카트는 1인이 직접 운전하여 페어웨이에 진입할 수 있는 카트로, 캐디 동반 없이 자유롭게 라운딩을 즐기실 수 있습니다."
+   ],
+   "source_url": "https://www.lotteskyhill.com/golfnews/notice/detail?id=a7cd0ac3-fe12-4f03-8a7e-7ec5361dd71b",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "bagdrop": {
    "value": null,
@@ -333,8 +316,13 @@
    "checked_at": "2026-11-27"
   },
   "locker": {
-   "value": null,
-   "evidence": []
+   "value": "락카를 운영해요",
+   "evidence": [
+    "미팅 룸, 라운지, 락커 등 쾌적한 부대시설과 리무진 카트 등 프리미엄 서비스가 조화를 이루며, 휴식과 기능을 모두 만족시키는 골프 라이프를 제공합니다."
+   ],
+   "source_url": "https://www.lotteskyhill.com/club/facility/club-facility",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "sauna": {
    "value": null,
@@ -375,8 +363,13 @@
    "checked_at": "2026-11-27"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "스낵바를 운영해요",
+   "evidence": [
+    "라운드 중 간단한 식사 또는 스낵 및 음료를 즐길 수 있는 공간입니다."
+   ],
+   "source_url": "https://www.lotteskyhill.com/club/facility/club-facility",
+   "confidence": "medium",
+   "source_type": "official_site"
   },
   "locker_sauna": {
    "value": null,
@@ -400,14 +393,15 @@
    "evidence": []
   },
   "shuttle": {
-   "value": "• 제주국제공항에서 600번 공항리무진버스 → 중문관광단지 여미지식물원 하차(약 52분) 후 택시\n• 첫차 06:00·막차 21:50, 18~27분 간격",
+   "value": "• 제주국제공항에서 600번 공항리무진버스로 중문관광단지까지 간 뒤 택시로 이동해요(약 52분, 첫차 06:00·막차 21:50)\n• 제주공항 셔틀버스도 운행해요 — 3번 출구 B-3·B-4 구역에서 타요",
    "evidence": [
-    "대중교통: 제주국제공항(600번 공항리무진버스)중문관광단지 여미지식물원 하차(약 52분) 후 택시 · 첫차 06:00·막차 21:50, 18~27분 간격"
+    "셔틀버스 이용 시 - 탑승 장소는 제주공항 GATE 3번 출구, 대형버스 주차장 B-3 또는 B-4 구역입니다."
    ],
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0487/",
-   "source_type": "public_info(greenfeeguide)",
-   "confidence": "medium",
-   "value_from": "final_pass_2026-11-27(greenfeeguide)"
+   "source_url": "https://www.lotteskyhill.com/club/way/info?bizCd=31",
+   "source_type": "official_site",
+   "confidence": "high",
+   "value_from": "final_pass_2026-11-27(greenfeeguide)",
+   "checked_at": "2026-11-29"
   },
   "proshop": {
    "value": "운영해요",
@@ -434,8 +428,8 @@
   "nearby_delivery": {
    "region": "제주",
    "sido": "제주특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -558,7 +552,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T09:35:01+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -576,8 +570,8 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.5,
-  "facility": 0.5,
+  "ops": 0.64,
+  "facility": 0.6,
   "briefing": 0.5,
   "rental": 0.25
  }

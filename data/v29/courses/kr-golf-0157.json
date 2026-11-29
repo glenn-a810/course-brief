@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0157",
@@ -235,7 +235,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -245,7 +245,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 110000,
    "weekend_min": 190000,
@@ -261,51 +261,24 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "당일 취소·무단 결장 시 위약금 팀당 70만원",
+   "value": "당일 취소나 무단 결장을 하면 팀당 70만 원 위약금을 내요.",
    "source": "공개 예약 플랫폼",
    "url": "https://vgolf.xgolf.com/booking/booking_calendar.asp?club_code=330",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "평일 회원 전월 10일 9시~, 비회원 14일 전부터. 주말 회원 전월 5~10일 신청 후 15일 배정, 비회원 12일 전부터",
+  "open_cycle": "평일은 회원이 전월 10일 9시부터, 비회원이 14일 전부터 예약해요. 주말은 회원이 전월 5~10일 신청해 15일에 배정받고, 비회원은 12일 전부터예요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 14,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "14일 전"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 12,
-     "weekday": null,
-     "time": null,
-     "member": "비회원",
-     "text": "12일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "non_member",
-   "ambiguous": true,
-   "confidence": "low",
-   "text": "평일 회원 전월 10일 9시~, 비회원 14일 전부터. 주말 회원 전월 5~10일 신청 후 15일 배정, 비회원 12일 전부터"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "노캐디(셀프라운드) 120,000원"
+   ],
+   "value": "노캐디로 운영해요",
+   "source_url": "https://www.kakao.golf/golf/132",
+   "checked_at": "2026-11-29"
   },
   "two_player": {
    "evidence": [],
@@ -335,7 +308,7 @@
    "evidence": [
     "도착하니 직원들이 빠르고 민첩하게 백드랍받아주니, 나는 주차장에 주차한 후 스마트등록을 마친 후 골프옷으로 갈아입고 스타트하우스쪽으로 이동했다."
    ],
-   "value": "백 드롭 운영(도착 시 직원이 차량에서 캐디백 인수)",
+   "value": "도착하면 직원이 차에서 캐디백을 받아요.",
    "source_url": "https://blog.naver.com/golfandfood/224357230236",
    "source_type": "blog",
    "confidence": "medium",
@@ -350,7 +323,7 @@
    "evidence": [
     "● 당일 내장시 프론트 30분 이전 티그라운드 10분 전 반드시 도착 요망"
    ],
-   "value": "프론트 30분 이전, 티그라운드 10분 전 도착",
+   "value": "프런트에는 30분 전까지, 티잉그라운드에는 10분 전까지 도착해야 해요.",
    "source_url": "https://vgolf.xgolf.com/booking/booking_calendar.asp?club_code=330",
    "source_type": "booking_platform",
    "confidence": "medium",
@@ -404,7 +377,7 @@
    "evidence": []
   },
   "night": {
-   "value": "3부(야간) 티타임 판매 관측(공개 예약 채널, 최근 5건)",
+   "value": "3부 야간 라운드를 운영해요.",
    "evidence": [
     "3부(야간) 티타임 판매 관측(티픽, 최근 5건) — https://teepickgolf.com/course/이포cc"
    ],
@@ -448,8 +421,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -518,7 +491,7 @@
    "url": "https://teepickgolf.com/course/%EC%9D%B4%ED%8F%ACcc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-27T23:55:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": {
@@ -572,7 +545,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 0.5,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.5,
   "rental": 0.25

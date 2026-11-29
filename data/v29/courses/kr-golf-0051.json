@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,7 @@
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0051",
@@ -143,7 +143,7 @@
    "text": "140,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0164/",
   "note": null,
   "sources": [
@@ -153,7 +153,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요(예약일 제외)",
@@ -162,51 +162,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/kr-mcst-335"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요",
-    "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "2주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": {
-    "weekday": "월",
-    "time": "09:00"
-   },
-   "method": "fcfs",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 오픈: 평일·주말·공휴일 모두 2주 전 매주 월요일 9시\n• 대상: 인터넷회원 및 비회원\n• 1일 1팀은 인터넷으로 예약하고, 2팀 이상은 전화로 예약해요\n• 선착순으로 실시간 배정해요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -306,8 +262,15 @@
    "evidence": []
   },
   "dress": {
-   "value": null,
-   "evidence": []
+   "value": "복장 규정이 있어요",
+   "evidence": [
+    "규정된 복장을 착용하시고 입장하여 주시기 바랍니다."
+   ],
+   "source_url": null,
+   "source_type": "official_site",
+   "confidence": "low",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "pace": {
    "value": "지나친 경기 진행 지연 및 경기 진행 요원과 캐디의 진행 미협조로 플레이에 지장초래 시 퇴장처리(3개월 예약정지)",
@@ -363,6 +326,17 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵이 있어요",
+   "evidence": [
+    "그린피, 카트비 정산은 선불제이며, 식음료 및 프로샵 이용료는 해당업장에서 정산하시면 됩니다."
+   ],
+   "source_url": "https://www.dongwongolf.co.kr/pagesite/use/guide.asp",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
@@ -379,8 +353,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -465,7 +439,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -483,7 +457,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.57,
+  "ops": 0.64,
   "facility": 0.4,
   "briefing": 0.25,
   "rental": 1.0

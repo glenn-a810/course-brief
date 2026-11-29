@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -53,7 +53,7 @@
   "batch7_supplement_2026_11_27": "누락 필드 보완 배치7(부산·울산·경남) 검수 반영",
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0081",
@@ -159,7 +159,7 @@
    "text": null
   },
   "caddie": null,
-  "as_of": "2026-11(공지 기준)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.goldgreen.co.kr/",
   "note": "공식 홈페이지에 그린피 표가 없고 \"주중 그린피 바겐세일\" 같은 이벤트 공지로만 게시돼요. 예약할 때 확인이 필요해요.",
   "sources": [
@@ -169,7 +169,7 @@
     "checked_at": "2026-11(공지 기준)"
    }
   ],
-  "checked_at": "2026-11-27"
+  "checked_at": "2026-11-29"
  },
  "cancel": {
   "cancel_policy": "3일 전 18:00까지 위약 없이 취소할 수 있어요",
@@ -178,49 +178,7 @@
   "evidence": [
    "주중 인터넷: 해당일 14일 전 09:00 전화: 해당일 14일 전 09:00 – 17:00 / 주말 및 공휴일 인터넷: 해당일 14일 전 (https://parkgolfinfo.com/%ea%b3%a8%eb%93%9c%ea%b7%b8%eb%a6%b0cc-%ea%b7%b8%eb%a6%b0%ed%94%bc/)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3,
-     "time": "18:00"
-    },
-    "weekend": {
-     "days_before": 3,
-     "time": "18:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "3일 전 18:00까지 위약 없이 취소할 수 있어요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 14,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "14일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "fcfs",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "이용일 14일 전 09:00에 열어요(인터넷·전화, 선착순)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -365,8 +323,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "울산광역시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -456,7 +414,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T05:20:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",

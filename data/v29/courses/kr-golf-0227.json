@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0227",
@@ -120,7 +120,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0045/"
   },
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -130,7 +130,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -143,93 +143,22 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 예약일로부터 4일 전 17시까지: 위약 없이 취소\n• 3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지(이용요금 10·20%)\n• 당일: 6개월 정지+30% · 노쇼: 영구정지",
+   "value": "예약일 4일 전 17시까지는 위약금 없이 취소할 수 있어요.\n• 3일 전 1개월, 2일 전 2개월, 1일 전 3개월 예약정지에 이용요금 10~20%를 내요\n• 당일은 6개월 정지와 30%, 노쇼는 영구정지예요",
    "source": "공식 홈페이지",
    "url": "https://www.linknine.co.kr/html/reserve/reserve05.asp",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "인터넷 회원 가입 고객에 한해 홈페이지 예약. 매월 20일 13시부터 다음 달 전 타임 예약 가능. 9홀 예약은 예약실 문의.",
+  "open_cycle": "인터넷 회원만 홈페이지에서 예약할 수 있어요. 매월 20일 13시부터 다음 달 티타임을 예약할 수 있고, 9홀 예약은 예약실에 문의해요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 3,
-     "suspend_days": null,
-     "text": "3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": null,
-     "suspend_months": 2,
-     "suspend_days": null,
-     "text": "3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일로부터 4일 전 17시까지: 위약 없이 취소"
-   ],
-   "penalty_text": [
-    "3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지",
-    "3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지",
-    "3일 전 1개월 · 2일 전 2개월 · 1일 전 3개월 예약정지"
-   ]
-  },
-  "parsed_open": {
-   "rules": [],
-   "monthly": [
-    {
-     "day": 20,
-     "weekday": null,
-     "time": "13:00",
-     "scope": "both"
-    }
-   ],
-   "weekly": null,
-   "method": "online",
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "인터넷 회원 가입 고객에 한해 홈페이지 예약. 매월 20일 13시부터 다음 달 전 타임 예약 가능. 9홀 예약은 예약실 문의."
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
    "evidence": [
     "캐디피 : 전면 노캐디 셀프 라운딩 운영으로 캐디피 부담 없음 (전동카트 셀프 운전)"
    ],
-   "value": "전면 노캐디 셀프 라운딩(전동카트 셀프 운전)",
+   "value": "전면 노캐디 셀프 라운드예요. 전동 카트를 직접 운전해요.",
    "source_url": "https://blog.naver.com/seo-juni/224444494235",
    "source_type": "blog",
    "confidence": "medium",
@@ -240,7 +169,7 @@
    "evidence": [
     "4. 2인 예약 시에는 3인 그린피 적용한다."
    ],
-   "value": "2인 가능(3인 그린피 적용)",
+   "value": "2인 플레이도 할 수 있어요. 다만 3인 그린피를 적용해요.",
    "third_party": {
     "two": null,
     "three": null,
@@ -254,7 +183,7 @@
    "checked_at": "2026-11-27"
   },
   "three_player": {
-   "value": "가능",
+   "value": "3인 플레이도 할 수 있어요.",
    "evidence": [
     "2. 1팀 3인 예약시에는 1인 자동 조인이 가능 함."
    ],
@@ -265,7 +194,7 @@
    "value_from": "capital_supplement(official_site)"
   },
   "five_player": {
-   "value": "5인 가능(주중에 한하며 2카트 2캐디 원칙)",
+   "value": "주중에만 5인 플레이가 가능해요. 카트 2대와 캐디 2명이 원칙이에요.",
    "evidence": [
     "6. 5인 플레이는 주중에 한하며, 2카트 2캐디를 원칙으로 한다."
    ],
@@ -291,7 +220,7 @@
    "evidence": [
     "일단 차에서 백을 캐디님들이 내려 주신 후 주차를 합니다."
    ],
-   "value": "백 드롭 운영(직원이 차량에서 캐디백 하차)",
+   "value": "직원이 차에서 캐디백을 내려 줘요.",
    "source_url": "https://blog.naver.com/joohe80644/224021882275",
    "source_type": "blog",
    "confidence": "low",
@@ -302,7 +231,7 @@
    "evidence": [
     "파3 티 박스는 연습장 매트 느낌! 가격 생각하면 납득은 되지만… 아쉬워요."
    ],
-   "value": "파3 홀 매트 티박스 운영",
+   "value": "파3 홀에 매트 티박스를 운영해요.",
    "source_url": "https://blog.naver.com/ksa1005/223826758941",
    "source_type": "blog",
    "confidence": "low",
@@ -313,7 +242,7 @@
    "evidence": [
     "티오프 1시간 전까지 골프장 도착 필수 안내"
    ],
-   "value": "티오프 1시간 전까지 도착",
+   "value": "티오프 1시간 전까지 도착해야 해요.",
    "third_party": {
     "value": null,
     "source": "그린피가이드",
@@ -329,7 +258,7 @@
    "evidence": [
     "2. 입장시 부여된 락카 이외의 다른 락카를 사용하였을 경우 발생 되는 사항에 대하여 사용자 본인이 책임을 진다."
    ],
-   "value": "운영",
+   "value": "락카를 운영해요.",
    "source_url": "https://www.linknine.co.kr/html/guide/guide08.asp",
    "confidence": "low",
    "source_type": "official_site",
@@ -340,7 +269,7 @@
    "evidence": [
     "사우나 있음 · 프로샵·카페·라운지"
    ],
-   "value": "운영",
+   "value": "사우나를 운영해요.",
    "source_url": "https://www.linknine.co.kr/html/clubhouse/clubhouse07.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -352,7 +281,7 @@
    "evidence": [
     "(민소매, 청바지 등 타인에게 불쾌감이나 혐오감을 주는 복장을 하시는 경우는 입장이 불가합니다.)"
    ],
-   "value": "안내",
+   "value": "복장 규정이 따로 있어요. 예약 전에 골프장에 확인해 주세요.",
    "source_url": "https://www.linknine.co.kr/html/guide/guide01.asp",
    "confidence": "medium",
    "source_type": "official_site",
@@ -363,7 +292,7 @@
    "evidence": [
     "18홀 4시간 이내"
    ],
-   "value": "18홀 4시간 이내",
+   "value": "18홀 라운드를 4시간 안에 마쳐야 해요.",
    "source_url": "https://www.linknine.co.kr/html/guide/guide01.asp",
    "confidence": "high",
    "checked_at": "2026-10-14",
@@ -386,7 +315,7 @@
    "evidence": [
     "아메리카노 5,000원 / 막걸리 10,000원"
    ],
-   "value": "아메리카노 5,000원 / 막걸리 10,000원",
+   "value": "카페에서 아메리카노를 5,000원, 막걸리를 10,000원에 팔아요.",
    "source_url": "https://www.linknine.co.kr/html/guide/guide02.asp",
    "confidence": "high",
    "checked_at": "2026-10-21",
@@ -399,13 +328,13 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나 있음 — https://greenfeeguide.co.kr/course/gc-0045/"
+    "사우나 있음 · 프로샵·카페·라운지"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0045/",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29",
    "value_from": "pass2_third_party"
   },
   "lodging": {
@@ -413,7 +342,7 @@
    "evidence": []
   },
   "other": {
-   "value": "카페·라운지",
+   "value": "카페와 라운지가 있어요.",
    "evidence": [
     "사우나 있음 · 프로샵·카페·라운지"
    ],
@@ -432,7 +361,7 @@
     "정기 휴장일 없음"
    ],
    "third_party": "정기 휴장일 없음경기",
-   "value": "없음",
+   "value": "정기 휴장일이 없어요.",
    "source_url": "https://www.linknine.co.kr/html/guide/guide08.asp",
    "confidence": "high",
    "checked_at": "2026-10-11",
@@ -455,7 +384,7 @@
    "evidence": [
     "사우나 있음 · 프로샵·카페·라운지"
    ],
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "source_url": "https://www.linknine.co.kr/html/clubhouse/clubhouse07.asp",
    "confidence": "high",
    "checked_at": "2026-10-20",
@@ -480,8 +409,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -570,7 +499,7 @@
    "url": "https://teepickgolf.com/course/%EB%A7%81%ED%81%AC%EB%82%98%EC%9D%B8"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "제11회 링크나인 자선 골프행사와 12월 그린피를 안내해요\n• 매달 그린피와 고객감사 이벤트를 함께 공지해요",
   "course_notes": null,
   "alert": null,
@@ -612,7 +541,7 @@
   "course": 0.2,
   "fee": 1.0,
   "ops": 0.79,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25
  }

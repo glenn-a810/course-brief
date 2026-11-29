@@ -57,7 +57,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -66,7 +66,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 1개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0410",
@@ -175,7 +175,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-10-01~12-31 요금 기준",
+  "as_of": "2026-11-29",
   "source_url": "https://www.ecolandjeju.co.kr/",
   "note": null,
   "sources": [
@@ -192,7 +192,7 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 130000,
    "weekend_min": null,
@@ -206,48 +206,7 @@
   "open_cycle": "2개월 전부터 접수. 전화·팩스 09:00~18:00, 인터넷 24시간(조회·취소 가능)",
   "notes": "예약금 10% 요구 가능해요. 후불 정산(그린피·카트·대여·식음료)",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일 4일 전·평일 3일 전까지 예약금 전액 환불",
-    "주말·공휴일 4일 전·평일 3일 전까지 예약금 전액 환불"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "month",
-     "before": 2,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "2개월 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "online",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "2개월 전부터 접수. 전화·팩스 09:00~18:00, 인터넷 24시간(조회·취소 가능)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -332,8 +291,14 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나가 있어요(샤워, 온/냉탕과 노천탕)",
+   "evidence": [
+    "있음 사우나(샤워, 온/냉탕과 노천탕)"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0524/",
+   "source_type": "greenfee_guide",
+   "confidence": "medium",
+   "checked_at": "2026-11-29"
   },
   "lodging": {
    "value": "에코랜드 호텔",
@@ -377,8 +342,8 @@
   "nearby_delivery": {
    "region": "제주",
    "sido": "제주특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -497,7 +462,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-29T06:00:00+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -516,7 +481,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.5,
-  "facility": 0.5,
+  "facility": 0.6,
   "briefing": 0.5,
   "rental": 0.25
  }

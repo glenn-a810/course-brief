@@ -68,7 +68,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -77,7 +77,7 @@
   "pass2_patch": "2026-11-27 2차 보완 패스: 4개 항목(그린피가이드·1박2일골프·원더골프·공식 홈페이지 대조, 미확인 값 생성 없음)",
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0288",
@@ -197,7 +197,7 @@
    "text": "160,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-27 (원더골프 공식 요금표 수집분 확인)",
+  "as_of": "2026-11-29",
   "source_url": "http://www.maronnewday.com/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있어요.",
   "sources": [
@@ -212,7 +212,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 140000,
@@ -226,38 +226,7 @@
   "open_cycle": "매주 화요일 10시 신규예약 오픈(4주 후 월요일~일요일)",
   "notes": "예약은 1일 1팀만 받고 예약자 본인 내장이 필수예요. 3인 플레이면 4인 요금이에요",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "4일 전까지 취소할 수 있고 3일 전부터 위약 규정을 적용해요. 우천 취소는 내장 후 현장에서만 할 수 있어요"
-    },
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "4일 전까지 취소할 수 있고 3일 전부터 위약 규정을 적용해요. 우천 취소는 내장 후 현장에서만 할 수 있어요"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "4일 전까지 취소할 수 있고 3일 전부터 위약 규정을 적용해요. 우천 취소는 내장 후 현장에서만 할 수 있어요",
-    "4일 전까지 취소할 수 있고 3일 전부터 위약 규정을 적용해요. 우천 취소는 내장 후 현장에서만 할 수 있어요"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -311,8 +280,13 @@
    "evidence": []
   },
   "sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "그린피가이드 시설 표기: sauna"
+   ],
+   "source_url": "https://greenfeeguide.com/course/gc-0298/",
+   "confidence": "medium",
+   "source_type": "greenfee_guide"
   },
   "dress": {
    "value": null,
@@ -392,8 +366,8 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -490,7 +464,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-26T10:24:30+09:00"
+  "collected_at": "2026-11-29T10:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -508,7 +482,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.29,
   "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25

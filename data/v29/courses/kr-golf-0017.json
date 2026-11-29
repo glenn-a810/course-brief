@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,7 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0017",
@@ -515,7 +515,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0477/",
    "none": false
   },
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-29",
   "source_url": null,
   "note": null,
   "sources": [
@@ -529,7 +529,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 145000.0,
    "weekend_min": 145000.0,
@@ -540,13 +540,7 @@
    "note": "공시가 아닌 최근 관측 실거래 최저가"
   },
   "official_green_evidence": [],
-  "official_rental": {
-   "value": 81000,
-   "raw": "※단, 3인플레이시 81,000원",
-   "label": "카트대여료 / 팀당 / 80,000",
-   "url": "http://www.muangc.co.kr/bbs/board.php?bo_table=main&wr_id=10",
-   "source": "공식 요금표"
-  },
+  "official_rental": null,
   "official_table": {
    "rows": [
     {
@@ -631,47 +625,6 @@
   ],
   "weather_evidence": [
    "기상악화 예보에 따른 예약취소는 위약 처리하며, 라운드 당일 회사가 라운드 불가로 판단한 경우에는 위약처리 하지 않습니다."
-  ],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일 이용예정일 4일 전",
-    "평일 이용예정일 3일 전까지 취소하면 예약금을 전액 환불해요"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [],
-   "monthly": [
-    {
-     "day": 1,
-     "weekday": null,
-     "time": null,
-     "scope": "weekday"
-    }
-   ],
-   "weekly": null,
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "평일은 매월 1일부터 다음 달 말일까지 예약할 수 있어요"
-  },
-  "weather_summary": [
-   "기상악화 예보에 따른 예약취소는 위약 처리하며, 라운드 당일 회사가 라운드 불가로 판단한 경우에는 위약처리 하지 않아요."
   ]
  },
  "ops": {
@@ -780,8 +733,15 @@
    "value": "레스토랑"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집이 있어요",
+   "evidence": [
+    "무안컨트리클럽의 그늘집 입니다."
+   ],
+   "source_url": "http://www.muangc.co.kr/facility/facility06.php",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   },
   "locker_sauna": {
    "value": null,
@@ -823,14 +783,21 @@
    "프로샵근거골프장 공식 홈페이지 시설 안내 · 2026"
   ],
   "proshop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "프로샵"
+   ],
+   "value": "프로샵이 있어요",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-amenities-guide/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "supplement_2026-11-29",
+   "checked_at": "2026-11-29"
   }
  },
  "rental": {
   "available": null,
   "full_set": null,
-  "fee_text": "카트 대여료 관련 표기(3인플레이 81,000원/팀) — 클럽(골프채) 렌탈 정보가 아니에요.",
+  "fee_text": null,
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -839,18 +806,12 @@
   "reservation": null,
   "source_url": null,
   "evidence": [],
-  "official": {
-   "value": 81000,
-   "raw": "※단, 3인플레이시 81,000원",
-   "label": "카트대여료 / 팀당 / 80,000",
-   "url": "http://www.muangc.co.kr/bbs/board.php?bo_table=main&wr_id=10",
-   "source": "공식 요금표"
-  },
+  "official": null,
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -907,7 +868,7 @@
    "url": "https://teepickgolf.com/course/%EB%AC%B4%EC%95%88"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -949,8 +910,8 @@
   "course": 1.0,
   "fee": 1.0,
   "ops": 0.21,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.5,
-  "rental": 0.5
+  "rental": 0.25
  }
 }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0204",
@@ -507,7 +507,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-07",
+  "as_of": "2026-11-29",
   "source_url": "https://blog.naver.com/y870505/224342725029",
   "note": "평일 125,000~150,000원, 주말·공휴일 150,000~220,000원",
   "sources": [
@@ -518,7 +518,7 @@
     "note": "그린피 평일 125,000~ 150,000원 주말 및 공휴일 150,000 ~ 220,000원"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 120000,
    "weekend_min": 190000,
@@ -539,9 +539,6 @@
   "evidence": [],
   "weather_evidence": [
    "기상정보 출처: 기상청 홈페이지 ⓒ 서원레저(주) ALL RIGHT RESERVED",
-   "기상정보 출처: 기상청 홈페이지 ⓒ 서원레저(주) ALL RIGHT RESERVED"
-  ],
-  "weather_summary": [
    "기상정보 출처: 기상청 홈페이지 ⓒ 서원레저(주) ALL RIGHT RESERVED"
   ]
  },
@@ -582,7 +579,7 @@
    "evidence": [
     "매트 티샷 없고 페어웨이 상태도 굿"
    ],
-   "value": "매트 없이 잔디 티샷",
+   "value": "매트 없이 잔디에서 티샷해요.",
    "source_url": "https://blog.naver.com/y870505/224342725029",
    "source_type": "blog",
    "confidence": "medium",
@@ -601,7 +598,7 @@
    "evidence": [
     "사우나: 사우나 있음온탕과 샤워시설"
    ],
-   "value": "운영 · 온탕과 샤워시설",
+   "value": "온탕과 샤워시설을 운영해요.",
    "source_url": "https://greenfeeguide.co.kr/course/gc-0058/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
@@ -623,7 +620,7 @@
     "서원힐스 닫기 로고 파주시 광탄면 reservation KO EN - 예약현황 건 - 쿠폰현황 건 - 대기예약 건 - 베스트 스코어 타 정보수정 닫기 About Seowon 스토리 토너먼트 ESG 서원에세이 클럽하우스 오시는길 Course 코스소개 코스제원 웨스트 사우스 이스트 Reservation 실시간예약 일반단체 신청 이용안내 이용요금 Our Special 서원 인레인지(연습장) 서원 아트리움(웨딩,모임) 서원정/서원더뷰 CONTACT 공지사항 이벤트 Q&A My Page 예약현황 쿠폰함 나의활동 고객의 소리 회원정보 수정 L",
     "서원 인레인지(연습장)"
    ],
-   "value": "드라이빙 레인지",
+   "value": "드라이빙 레인지가 있어요.",
    "source_url": "https://www.seowongolf.co.kr/valley/main",
    "confidence": "medium",
    "source_type": "official_site",
@@ -638,7 +635,7 @@
    "evidence": [
     "특별한 기념일, 상견례 명소로 여유롭고 품격있는 연회장, 고급스럽게 준비한 음식으로 사랑하는 사람들과 더 특별한 시간을"
    ],
-   "value": "연회장",
+   "value": "연회장이 있어요.",
    "source_url": "https://www.seowongolf.co.kr/valley/main",
    "confidence": "low",
    "source_type": "official_site",
@@ -650,14 +647,15 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
+   "value": "사우나가 있어요",
    "evidence": [
-    "사우나: 사우나 있음온탕과 샤워시설"
+    "사우나 있음"
    ],
    "source_url": "https://greenfeeguide.co.kr/course/gc-0058/",
    "source_type": "public_info(greenfeeguide)",
    "confidence": "medium",
-   "value_from": "final_pass_2026-11-27(greenfeeguide)"
+   "value_from": "final_pass_2026-11-27(greenfeeguide)",
+   "checked_at": "2026-11-29"
   },
   "lodging": {
    "value": null,
@@ -692,7 +690,7 @@
   },
   "gf_facilities": null,
   "proshop": {
-   "value": "운영",
+   "value": "프로샵을 운영해요.",
    "evidence": [
     "other: 프로샵"
    ],
@@ -705,7 +703,7 @@
  "rental": {
   "available": true,
   "full_set": 80000,
-  "fee_text": "80,000원 · 18홀",
+  "fee_text": "18홀 기준 80,000원이에요",
   "brand": null,
   "left_handed": null,
   "shoes": null,
@@ -718,8 +716,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -782,7 +780,7 @@
    "url": "https://teepickgolf.com/course/%EC%84%9C%EC%9B%90%ED%9E%90%EC%8A%A4"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T05:20:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "티오프에 20분 이상 늦으면 라운드가 취소되고 1개월 예약정지예요\n• 골프장 안에서 유튜브 등 촬영은 제한해요\n• 선결제 예약의 카드 변경은 취소 후 재예약으로 하고, 악천후로 중단되면 전액 환불해요",
   "course_notes": null,
   "alert": null,
@@ -819,7 +817,7 @@
   "course": 1.0,
   "fee": 0.25,
   "ops": 0.14,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.5,
   "rental": 1.0
  }

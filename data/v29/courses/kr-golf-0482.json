@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-29T10:39:00+09:00",
+  "normalized_at": "2026-11-29T11:30:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,7 @@
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
-  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 병합 + 후속 교정 — 동계 휴장·12월 공지 반영"
+  "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완"
  },
  "master": {
   "course_id": "kr-golf-0482",
@@ -224,7 +224,7 @@
    "source": "공식 요금표"
   },
   "caddie": null,
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-29",
   "source_url": "https://hillcc.com/swp/charge",
   "note": "공식 이용요금표 6월 기준\n• 1부(07:10 이전): 주중 125,000원, 주말·공휴일 175,000원\n• 07:11 이후: 주중 135,000원\n• 카트비 팀당(4인) 90,000원 별도",
   "sources": [
@@ -234,7 +234,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "market": {
    "weekday_min": 75000.0,
    "weekend_min": 130000.0,
@@ -282,68 +282,7 @@
   "evidence": [
    "4일전 취소: 30일 예약정지 3일전 취소: 60일 예약정지 2일전 취소: 90일 예약정지/이용요금10% 1일전 취소: 120일 예약정지/이용요금20% 당일 취소 및 미내장: 150일 예약정지/이용요금30%"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 120일·20%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "2일 전 90일 또는 이용요금 10%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "2일 전 90일·20%"
-    },
-    {
-     "day": null,
-     "from_days": 3,
-     "to_days": 3,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "3일 전 60일·10%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주중·주말 5일 전 17:00까지 취소"
-   ],
-   "penalty_text": [
-    "2일 전 90일 또는 이용요금 10%",
-    "1일 전 120일·20%",
-    "3일 전 60일·10%"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -469,13 +408,14 @@
   },
   "shuttle": {
    "evidence": [
-    "대중교통: 고창버스터미널·KTX 정읍역·광주공항고창터미널에서 10분, 정읍역에서 30분, 광주공항에서 50분"
+    "고창버스터미널·KTX 정읍역·광주공항 · 고창터미널에서 10분, 정읍역에서 30분, 광주공항에서 50분"
    ],
-   "value": "고창버스터미널·KTX 정읍역·광주공항고창터미널에서 10분, 정읍역에서 30분, 광주공항에서 50분",
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0443/",
-   "source_type": "public_info(greenfeeguide)",
+   "value": "전용 셔틀버스 안내는 없어요. 고창버스터미널에서 10분, KTX 정읍역에서 30분, 광주공항에서 50분 걸려요",
+   "source_url": "https://greenfeeguide.co.kr/guides/golf-course-shuttle-bus-guide/",
+   "source_type": "greenfee_guide",
    "confidence": "medium",
-   "value_from": "final_pass_2026-11-27(greenfeeguide)"
+   "value_from": "final_pass_2026-11-27(greenfeeguide)",
+   "checked_at": "2026-11-29"
   },
   "ev_charge": {
    "evidence": [
@@ -509,8 +449,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전북특별자치도",
-   "verified_at": "2026-11-26 (KST)",
-   "checked_at": "2026-11-26",
+   "verified_at": "2026-11-29",
+   "checked_at": "2026-11-29",
    "providers": [
     {
      "id": "theb",
@@ -586,7 +526,7 @@
    "url": "https://teepickgolf.com/course/%EC%84%9D%EC%A0%95%ED%9E%90cc"
   },
   "fee_change": null,
-  "collected_at": "2026-11-29T06:00:00+09:00",
+  "collected_at": "2026-11-29T10:35:00+09:00",
   "recent_notice_text": "겨울 시즌 소식이 올라와 있어요.\n• WINTER SPECIAL 2인 플레이 OPEN(2026-11-24)\n• 12월 이용요금과 1박2일 패키지 요금이 12/1~13, 12/14~31로 나눠 게시됐어요",
   "course_notes": null,
   "alert": null,
