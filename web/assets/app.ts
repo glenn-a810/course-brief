@@ -282,6 +282,8 @@ interface CourseGroup {
   /** 라운더 평가(10점) — 그룹에서 가장 높은 값 */
   rating: number | null;
   feeKind: FeeKind | null;
+  /** 이 요약값이 부킹 채널 관측 최저가인가(공식 요금표 값이 아님) — 카드에 '관측 최저'로 적는다 */
+  feeMarket: boolean;
   sido: string;
   sigungu: string;
   statuses: CourseStatus[];
@@ -642,6 +644,7 @@ function buildGroups(courses: CourseIndexItem[]): CourseGroup[] {
       })(),
       rating: ratings.length ? Math.max(...ratings) : null,
       feeKind: cheapest?.kind ?? null,
+      feeMarket: cheapest?.market === true,
       sido: members[0].sido,
       sigungu: [...new Set(members.map((m) => m.sigungu).filter(Boolean))].join(", "),
       statuses: [...new Set(members.map((m) => m.status))],
@@ -651,14 +654,16 @@ function buildGroups(courses: CourseIndexItem[]): CourseGroup[] {
 }
 
 /** 그룹 안에서 가장 싼 그린피와 그 요일 구분. 주말가가 없으면 주중가를 쓴다 */
-function cheapestFee(members: CourseIndexItem[]): { value: number; kind: FeeKind } | null {
-  let best: { value: number; kind: FeeKind } | null = null;
+function cheapestFee(members: CourseIndexItem[]): { value: number; kind: FeeKind; market: boolean } | null {
+  let best: { value: number; kind: FeeKind; market: boolean } | null = null;
   for (const m of members) {
     const weekend = m.green_fee?.weekend;
     const weekday = m.green_fee?.weekday;
-    const pick: { value: number; kind: FeeKind } | null = weekend != null
-      ? { value: weekend, kind: "weekend" }
-      : weekday != null ? { value: weekday, kind: "weekday" } : null;
+    // 인덱스 basis 가 market 이면 이 값은 공식 정가가 아니라 부킹 채널 관측 최저가다
+    const market = isMarketBasis(m.green_fee?.basis);
+    const pick: { value: number; kind: FeeKind; market: boolean } | null = weekend != null
+      ? { value: weekend, kind: "weekend", market }
+      : weekday != null ? { value: weekday, kind: "weekday", market } : null;
     if (pick && (best === null || pick.value < best.value)) best = pick;
   }
   return best;
@@ -906,7 +911,7 @@ function cardHTML(g: CourseGroup, opts: { openLine?: string } = {}): string {
   const s = g.statuses.length === 1 ? g.statuses[0] : "operating";
   const st = statusOf(s);
   const fee = g.fee;
-  const feeLabel = g.feeKind === "weekday" ? t("common.weekday") : t("common.weekend");
+  const feeLabel = g.feeMarket ? t("common.market") : g.feeKind === "weekday" ? t("common.weekday") : t("common.weekend");
   const stale = g.statuses.every((x) => x === "closed" || x === "suspended");
   const tags = (single?.tags ?? "").split("").filter((t) => TAG_LABEL[t]).slice(0, 3);
   const rating = single?.rating;
@@ -1019,20 +1024,25 @@ interface FeeSlot {
 }
 
 interface FeeView {
+  /** 공식 요금표(정가) — 관측 최저가로 대체하지 않는다 */
   weekday: FeeSlot;
   weekend: FeeSlot;
+  /** 부킹 채널 관측 최저가(`fee.market`) — 관측 최저가 카드·비교·계산기에서만 쓴다 */
+  marketWeekday: number | null;
+  marketWeekend: number | null;
   cart: number | null;
   caddie: number | null;
   caddieNone: boolean;
 }
 
 /**
- * 요금 표시 규칙 한 곳 — 공식 요금표 → 관측 최저가 → 없음.
+ * 요금 표시 규칙 한 곳 — 상단 `요금 · 예약` 은 **공식 요금표(정가)만** 쓴다.
  * 상단 히어로와 요금 섹션이 같은 함수를 쓰므로 화면 안에서 값이 어긋날 수 없다(F-05).
  *
- * 출처(badge)는 값이 어디서 왔는지로 정한다.
  *  - `fee.weekday_basis`/`weekend_basis` → `fee.basis` 순서로 읽고,
- *    값이 `market`(또는 “관측·실거래” 문구)이면 공식 요금표가 아니라 **관측 최저**다.
+ *    값이 `market`(또는 “관측·실거래” 문구)이면 공식 정가가 아니므로 **공식 칸에서 뺀다**.
+ *    그 값은 `fee.market` 카드가 `관측 최저가`로 따로 보여 주고, 상단에서는 `별도 문의`가 된다.
+ *    이렇게 해야 공식 정가 대비 부킹 채널 할인 폭이 보인다.
  *  - 새 베이스라인의 `fee.market` 은 `weekday_min`·`weekday` 둘 다 읽는다.
  */
 function isMarketBasis(basis: unknown): boolean {
@@ -1054,34 +1064,43 @@ function feeView(fee: CourseFee | null | undefined, fallback: CourseIndexItem): 
   const market = fee?.market ?? null;
   const weekdayOfficial = fee?.weekday ?? null;
   const weekendOfficial = fee?.weekend ?? null;
-  // 공식 칸에 값이 있어도 월/주말 출처가 market 이면 배지를 '관측 최저'로 단다
+  // 공식 칸에 들어갈 수 있는 값은 basis 가 market 이 아닌 것만 — 관측 최저가를 정가로 쓰지 않는다
   const weekdayOfficialMarket = isMarketBasis(fee?.weekday_basis ?? fee?.basis);
   const weekendOfficialMarket = isMarketBasis(fee?.weekend_basis ?? fee?.basis);
   const weekdayMarket = marketMin(market, "weekday");
   const weekendMarket = marketMin(market, "weekend");
-  const weekday: FeeSlot = weekdayOfficial != null
-    ? { value: weekdayOfficial, source: weekdayOfficialMarket ? "market" : "official" }
-    : weekdayMarket != null ? { value: weekdayMarket, source: "market" } : { value: null, source: null };
-  const weekend: FeeSlot = weekendOfficial != null
-    ? { value: weekendOfficial, source: weekendOfficialMarket ? "market" : "official" }
-    : weekendMarket != null ? { value: weekendMarket, source: "market" } : { value: null, source: null };
-  // 상세가 없거나 비어 있으면 인덱스 요약(같은 규칙으로 계산된 값)을 쓴다
-  // 인덱스의 basis 가 비어 있으면 출처를 단정하지 않는다(배지 없음) — '공식'도 '관측'도 모르는 값이다
-  if (weekday.value == null && fallback.green_fee?.weekday != null) {
+  const weekday: FeeSlot = weekdayOfficial != null && !weekdayOfficialMarket
+    ? { value: weekdayOfficial, source: "official" } : { value: null, source: null };
+  const weekend: FeeSlot = weekendOfficial != null && !weekendOfficialMarket
+    ? { value: weekendOfficial, source: "official" } : { value: null, source: null };
+  // 상세가 비어 있으면 인덱스 요약을 쓰되, 인덱스 basis 가 official 인 값만 공식 칸에 쓴다.
+  // basis 가 market 이면 그 값은 관측 최저가라서 상단 정가 자리에 넣지 않는다(아래 관측 최저가 카드가 맡는다).
+  if (weekday.value == null && fallback.green_fee?.basis === "official" && fallback.green_fee.weekday != null) {
     weekday.value = fallback.green_fee.weekday;
-    weekday.source = fallback.green_fee.basis === "official" ? "official" : fallback.green_fee.basis === "market" ? "market" : null;
+    weekday.source = "official";
   }
-  if (weekend.value == null && fallback.green_fee?.weekend != null) {
+  if (weekend.value == null && fallback.green_fee?.basis === "official" && fallback.green_fee.weekend != null) {
     weekend.value = fallback.green_fee.weekend;
-    weekend.source = fallback.green_fee.basis === "official" ? "official" : fallback.green_fee.basis === "market" ? "market" : null;
+    weekend.source = "official";
   }
   return {
     weekday,
     weekend,
+    marketWeekday: weekdayMarket,
+    marketWeekend: weekendMarket,
     cart: fee?.cart?.value ?? fallback.cart ?? null,
     caddie: fee?.caddie?.value ?? fallback.caddie ?? null,
     caddieNone: fee?.caddie?.none === true,
   };
+}
+
+/**
+ * 공식 요금표가 없을 때만 쓰는 값 — 비교표·계산기·플래너가 관측 최저가로 계산한다.
+ * 화면에는 반드시 `관측 최저` 표기와 함께 내보낸다(상단 정가 카드에는 쓰지 않는다).
+ */
+function withMarket(slot: FeeSlot, market: number | null): FeeSlot {
+  if (slot.value != null) return slot;
+  return market != null ? { value: market, source: "market" } : { value: null, source: null };
 }
 
 function sourceTag(source: FeeSlot["source"]): string {
@@ -1094,6 +1113,7 @@ function sourceTag(source: FeeSlot["source"]): string {
  * 인원별 플레이 가능 여부 — 데이터 원문을 보수적으로만 읽는다.
  * "불가(3인 이상 가능)"처럼 앞이 불가인 문장은 불가로 두고, 원문을 그대로 병기한다.
  * 해요체로 정리된 "어려워요"도 같은 뜻으로 읽는다(기존 "불가" 표기와 섞여 있다).
+ * EN/JP 화면은 번역된 원문을 읽으므로 영어·일본어 상태어도 같은 규칙으로 읽는다.
  */
 function playerInfoOf(raw: unknown, tagYes = false): PlayerInfo {
   const text = cleanNote(textOf(raw));
@@ -1102,8 +1122,11 @@ function playerInfoOf(raw: unknown, tagYes = false): PlayerInfo {
   }
   // 먼저 나온 상태어로 판단한다 — "2인 — 어려워요"·"불가(3인 이상 가능)" 모두 불가,
   // "주중 가능(주말 불가)"는 가능. 해요체 "어려워요"도 불가와 같은 뜻으로 읽는다.
-  const neg = text.search(/불가|불허|금지|어려|안\s*돼|안\s*되|불가능|미운영|운영하지\s*않|이용할 수 없/);
-  const pos = text.search(/가능|허용|운영|문의|협의|조인/);
+  // 영어는 "no extra charge" 같은 문구를 불가로 오해하지 않도록 "no"는 문장 첫머리만 본다.
+  const neg = text.search(
+    /불가|불허|금지|어려|안\s*돼|안\s*되|불가능|미운영|운영하지\s*않|이용할 수 없|not\s+allowed|not\s+available|unavailable|cannot|can['’]t|불가|不可|できません|できかね|^no\b/i,
+  );
+  const pos = text.search(/가능|허용|운영|문의|협의|조인|allowed|available|possible|can\s+play|^可|可能/i);
   if (neg >= 0 && (pos < 0 || neg <= pos)) return { state: "no", text };
   if (pos >= 0) {
     return { state: /^가능(?:해요|\.)?$/.test(text.replace(/\s/g, "")) ? "yes" : "conditional", text };
@@ -1116,12 +1139,15 @@ function buildCostModel(c: CourseIndexItem, d: CourseDetail, fees: FeeView): Cos
   const ops: CourseOps = d.ops ?? {};
   const tags = c.tags ?? "";
   const od = d.fee?.official_detail ?? {};
-  const source = fees.weekend.value != null ? fees.weekend.source : fees.weekday.source;
+  // 계산기는 공식 요금표를 먼저 쓰고, 공식이 없으면 관측 최저가로 계산한다(카드에 '관측 최저가 기준'을 적는다)
+  const bestWeekday = withMarket(fees.weekday, fees.marketWeekday);
+  const bestWeekend = withMarket(fees.weekend, fees.marketWeekend);
+  const source = bestWeekend.source ?? bestWeekday.source;
   return costModelFrom({
     id: c.id,
     name: c.name,
-    weekday: fees.weekday.value,
-    weekend: fees.weekend.value,
+    weekday: bestWeekday.value,
+    weekend: bestWeekend.value,
     greenSource: source,
     cart: fees.cart,
     cartNote: d.fee?.cart?.note ?? "",
@@ -1192,9 +1218,12 @@ async function renderDetail(id: string): Promise<void> {
   const feeLine = [fees.weekday.value, fees.weekend.value].filter((v): v is number => v != null);
   const feeCheapest = feeLine.length ? Math.min(...feeLine) : null;
   const feeKindLabel = fees.weekend.value != null && feeCheapest === fees.weekend.value ? t("common.weekend") : t("common.weekday");
+  // 공식 요금표 없이 관측 최저가만 있는 구장 — 상단은 '별도 문의', 아래 관측 최저가 카드가 가격을 맡는다
+  const hasMarketOnly = feeCheapest == null && (fees.marketWeekday != null || fees.marketWeekend != null);
 
   // 주중·주말 비교가 이 카드의 핵심이라, 한쪽만 확인됐을 때 반대쪽 칸을 지우지 않고
-  // '별도 문의'로 남긴다(주중 가격만 덩그러니 남는 문제). 둘 다 없으면 칸을 만들지 않는다.
+  // '별도 문의'로 남긴다(주중 가격만 덩그러니 남는 문제). 공식 요금표 자체가 없을 때(관측만 있는 구장)도
+  // 두 칸을 '별도 문의'로 두어, 아래 관측 최저가 카드와 공식 정가 자리가 섞이지 않게 한다.
   const feeSlots = [
     { label: t("common.weekday"), slot: fees.weekday },
     { label: t("common.weekendHoliday"), slot: fees.weekend },
@@ -1202,18 +1231,22 @@ async function renderDetail(id: string): Promise<void> {
   const feeKnownCount = feeSlots.filter((p) => p.slot.value != null).length;
   const feePairs = feeKnownCount === 0
     ? []
-    : feeSlots.filter((p) => p.slot.value != null || feeKnownCount === 1);
-  /** 한쪽 요금만 확인됐을 때 — 비어 있는 칸 아래에 그 이유를 한 줄로 남긴다 */
+    : feeSlots.filter((p) => p.slot.value != null || feeKnownCount <= 1);
+  /** 한쪽 요금만 확인됐을 때(또는 공식 요금표가 없을 때) — 비어 있는 칸 아래에 그 이유를 한 줄로 남긴다 */
   const feeAskText = fees.weekday.value != null && fees.weekend.value == null
     ? visibleText(detail?.fee?.weekend_text) || t("fee.askCourseNote")
-    : fees.weekend.value != null && fees.weekday.value == null ? t("fee.askCourseNote") : "";
+    : fees.weekend.value != null && fees.weekday.value == null ? t("fee.askCourseNote")
+      : hasMarketOnly ? t("fee.officialMissingNote") : "";
   const feeExtras: string[] = [];
   if (fees.cart != null) feeExtras.push(`${t("fee.cart")} ${won(fees.cart)}`);
   if (fees.caddieNone) feeExtras.push(t("fee.noCaddie"));
   else if (fees.caddie != null) feeExtras.push(`${t("fee.caddie")} ${won(fees.caddie)}`);
   const hasAnyFee = feeCheapest != null || feeExtras.length > 0;
-  // 총비용 계산기·예약 채널·라운드 플래너는 상세 데이터가 있을 때만 만든다
-  const costModel = detail && !detailError ? buildCostModel(course, detail, fees) : null;
+  // 총비용 계산기·예약 채널·라운드 플래너는 상세 데이터가 있을 때만 만든다.
+  // 계산할 그린피(공식 또는 관측)가 하나도 없으면 계산기를 띄우지 않는다 — 전부 '미확인'인 빈 계산기가 된다.
+  const hasCostFee = fees.weekday.value != null || fees.weekend.value != null
+    || fees.marketWeekday != null || fees.marketWeekend != null;
+  const costModel = detail && !detailError && hasCostFee ? buildCostModel(course, detail, fees) : null;
   const channels: Channel[] = bookingChannels(course, detail?.fee?.market?.url ?? null);
   const cmpOn = isCompared(course.id);
   const favOn = isFavorite(course.id);
@@ -1233,8 +1266,8 @@ async function renderDetail(id: string): Promise<void> {
       ? (isAdmin() ? detail.cancel.open_cycle : publicNote(detail.cancel.open_cycle))
       : "",
     weatherSummary: (detail.cancel?.weather_summary ?? []).slice(0, 2),
-    weekdayFee: fees.weekday.value,
-    weekendFee: fees.weekend.value,
+    weekdayFee: withMarket(fees.weekday, fees.marketWeekday).value,
+    weekendFee: withMarket(fees.weekend, fees.marketWeekend).value,
     asOf: fmtDate(detail.fee?.as_of ?? detail.fee?.checked_at),
   } : null;
 
@@ -1305,10 +1338,10 @@ async function renderDetail(id: string): Promise<void> {
                 : `<div><span class="pair-label">${esc(label)}</span><span class="pair-value is-ask">${esc(t("fee.askCourse"))}</span></div>`).join("")}
             </div>
             ${feeAskText ? `<p class="fee-hero-note">${esc(feeAskText)}</p>` : ""}`
-              : `<p class="fee-hero-none">${esc(t("detail.feePreparing"))}</p>`}
+              : `<p class="fee-hero-none">${esc(hasMarketOnly ? t("fee.officialMissing") : t("detail.feePreparing"))}</p>`}
             ${feeExtras.length ? `<p class="fee-hero-note">${esc(feeExtras.join(" · "))} <span class="muted">(${esc(t("common.perTeam"))})</span></p>` : ""}
             <p class="fee-hero-asof">${esc(t("common.updated"))} ${esc(courseUpdatedAt(detail) || "—")}</p>`
-          : `<p class="fee-hero-none">${esc(t("detail.feePreparingCall"))}</p>`}
+          : `<p class="fee-hero-none">${esc(hasMarketOnly ? t("fee.officialMissing") : t("detail.feePreparingCall"))}</p>`}
       </aside>
     </section>
 
@@ -1779,11 +1812,15 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
       <div class="fee-card-note">${esc(visibleText(fee.caddie?.note) || t("fee.caddieNote"))}</div>
     </div>`;
   // 한쪽 요금만 확인됐을 때는 반대쪽 카드도 '별도 문의'로 남긴다 — 주중·주말 비교 틀 유지
-  const weekendAsk = fees.weekday.value != null && fees.weekend.value == null;
-  const weekdayAsk = fees.weekend.value != null && fees.weekday.value == null;
-  const weekendAskNote = visibleText(fee.weekend_text) || t("fee.askCourseNote");
+  // 공식 요금표가 아예 없고 관측 최저가만 있는 구장도 두 칸을 '별도 문의'로 둔다(정가 자리에 관측값을 넣지 않는다)
+  const noOfficialFee = fees.weekday.value == null && fees.weekend.value == null;
+  const hasMarketFee = fees.marketWeekday != null || fees.marketWeekend != null;
+  const weekendAsk = (fees.weekday.value != null && fees.weekend.value == null) || (noOfficialFee && hasMarketFee);
+  const weekdayAsk = (fees.weekend.value != null && fees.weekday.value == null) || (noOfficialFee && hasMarketFee);
+  const weekendAskNote = (noOfficialFee && hasMarketFee ? t("fee.officialMissingNote") : visibleText(fee.weekend_text)) || t("fee.askCourseNote");
+  const weekdayAskNote = noOfficialFee && hasMarketFee ? t("fee.officialMissingNote") : t("fee.askCourseNote");
   const feeCardList = [
-    feeCard(t("common.weekday"), fees.weekday, weekdayAsk ? t("fee.askCourseNote") : t("fee.weekdayNote"), weekdayAsk),
+    feeCard(t("common.weekday"), fees.weekday, weekdayAsk ? weekdayAskNote : t("fee.weekdayNote"), weekdayAsk),
     feeCard(t("common.weekendHoliday"), fees.weekend, weekendAsk ? weekendAskNote : t("fee.weekendNote"), weekendAsk),
     cartCard,
     caddieCard,
@@ -1831,6 +1868,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
 
   /**
    * 관측 최저가(fee.market) — 공식 요금표와 **나란히** 비교할 수 있는 카드.
+   * 출처 이름·출처 링크는 수집 경로라서 관리자 모드에서만 보여 준다(일반 화면은 확인일만).
    * 공식 값은 `fees.*.source === "official"` 일 때만 대비 문구를 만들고,
    * 관측일은 market.checked_at → fee.checked_at → fee.as_of 순서로 고른다(같은 수집 회차).
    */
@@ -1840,10 +1878,10 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
     const we = marketMin(market, "weekend");
     const observedDate = fmtDate(market.checked_at ?? fee.checked_at ?? fee.as_of);
     const meta = [
-      market.source ? t("fee.marketSourceLabel", { source: market.source }) : "",
+      isAdmin() && market.source ? t("fee.marketSourceLabel", { source: market.source }) : "",
       observedDate ? t("fee.marketChecked", { date: observedDate }) : "",
     ].filter(Boolean).join(" · ");
-    const url = market.url
+    const url = isAdmin() && market.url
       ? `<p class="market-meta"><a class="link" href="${esc(market.url)}" target="_blank" rel="noopener noreferrer">${esc(shortUrl(market.url))}</a></p>`
       : "";
 
@@ -2319,8 +2357,11 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
   const fees = feeView(d?.fee, c);
   const ops = d?.ops ?? {};
   const fac = d?.facilities ?? {};
+  // 비교표는 가격을 나란히 놓는 화면이라, 공식 정가가 없으면 관측 최저가를 쓰고 '(관측 최저)'로 구분한다
+  const bestWeekend = withMarket(fees.weekend, fees.marketWeekend);
+  const bestWeekday = withMarket(fees.weekday, fees.marketWeekday);
   const val = (x: unknown): string => visibleText(textOf(x));
-  const green = fees.weekend.value ?? fees.weekday.value;
+  const green = bestWeekend.value ?? bestWeekday.value;
   let total4 = "";
   if (green != null) {
     const sum = green * 4 + (fees.cart ?? 0) + (fees.caddie ?? 0);
@@ -2339,11 +2380,11 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
     name: c.name,
     sub: `${place}${c.holes ? ` · ${t("filter.holesValue", { n: c.holes })}` : ""}`,
     values: {
-      weekend: fees.weekend.value != null
-        ? `${won(fees.weekend.value)}${fees.weekend.source === "market" ? ` (${t("common.market")})` : ""}`
+      weekend: bestWeekend.value != null
+        ? `${won(bestWeekend.value)}${bestWeekend.source === "market" ? ` (${t("common.market")})` : ""}`
         : "",
-      weekday: fees.weekday.value != null
-        ? `${won(fees.weekday.value)}${fees.weekday.source === "market" ? ` (${t("common.market")})` : ""}`
+      weekday: bestWeekday.value != null
+        ? `${won(bestWeekday.value)}${bestWeekday.source === "market" ? ` (${t("common.market")})` : ""}`
         : "",
       total4,
       cart: fees.cart != null ? `${won(fees.cart)} / ${t("common.perTeam")}` : "",
@@ -2676,6 +2717,7 @@ function soloGroup(item: CourseIndexItem): CourseGroup {
     slope: typeof item.slope?.value === "number" ? item.slope.value : null,
     rating: typeof item.rating === "number" ? item.rating : null,
     feeKind: fee?.kind ?? null,
+    feeMarket: fee?.market === true,
     sido: item.sido,
     sigungu: item.sigungu ?? "",
     statuses: [item.status],

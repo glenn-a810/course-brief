@@ -233,12 +233,18 @@ function segButton(
 }
 
 function playersHTML(model: CostModel, st: CostState): string {
-  const buttons = PLAYER_ORDER.map((n) => {
+  // 확인되지 않은(unknown) 인원은 버튼으로 띄우지 않는다 — '미확인' 라벨 대신 칸을 숨긴다.
+  // 4인은 항상 보이고, 가능·불가가 확인된 인원만 같은 줄에 세운다.
+  const shown = PLAYER_ORDER.filter((n) => n === 4 || model.players[n].state !== "unknown");
+  if (shown.length === 1) {
+    return fixedRow(t("cost.players"), t("cost.playersN", { n: 4 }), t("cost.base"));
+  }
+  const buttons = shown.map((n) => {
     const info = model.players[n];
     const pressed = st.players === n;
     const disabled = info.state === "no";
     const sub = n === 4 ? t("cost.base") : PLAYER_STATE_LABEL[info.state];
-    const cls = info.state === "no" ? " is-blocked" : info.state === "unknown" ? " is-unknown" : "";
+    const cls = info.state === "no" ? " is-blocked" : "";
     return `<button type="button" class="seg-btn${pressed ? " is-on" : ""}${cls}" data-cost-players="${n}"
       aria-pressed="${pressed}"${disabled ? " disabled" : ""}><span class="seg-main">${esc(t("cost.playersN", { n }))}</span>${
       sub ? `<span class="seg-sub">${esc(sub)}</span>` : ""
@@ -246,7 +252,7 @@ function playersHTML(model: CostModel, st: CostState): string {
   }).join("");
   return `<div class="calc-row">
     <span class="calc-label">${esc(t("cost.players"))}</span>
-    <div class="seg seg-4" role="group" aria-label="${esc(t("cost.playersAria"))}">${buttons}</div>
+    <div class="seg${shown.length === 4 ? " seg-4" : ""}" role="group" aria-label="${esc(t("cost.playersAria"))}">${buttons}</div>
   </div>`;
 }
 
@@ -264,33 +270,50 @@ function playerNoteHTML(model: CostModel, st: CostState): string {
   return parts.length ? `<p class="calc-hint">${esc(parts.join(" "))}</p>` : "";
 }
 
-function dayHTML(model: CostModel, st: CostState): string {
-  const pair: Array<[CostDay, number | null]> = [
-    ["weekday", st.holes === 9 ? model.nine.weekday : model.weekday],
-    ["weekend", st.holes === 9 ? model.nine.weekend : model.weekend],
-  ];
-  const buttons = pair.map(([day, value]) =>
-    segButton(dayLabel(day), value != null ? won(value) : t("common.unknown"), st.day === day,
-      ` data-cost-day="${day}"`, value == null),
-  ).join("");
-  const holes = [18, 9].map((h) => {
-    const enabled = h === 18 || model.nine[st.day] != null;
-    return segButton(t("filter.holesValue", { n: h }), h === 9 && !enabled ? t("common.unknown") : "", st.holes === h,
-      ` data-cost-holes="${h}"`, !enabled);
-  }).join("");
+/** 옵션이 하나뿐인 줄 — 버튼 대신 고정 표시(값을 눌러 바꿀 것이 없다) */
+function fixedRow(label: string, main: string, sub = ""): string {
   return `<div class="calc-row">
+    <span class="calc-label">${esc(label)}</span>
+    <div class="calc-fixed"><b>${esc(main)}</b>${sub ? `<span class="calc-fixed-sub">${esc(sub)}</span>` : ""}</div>
+  </div>`;
+}
+
+function dayHTML(model: CostModel, st: CostState): string {
+  const dayValue = (day: CostDay): number | null =>
+    st.holes === 9 ? model.nine[day] : day === "weekday" ? model.weekday : model.weekend;
+  // 확인된 요금이 있는 요일만 버튼으로 띄운다. 하나뿐이면 버튼 대신 고정 표시.
+  const days = (["weekday", "weekend"] as CostDay[]).filter((d) => dayValue(d) != null);
+  let dayRow = "";
+  if (days.length === 1) {
+    dayRow = fixedRow(t("cost.day"), dayLabel(days[0]), won(dayValue(days[0]) as number));
+  } else if (days.length > 1) {
+    const buttons = days.map((day) =>
+      segButton(dayLabel(day), won(dayValue(day) as number), st.day === day, ` data-cost-day="${day}"`),
+    ).join("");
+    dayRow = `<div class="calc-row">
       <span class="calc-label">${esc(t("cost.day"))}</span>
       <div class="seg" role="group" aria-label="${esc(t("cost.dayAria"))}">${buttons}</div>
-    </div>
-    <div class="calc-row">
-      <span class="calc-label">${esc(t("cost.holes"))}</span>
-      <div class="seg" role="group" aria-label="${esc(t("cost.holesAria"))}">${holes}</div>
     </div>`;
+  }
+  // 9홀 요금이 확인된 구장에서만 9홀 버튼을 낸다. 18홀 하나뿐이면 고정 표시.
+  const nineOk = model.nine[st.day] != null;
+  const holesRow = nineOk
+    ? `<div class="calc-row">
+      <span class="calc-label">${esc(t("cost.holes"))}</span>
+      <div class="seg" role="group" aria-label="${esc(t("cost.holesAria"))}">${
+        ([18, 9] as Array<18 | 9>).map((h) =>
+          segButton(t("filter.holesValue", { n: h }), "", st.holes === h, ` data-cost-holes="${h}"`),
+        ).join("")
+      }</div>
+    </div>`
+    : fixedRow(t("cost.holes"), t("filter.holesValue", { n: 18 }));
+  return dayRow + holesRow;
 }
 
 function optionsHTML(model: CostModel, st: CostState): string {
-  const cartValue = model.cart == null ? t("common.unknown") : t("cost.perTeamValue", { n: won(model.cart) });
-  const caddieValue = model.caddieNone ? t("fee.noCaddie") : model.caddie == null ? t("common.unknown") : t("cost.perTeamValue", { n: won(model.caddie) });
+  // 요금이 확인된 옵션만 토글로 낸다 — '미확인' 달린 토글은 눌러도 합계가 달라지지 않아 소음만 된다.
+  // 빠진 항목은 합계 아래 안내 문구(cost.noteNoCart·cost.noteNoCaddie·cost.note9)가 설명한다.
+  const cartPrice = st.holes === 9 ? model.nine.cart : model.cart;
   const opt = (key: "cart" | "caddie", label: string, value: string, on: boolean, disabled: boolean): string =>
     `<button type="button" class="opt${on ? " is-on" : ""}" data-cost-opt="${key}" aria-pressed="${on}"${
       disabled ? " disabled" : ""
@@ -299,10 +322,16 @@ function optionsHTML(model: CostModel, st: CostState): string {
       <span class="opt-label">${esc(label)}</span>
       <span class="opt-value">${esc(value)}</span>
     </button>`;
-  return `<div class="calc-opts">
-    ${opt("cart", t("cost.optCart"), cartValue, st.cart, model.cart == null && st.holes === 9)}
-    ${opt("caddie", t("cost.optCaddie"), caddieValue, st.caddie, model.caddieNone || model.caddie == null)}
-  </div>`;
+  const rows: string[] = [];
+  if (cartPrice != null) {
+    rows.push(opt("cart", t("cost.optCart"), t("cost.perTeamValue", { n: won(cartPrice) }), st.cart, false));
+  }
+  if (model.caddieNone) {
+    rows.push(opt("caddie", t("cost.optCaddie"), t("fee.noCaddie"), false, true));
+  } else if (model.caddie != null) {
+    rows.push(opt("caddie", t("cost.optCaddie"), t("cost.perTeamValue", { n: won(model.caddie) }), st.caddie, false));
+  }
+  return rows.length ? `<div class="calc-opts">${rows.join("")}</div>` : "";
 }
 
 function totalHTML(model: CostModel, st: CostState, r: CostResult): string {
@@ -332,7 +361,7 @@ function notesHTML(model: CostModel, st: CostState, r: CostResult): string {
   if (st.players === 5 && model.cart != null) {
     notes.push(t("cost.note5"));
   }
-  if (st.holes === 9 && model.nine.cart == null && st.cart) {
+  if (st.holes === 9 && model.nine.cart == null) {
     notes.push(t("cost.note9"));
   }
   if (model.cart == null && st.holes === 18) {
@@ -423,13 +452,19 @@ export function mountCostCard(container: HTMLElement, model: CostModel): void {
     const day = btn.dataset.costDay;
     if (day === "weekday" || day === "weekend") {
       st.day = day;
-      if (st.holes === 9 && model.nine[day] == null) st.holes = 18;
+      // 선택한 요일에 9홀 요금이 없으면 18홀로 돌린다
+      if (st.holes === 9 && model.nine[st.day] == null) {
+        st.holes = 18;
+        st.cart = model.cart != null;
+      }
       draw();
       return;
     }
     const holes = btn.dataset.costHoles;
     if (holes === "18" || holes === "9") {
       st.holes = Number(holes) === 9 ? 9 : 18;
+      // 홀수에 따라 카트 요금이 있는 곳이 다르다 — 없는 쪽으로 바꾸면 카트를 빼고 계산한다
+      st.cart = (st.holes === 9 ? model.nine.cart : model.cart) != null;
       draw();
       return;
     }

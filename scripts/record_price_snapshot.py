@@ -9,8 +9,9 @@ L2. 그린피 스냅샷 기록 — `data/v29/price_history.json`
   - **값이 바뀐 구장만** 한 줄 남긴다. 같은 값이 이어지는 기간은 직전 기록값이 유지된 것으로 본다.
     그래서 파일이 매일 540줄씩 불어나지 않고(하루 수십 줄), 그래프는 '기록된 시점의 값'을 정확히 잇는다.
   - 한 구장에 같은 날짜 기록이 이미 있으면 다시 쓰지 않는다(멱등).
-  - 값의 출처(`basis`: official/market)도 함께 남긴다 — 공식 요금표가 관측 최저가로 바뀌면
-    가격이 아니라 '출처'가 바뀐 것일 수 있어, 화면에서 같은 선으로 읽지 않게 구분할 수 있다.
+  - **공식 요금표(basis: official) 값만 기록한다.** 부킹 채널 관측 최저가(basis: market)는
+    공식 정가가 아니라서 같은 선에 이어 그리면 가격이 아니라 '출처'가 바뀐 것을 가격 변동처럼 보이게 한다.
+    상세의 '관측 최저가' 카드가 현재값을 따로 보여 주고, 추이는 공식 정가만 따라간다.
   - 없는 값은 `null` 로 둔다(0 이 아니다). 데이터 원칙과 같다.
 
 사용
@@ -79,11 +80,15 @@ def main() -> int:
     changed = 0
     same = 0
     empty = 0
+    not_official = 0
     for item in courses:
         cid = item.get("id")
         if not cid:
             continue
         snap = snapshot_of(item)
+        if snap["basis"] != "official":
+            not_official += 1  # 관측 최저가·출처 미상 값은 공식 정가 추이에 섞지 않는다
+            continue
         if snap["weekday"] is None and snap["weekend"] is None:
             empty += 1  # 요금 값이 아직 없는 구장은 기록하지 않는다
             continue
@@ -109,7 +114,7 @@ def main() -> int:
     history["dataset"]["counts"] = {"courses": len(by_course), "records": total}
 
     size = len(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
-    print(f"{date} 스냅샷 — 구장 {len(courses)}곳 중 신규 {added} · 변동 {changed} · 그대로 {same} · 요금 없음 {empty}")
+    print(f"{date} 스냅샷 — 구장 {len(courses)}곳 중 신규 {added} · 변동 {changed} · 그대로 {same} · 요금 없음 {empty} · 공식 아님 {not_official}")
     print(f"기록 누적 {len(by_course)}곳 / {total}건 · 파일 약 {size / 1024:.1f}KB")
     if args.dry_run:
         print("(dry-run — 쓰지 않았습니다)")
