@@ -7,6 +7,7 @@
  * - 다크 모드에서는 타일을 반전·채도 조정해 TDS 다크 톤에 맞춘다(타일 서버는 라이트 전용).
  */
 import { esc } from "./util.js";
+import { t } from "./i18n.js";
 import { manwon } from "./text.js";
 
 export interface MapPoint {
@@ -128,7 +129,7 @@ export function createMap(opts: {
   };
 
   const popupHTML = (p: MapPoint): string => {
-    const fee = p.fee == null ? "그린피 미확인" : `${manwon(p.fee)}원~`;
+    const fee = p.fee == null ? t("map.feeUnknown") : `${manwon(p.fee)}~`;
     const others = p.members.length
       ? `<div class="map-card-members">${p.members
           .map((m) => `<a href="#/c/${esc(m.id)}">${esc(m.name)}</a>`)
@@ -138,7 +139,7 @@ export function createMap(opts: {
       <a class="map-card-name" href="#/c/${esc(p.id)}">${esc(p.name)}</a>
       <span class="map-card-sub">${esc(p.region)} · ${esc(fee)}</span>
       ${others}
-      <a class="map-card-go" href="#/c/${esc(p.id)}">상세 보기 →</a>
+      <a class="map-card-go" href="#/c/${esc(p.id)}">${esc(t("map.detailLink"))}</a>
     </div>`;
   };
 
@@ -182,7 +183,7 @@ export function createMap(opts: {
           arr.reduce((a, p) => a + p.lat, 0) / arr.length,
           arr.reduce((a, p) => a + p.lng, 0) / arr.length,
         ];
-        group.addLayer(L.marker(center, { icon: clusterIcon(arr.length), keyboard: false, title: `구장 ${arr.length}곳` })
+        group.addLayer(L.marker(center, { icon: clusterIcon(arr.length), keyboard: false, title: t("map.clusterTitle", { n: arr.length }) })
           .on("click", () => {
             map?.setView(center, Math.min(arr.length === 1 ? zoom + 3 : zoom + 2, 12));
           }));

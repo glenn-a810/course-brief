@@ -19,6 +19,7 @@ export type {
   CourseDetail,
   CourseFacilities,
   CourseFee,
+  CourseI18n,
   CourseId,
   CourseIndex,
   CourseIndexItem,

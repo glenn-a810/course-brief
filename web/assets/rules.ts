@@ -170,10 +170,10 @@ export function penaltyRows(pc: ParsedCancel | null | undefined, day: DayType, g
     if (p.pct != null && green != null) {
       if (pc.basis === "person") {
         amount = Math.round((green * p.pct) / 100);
-        amountLabel = "1인 그린피 기준";
+        amountLabel = t("rule.amountPerson");
       } else if (pc.basis === "team") {
         amount = Math.round((green * 4 * p.pct) / 100);
-        amountLabel = "4인 그린피 기준";
+        amountLabel = t("rule.amountTeam");
       }
     }
     rows.push({ ...p, minDays, maxDays, amount, amountLabel });
@@ -190,9 +190,9 @@ export function activePenalty(rows: PenaltyRow[], daysBefore: number): PenaltyRo
 export function penaltySummary(r: PenaltyRow): string {
   const bits: string[] = [];
   if (r.pct != null) bits.push(`${r.pct}%`);
-  if (r.suspend_months != null) bits.push(`예약정지 ${r.suspend_months}개월`);
-  if (r.suspend_days != null) bits.push(`예약정지 ${r.suspend_days}일`);
-  if (!bits.length) return "위약 규정 있음(금액 미확인)";
+  if (r.suspend_months != null) bits.push(t("rule.suspendMonths", { n: r.suspend_months }));
+  if (r.suspend_days != null) bits.push(t("rule.suspendDays", { n: r.suspend_days }));
+  if (!bits.length) return t("rule.penaltyUnknown");
   return bits.join(" · ");
 }
 
@@ -264,10 +264,16 @@ export function openInfo(po: ParsedOpen | null | undefined, round: Date, day: Da
     const d = ruleDate(rule, round);
     if (d) {
       const notes: string[] = [];
-      if (po.member_only) notes.push("회원 기준 규정이에요 — 비회원은 다를 수 있어요");
-      if (po.ambiguous) notes.push("규칙이 여러 갈래예요 — 가장 이른 기준으로 계산했어요");
-      if (po.recurring) notes.push("정기(주 단위) 오픈 규정이에요");
-      const basis = `${rule.before}${rule.unit === "week" ? "주" : rule.unit === "day" ? "일" : "개월"} 전${rule.weekday ? ` ${rule.weekday}요일` : ""}${rule.time ? ` ${rule.time}` : ""}`;
+      if (po.member_only) notes.push(t("rule.openNoteMember"));
+      if (po.ambiguous) notes.push(t("rule.openNoteAmbiguous"));
+      if (po.recurring) notes.push(t("rule.openNoteRecurring"));
+      // 근거 문구: "2주 전 토요일 09:00" — 언어마다 어순이 달라 단위·요일을 따로 번역한다
+      const before = rule.unit === "week" ? t("rule.unitWeek", { n: rule.before ?? 0 })
+        : rule.unit === "day" ? t("rule.unitDay", { n: rule.before ?? 0 })
+          : t("rule.unitMonth", { n: rule.before ?? 0 });
+      const wd = rule.weekday && weekdayIndex(rule.weekday) >= 0 ? wdLabel(weekdayIndex(rule.weekday)) : "";
+      const basis = (wd ? t("rule.openBasis", { before, w: wd, time: rule.time ? ` ${rule.time}` : "" })
+        : t("rule.openBasisNoWeekday", { before, time: rule.time ? ` ${rule.time}` : "" })).trim();
       return { date: d, time: rule.time ?? null, basis, dday: daysBetween(today(), d), note: notes.join(" · ") };
     }
   }
@@ -278,25 +284,28 @@ export function openInfo(po: ParsedOpen | null | undefined, round: Date, day: Da
       .filter((x): x is { m: ParsedOpenMonthly; d: Date } => x.d != null)
       .sort((a, b) => a.d.getTime() - b.d.getTime())[0];
     if (best) {
-      const basis = best.m.day != null ? `매월 ${best.m.day}일` : `매월 ${best.m.weekday}요일(첫 회)`;
+      const basis = best.m.day != null
+        ? t("rule.monthlyDay", { d: best.m.day })
+        : t("rule.monthlyWeekday", { w: best.m.weekday && weekdayIndex(best.m.weekday) >= 0 ? wdLabel(weekdayIndex(best.m.weekday)) : String(best.m.weekday ?? "") });
       return {
         date: best.d,
         time: best.m.time ?? null,
         basis,
         dday: daysBetween(today(), best.d),
-        note: "월 단위 정기 오픈 — 다음 오픈일 기준이에요",
+        note: t("rule.openNoteMonthly"),
       };
     }
   }
   return null;
 }
 
-const METHOD_LABEL: Record<string, string> = {
-  lottery: "추첨", fcfs: "선착순", online: "온라인", phone: "전화", onsite: "현장",
+const METHOD_KEY: Record<string, string> = {
+  lottery: "plan.m.lottery", fcfs: "plan.m.fcfs", online: "plan.m.online", phone: "plan.m.phone", onsite: "plan.m.onsite",
 };
 
 export function methodLabel(method: string | null | undefined): string {
-  return method ? METHOD_LABEL[method] ?? "" : "";
+  const key = method ? METHOD_KEY[method] : null;
+  return key ? t(key) : "";
 }
 
 /* ---------------- 캘린더(.ics) ---------------- */

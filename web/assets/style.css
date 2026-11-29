@@ -636,6 +636,8 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
 .kpi dt .ic { width: 14px; height: 14px; color: var(--text-3); }
 .kpi dd { margin: 0; display: flex; align-items: baseline; gap: 2px; font-size: 22px; font-weight: 700; letter-spacing: -.03em; line-height: 1.25; }
 .kpi dd span { font-size: 12px; font-weight: 500; color: var(--text-3); margin-left: 1px; }
+/* 전장 KPI 의 단위(m) — 숫자와 같은 크기·굵기(모바일에서도 한 덩어리로 읽히게) */
+.kpi dd .kpi-unit { font-size: inherit; font-weight: inherit; color: var(--text); margin-left: 2px; }
 .kpi dd.kpi-text { font-size: 16px; font-weight: 600; }
 .kpi-rating dd { display: block; }
 
@@ -732,8 +734,8 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
 /* 확인된 요금 항목이 하나뿐이면 카드가 화면 폭을 다 차지하지 않게 */
 .fee-cards.is-single { grid-template-columns: minmax(150px, 300px); }
 .fee-card { background: var(--surface-2); border-radius: var(--radius-sm); padding: 16px; display: grid; gap: 4px; align-content: start; }
-.fee-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
-.fee-card-label { min-width: 0; font-size: var(--t7); color: var(--text-2); font-weight: 500; }
+.fee-card-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 6px; }
+.fee-card-label { min-width: 0; font-size: var(--t7); color: var(--text-2); font-weight: 500; overflow-wrap: normal; }
 .fee-card-value { font-size: 24px; font-weight: 700; letter-spacing: -.03em; line-height: 1.2; }
 .fee-card-note { font-size: 12.5px; color: var(--text-3); line-height: 1.45; }
 .fee-card.is-empty .fee-card-value { font-size: 16px; font-weight: 500; color: var(--text-3); }
@@ -744,6 +746,26 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
   font-size: 14px; color: var(--text);
 }
 .inline-fact-label { font-size: 12px; color: var(--text-3); font-weight: 600; }
+
+/* 관측 최저가(fee.market) — 공식 요금표 카드 바로 아래에서 주중·주말을 나란히 비교한다.
+   공식 값과의 차이는 관측값이 더 쌀 때만 색을 준다(초록=이득). */
+.market-card {
+  display: grid; gap: 10px; padding: 16px;
+  background: var(--surface-2); border-radius: var(--radius-sm);
+}
+.market-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; }
+.market-title { display: flex; align-items: center; gap: 6px; margin: 0; font-size: var(--t6); font-weight: 600; letter-spacing: -.01em; }
+.market-title .ic { width: 16px; height: 16px; color: var(--text-3); }
+.market-grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); }
+.market-cell { display: grid; gap: 2px; align-content: start; padding: 12px 14px; background: var(--surface); border-radius: var(--radius-xs); }
+.market-k { font-size: 12px; color: var(--text-3); font-weight: 600; }
+.market-v { font-size: var(--t4); font-weight: 700; letter-spacing: -.03em; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.market-cell.is-empty .market-v { font-size: var(--t7); font-weight: 600; color: var(--text-3); }
+.market-delta { font-size: 12px; font-weight: 600; color: var(--text-3); }
+.market-delta.is-lower { color: var(--ok); }
+.market-desc { margin: 0; font-size: 12.5px; color: var(--text-3); line-height: 1.45; }
+.market-meta { margin: 0; font-size: 12px; color: var(--text-3); }
+.market-meta .link { color: var(--text-2); }
 
 /* 05 브리핑 — 공지 요약·코스 메모: 라벨(아이브로우) → 리드 문장 → 불릿 목록 */
 .brief-block {
@@ -797,16 +819,17 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
 
 .penalty { display: grid; gap: 8px; }
 .penalty-legend { display: flex; gap: 12px; align-items: center; font-size: 11.5px; color: var(--text-3); }
-.penalty-legend > span { display: inline-flex; align-items: center; gap: 4px; }
+.penalty-legend { flex-wrap: wrap; row-gap: 2px; }
+.penalty-legend > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .penalty-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
 .lg-free { background: var(--ok); } .lg-fee { background: var(--danger); }
-.penalty-row { display: grid; grid-template-columns: 34px 1fr 80px; align-items: center; gap: 8px; }
-.penalty-label { font-size: 12.5px; color: var(--text-2); }
+.penalty-row { display: grid; grid-template-columns: auto minmax(56px, 1fr) auto; align-items: center; gap: 8px; }
+.penalty-label { font-size: 12.5px; color: var(--text-2); white-space: nowrap; }
 .penalty-track { position: relative; height: 10px; border-radius: 999px; background: var(--danger-soft); }
 .penalty-free { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ok); border-radius: 999px 0 0 999px; }
 .penalty-mark { position: absolute; top: 50%; transform: translate(-50%, -50%); }
 .penalty-mark b { font-size: 10px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 999px; padding: 1px 6px; color: var(--text-2); }
-.penalty-note { font-size: 12px; color: var(--text-3); text-align: right; }
+.penalty-note { font-size: 12px; color: var(--text-3); text-align: right; white-space: nowrap; }
 
 .table-wrap { overflow-x: auto; border-radius: var(--radius-sm); background: var(--surface-2); }
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -844,7 +867,9 @@ tbody tr:last-child td { border-bottom: 0; }
 .spec-hero-main { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .spec-label { font-size: 13px; color: var(--text-2); font-weight: 500; }
 .spec-value { font-size: 34px; font-weight: 700; letter-spacing: -.04em; line-height: 1.1; }
-.spec-value span { font-size: 16px; font-weight: 500; color: var(--text-3); margin-left: 2px; }
+/* 단위(m)는 숫자와 같은 크기·굵기로 — "3,287"만 굵고 "m"이 작고 흐리면 값이 두 덩어리로 보인다.
+   보조 표기(yd)만 작고 연하게 남긴다. */
+.spec-value .spec-unit { font-size: inherit; font-weight: inherit; color: var(--text); letter-spacing: inherit; margin-left: 3px; }
 .spec-value small { font-size: 14px; font-weight: 500; color: var(--text-3); }
 .spec-hint { font-size: 12.5px; color: var(--text-3); }
 .gauge { position: relative; padding: 6px 0 20px; }
@@ -1237,15 +1262,16 @@ tbody tr:last-child td { border-bottom: 0; }
 }
 .calc-badge .ic { width: 13px; height: 13px; }
 .calc-controls { display: grid; gap: 10px; }
-.calc-row { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 10px; align-items: center; }
-.calc-label { font-size: 12.5px; font-weight: 500; color: var(--text-2); }
+.calc-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: center; }
+/* 라벨은 단어째 한 줄("Players"·"人数") — 좁은 화면에서도 글자 단위로 쪼개지 않는다 */
+.calc-label { font-size: 12.5px; font-weight: 500; color: var(--text-2); white-space: nowrap; }
 .seg { display: flex; gap: 6px; min-width: 0; }
 .seg-btn {
   flex: 1 1 0; min-width: 0; display: grid; gap: 1px; justify-items: center; align-content: center;
   min-height: 46px; padding: 6px 4px; border-radius: 12px; border: 1px solid var(--line);
   background: var(--surface); color: var(--text); cursor: pointer;
 }
-.seg-main { font-size: 14px; font-weight: 600; line-height: 1.25; }
+.seg-main { font-size: 14px; font-weight: 600; line-height: 1.25; white-space: nowrap; }
 .seg-sub { font-size: 11px; line-height: 1.2; color: var(--text-3); white-space: nowrap; }
 .seg-btn.is-on { background: var(--accent-soft); border-color: transparent; color: var(--accent-ink); }
 .seg-btn.is-on .seg-main { font-weight: 700; }
@@ -1365,6 +1391,11 @@ tbody tr:last-child td { border-bottom: 0; }
   .compare-bar { bottom: 24px; }
 }
 
+/* 인원 4택은 2×2 — 영어·일본어 라벨("2 players"·"参加不可")이 좁은 화면 4칸에 들어가지 않는다 */
+@media (max-width: 700px) {
+  .calc-row .seg-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 640px) {
   .results-tools { justify-items: start; }
   .calc { padding: 16px; border-radius: 16px; }
@@ -1448,7 +1479,7 @@ tbody tr:last-child td { border-bottom: 0; }
   .stat-n { font-size: 23px; }
   .footer { padding: 0 16px 32px; }
   .fact dt { width: 54px; }
-  .penalty-row { grid-template-columns: 30px 1fr 70px; }
+  .penalty-row { grid-template-columns: auto minmax(48px, 1fr) auto; }
   .notice-list li { flex-direction: column; gap: 3px; padding: 14px 2px; }
   .notice-list li.is-undated { gap: 0; }
   .notice-list time { width: auto; font-size: 12px; }
@@ -1739,7 +1770,8 @@ tbody tr:last-child td { border-bottom: 0; }
 .prep-block h2 .ic { width: 16px; height: 16px; }
 .prep-facts { display: grid; gap: 6px; }
 .prep-facts div { display: flex; gap: 10px; align-items: baseline; }
-.prep-facts dt { flex: none; width: 62px; font-size: 12px; color: var(--text-3); }
+/* 라벨 폭은 내용에 맞춘다 — 영어 "Cancellation deadline" 이 62px 에서 글자 단위로 쪼개졌다 */
+.prep-facts dt { flex: none; width: auto; min-width: 62px; max-width: 46%; font-size: 12px; color: var(--text-3); word-break: keep-all; }
 .prep-facts dd { font-size: 13.5px; color: var(--text); }
 .prep-facts dd.is-warn { color: var(--warn); font-weight: 600; }
 .prep-links { display: flex; gap: 6px; flex-wrap: wrap; }

@@ -193,7 +193,7 @@ export function suitability(w: DailyWeather | null): SuitResult | null {
 }
 
 export function weatherLabel(w: DailyWeather | null): string {
-  if (!w) return "예보 없음";
+  if (!w) return t("wx.none");
   const bits: string[] = [];
   if (w.tMax != null && w.tMin != null) bits.push(`${Math.round(w.tMin)}~${Math.round(w.tMax)}℃`);
   if (w.pop != null) bits.push(t("wx.popShort", { n: w.pop }));

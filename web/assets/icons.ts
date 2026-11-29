@@ -11,6 +11,9 @@
  * 장식 아이콘이므로 항상 `aria-hidden="true"` + `focusable="false"` 로 내보내고,
  * 의미는 옆의 텍스트가 전달한다.
  */
+import { t } from "./i18n.js";
+import { esc } from "./util.js";
+
 export type IconName =
   | "search"
   | "close"
@@ -340,10 +343,10 @@ export function ratingBar(score: number, count?: number | null): string {
   return `<div class="rating">
     <span class="rating-num">${score.toFixed(1)}</span>
     <span class="rating-scale">/10</span>
-    <div class="rating-track" role="img" aria-label="라운더 평가 10점 만점에 ${score.toFixed(1)}점">
+    <div class="rating-track" role="img" aria-label="${esc(t("rating.aria", { score: score.toFixed(1) }))}">
       <span class="rating-fill ${fill}" style="width:${pct.toFixed(1)}%"></span>
     </div>
-    ${count ? `<span class="rating-count">${count.toLocaleString("ko-KR")}건</span>` : ""}
+    ${count ? `<span class="rating-count">${esc(t("rating.count", { n: count.toLocaleString("ko-KR") }))}</span>` : ""}
   </div>`;
 }
 

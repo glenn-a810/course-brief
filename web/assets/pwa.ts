@@ -10,6 +10,8 @@
  * 직접 넘어가게 한다(자동 새로고침은 입력 중인 검색·폼을 지운다).
  */
 
+import { t } from "./i18n.js";
+
 const UPDATE_INTERVAL_MS = 60 * 60 * 1000;
 
 function byId<T extends HTMLElement>(id: string): T | null {
@@ -32,8 +34,8 @@ function setUpdateBanner(show: boolean): void {
 
 export function initPWA(dataBase: string, savedIds: string[] = []): void {
   // 오프라인 안내는 Service Worker 없이도 동작한다(네트워크 상태만 본다)
-  const offlineText = "<b>오프라인 상태예요</b> 최근에 본 화면과 저장한 구장만 열려요.";
-  const onlineText = "<b>다시 연결됐어요</b>";
+  const offlineText = t("pwa.offline");
+  const onlineText = t("pwa.online");
   const paintNet = (): void => {
     setNetBanner(!navigator.onLine, navigator.onLine ? onlineText : offlineText);
   };

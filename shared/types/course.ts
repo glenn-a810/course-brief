@@ -87,6 +87,8 @@ export interface CourseIndexItem {
     /** 평균에 쓴 18홀 조합 수 */
     combos: number;
   } | null;
+  /** 화면 언어별 본문 번역(인덱스에 들어오는 경우만 — 상세 JSON 이 원본이다) */
+  i18n?: CourseI18n | null;
 }
 
 export interface DatasetCounts {
@@ -326,14 +328,19 @@ export interface FeeItem {
 }
 
 export interface FeeMarket {
+  /** 관측 최저가 — 기존 278곳은 `*_min`, 새 베이스라인은 `weekday`/`weekend` 를 쓸 수 있다(둘 다 읽는다) */
   weekday_min?: number | null;
   weekend_min?: number | null;
+  weekday?: number | null;
+  weekend?: number | null;
   note?: string | null;
   source?: string | null;
   url?: string | null;
   url_former?: string;
   part1?: number | null;
   part2?: number | null;
+  /** 관측일(YYYY-MM-DD). 없으면 화면은 `fee.checked_at`·`as_of` 를 쓴다 */
+  checked_at?: string | null;
 }
 
 export interface FeeTableRow {
@@ -392,7 +399,11 @@ export interface CourseFee {
   weekend?: number | null;
   weekday_text?: string | null;
   weekend_text?: string | null;
-  basis?: FeeBasis | null;
+  /** 값의 출처. `market` 이면 공식 요금표가 아니라 관측 실거래가다 */
+  basis?: FeeBasis | string | null;
+  /** 요일별 출처 — 있으면 `basis` 보다 우선한다 */
+  weekday_basis?: FeeBasis | string | null;
+  weekend_basis?: FeeBasis | string | null;
   tax_included?: string | null;
   cart?: FeeItem | null;
   caddie?: FeeItem | null;
@@ -724,6 +735,17 @@ export type CoverageArea = "basic" | "course" | "fee" | "ops" | "facility" | "br
 /** 영역별 채움률 0~1 */
 export type CourseCoverage = Partial<Record<CoverageArea, number>>;
 
+/**
+ * 구장 본문 번역(선택) — `i18n.en` / `i18n.jp`.
+ *
+ * 원문과 같은 구조의 **텍스트만** 담는다. 값이 없는 키는 한국어 원문을 쓴다.
+ * 화면 코드는 `en`·`ja` 이고, 파일 키만 `jp` 다(`web/assets/localize.ts`).
+ */
+export interface CourseI18n {
+  en?: Record<string, unknown>;
+  jp?: Record<string, unknown>;
+}
+
 /** `data/v29/courses/{id}.json` — 12키 상세 */
 export interface CourseDetail {
   course_id: CourseId;
@@ -738,4 +760,6 @@ export interface CourseDetail {
   briefing: BriefingInfo;
   collection: CollectionInfo;
   coverage: CourseCoverage;
+  /** 화면 언어별 본문 번역(없으면 한국어 원문) */
+  i18n?: CourseI18n | null;
 }

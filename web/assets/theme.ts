@@ -8,11 +8,19 @@
  * 첫 페인트 전 적용(깜빡임 방지)은 index.html <head> 의 초기화 스크립트가 맡으므로
  * 저장 키와 값 이름은 그 스크립트와 같아야 한다(coursebrief-theme / light·dark).
  */
+import { t } from "./i18n.js";
+
 export type ThemeChoice = "system" | "light" | "dark";
 
 const STORAGE_KEY = "coursebrief-theme";
 const CHOICES: readonly ThemeChoice[] = ["system", "light", "dark"];
-const LABEL: Record<ThemeChoice, string> = { system: "자동(시스템 설정)", light: "라이트", dark: "다크" };
+
+/** getter — 언어를 바꾸면 다음 그리기부터 새 문구가 나온다(L1) */
+const LABEL: Record<ThemeChoice, string> = {
+  get system() { return `${t("theme.auto")}(${t("theme.systemHint")})`; },
+  get light() { return t("theme.light"); },
+  get dark() { return t("theme.dark"); },
+};
 const THEME_COLOR: Record<"light" | "dark", string> = { light: "#f2f4f6", dark: "#17171c" };
 
 const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
@@ -61,11 +69,11 @@ function paint(choice: ThemeChoice, announce = false): void {
   }
   const menu = document.getElementById("theme-toggle");
   const summary = menu?.querySelector("summary");
-  summary?.setAttribute("aria-label", `테마: ${LABEL[choice]} — 눌러서 변경`);
-  summary?.setAttribute("title", `테마: ${LABEL[choice]}`);
+  summary?.setAttribute("aria-label", t("theme.currentHint", { label: LABEL[choice] }));
+  summary?.setAttribute("title", t("theme.current", { label: LABEL[choice] }));
 
   const status = document.getElementById("theme-status");
-  if (status && announce) status.textContent = `테마 ${LABEL[choice]}`;
+  if (status && announce) status.textContent = t("theme.status", { label: LABEL[choice] });
 }
 
 export function initTheme(): void {
