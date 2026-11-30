@@ -288,18 +288,24 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 120000,
+  "weekend": 230000,
+  "weekday_text": "120,000원~160,000원",
+  "weekend_text": "230,000원~250,000원",
+  "basis": "공식 홈페이지 공지 요금표",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://www.sscc.co.kr/community/notice/383",
+  "note": "11/30~12/6 기준 18홀 1인 요금이고 월요일이 가장 싸요. 홈페이지 회원이 아니면 10,000원이 더 붙고, 기간별로 요금이 달라져요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.sscc.co.kr/community/notice/383",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 130000,
@@ -311,7 +317,9 @@
    "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
    "checked_at": "2026-11-30"
   },
-  "official_green_evidence": [],
+  "official_green_evidence": [
+   "2026년 11~12월 그린피(11/30~12/6): 1부 월 120,000·화~목 130,000·금 140,000, 2부 월 140,000·화~목 150,000·금 160,000, 토 250,000·일 230,000"
+  ],
   "official_rental": null
  },
  "cancel": {
@@ -678,7 +686,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.6,
-  "fee": 0.0,
+  "fee": 0.5,
   "ops": 0.14,
   "facility": 0.1,
   "briefing": 0.5,
@@ -801,7 +809,11 @@
     "market": {
      "source": "Inwon (lowest on booking channels)",
      "note": "The lowest one-person green fee for the next seven days across booking channels (Kakao Golf, Tscaner and others). Nine-hole and join products are included."
-    }
+    },
+    "weekday_text": "KRW 120,000–160,000",
+    "weekend_text": "KRW 230,000–250,000",
+    "basis": "Official price list",
+    "note": "18-hole rate per person for 30 November to 6 December, cheapest on Mondays. Non-members pay 10,000 more and rates change by period."
    }
   },
   "jp": {
@@ -920,7 +932,11 @@
     "market": {
      "source": "インワン（予約チャネル最安値）",
      "note": "予約チャネル（カカオゴルフ・ティースキャナーなど）に掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
-    }
+    },
+    "weekday_text": "120,000〜160,000ウォン",
+    "weekend_text": "230,000〜250,000ウォン",
+    "basis": "公式料金表",
+    "note": "11/30〜12/6基準の18ホール1人料金で、月曜が最も安いです。ホームページ会員でないと10,000ウォンが加算され、期間ごとに料金が変わります。"
    }
   }
  }

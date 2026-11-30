@@ -358,11 +358,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 130000,
+  "weekend": 160000,
+  "weekday_text": "130,000원~140,000원",
+  "weekend_text": "160,000원~180,000원",
+  "basis": "공식 홈페이지 월별 요금표",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -380,9 +380,15 @@
    "none": false
   },
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubInfoTableSeq=803&golfclubSeq=64",
+  "note": "12월 1~13일 18홀 1인 요금이고 12/14부터는 단부제로 주중 110,000원, 토 160,000원, 일 150,000원이에요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubInfoTableSeq=803&golfclubSeq=64",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 110000,
@@ -393,7 +399,10 @@
    "url": "https://teepickgolf.com/course/%EC%9D%B4%EA%B8%80%EB%AA%AC%ED%8A%B8CC",
    "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
    "checked_at": "2026-11-30"
-  }
+  },
+  "official_green_evidence": [
+   "이글몬트 12월 그린피: 1부 7~8시 주중 130,000·토 170,000·일 160,000, 2부 주중 140,000·토 180,000 / 12/14부터 단부제 주중 110,000·토 160,000·일 150,000"
+  ]
  },
  "cancel": {
   "cancel_policy": {
@@ -745,7 +754,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.8,
-  "fee": 0.5,
+  "fee": 1.0,
   "ops": 0.43,
   "facility": 0.1,
   "briefing": 0.5,
@@ -793,7 +802,11 @@
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
-    }
+    },
+    "weekday_text": "KRW 130,000–140,000",
+    "weekend_text": "KRW 160,000–180,000",
+    "basis": "Official price list",
+    "note": "18-hole rate per person for 1–13 December; from 14 December a single-round system applies at 110,000 on weekdays, 160,000 on Saturdays and 150,000 on Sundays."
    },
    "cancel": {
     "open_cycle": "Every Monday at 09:00 Mon–Sun four weeks ahead open, counting the opening week",
@@ -936,7 +949,11 @@
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"
-    }
+    },
+    "weekday_text": "130,000〜140,000ウォン",
+    "weekend_text": "160,000〜180,000ウォン",
+    "basis": "公式料金表",
+    "note": "12月1〜13日の18ホール1人料金で、12/14からは1部制となり平日110,000ウォン、土曜160,000ウォン、日曜150,000ウォンです。"
    },
    "cancel": {
     "open_cycle": "毎週月曜午前9時にオープン週を含む4週後の月〜日曜をオープン",

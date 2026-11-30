@@ -105,18 +105,24 @@
   "par": null
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 42000,
+  "weekend": 66000,
+  "weekday_text": "42,000원~50,000원",
+  "weekend_text": "66,000원~77,000원",
+  "basis": "공식 홈페이지 공지 요금표",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "http://www.gygc.kr/05costomer/content.asp?intIdx=1174&bbstype=1",
+  "note": "6홀 코스를 두 번 도는 12홀 기준이고 카트비(팀 60,000원)까지 포함한 1인 요금이에요. 주중 4인은 42,000원(08:00 이전)~50,000원, 주말·공휴일 4인은 66,000원이에요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "http://www.gygc.kr/05costomer/content.asp?intIdx=1174&bbstype=1",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": null,
@@ -127,7 +133,10 @@
    "url": "https://teepickgolf.com/course/%EA%B4%91%EC%96%91CC",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
    "checked_at": "2026-11-30"
-  }
+  },
+  "official_green_evidence": [
+   "2026년 4월 그린피: 12홀 기준 카트비(60,000원/팀) 포함가 주중 4인 42,000(08:00 이전)·50,000(08:01 이후), 3인 48,000·56,000, 주말·공휴일 4인 66,000·3인 77,000"
+  ]
  },
  "cancel": {
   "cancel_policy": {
@@ -432,7 +441,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.2,
-  "fee": 0.0,
+  "fee": 0.5,
   "ops": 0.07,
   "facility": 0.1,
   "briefing": 0.75,
@@ -462,7 +471,11 @@
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
-    }
+    },
+    "weekday_text": "KRW 42,000–50,000",
+    "weekend_text": "KRW 66,000–77,000",
+    "basis": "Official price list",
+    "note": "Per person for 12 holes (two loops of six), cart fee included. Weekday foursomes pay 42,000 before 08:00 and 50,000 after; weekends and holidays 66,000."
    },
    "cancel": {
     "cancel_policy": {
@@ -566,7 +579,11 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
-    }
+    },
+    "weekday_text": "42,000〜50,000ウォン",
+    "weekend_text": "66,000〜77,000ウォン",
+    "basis": "公式料金表",
+    "note": "6ホールを2回まわる12ホール基準で、カート代（1組60,000ウォン）込みの1人料金です。平日4人は42,000ウォン（08:00以前）〜50,000ウォン、週末・祝日4人は66,000ウォンです。"
    },
    "cancel": {
     "cancel_policy": {
