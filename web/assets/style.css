@@ -397,6 +397,9 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .searchbox input::placeholder { color: var(--text-3); }
 .searchbox input::-webkit-search-cancel-button { display: none; }
 .searchbox-lg { min-height: 56px; }
+/* 목록 상단 검색창은 아래 필터 박스·본문 컨테이너와 같은 폭을 쓴다.
+   (640px 상한은 검색 대화상자·QA 검색창처럼 좁은 자리에서만 남긴다) */
+.hero .searchbox { max-width: none; }
 
 /* ---------------- 필터 ---------------- */
 
