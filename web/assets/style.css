@@ -55,8 +55,9 @@
   --shadow-sm: 0 1px 2px rgba(25, 31, 40, .04);
   --shadow: 0 4px 16px rgba(25, 31, 40, .06);
   --shadow-lg: 0 16px 40px rgba(25, 31, 40, .16);
-  /* 떠 있는 하단 탭 바 — 캔버스 위에 한 겹 띄워 보이게 하는 그림자 */
-  --shadow-float: 0 10px 28px rgba(25, 31, 40, .13), 0 2px 8px rgba(25, 31, 40, .06);
+  /* 떠 있는 하단 탭 바 — 아래로 넓게 번지는 큰 그림자는 Safari 하단 바·뒤 카드 위에
+     지저분하게 걸려서, 경계는 1px 테두리가 맡고 그림자는 1~2px 만 남긴다. */
+  --shadow-float: 0 1px 2px rgba(25, 31, 40, .05), 0 2px 6px rgba(25, 31, 40, .04);
 
   --radius: 20px;
   --radius-sm: 14px;
@@ -117,7 +118,7 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, .5);
   --shadow: 0 4px 18px rgba(0, 0, 0, .45);
   --shadow-lg: 0 18px 48px rgba(0, 0, 0, .6);
-  --shadow-float: 0 12px 32px rgba(0, 0, 0, .55), 0 2px 8px rgba(0, 0, 0, .4);
+  --shadow-float: 0 1px 2px rgba(0, 0, 0, .45), 0 2px 6px rgba(0, 0, 0, .3);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -154,7 +155,7 @@
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, .5);
     --shadow: 0 4px 18px rgba(0, 0, 0, .45);
     --shadow-lg: 0 18px 48px rgba(0, 0, 0, .6);
-    --shadow-float: 0 12px 32px rgba(0, 0, 0, .55), 0 2px 8px rgba(0, 0, 0, .4);
+    --shadow-float: 0 1px 2px rgba(0, 0, 0, .45), 0 2px 6px rgba(0, 0, 0, .3);
   }
 }
 
@@ -651,10 +652,15 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
   margin: 0; display: flex; align-items: baseline; gap: 2px;
   font-size: 22px; font-weight: 700; letter-spacing: -.03em; line-height: 1.25;
 }
-.kpi dd > span { font-size: 12px; font-weight: 500; color: var(--text-3); margin-left: 1px; }
+/* 단위·꼬리표는 .kpi-unit 처럼 이름을 가진 요소만 작게 그린다.
+   `dd > span` 으로 잡으면 typography.ts 가 flex 부모의 글자를 감싸는 투명 래퍼까지
+   단위로 오인해, 값 하나만 12px 회색으로 떨어진다(슬로프 136 사례). */
 /* 값과 단위는 절대 글자 중간에서 끊기지 않게 한다 — 칸이 좁으면 숫자가 쪼개지는 대신
    카드 안쪽 여백으로 살짝 넘칠 뿐이고, 페이지 가로 스크롤은 생기지 않는다. */
 .kpi dd b, .kpi dd .kpi-unit { white-space: nowrap; }
+/* 값 자체는 dd 의 크기·굵기를 그대로 쓴다. <b> 는 브라우저 기본값이 `bolder` 라
+   dd(700) 안에서 900 으로 올라가, 같은 줄의 단위(m)와 굵기가 갈렸다. */
+.kpi dd b { font-weight: inherit; }
 /* 전장 KPI 의 단위(m) — 숫자와 같은 크기·굵기(모바일에서도 한 덩어리로 읽히게) */
 .kpi dd .kpi-unit { font-size: inherit; font-weight: inherit; color: var(--text); margin-left: 2px; }
 .kpi dd.kpi-text { font-size: 16px; font-weight: 600; }
