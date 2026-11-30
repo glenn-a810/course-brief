@@ -695,7 +695,7 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
 .fact:nth-child(1) { border-top: 0; }
 @media (min-width: 700px) { .fact:nth-child(2) { border-top: 0; } }
 @media (min-width: 980px) { .fact:nth-child(3) { border-top: 0; } }
-.fact dt { flex: none; width: 60px; font-size: var(--t7); color: var(--text-3); padding-top: 1px; }
+.fact dt { flex: none; width: var(--lbl-fact); font-size: var(--t7); color: var(--text-3); padding-top: 1px; }
 .fact dd { margin: 0; font-size: 14px; color: var(--text); min-width: 0; }
 /* 문장 속 연락처 링크도 손가락으로 누를 수 있게 — 레이아웃은 음수 마진으로 유지한다(F-08) */
 .fact dd a, .fact-list dd a, .notice-title a, .source-line a {
@@ -910,7 +910,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .spec-facts { display: grid; gap: 0; margin: 0; border-radius: var(--radius-sm); background: var(--surface-2); overflow: hidden; }
 @media (min-width: 700px) { .spec-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .spec-facts > div { display: flex; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
-.spec-facts dt { flex: none; width: 82px; font-size: 13px; color: var(--text-3); }
+.spec-facts dt { flex: none; width: var(--lbl-spec); font-size: 13px; color: var(--text-3); }
 .spec-facts dd { margin: 0; font-size: 14px; }
 .grass-cards { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
 .grass-card { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: start; align-content: start; background: var(--surface-2); border-radius: var(--radius-sm); padding: 14px 16px; }
@@ -1007,7 +1007,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .mini-facts { display: grid; gap: 0; border-radius: var(--radius-sm); background: var(--surface-2); overflow: hidden; }
 @media (min-width: 700px) { .mini-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .mini-fact { display: flex; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 14px; }
-.mini-fact > span { flex: none; width: 82px; color: var(--text-3); font-size: 13px; }
+.mini-fact > span { flex: none; width: var(--lbl-mini); color: var(--text-3); font-size: 13px; }
 .mini-fact b { font-weight: 500; }
 
 /* 충실도 */
@@ -1048,7 +1048,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .rental-price-raw { font-size: 12.5px; color: var(--text-3); }
 .rental-facts { display: grid; gap: 6px; margin: 0; }
 .rental-facts > div { display: flex; gap: 10px; font-size: 14px; }
-.rental-facts dt { flex: none; width: 72px; color: var(--text-3); font-size: 13px; }
+.rental-facts dt { flex: none; width: var(--lbl-rental); color: var(--text-3); font-size: 13px; }
 .rental-facts dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
 .rental-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
@@ -1427,7 +1427,7 @@ tbody tr:last-child td { border-bottom: 0; }
 @media (max-width: 640px) {
   .results-tools { justify-items: start; }
   .calc { padding: 16px; border-radius: 16px; }
-  .calc-row { grid-template-columns: 38px minmax(0, 1fr); gap: 8px; }
+  .calc-row { grid-template-columns: var(--lbl-calc) minmax(0, 1fr); gap: 8px; }
   .calc-opts { grid-template-columns: 1fr; }
   .calc-total-value { font-size: 24px; }
   .map-shell { height: 66vh; }
@@ -1506,7 +1506,6 @@ tbody tr:last-child td { border-bottom: 0; }
   .stat { padding: 14px; }
   .stat-n { font-size: 23px; }
   .footer { padding: 0 16px 32px; }
-  .fact dt { width: 54px; }
   .penalty-row { grid-template-columns: auto minmax(48px, 1fr) auto; }
   .notice-list li { flex-direction: column; gap: 3px; padding: 14px 2px; }
   .notice-list li.is-undated { gap: 0; }
@@ -1519,7 +1518,6 @@ tbody tr:last-child td { border-bottom: 0; }
   .review-card, .policy-card, .fee-card, .cluster-card, .provider, .cov-list { padding: 16px; }
   .brief-block { padding: 15px 16px; }
   .brief-list li { font-size: 13.5px; line-height: 1.6; }
-  .mini-fact > span, .spec-facts dt { width: 66px; }
   .rental-card { border-radius: 18px; padding: 18px; }
 }
 
@@ -2082,12 +2080,38 @@ tbody tr:last-child td { border-bottom: 0; }
 }
 
 /* ------------------------------------------------------------------ */
-/* 언어별 라벨 칸 너비 — 영어 라벨(Coordinates 등)은 한글보다 길어
-   고정 60px 칸에서 낱말이 중간에 끊긴다. */
+/* 라벨 칸 너비 — 언어별 실측값 + 여유                                              */
+/*   같은 줄에 라벨과 값을 놓는 목록(.fact·.spec-facts·.mini-fact·.rental-facts)은  */
+/*   라벨 칸을 고정해 값의 시작선을 맞춘다. 그 칸이 라벨보다 좁으면                */
+/*   `도로명주/소` `道路名住/所` `ホームペ/ージ`처럼 한 글자만 다음 줄로 떨어진다.   */
+/*   실측(Pretendard 13px): 도로명주소 55 · Road address 83 · 道路名住所 72 /        */
+/*   Course names 86 · Shuttle & transit 90 · Delivery & pickup 102 ·               */
+/*   홈페이지 72 · シャトル・交通 85 · 配送・受け取り 87 — 여기에 7~9px 여유를 둔다. */
+/*   요금 계산기 조절줄(≤640px)은 라벨이 한 줄(nowrap)이라 칸이 모자라면 값 쪽으로   */
+/*   삐져나온다 — Players 43 · ホール数 48 에 맞춰 언어별로 넓혔다.                  */
 /* ------------------------------------------------------------------ */
 
-:lang(en) .fact dt { width: 88px; }
-:lang(en) .mini-fact > span { width: 96px; }
+:root {
+  --lbl-fact: 64px;    /* 상세 기본 정보(.fact dt) */
+  --lbl-spec: 66px;    /* 코스 스펙(.spec-facts dt) */
+  --lbl-mini: 64px;    /* 위치·교통(.mini-fact > span) */
+  --lbl-rental: 56px;  /* 렌탈 업체(.rental-facts dt) */
+  --lbl-calc: 38px;    /* 요금 계산기 조절줄(.calc-label) */
+}
+:lang(en) {
+  --lbl-fact: 92px;
+  --lbl-spec: 94px;
+  --lbl-mini: 98px;
+  --lbl-rental: 110px;
+  --lbl-calc: 46px;
+}
+:lang(ja) {
+  --lbl-fact: 80px;
+  --lbl-spec: 80px;
+  --lbl-mini: 92px;
+  --lbl-rental: 94px;
+  --lbl-calc: 52px;
+}
 
 /* ------------------------------------------------------------------ */
 /* L1 — 언어 전환 / L4 — 임베드                                         */
