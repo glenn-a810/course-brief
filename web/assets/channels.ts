@@ -12,6 +12,7 @@ import { esc } from "./util.js";
 import { icon } from "./icons.js";
 import type { IconName } from "./icons.js";
 import { t } from "./i18n.js";
+import { openModal } from "./dialog.js";
 
 export interface Channel {
   key: string;
@@ -149,11 +150,9 @@ export function openBookingSheet(c: CourseIndexItem, channels: Channel[]): void 
     if (ev.key === "Escape") close();
   });
 
-  if (typeof dialog.showModal === "function") {
-    if (!dialog.open) dialog.showModal();
-  } else {
-    dialog.setAttribute("open", "");
-  }
+  // 열자마자 닫기(×) 버튼에 브라우저가 잡아 주는 포커스에 파란 테두리가 뜨지 않게
+  // 대화상자 자신으로 포커스를 옮긴다(dialog.ts).
+  openModal(dialog);
 }
 
 /** 상세 화면의 예약하기·채널 블록 연결 */

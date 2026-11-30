@@ -12,6 +12,7 @@
  * `crypto.subtle` 은 secure context(HTTPS·localhost)에서만 존재한다.
  * 없는 환경에서는 비교를 우회하지 않고 "이 환경에서는 켤 수 없다"고 알린다.
  */
+import { openModal } from "./dialog.js";
 
 const STORAGE_KEY = "coursebrief-admin";
 
@@ -90,12 +91,8 @@ function openDialog(): void {
   const input = byId<HTMLInputElement>("admin-password");
   showError("");
   if (input) input.value = "";
-  if (typeof dialog.showModal === "function") {
-    if (!dialog.open) dialog.showModal();
-  } else {
-    dialog.setAttribute("open", ""); // <dialog> 미지원 브라우저 폴백
-  }
-  input?.focus();
+  // 비밀번호 칸에 바로 커서를 두되, 모달을 열자마자 생기는 파란 포커스 테두리는 남기지 않는다(dialog.ts).
+  openModal(dialog, input);
 }
 
 function closeDialog(): void {

@@ -214,6 +214,16 @@ main:focus, main:focus-visible { outline: none; outline-width: 0; }
 /* 입력 요소는 컨트롤 자신의 테두리·부모 링으로 초점을 보여준다 — 전역 외곽선과 겹치면
    크기가 다른 이중 파란 테두리가 된다. */
 input:focus-visible, select:focus-visible, textarea:focus-visible { outline: none; }
+/* 대화상자(바텀시트·모달) — 열 때 브라우저가 잡는 최초 포커스에는 테두리를 그리지 않는다.
+   ① 대화상자 자신이 포커스를 받는 경우(닫기 × 대신) : 외곽선 없음.
+   ② 입력칸·버튼이 프로그램적으로 포커스를 받는 경우 : dialog.ts 가 붙이는 data-focus-silent 로
+      외곽선과 그림자를 끈다. iOS Safari 가 프로그램적 포커스에 :focus-visible 을 매칭해도
+      테두리가 보이지 않게 하는 것이 목적이고, 사용자가 Tab·입력으로 직접 조작하면
+      표시가 지워져 :focus-visible 규칙이 그대로 살아난다. */
+dialog:focus, dialog:focus-visible { outline: none; }
+[data-focus-silent]:focus, [data-focus-silent]:focus-visible {
+  outline: none !important; box-shadow: none !important;
+}
 .muted { color: var(--text-3); }
 .num, .fee-value, .stat-n, .fee-hero-value, .pair-value, .rental-price-v,
 .kpi dd, .spec-value, .fee-card-value, .gauge-tick b, .cov-value {
