@@ -137,6 +137,48 @@ data/v29/
 }
 ```
 
+### master 의 주소·이용형태 구분 (v29.2, 2026-11-30)
+
+모든 구장에 **도로명주소와 지번주소를 함께** 둔다. 한 시설에 회원제와 대중제가 함께 운영되면
+`membership_sections` 로 구분해 적는다(주소·전화가 다르면 구분마다 다른 값을 쓴다).
+
+```jsonc
+"master": {
+  "address":       "경상남도 김해시 인제로 495",          // 기존 필드(등록 주소) — 호환용으로 남긴다
+  "address_road":  "경상남도 김해시 인제로 495",          // 도로명주소
+  "address_lot":   "경상남도 김해시 삼방동 산 7-1",         // 지번주소
+  "address_source": "카카오맵 주소검색(도로명↔지번 대조) · 2026-11-30",
+  "address_checked_at": "2026-11-30",
+  "address_flag":  "road_unassigned",                    // 도로명이 없을 때만(사업 예정지·산지)
+  "mixed_membership": true,
+  "membership_sections": [
+    { "type": "회원제", "holes": 45, "address_road": "경상남도 김해시 인제로 502",
+      "address_lot": "경상남도 김해시 삼방동 산 1-1", "tel": "055-337-0091", "separate": true },
+    { "type": "대중제", "holes": 9, "address_road": "경상남도 김해시 인제로 495",
+      "address_lot": "경상남도 김해시 삼방동 산 7-1", "tel": "055-337-8611", "separate": true }
+  ]
+}
+```
+
+| 필드 | 설명 |
+| --- | --- |
+| `address_road` | 도로명주소. **519곳**. 도로명주소가 부여되지 않은 21곳은 `null` + `address_flag: "road_unassigned"` — 미착공·건설중·취소 사업지 19곳과, 영업 중이지만 산지 필지라 도로명이 없는 2곳(보성에덴CC·광주 체력단련장) |
+| `address_lot` | 지번주소. **540곳 모두** 값이 있다(부지가 정해지지 않은 1곳은 `일원` 표기 + `address_flag: "lot_area_only"`) |
+| `address_source` / `address_checked_at` | 두 주소를 확인한 방법과 날짜. 일반 화면에는 띄우지 않고 관리자 모드에서만 보여 준다 |
+| `membership_sections[].tel` | 구분마다 전화가 다른 구장만 값이 다르다(천룡CC·가야컨트리클럽·나인브릿지) |
+| `membership_sections[].separate` | `true`면 예약·요금 창구가 구분별로 따로 있다 |
+
+- **혼재 구장 30곳**: 홀 구성에 회원제·대중제(·비회원제)가 둘 이상 있는 구장. 구분·홀 수는 문화체육관광부
+  「전국 골프장 현황」 등록값, 주소·전화는 구장 공개 자료로 확인했다.
+- 같은 이름의 회원제·대중제가 **따로 등록된** 구장(벨라45 오너스/마스터스, 안성베네스트 회원제/일반대중홀,
+  코리아CC/코리아퍼블릭GC)은 각각 별도 레코드로 두었다 — `membership_sections` 는 한 레코드 안에 두 구분이
+  함께 등록된 경우에만 쓴다.
+- EN/JP 화면은 `i18n.en|jp.master.address_road`·`address_lot`(과 `membership_sections[].address_*`)의
+  로마자 표기를 쓴다(`scripts/romanize_ko.py`).
+- 상세가 없는 25곳은 요약 화면에서도 주소가 보이도록 `index.courses[].address_road`·`address_lot` 을 쓴다.
+- 갱신: `python3 scripts/apply_dual_address_2026_11_30.py` → `npm run data:build`
+  (원본 표는 `data/source/dual_address_2026_11_30.json`, `data/source/membership_sections_2026_11_30.json`).
+
 ### cancel 의 파싱 보조값 (v29.1, 2026-11-28)
 
 `cancel_policy`·`open_cycle` **원문은 그대로 둔 채** 계산용 값만 덧붙입니다(`scripts/parse_booking_rules.py`).

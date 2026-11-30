@@ -46,6 +46,14 @@ export interface CourseIndexItem {
   status_note?: string;
   holes: number | null;
   type: MembershipType | null;
+  /** 도로명주소 — `address` 와 같은 값. 도로명이 없는 사업 예정지는 필드 없음 */
+  address_road?: string | null;
+  /** 지번주소 — 도로명주소와 함께 제공(2026-11-30) */
+  address_lot?: string | null;
+  /** true면 한 시설에 회원제·대중제가 함께 등록된 혼재 구장 */
+  mixed?: boolean;
+  /** 도로명이 부여되지 않은 구장(사업 예정지 등) — 상세가 없는 25곳만 인덱스에 들어온다 */
+  address_flag?: string | null;
   /** 같은 부지 복수 코스 클러스터 ID(`F001`~). 없으면 필드 없음 */
   cluster?: string | null;
   green_fee?: GreenFeeSummary | null;
@@ -195,6 +203,22 @@ export interface FacilityCluster {
   note?: string | null;
 }
 
+/** 한 시설에 회원제·대중제(·비회원제)가 함께 운영될 때 구분별 정보 */
+export interface MembershipSection {
+  /** `회원제` | `대중제` | `비회원제` */
+  type: string;
+  /** 이 구분의 홀 수 */
+  holes: number;
+  /** 이 구분의 도로명주소(시설 주소와 같으면 같은 값) */
+  address_road?: string | null;
+  /** 이 구분의 지번주소 */
+  address_lot?: string | null;
+  /** 이 구분의 대표전화(구분마다 다른 구장만) */
+  tel?: string | null;
+  /** true면 예약·요금 창구가 구분별로 따로 있다 */
+  separate?: boolean;
+}
+
 /** 상세 `master` — 이름·주소·행정코드·좌표·전화·운영사·면적·개장·상태·클러스터·병합이력 */
 export interface MasterInfo {
   course_id?: CourseId;
@@ -212,6 +236,19 @@ export interface MasterInfo {
   address_note?: string | null;
   address_original?: string;
   addresses?: string[];
+  /** 도로명주소(2026-11-30) — `address` 와 같은 값. 도로명이 없는 사업 예정지는 null */
+  address_road?: string | null;
+  /** 지번주소(2026-11-30) — 도로명주소와 함께 표기 */
+  address_lot?: string | null;
+  /** 두 주소의 출처·확인일 */
+  address_source?: string | null;
+  address_checked_at?: string | null;
+  /** `road_unassigned`=도로명 미부여(사업 예정지·산지) · `lot_area_only`=지번이 '일원' 표기 */
+  address_flag?: string | null;
+  /** 혼재 구장 여부 */
+  mixed_membership?: boolean;
+  /** 혼재 구장의 구분별 목록(회원제·대중제·비회원제) */
+  membership_sections?: MembershipSection[] | null;
   region?: {
     sido_code?: string;
     sido_name?: string;
