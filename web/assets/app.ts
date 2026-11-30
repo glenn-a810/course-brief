@@ -58,6 +58,7 @@ import type { LocationModel } from "./location.js";
 import { renderQa } from "./qa.js";
 import { renderReport } from "./report.js";
 import { initPWA } from "./pwa.js";
+import { initTypographyGuard } from "./typography.js";
 import { bookingChannels, channelBlockHTML, wireBookingActions } from "./channels.js";
 import type { Channel } from "./channels.js";
 import { cleanNote, copyText } from "./text.js";
@@ -390,6 +391,8 @@ async function boot(): Promise<void> {
     // 휴장·정비 일정은 목록 배지·캘린더 화면이 함께 쓴다. 실패해도 목록은 정상 동작한다.
     await loadAlerts(CONFIG.dataBase);
     buildStaticUI();
+    // 숫자·날짜·전화번호가 줄바꿈에서 끊기지 않게 하는 타이포 가드(렌더가 바뀌어도 계속 지킨다)
+    initTypographyGuard();
     // M8 — 오프라인 셸 등록. 즐겨찾기 구장 JSON 은 미리 캐시해 둔다
     initPWA(CONFIG.dataBase, favoriteIds());
     initCompare(() => {
