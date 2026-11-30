@@ -231,18 +231,24 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 130000,
+  "weekend": 170000,
+  "weekday_text": "130,000원",
+  "weekend_text": "170,000원~180,000원",
+  "basis": "공식 홈페이지 공지 요금표",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://kugolf.co.kr/board/boardDetail",
+  "note": "12월 7~13일 기준 18홀 1인 요금이고 09:40~12:00 한 시간대만 운영해요. 12/15~12/27은 주중 100,000원, 토·공휴일 130,000원, 일요일 120,000원이고 카트피 100,000원과 캐디피 150,000원은 따로예요. 12/14과 12/28~31은 휴장이에요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://kugolf.co.kr/board/boardDetail",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 130000,
@@ -253,7 +259,10 @@
    "url": "https://teepickgolf.com/course/%EC%8A%A4%EB%A7%88%ED%8A%B8KU",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
    "checked_at": "2026-11-30"
-  }
+  },
+  "official_green_evidence": [
+   "2026년 12월 2차 이용요금: 12/7~13 주중 13만·토 18만·일 17만, 12/15~27 주중 10만·토공휴일 13만·일 12만(09:40~12:00 단일), 카트 10만·캐디 15만, 12/14·12/28~31 휴장"
+  ]
  },
  "cancel": {
   "cancel_policy": null,
@@ -696,7 +705,11 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "weekday_text": "KRW 130,000",
+    "weekend_text": "KRW 170,000–180,000",
+    "basis": "Official price list",
+    "note": "18-hole rate per person for 7–13 December, with a single 09:40–12:00 tee window. From 15 to 27 December weekdays are 100,000, Saturday and holidays 130,000 and Sunday 120,000; cart 100,000 and caddie 150,000 are separate. The course is closed on 14 December and 28–31 December."
    }
   },
   "jp": {
@@ -822,7 +835,11 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "weekday_text": "130,000ウォン",
+    "weekend_text": "170,000〜180,000ウォン",
+    "basis": "公式料金表",
+    "note": "12月7〜13日基準の18ホール1人料金で、09:40〜12:00の1時間帯のみの営業です。12/15〜12/27は平日100,000ウォン、土曜・祝日130,000ウォン、日曜120,000ウォンで、カート代100,000ウォンとキャディ代150,000ウォンは別です。12/14と12/28〜31は休場です。"
    }
   }
  }
