@@ -370,8 +370,14 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "사우나를 운영해요."
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "lodging": {
    "value": "객실을 운영해요.",
@@ -396,8 +402,14 @@
    "value_from": "batch2_supplement"
   },
   "night": {
-   "evidence": [],
-   "value": null
+   "value": "야간 라운드를 운영해요",
+   "evidence": [
+    "야간 라운드 운영(2026-11 후기)"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "closed_days": {
    "evidence": [],
@@ -545,7 +557,7 @@
   "course": 0.2,
   "fee": 0.25,
   "ops": 0.43,
-  "facility": 0.2,
+  "facility": 0.4,
   "briefing": 0.25,
   "rental": 0.25
  },
@@ -646,6 +658,12 @@
     },
     "proshop": {
      "value": "A pro shop is operated."
+    },
+    "locker_sauna": {
+     "value": "Sauna available"
+    },
+    "night": {
+     "value": "Night rounds available"
     }
    }
   },
@@ -745,6 +763,12 @@
     },
     "proshop": {
      "value": "プロショップを運営しています。"
+    },
+    "locker_sauna": {
+     "value": "サウナを運営しています"
+    },
+    "night": {
+     "value": "ナイトプレーを運営しています"
     }
    }
   }

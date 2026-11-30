@@ -325,16 +325,29 @@
    "evidence": []
   },
   "food": {
-   "value": null,
-   "evidence": []
+   "value": "레스토랑을 운영해요",
+   "evidence": [
+    "26년 점심뷔페 이용 시 천연온천 무료!"
+   ],
+   "source_url": "https://www.pineridge.co.kr/",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "snack_bar": {
    "value": null,
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "운영 · 스파·찜질"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "lodging": {
    "value": "빌라",
@@ -489,7 +502,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.36,
-  "facility": 0.2,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
  },
@@ -575,6 +588,12 @@
     "other": {
      "value": "Spa and steam room",
      "note": "It was based on public information compiled from official golf course information."
+    },
+    "food": {
+     "value": "Restaurant on site"
+    },
+    "locker_sauna": {
+     "value": "Sauna available"
     }
    },
    "rental": {
@@ -715,6 +734,12 @@
     "other": {
      "value": "スパ・チムジルバン",
      "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    },
+    "food": {
+     "value": "レストランを運営しています"
+    },
+    "locker_sauna": {
+     "value": "サウナを運営しています"
     }
    },
    "rental": {

@@ -799,8 +799,14 @@
    "source_type": "official_site"
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "락커룸을 운영해요",
+   "evidence": [
+    "탈의실을 운영하고, 락카에서 반바지로 갈아입고 라운드할 수 있어요"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "lodging": {
    "value": "숙박 시설을 운영해요",
@@ -822,8 +828,14 @@
    "checked_at": "2026-11-27"
   },
   "night": {
-   "evidence": [],
-   "value": null
+   "value": "야간 라운드를 운영해요",
+   "evidence": [
+    "3부 야간 라운드로 운영해요"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "high",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "closed_days": {
    "evidence": [
@@ -848,8 +860,15 @@
    "프로샵근거골프장 공식 홈페이지 시설 안내 · 2026"
   ],
   "proshop": {
-   "evidence": [],
-   "value": null
+   "value": "프로샵을 운영해요",
+   "evidence": [
+    "중후한 분위기의 세련된 인테리어 감각으로 디자인된 프로샵에서 다양한 용품을 구입할수 있으며, 여유로운 마음으로 매장에 머무를 수 있도록 하여 편안한 분위기 속에서 최고의 골퍼로 연출될 수 있도록 설계하였습니다."
+   ],
+   "source_url": "https://www.interburgocc.com/View/Facility",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   }
  },
  "rental": {
@@ -956,7 +975,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.5,
-  "facility": 0.5,
+  "facility": 0.7,
   "briefing": 0.75,
   "rental": 1.0
  },
@@ -1066,6 +1085,15 @@
     },
     "closed_days": {
      "value": "Open year-round"
+    },
+    "proshop": {
+     "value": "Pro shop on site"
+    },
+    "locker_sauna": {
+     "value": "Locker rooms available"
+    },
+    "night": {
+     "value": "Night rounds available"
     }
    },
    "rental": {
@@ -1208,6 +1236,15 @@
     },
     "closed_days": {
      "value": "年中無休"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています"
+    },
+    "locker_sauna": {
+     "value": "ロッカールームを運営しています"
+    },
+    "night": {
+     "value": "ナイトプレーを運営しています"
     }
    },
    "rental": {

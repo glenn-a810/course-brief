@@ -395,8 +395,14 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "락커룸을 운영해요",
+   "evidence": [
+    "운영해요(비밀번호 분실 시 클럽 절차 후 개방)"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "lodging": {
    "value": "골프텔을 운영해요(2인실·4인실·필드뷰 4인실)",
@@ -433,6 +439,17 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵을 운영해요",
+   "evidence": [
+    "프로샵"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0410/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30(greenfeeguide)",
+   "checked_at": "2026-10-20"
   }
  },
  "rental": {
@@ -560,7 +577,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.64,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.5,
   "rental": 0.25
  },
@@ -680,6 +697,12 @@
     },
     "closed_days": {
      "value": "Open year-round"
+    },
+    "proshop": {
+     "value": "Pro shop on site"
+    },
+    "locker_sauna": {
+     "value": "Locker rooms available"
     }
    },
    "rental": {
@@ -830,6 +853,12 @@
     },
     "closed_days": {
      "value": "年中無休"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています"
+    },
+    "locker_sauna": {
+     "value": "ロッカールームを運営しています"
     }
    },
    "rental": {

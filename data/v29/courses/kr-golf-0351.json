@@ -326,8 +326,15 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "사우나 있음"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0405/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30(greenfeeguide)",
+   "checked_at": "2026-10-20"
   },
   "lodging": {
    "value": "골프텔",
@@ -338,8 +345,14 @@
    "evidence": []
   },
   "night": {
-   "value": null,
-   "evidence": []
+   "value": "야간 라운드를 운영해요",
+   "evidence": [
+    "3부 야간 라운드로 운영해요(조명 어둡다는 후기, 2026)"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "closed_days": {
    "value": "겨울 휴장 동계 정규휴장(일정 별도 공지)",
@@ -355,6 +368,17 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵을 운영해요",
+   "evidence": [
+    "프로샵"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0405/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30(greenfeeguide)",
+   "checked_at": "2026-10-20"
   }
  },
  "rental": {
@@ -466,7 +490,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.5,
-  "facility": 0.5,
+  "facility": 0.7,
   "briefing": 0.75,
   "rental": 1.0
  },
@@ -575,6 +599,15 @@
     },
     "closed_days": {
      "value": "Winter closure: regular winter shutdown (schedule announced separately)"
+    },
+    "locker_sauna": {
+     "value": "Sauna available"
+    },
+    "proshop": {
+     "value": "Pro shop on site"
+    },
+    "night": {
+     "value": "Night rounds available"
     }
    },
    "rental": {
@@ -717,6 +750,15 @@
     },
     "closed_days": {
      "value": "冬季クローズ：冬季の定期休場（日程は別途お知らせ）"
+    },
+    "locker_sauna": {
+     "value": "サウナを運営しています"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています"
+    },
+    "night": {
+     "value": "ナイトプレーを運営しています"
     }
    },
    "rental": {

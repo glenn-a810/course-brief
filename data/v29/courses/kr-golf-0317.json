@@ -595,8 +595,15 @@
    "evidence": []
   },
   "lodging": {
-   "value": null,
-   "evidence": []
+   "value": "숙박 시설을 운영해요",
+   "evidence": [
+    "골프텔 안내"
+   ],
+   "source_url": "https://www.golfzoncounty.com/reserve/main?active=real",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "other": {
    "value": "드라이빙 레인지",
@@ -609,11 +616,14 @@
    "value_from": "final_pass_2026-11-27(greenfee guide tables)"
   },
   "night": {
+   "value": "야간 라운드를 운영해요",
    "evidence": [
-    "상세검색 골프장선택 경기 전체 이글몬트 안성H 안성W 송도 충청 전체 천안 진천 화랑 경상 전체 경남 사천 더골프 감포 구미 청통 선산 이든 전라 전체 영암45 드래곤 순천 선운 무주 제주 전체 오라 날짜 선택 < > 기타 옵션 홀 18홀 27홀 인원 4인 3인 이상 2인 시간 새벽 오전 오후 야간 캐디여부 캐디 셀프 스마일캐디 닫기 검색 > 보안키패드 보안숫자 3회 입력 실패 보안 숫자를 3회 잘못 입력하셨습니다.아래 시간동안 예약이 불가합니다.",
-    "상세검색 골프장선택 경기 전체 이글몬트 안성H 안성W 송도 충청 전체 천안 진천 화랑 경상 전체 경남 사천 더골프 감포 구미 청통 선산 이든 전라 전체 영암45 드래곤 순천 선운 무주 제주 전체 오라 날짜 선택 < > 기타 옵션 홀 18홀 27홀 인원 4인 3인 이상 2인 시간 새벽 오전 오후 야간 캐디여부 캐디 셀프 스마일캐디 닫기 검색 > 보안키패드 보안숫자 3회 입력 실패 보안 숫자를 3회 잘못 입력하셨습니다.아래 시간동안 예약이 불가합니다."
+    "3부 야간 라운드로 운영해요"
    ],
-   "value": null
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "high",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "closed_days": {
    "evidence": [],
@@ -754,7 +764,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.14,
-  "facility": 0.2,
+  "facility": 0.4,
   "briefing": 0.75,
   "rental": 1.0
  },
@@ -871,6 +881,12 @@
     },
     "other": {
      "value": "Driving range"
+    },
+    "lodging": {
+     "value": "On-site lodging available"
+    },
+    "night": {
+     "value": "Night rounds available"
     }
    },
    "rental": {
@@ -1027,6 +1043,12 @@
     },
     "other": {
      "value": "ドライビングレンジ"
+    },
+    "lodging": {
+     "value": "宿泊施設を運営しています"
+    },
+    "night": {
+     "value": "ナイトプレーを運営しています"
     }
    },
    "rental": {
