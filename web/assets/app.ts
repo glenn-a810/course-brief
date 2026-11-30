@@ -36,6 +36,7 @@ import type {
 } from "../../shared/types";
 import { initAdmin, isAdmin } from "./admin.js";
 import { createSearchAdapter } from "./search.js";
+import { openModal, silentFocus } from "./dialog.js";
 import { initTheme } from "./theme.js";
 import { coverageBar, gauge, icon, iconDuo, iconTile, ratingBar } from "./icons.js";
 import type { IconName, IconTone } from "./icons.js";
@@ -2928,11 +2929,7 @@ function openEmbedDialog(id: string): void {
     copyBtn.dataset.copy = code;
     copyBtn.dataset.copyLabel = t("embed.title");
   }
-  if (typeof dialog.showModal === "function") {
-    if (!dialog.open) dialog.showModal();
-  } else {
-    dialog.setAttribute("open", "");
-  }
+  openModal(dialog);
 }
 
 function wireEmbedDialog(): void {
@@ -3454,12 +3451,7 @@ function wireSearchDialog(): void {
   };
   open.addEventListener("click", () => {
     input.value = state.q || $<HTMLInputElement>("#q").value;
-    if (typeof dialog.showModal === "function") {
-      if (!dialog.open) dialog.showModal();
-    } else {
-      dialog.setAttribute("open", "");
-    }
-    input.focus();
+    openModal(dialog, input);
     input.select();
   });
   $<HTMLButtonElement>("#search-cancel").addEventListener("click", close);
@@ -3473,7 +3465,7 @@ function wireSearchDialog(): void {
     if (location.hash.replace(/^#/, "").split("?")[0] === "/") rerenderList();
     else location.hash = hashQueryFromState();
   });
-  dialog.addEventListener("close", () => open.focus());
+  dialog.addEventListener("close", () => silentFocus(open));
 }
 
 /** 좁은 화면에서는 필터를 접어 두고, 넓은 화면에서는 펼쳐 둔다 */
