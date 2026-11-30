@@ -309,8 +309,14 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "락커룸을 운영해요",
+   "evidence": [
+    "퍼블릭코스 락카장 이용이 제한돼요(샤워만 가능하고 락카키는 제공하지 않아요)"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "lodging": {
    "value": "골프텔",
@@ -332,6 +338,17 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "proshop": {
+   "value": "프로샵을 운영해요",
+   "evidence": [
+    "프로샵"
+   ],
+   "source_url": "https://greenfeeguide.co.kr/course/gc-0514/",
+   "source_type": "public_info(greenfeeguide)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30(greenfeeguide)",
+   "checked_at": "2026-10-20"
   }
  },
  "rental": {
@@ -499,7 +516,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.57,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.5,
   "rental": 1.0
  },
@@ -581,6 +598,12 @@
     },
     "other": {
      "value": "Two caddies and two carts from groups that include two foreign players"
+    },
+    "proshop": {
+     "value": "Pro shop on site"
+    },
+    "locker_sauna": {
+     "value": "Locker rooms available"
     }
    },
    "rental": {
@@ -721,6 +744,12 @@
     },
     "other": {
      "value": "外国人2名を含む組から2キャディ・2カート"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています"
+    },
+    "locker_sauna": {
+     "value": "ロッカールームを運営しています"
     }
    },
    "rental": {

@@ -328,8 +328,14 @@
    "evidence": []
   },
   "locker_sauna": {
-   "value": null,
-   "evidence": []
+   "value": "사우나를 운영해요",
+   "evidence": [
+    "운영해요(11시 이후 골프 이용고객에 한해 이용)"
+   ],
+   "source_type": "internal_consistency(ops·course 필드)",
+   "confidence": "medium",
+   "value_from": "facilities_full_2026_11_30",
+   "checked_at": "2026-11-30"
   },
   "lodging": {
    "value": "테디밸리 호텔(디럭스 트윈 등)",
@@ -518,7 +524,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.5,
-  "facility": 0.7,
+  "facility": 0.8,
   "briefing": 0.75,
   "rental": 1.0
  },
@@ -621,6 +627,9 @@
     },
     "closed_days": {
      "value": "Open year-round (except advance closures in bad weather)"
+    },
+    "locker_sauna": {
+     "value": "Sauna available"
     }
    },
    "rental": {
@@ -783,6 +792,9 @@
     },
     "closed_days": {
      "value": "年中無休（悪天候時の事前休場を除く）"
+    },
+    "locker_sauna": {
+     "value": "サウナを運営しています"
     }
    },
    "rental": {
