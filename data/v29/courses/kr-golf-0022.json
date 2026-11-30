@@ -100,20 +100,28 @@
   "par": null
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 70000,
+  "weekend": 100000,
+  "weekday_text": "70,000원",
+  "weekend_text": "100,000원",
+  "basis": "공식 홈페이지 팝업 요금표",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://www.suncheoncc.co.kr/",
+  "note": "정상가 기준이고 12월에는 주중 45,000~60,000원, 주말 75,000~85,000원으로 할인해요. 4인 기준 1인 요금에 카트비는 따로예요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.suncheoncc.co.kr/",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
-  "official_green_evidence": [],
+  "official_green_evidence": [
+   "12월 그린피: 정상가 주중 70,000·주말 100,000, 4인 기준 1인 요금(카트비 별도), 12월 할인 45,000~85,000"
+  ],
   "official_rental": null,
   "market": {
    "weekday_min": null,
@@ -381,7 +389,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.2,
-  "fee": 0.0,
+  "fee": 0.5,
   "ops": 0.29,
   "facility": 0.0,
   "briefing": 0.5,
@@ -435,7 +443,11 @@
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
-    }
+    },
+    "weekday_text": "KRW 70,000",
+    "weekend_text": "KRW 100,000",
+    "basis": "Official price list",
+    "note": "Standard rates; December discounts run 45,000–60,000 on weekdays and 75,000–85,000 on weekends. Per person for four players, cart fee separate."
    },
    "rental": {
     "nearby_delivery": {
@@ -515,7 +527,11 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
-    }
+    },
+    "weekday_text": "70,000ウォン",
+    "weekend_text": "100,000ウォン",
+    "basis": "公式料金表",
+    "note": "通常料金で、12月は平日45,000〜60,000ウォン、週末75,000〜85,000ウォンに割引されます。4人基準の1人料金でカート代は別です。"
    },
    "rental": {
     "nearby_delivery": {

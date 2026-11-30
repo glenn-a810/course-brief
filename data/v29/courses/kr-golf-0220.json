@@ -409,18 +409,24 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 150000,
+  "weekend": 190000,
+  "weekday_text": "150,000원~160,000원",
+  "weekend_text": "190,000원",
+  "basis": "공식 홈페이지 월별 요금표",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://www.purunsolgc.co.kr/Board/List.aspx?cfgid=monthfee",
+  "note": "인터넷 회원 18홀 1인 요금이고 12/1~1/31 적용이에요. 카트비 팀당 100,000원, 캐디피 150,000원은 따로예요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.purunsolgc.co.kr/Board/List.aspx?cfgid=monthfee",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 100000,
@@ -432,7 +438,9 @@
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
    "checked_at": "2026-11-30"
   },
-  "official_green_evidence": [],
+  "official_green_evidence": [
+   "12월 그린피(12/1~1/31): 인터넷회원 월~목 150,000·금 160,000·주말공휴일 190,000, 카트비 팀당 100,000"
+  ],
   "official_rental": null
  },
  "cancel": {
@@ -907,7 +915,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.6,
-  "fee": 0.0,
+  "fee": 0.5,
   "ops": 0.29,
   "facility": 0.3,
   "briefing": 0.75,
@@ -1096,7 +1104,11 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "weekday_text": "KRW 150,000–160,000",
+    "weekend_text": "KRW 190,000",
+    "basis": "Official price list",
+    "note": "Internet-member 18-hole rate per person for 1 December to 31 January. Cart fee is 100,000 per team and the caddie fee 150,000."
    }
   },
   "jp": {
@@ -1281,7 +1293,11 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "weekday_text": "150,000〜160,000ウォン",
+    "weekend_text": "190,000ウォン",
+    "basis": "公式料金表",
+    "note": "インターネット会員の18ホール1人料金で、12/1〜1/31適用です。カート代は1組100,000ウォン、キャディ代は150,000ウォンです。"
    }
   }
  }

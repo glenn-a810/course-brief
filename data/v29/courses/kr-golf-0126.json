@@ -109,11 +109,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 110000,
+  "weekend": 160000,
+  "weekday_text": "110,000원~120,000원",
+  "weekend_text": "160,000원~170,000원",
+  "basis": "공식 홈페이지 월별 요금표",
   "tax_included": null,
   "cart": {
    "evidence": "TEE-OFF 15분 전까지는 카트에 탑승하셔야 합니다.",
@@ -129,9 +129,15 @@
    "none": false
   },
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://www.maestrocc.co.kr/pagesite/use/charge.asp",
+  "note": "18홀 1인 요금이고 12/7부터는 월 100,000원, 화~금 110,000원, 토·일 130,000원으로 내려가요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.maestrocc.co.kr/pagesite/use/charge.asp",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 100000,
@@ -143,7 +149,9 @@
    "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
    "checked_at": "2026-11-30"
   },
-  "official_green_evidence": [],
+  "official_green_evidence": [
+   "12월 이용요금: 월 1부 110,000·2부 130,000, 화~금 1부 120,000·2부 140,000, 토·공휴일 170,000, 일 160,000 / 12/7부터 100,000·110,000·130,000"
+  ],
   "official_rental": null,
   "official_table": {
    "rows": [
@@ -671,7 +679,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.4,
-  "fee": 0.25,
+  "fee": 0.75,
   "ops": 0.36,
   "facility": 0.5,
   "briefing": 0.5,
@@ -716,7 +724,11 @@
     },
     "market": {
      "source": "Teepick booking · Teepick Golf"
-    }
+    },
+    "weekday_text": "KRW 110,000–120,000",
+    "weekend_text": "KRW 160,000–170,000",
+    "basis": "Official price list",
+    "note": "18-hole rate per person; from 7 December it drops to 100,000 on Mondays, 110,000 Tuesday to Friday and 130,000 at weekends."
    },
    "cancel": {
     "open_cycle": "Online booking from 08:30 three weeks before the same weekday until 18:00 the day before",
@@ -923,7 +935,11 @@
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ"
-    }
+    },
+    "weekday_text": "110,000〜120,000ウォン",
+    "weekend_text": "160,000〜170,000ウォン",
+    "basis": "公式料金表",
+    "note": "18ホールの1人料金で、12/7からは月曜100,000ウォン、火〜金110,000ウォン、土日130,000ウォンになります。"
    },
    "cancel": {
     "open_cycle": "同じ曜日基準3週前の午前8時30分から予約前日18時までインターネットで予約",
