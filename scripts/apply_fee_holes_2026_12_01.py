@@ -11,8 +11,9 @@
   - 9홀 단일 라운드 기준이면 9, 6홀·8홀·12홀 전용 라운드 기준이면 그 홀수.
   - 요금표에 홀수 기준이 적혀 있지 않아 **확인하지 못한 구장은 `null`** — 화면은 홀수를 쓰지 않는다.
     (9홀 구장이라고 해서 9홀 기준이라 단정하지 않는다. 18홀(9홀 2회) 기준으로 게시한 곳이 더 많다.)
-  - 18홀 미만 307곳을 전수 확인했다: 공식 요금표·요금 문구(`basis`·`note`·`official_green`·
-    `official_detail`)를 먼저 읽고, 문구에 홀수가 없으면 공식 요금표 게시값을 대조했다
+  - 18홀이 아닌 307곳(18홀 미만 102곳 + 27홀 이상 205곳)을 전수 확인했다:
+    공식 요금표·요금 문구(`basis`·`note`·`official_green`·`official_detail`)를 먼저 읽고,
+    문구에 홀수가 없으면 공식 요금표 게시값을 대조했다
     (2026-12-01 확인. 예: 링크나인 18홀 130,000 / 9홀 65,000 — 저장값 130,000 은 18홀).
 
 사용
@@ -75,6 +76,33 @@ UNKNOWN = {
     "kr-golf-0429": "동서울레스피아 — 고지가에 홀수 표기 없음",
 }
 
+# 요금 메모가 홀수 기준과 어긋난 구장 — 금액은 18홀(9홀 2회) 기준인데 요금 문구에 "9홀 1회 기준 요금"이
+# 남아 있었다(수집 당시 9홀 요금을 함께 적은 표를 옮겨 적은 흔적). 화면은 요금 메모를 그대로 보여 주므로
+# 18홀 라벨 옆에 "9홀 1회 기준"이 나란히 나온다. 공식 요금표·공개 요금 정보로 기준을 다시 확인해 바로잡았다
+# (2026-12-01: 링크나인 공식표 18홀 130,000 / 9홀 65,000, 그린피가이드가 4곳 모두 '18홀(9홀 2회) 기준'으로 표기).
+NOTES = {
+    "kr-golf-0156": ("note", "18홀(9홀 2회) 기준 요금"),
+    "kr-golf-0201": ("note", "18홀(9홀 2회) 기준 요금"),
+    "kr-golf-0227": ("note", "18홀(9홀 2회) 기준 요금"),
+    "kr-golf-0230": ("note", "18홀(9홀 2회) 기준 요금"),
+    # 광주 체력단련장 — 값·메모는 9홀인데 요금 근거 문구만 18홀로 남아 있었다(관리자 모드 표기)
+    "kr-golf-0545": ("basis", "1인·9홀 비회원(공개 요금 정보, 블로그·후기 인용)"),
+}
+
+# 같은 문장의 번역(EN·JP). 화면은 언어별로 이 값을 그대로 쓰므로 함께 고쳐야 한다.
+NOTES_I18N = {
+    "kr-golf-0156": {"en": ("note", "Rate for 18 holes (two 9-hole loops)"),
+                    "jp": ("note", "18ホール（9ホール2回）基準の料金")},
+    "kr-golf-0201": {"en": ("note", "Rate for 18 holes (two 9-hole loops)"),
+                    "jp": ("note", "18ホール（9ホール2回）基準の料金")},
+    "kr-golf-0227": {"en": ("note", "Rate for 18 holes (two 9-hole loops)"),
+                    "jp": ("note", "18ホール（9ホール2回）基準の料金")},
+    "kr-golf-0230": {"en": ("note", "Rate for 18 holes (two 9-hole loops)"),
+                    "jp": ("note", "18ホール（9ホール2回）基準の料金")},
+    "kr-golf-0545": {"en": ("basis", "1 person, 9 holes, non-member (public rate information, blog/review quotes)"),
+                    "jp": ("basis", "1人・9ホール非会員（公開料金情報、ブログ・後期引用）")},
+}
+
 # 27홀 이상 구장·18홀 구장은 1라운드(18홀) 기준 — 필드를 넣지 않는다(기본값).
 # 9홀 구장이어도 요금을 18홀(9홀 2회) 기준으로 게시한 곳은 같은 이유로 필드가 없다.
 EIGHTEEN_EXAMPLES = {
@@ -131,16 +159,37 @@ def main() -> int:
             changed += 1
         fee["holes"] = value
 
+    # 요금 메모·근거 문구가 홀수 기준과 어긋난 곳을 바로잡는다(없으면 건드리지 않는다)
+    notes_changed = 0
+    for cid, (key, text) in NOTES.items():
+        course = next((c for c in data["courses"] if c["course_id"] == cid), None)
+        if not course or not isinstance(course.get("fee"), dict):
+            print(f"!! 메모를 고칠 구장을 찾지 못했습니다: {cid}")
+            return 1
+        if course["fee"].get(key) != text:
+            notes_changed += 1
+        course["fee"][key] = text
+        # 번역도 같은 문장으로 맞춘다(화면 언어별 표기)
+        for lang, (ikey, itext) in NOTES_I18N.get(cid, {}).items():
+            block = (course.get("i18n") or {}).get(lang) or {}
+            fee_block = block.get("fee")
+            if not isinstance(fee_block, dict):
+                print(f"!! 번역 블록이 없습니다: {cid} {lang}")
+                return 1
+            if fee_block.get(ikey) != itext:
+                notes_changed += 1
+            fee_block[ikey] = itext
+
     # 점검: 18홀 구장인데 9·기타로 판정된 곳은 없어야 한다
     bad = [r for r in rows if (r[2] or 0) >= 18 and r[3] not in (18, None)]
     if bad:
         print("!! 18홀 이상 구장에 18홀 미만 기준이 붙었습니다:", bad)
         return 1
 
-    print(f"판정 {len(rows)}곳 · 변경 {changed}곳")
+    print(f"판정 {len(rows)}곳 · 변경 {changed}곳 · 요금 메모 정정 {notes_changed}곳")
     print("  " + " · ".join(f"{k} {v}곳" for k, v in counts.items()))
-    only = [r for r in rows if r[2] != 18]
-    print(f" 18홀 미만 구장 {len(only)}곳 중 9홀 기준 {counts['9']} · 기타 {counts['기타']} · 미확인 {counts['미확인']} · 18홀 기준 {len(only) - counts['9'] - counts['기타'] - counts['미확인']}")
+    sub = [r for r in rows if r[2] < 18]
+    print(f" 그중 18홀 미만 {len(sub)}곳(9홀 기준 {counts['9']} · 기타 {counts['기타']} · 미확인 {counts['미확인']} · 18홀 기준 {len(sub) - counts['9'] - counts['기타'] - counts['미확인']})")
     if args.dry_run:
         for cid, name, holes, value, why in rows:
             if value != 18:

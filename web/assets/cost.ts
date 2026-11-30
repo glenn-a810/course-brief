@@ -422,7 +422,8 @@ function dayHTML(model: CostModel, st: CostState): string {
   let holesHint = "";
   if (basisHoles == null) {
     holesRow = fixedRow(t("cost.holes"), t("cost.holesUnknown"));
-    holesHint = `<p class="calc-hint">${esc(model.feeHoles == null ? t("cost.hintHolesUnknown") : t("cost.hintMarketHoles"))}</p>`;
+    // 기준에 따라 갈린다 — 관측 최저가는 홀수 조건을 모르는 가격이라 요금표 안내를 쓰지 않는다
+    holesHint = `<p class="calc-hint">${esc(st.basis === "market" ? t("cost.hintMarketHoles") : t("cost.hintHolesUnknown"))}</p>`;
   } else if (nineOk) {
     holesRow = `<div class="calc-row">
       <span class="calc-label">${esc(t("cost.holes"))}</span>
