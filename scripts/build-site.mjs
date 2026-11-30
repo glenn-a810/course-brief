@@ -259,6 +259,8 @@ function prerenderBody(item, detail) {
   const cheapest = [fee.weekday, fee.weekend].filter((v) => typeof v === "number");
   const low = cheapest.length ? Math.min(...cheapest) : null;
   const lowLabel = typeof fee.weekend === "number" && low === fee.weekend ? "주말" : "주중";
+  // 요금 기준 홀수 — 18홀이면 생략(표준 라운드), null 이면 홀수 기준 미확인이라 홀수를 쓰지 않는다
+  const feeHoles = fee.holes === undefined ? 18 : fee.holes;
   const rows = [];
   if (m.address) rows.push(["주소", escHtml(m.address)]);
   if (m.nearest_ic?.name) {
@@ -281,7 +283,7 @@ function prerenderBody(item, detail) {
         </dl>
       </div>
       <aside class="fee-hero" aria-label="그린피 요약">
-        <p class="fee-hero-title">그린피 <span>1인 · 18홀 · 비회원</span></p>
+        <p class="fee-hero-title">그린피 <span>${feeHoles === null ? "1인 · 비회원" : `1인 · ${feeHoles}홀 · 비회원`}</span></p>
         ${low != null
           ? `<p class="fee-hero-value"><span class="fee-hero-from">${lowLabel} 최저</span>${won(low)}</p>`
           : `<p class="fee-hero-none">요금 안내 준비 중 · 전화 문의</p>`}
@@ -538,7 +540,7 @@ async function writeApi(idx, builtAt) {
     license: "문체부 공공데이터(이용허락범위 제한 없음) + 골프장 공개 자료. 재배포 시 출처 표기",
     docs: `${BASE_URL.replace(/\/$/, "")}/api/v1/courses.json`,
     notes: [
-      "green_fee 는 1인 18홀 비회원 기준. basis=market 은 공시가가 아닌 관측 최저가입니다.",
+      "green_fee 는 1인 비회원 기준이며 기본은 18홀입니다. 9·12홀 등 짧은 라운드로 요금을 매기는 구장은 green_fee.holes 에 그 홀수를 적었습니다(null=홀수 기준 미확인). basis=market 은 공시가가 아닌 관측 최저가입니다.",
       "값이 없는 항목은 null 또는 필드 없음입니다. 0 이 아닙니다.",
       "상세 12키는 links.detail 에서 받으세요.",
     ],

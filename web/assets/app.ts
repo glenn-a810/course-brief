@@ -1037,6 +1037,22 @@ interface FeeView {
   cart: number | null;
   caddie: number | null;
   caddieNone: boolean;
+  /**
+   * 그린피 금액이 매겨진 라운드 홀수 — 필드가 없으면 18홀(표준 라운드),
+   * `null` 이면 요금표에 홀수 기준이 없어 확인하지 못한 값이다.
+   */
+  holes: number | null;
+}
+
+/**
+ * 그린피 금액이 매겨진 라운드 홀수 — `fee.holes`(요약은 `green_fee.holes`)를 읽는다.
+ *  - 필드가 없으면 18홀(표준 라운드) 기준이다. 27·36홀 구장도 1라운드는 18홀이다.
+ *  - `null` 은 "요금표에 홀수 기준이 없다"는 뜻이라 18홀로 바꾸지 않는다.
+ */
+function feeHolesOf(fee: { holes?: number | null } | null | undefined): number | null {
+  if (!fee) return 18;
+  if (fee.holes === null) return null;
+  return typeof fee.holes === "number" && Number.isFinite(fee.holes) ? fee.holes : 18;
 }
 
 /**
@@ -1095,6 +1111,8 @@ function feeView(fee: CourseFee | null | undefined, fallback: CourseIndexItem): 
     cart: fee?.cart?.value ?? fallback.cart ?? null,
     caddie: fee?.caddie?.value ?? fallback.caddie ?? null,
     caddieNone: fee?.caddie?.none === true,
+    // 상세 fee 에 홀수 필드가 없으면 인덱스 요약값으로 보완한다(둘 다 없으면 18홀)
+    holes: feeHolesOf(fee && fee.holes !== undefined ? fee : (fallback.green_fee ?? null)),
   };
 }
 
@@ -1156,6 +1174,7 @@ function buildCostModel(c: CourseIndexItem, d: CourseDetail, fees: FeeView): Cos
       // 관측 최저가는 관측일 → 요금 확인일 순서로 고른다(같은 수집 회차)
       market: fmtDate(d.fee?.market?.checked_at ?? d.fee?.as_of ?? d.fee?.checked_at),
     },
+    feeHoles: fees.holes,
     cart: fees.cart,
     cartNote: d.fee?.cart?.note ?? "",
     caddie: fees.caddie,
@@ -1335,7 +1354,9 @@ async function renderDetail(id: string): Promise<void> {
       </div>
 
       <aside class="fee-hero${hasAnyFee ? "" : " is-empty"}" aria-label="${esc(t("detail.greenFee"))}">
-        <p class="fee-hero-title">${esc(t("detail.greenFee"))} <span>${esc(t("detail.greenFeeSub"))}</span></p>
+        <p class="fee-hero-title">${esc(t("detail.greenFee"))} <span>${esc(fees.holes == null
+          ? t("detail.greenFeeSubUnknown")
+          : t("detail.greenFeeSub", { holes: fees.holes }))}</span></p>
         ${hasAnyFee
           ? `${feeCheapest != null
               ? `<p class="fee-hero-value"><span class="fee-hero-from">${esc(t("detail.feeLow", { day: feeKindLabel }))}</span>${won(feeCheapest)}</p>
@@ -1803,6 +1824,13 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const cancelPolicy = cancel.cancel_policy;
   const cancelText = visibleText(typeof cancelPolicy === "string" ? cancelPolicy : cancelPolicy ? textOf(cancelPolicy) : "");
   const timeline = cancelText ? cancelTimeline(cancelText) : "";
+  /** 요금 카드 한 줄 — 기준 홀수를 붙인다(미확인이면 홀수를 빼고 '1인'만) */
+  const feeDayNote = (day: "weekday" | "weekend", holes: number | null): string => {
+    if (day === "weekday") {
+      return holes == null ? t("fee.weekdayNoteUnknown") : t("fee.weekdayNote", { holes });
+    }
+    return holes == null ? t("fee.weekendNoteUnknown") : t("fee.weekendNote", { holes });
+  };
   const feeCard = (label: string, slot: FeeSlot, note: string, ask = false): string => {
     if (slot.value == null && !ask) return "";
     return `<div class="fee-card${slot.value == null ? " is-ask" : ""}">
@@ -1830,8 +1858,8 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const weekendAskNote = (noOfficialFee && hasMarketFee ? t("fee.officialMissingNote") : visibleText(fee.weekend_text)) || t("fee.askCourseNote");
   const weekdayAskNote = noOfficialFee && hasMarketFee ? t("fee.officialMissingNote") : t("fee.askCourseNote");
   const feeCardList = [
-    feeCard(t("common.weekday"), fees.weekday, weekdayAsk ? weekdayAskNote : t("fee.weekdayNote"), weekdayAsk),
-    feeCard(t("common.weekendHoliday"), fees.weekend, weekendAsk ? weekendAskNote : t("fee.weekendNote"), weekendAsk),
+    feeCard(t("common.weekday"), fees.weekday, weekdayAsk ? weekdayAskNote : feeDayNote("weekday", fees.holes), weekdayAsk),
+    feeCard(t("common.weekendHoliday"), fees.weekend, weekendAsk ? weekendAskNote : feeDayNote("weekend", fees.holes), weekendAsk),
     cartCard,
     caddieCard,
   ].filter(Boolean);
@@ -1946,7 +1974,9 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
   const s1 = `<section class="section" id="s1" aria-labelledby="s1-h">
     <div class="section-head">
       <h2 id="s1-h">${iconTile("card", "blue", "sm")}${esc(t("sec.fee"))}</h2>
-      <p class="section-desc">${esc(t("fee.desc"))}</p>
+      <p class="section-desc">${esc(fees.holes == null
+        ? t("fee.descUnknown")
+        : t("fee.desc", { holes: fees.holes }))}</p>
     </div>
     <div class="section-body">
       ${unavailable ? `<div class="callout warn"><strong>${icon("alert")}${esc(t("fee.unavailableTitle"))}</strong>${esc(t("fee.unavailableBody"))}</div>` : ""}
@@ -2392,6 +2422,10 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
   const bestWeekday = withMarket(fees.weekday, fees.marketWeekday);
   const val = (x: unknown): string => visibleText(textOf(x));
   const green = bestWeekend.value ?? bestWeekday.value;
+  // 기준 홀수가 18홀이 아니면 금액 옆에 밝힌다 — 9홀 요금을 18홀과 나란히 놓고 비교하지 않도록
+  const holesTag = fees.holes === 18
+    ? ""
+    : ` (${fees.holes == null ? t("cost.holesUnknown") : t("compare.holesBasis", { n: fees.holes })})`;
   let total4 = "";
   if (green != null) {
     const sum = green * 4 + (fees.cart ?? 0) + (fees.caddie ?? 0);
@@ -2411,10 +2445,10 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
     sub: `${place}${c.holes ? ` · ${t("filter.holesValue", { n: c.holes })}` : ""}`,
     values: {
       weekend: bestWeekend.value != null
-        ? `${won(bestWeekend.value)}${bestWeekend.source === "market" ? ` (${t("common.market")})` : ""}`
+        ? `${won(bestWeekend.value)}${bestWeekend.source === "market" ? ` (${t("common.market")})` : ""}${holesTag}`
         : "",
       weekday: bestWeekday.value != null
-        ? `${won(bestWeekday.value)}${bestWeekday.source === "market" ? ` (${t("common.market")})` : ""}`
+        ? `${won(bestWeekday.value)}${bestWeekday.source === "market" ? ` (${t("common.market")})` : ""}${holesTag}`
         : "",
       total4,
       cart: fees.cart != null ? `${won(fees.cart)} / ${t("common.perTeam")}` : "",
@@ -2872,6 +2906,7 @@ async function renderPrepPage(id: string, dateParam: string | null): Promise<voi
     lng: course.lng ?? detail?.master?.lng ?? null,
     weekdayFee: fees.weekday.value,
     weekendFee: fees.weekend.value,
+    feeHoles: fees.holes,
     cart: fees.cart,
     caddie: fees.caddie,
     caddieNone: fees.caddieNone,

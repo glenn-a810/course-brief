@@ -44,6 +44,8 @@ export interface PrepModel {
   lng: number | null;
   weekdayFee: number | null;
   weekendFee: number | null;
+  /** 요금이 매겨진 라운드 홀수 — 없으면 18홀(표준 라운드), null 이면 홀수 기준 미확인 */
+  feeHoles: number | null;
   cart: number | null;
   caddie: number | null;
   caddieNone: boolean;
@@ -71,6 +73,10 @@ function factsHTML(facts: PrepFact[]): string {
 
 function costHTML(model: PrepModel, day: "weekday" | "weekend"): string {
   const green = day === "weekend" ? model.weekendFee : model.weekdayFee;
+  // 기준 홀수를 모르는 구장은 홀수를 쓰지 않는다 — 9홀 요금을 18홀로 적지 않기 위해
+  const noteText = model.feeHoles == null
+    ? t("prep.costNoteUnknown")
+    : t("prep.costNote", { holes: model.feeHoles });
   if (green == null && model.cart == null && model.caddie == null) return `<p class="prep-empty">${esc(t("prep.costEmpty"))}</p>`;
   const greenTotal = green != null ? green * 4 : null;
   const caddie = model.caddieNone ? 0 : model.caddie;
@@ -85,7 +91,7 @@ function costHTML(model: PrepModel, day: "weekday" | "weekend"): string {
     ${total != null ? row(t("prep.costPer"), money(Math.round(total / 4)), " is-sub") : ""}
   </div>
   ${missing.length ? `<p class="prep-note">${esc(t("prep.costMissing", { labels: missing.join("·") }))}</p>` : ""}
-  <p class="prep-note">${esc(model.asOf ? t("prep.costNoteAsOf", { note: t("prep.costNote"), date: model.asOf }) : t("prep.costNote"))}</p>`;
+  <p class="prep-note">${esc(model.asOf ? t("prep.costNoteAsOf", { note: noteText, date: model.asOf }) : noteText)}</p>`;
 }
 
 export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: string): void {

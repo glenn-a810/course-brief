@@ -7,7 +7,8 @@
  * 표기 규칙 (schema.md §3)
  *  - `null` / `[]`  : 미확인. "없음"과 다르다.
  *  - `EvidenceValue`: 확인된 값 + 원문 근거.
- *  - 화면에서 금액 단위는 원(KRW), 기준은 1인·18홀·비회원.
+ *  - 화면에서 금액 단위는 원(KRW), 기준은 1인·비회원. 기준 홀수는 `fee.holes`
+ *    (없으면 18홀, `null` 이면 미확인 — 9·12홀 구장을 18홀로 적지 않도록).
  */
 import type { ClusterInfo, SidoInfo } from "./cluster";
 import type { NearbyDelivery } from "./rental";
@@ -29,6 +30,11 @@ export interface GreenFeeSummary {
   weekend: number | null;
   basis: FeeBasis | null;
   as_of: string | null;
+  /**
+   * 금액이 매겨진 라운드 홀수 — 18홀이면 필드 없음(표준 라운드), `null` 이면 홀수 기준 미확인.
+   * 9·12·8·6홀처럼 18홀 미만 라운드로 요금을 매기는 구장만 값이 실린다.
+   */
+  holes?: number | null;
 }
 
 /** `data/v29/index.json` 의 courses[] 레코드 — 목록·검색·필터용 경량 인덱스 */
@@ -430,10 +436,15 @@ export interface MemberFee {
   caddie?: FeeItem;
 }
 
-/** 상세 `fee` — 1인 18홀 비회원 기준 요금 */
+/** 상세 `fee` — 1인 비회원 기준 요금(기준 홀수는 `fee.holes`) */
 export interface CourseFee {
   weekday?: number | null;
   weekend?: number | null;
+  /**
+   * 요금이 매겨진 라운드 홀수. 없으면 18홀(표준 라운드) 기준,
+   * `null` 이면 요금표에 홀수 기준이 없어 확인하지 못한 값이다.
+   */
+  holes?: number | null;
   weekday_text?: string | null;
   weekend_text?: string | null;
   /** 값의 출처. `market` 이면 공식 요금표가 아니라 관측 실거래가다 */
