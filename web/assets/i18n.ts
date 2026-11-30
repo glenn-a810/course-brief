@@ -553,6 +553,12 @@ const DICT: Record<string, Tuple> = {
   "loc.title": ["위치 · 교통", "Location & access", "アクセス"],
   "loc.desc": ["주소와 최단 IC, 지도 앱 길찾기, 주차·셔틀 안내. 확인된 값만 적고, 확인되지 않은 항목은 '미확인'으로 보여 드려요.", "Address, nearest IC, map directions, parking and shuttle. Only verified values are given; missing ones read 'Not verified'.", "住所・最寄りIC・地図アプリの経路・駐車場・シャトルの案内。確認済みの値のみ記載し、未確認は「未確認」と表示します。"],
   "loc.address": ["주소", "Address", "住所"],
+  "loc.road": ["도로명주소", "Road address", "道路名住所"],
+  "loc.lot": ["지번주소", "Lot address", "地番住所"],
+  "loc.roadUnassigned": ["도로명주소 미부여", "No road address assigned", "道路名住所なし"],
+  "loc.roadUnassignedHint": ["아직 도로명주소가 없는 사업 예정지(임야)라 지번으로 안내해요. 내비게이션에는 지번을 입력하세요.", "This site has no road address yet, so the lot address is shown. Enter the lot address in your navigation app.", "まだ道路名住所がない予定地(山林)のため、地番で案内します。ナビには地番を入力してください。"],
+  "loc.lotAreaNote": ["지번은 여러 필지에 걸친 '일원' 표기예요.", "The lot address covers several parcels ('area').", "地番は複数の筆にまたがる「一帯」表記です。"],
+  "loc.addressSourceNote": ["도로명주소와 지번주소를 함께 확인해 적었어요. 확인일 {date}.", "Both the road and lot addresses were checked and recorded. Verified {date}.", "道路名住所と地番住所をあわせて確認しました。確認日 {date}。"],
   "loc.noAddress": ["확인된 주소가 없어요", "No verified address", "確認済みの住所がありません"],
   "loc.noAddressHint": ["지도 앱에서 구장 이름으로 검색하거나 골프장에 전화로 확인하세요.", "Search the course name in a map app or call the course.", "地図アプリでゴルフ場名を検索するか、電話でご確認ください。"],
   "loc.mapLabel": ["지도에서 길찾기", "Directions in map apps", "地図アプリで経路"],
@@ -568,6 +574,16 @@ const DICT: Record<string, Tuple> = {
   "loc.originNote": ["출발지는 지도 앱의 현재 위치를 쓰고, 이 사이트는 위치 정보를 요청하지 않아요.", "Routes start from the map app's current location. This site never asks for your location.", "出発地は地図アプリの現在地を使います。このサイトは位置情報を要求しません。"],
   "loc.missingHint": ["주차·셔틀 정보가 없는 구장이에요. 예약 전에 {target}에 전화로 확인해 주세요.", "Parking or shuttle information is missing. Call {target} before booking.", "駐車場・シャトル情報がないゴルフ場です。予約前に{target}へ電話でご確認ください。"],
   "loc.course": ["골프장", "the course", "ゴルフ場"],
+
+  /* ---------------- 이용 형태(회원제·대중제 혼재) ---------------- */
+  "mixed.title": ["이용 형태 구분", "Membership and public courses", "利用形態の区分"],
+  "mixed.desc": ["한 시설에 회원제와 대중제(퍼블릭)가 함께 운영되는 구장이에요. 구분별 홀·주소·전화를 함께 적었어요.", "This facility runs members-only and public courses together. Holes, address and phone are given for each.", "一つの施設でメンバー制とパブリックを併設しています。区分ごとのホール・住所・電話を記載しました。"],
+  "mixed.type": ["구분", "Type", "区分"],
+  "mixed.holes": ["홀", "Holes", "ホール"],
+  "mixed.tel": ["대표전화", "Phone", "代表電話"],
+  "mixed.separate": ["예약·요금 별도", "Separate booking", "予約・料金は別"],
+  "mixed.source": ["예약·요금 창구가 따로인 구장은 '예약·요금 별도'로 표시했어요. 방문 전에 구분별로 확인하세요.", "Courses with their own booking and fee desk are marked 'Separate booking'. Check each course before you visit.", "予約・料金窓口が別のコースは「予約・料金は別」と表示しました。ご訪問前に区分ごとにご確認ください。"],
+  "detail.badgeMixed": ["회원제+대중제", "Members + public", "メンバー+パブリック"],
 
   /* ---------------- 휴장 캘린더 ---------------- */
   "alerts.title": ["휴장·정비 캘린더", "Closure & maintenance calendar", "休場・整備カレンダー"],
