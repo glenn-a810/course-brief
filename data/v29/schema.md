@@ -75,16 +75,30 @@ data/v29/
 | `homepage` | string? | 공식 홈페이지 |
 | `detail` | boolean | `true`면 `courses/{id}.json` 에 12키 상세 존재 |
 
-`green_fee` — 1인 18홀 비회원 기준:
+`green_fee` — 1인 비회원 기준(기본 18홀):
 
 | 필드 | 설명 |
 | --- | --- |
 | `weekday` / `weekend` | 그린피(원). 주말은 토·일·공휴일 기준 |
 | `basis` | `official` = 공식 요금표 값, `market` = 공개 예약채널의 최근 관측 실거래 최저가 |
 | `as_of` | 공식 값 확인일(`YYYY-MM-DD`) |
+| `holes` | **금액이 매겨진 라운드 홀수** — 18홀이면 필드 없음, 9·12·8·6홀은 그 값, `null` 은 홀수 기준 미확인 |
 
 > `basis: "market"` 은 공시가가 아니라 **관측된 최저가**입니다. 정상가와 다를 수 있으니 화면에서는 "실거래 최저"로 표기하세요.
 > `closed`·`suspended` 구장의 `green_fee` 는 마지막 확인값입니다. **예약 가능한 가격으로 표시하면 안 됩니다.**
+
+#### 요금 기준 홀수(`fee.holes` · `green_fee.holes`) — 2026-12-01
+
+9홀·12홀 구장은 같은 코스를 두 바퀴 돌아 18홀을 치거나, 9홀만 치고 요금을 매깁니다. **금액이 어느 쪽 기준인지는
+구장마다 다르고 요금표에 적혀 있지 않은 곳도 있어**, 화면이 "1인 · 18홀 · 비회원"으로 고정하면 9홀 요금이 18홀 요금처럼 보입니다
+(예: 포천아도니스 대중골프장 45,000원).
+
+- `fee.holes` = 금액이 매겨진 라운드 홀수. **없으면 18홀**(27·36·45홀 구장의 1라운드도 18홀), `null` 이면 홀수 기준 미확인.
+- 18홀 미만 307곳을 전수 확인(공식 요금표·요금 문구 대조)한 결과: **9홀 기준 18곳 · 6·8·12홀 전용 4곳 · 미확인 14곳**.
+  나머지 271곳은 18홀(9홀 2회 등) 기준이라 필드를 넣지 않았다.
+- 화면 규칙: 기준 홀수를 히어로·요금 카드·계산기·비교표에 그대로 쓰고, `null` 이면 홀수를 빼고 금액만 보여 준다.
+  계산기는 그 홀수로 시작하며, 9홀 요금이 요금표에 따로 있으면 9홀 토글을 낸다.
+- 갱신: `python3 scripts/apply_fee_holes_2026_12_01.py` → `npm run data:build` → `npm run data:rules`
 
 ### 요약 필드 (상세를 열지 않고 카드·정렬에 쓰는 값)
 
@@ -119,7 +133,7 @@ data/v29/
   "master":    { 이름·주소·행정코드·좌표·전화·홈페이지·운영사·면적·개장·상태·클러스터·병합이력 },
   "course":    { holes, holes_received, course_names, membership_type, night_light, blocks,
                  grass{tee,fairway,green}, kga, kga_hole_est, extra_courses, hole_by_hole, length_m, par },
-  "fee":       { weekday, weekend, weekday_text, weekend_text, basis, tax_included, cart, caddie,
+  "fee":       { weekday, weekend, weekday_text, weekend_text, basis, holes, tax_included, cart, caddie,
                  as_of, source_url, note, sources[], market, official_green, official_table,
                  official_detail, member, checked_at },
   "cancel":    { cancel_policy, open_cycle, notes, evidence[], weather_evidence[] },
@@ -245,7 +259,8 @@ data/v29/
 | `browser:kr-golf-0002_fee-….pdf` | 수집 당시 아카이브 파일명(비공개) | 링크로 만들지 말 것 |
 | `market.*` | 공시가가 아닌 관측 실거래 최저가 | "실거래 최저" 라벨 |
 
-- 금액 단위: **원(KRW)**, 요금 기준: **1인·18홀·비회원** (9홀 전용 구장은 `fee.basis` 에 명시)
+- 금액 단위: **원(KRW)**, 요금 기준: **1인 비회원**. 기준 홀수는 `fee.holes`(요약은 `green_fee.holes`)가 정한다 —
+  필드가 없으면 18홀(표준 라운드), `null` 이면 요금표에 홀수 기준이 없어 확인하지 못한 값이다.
 - 거리: km, 면적: ㎡, 길이: m·yd(필드별 표기)
 - 좌표: WGS84, 시간대: Asia/Seoul
 - `coverage` 는 7개 영역별 채움률입니다. 낮은 값은 "정보가 없다"는 뜻이며, 그 자체로 유용한 신호입니다.

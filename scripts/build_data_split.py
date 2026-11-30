@@ -63,7 +63,11 @@ def sanitize(obj):
 
 
 def fee_summary(course: dict) -> dict:
-    """목록 화면용 그린피 요약. 공식 요금표가 있으면 공식, 없으면 실거래 관측 최저가."""
+    """목록 화면용 그린피 요약. 공식 요금표가 있으면 공식, 없으면 실거래 관측 최저가.
+
+    `holes` 는 요금이 매겨진 라운드 홀수다. 표준 라운드(18홀) 기준이면 넣지 않고(없으면 18홀),
+    9·12·8·6홀 기준이거나 홀수 기준을 확인하지 못한 구장(`null`)만 인덱스에 싣는다 — 인덱스 크기 예산.
+    """
     fee = course.get("fee") or {}
     market = fee.get("market") or {}
     wd, we = fee.get("weekday"), fee.get("weekend")
@@ -75,14 +79,19 @@ def fee_summary(course: dict) -> dict:
         we = market.get("weekend_min")
         basis = "market" if (wd or we) else None
         as_of = None
+    holes = fee.get("holes")
+    holes_known = isinstance(holes, (int, float)) and not isinstance(holes, bool)
     if not (wd or we):
         return None
-    return {
+    out = {
         "weekday": int(wd) if isinstance(wd, (int, float)) else None,
         "weekend": int(we) if isinstance(we, (int, float)) else None,
         "basis": basis,
         "as_of": as_of,
     }
+    if "holes" in fee and not (holes_known and holes == 18):
+        out["holes"] = int(holes) if holes_known else None
+    return out
 
 
 # 클럽·장비 상품명이 공지 목록에 섞여 들어온 경우(렌탈 상품 페이지를 공지로 수집) — 실제 운영 공지와 분리한다
@@ -561,7 +570,8 @@ def build(src: str, out_root: str) -> dict:
                 "holes": "총 홀수",
                 "type": "회원제 | 대중제 | 비회원제",
                 "cluster": "시설 클러스터 ID(F001~, 같은 부지 복수 코스). clusters.json 참조",
-                "green_fee": "그린피 요약(1인 18홀 비회원 기준). basis=official이면 공식 요금표, market이면 실거래 관측 최저가",
+                "green_fee": "그린피 요약(1인 비회원). basis=official이면 공식 요금표, market이면 실거래 관측 최저가. holes=요금 기준 홀수 — 18홀이면 생략, null이면 홀수 미확인",
+                "fee.holes": "상세 fee 의 기준 홀수(9·12·8·6). 없으면 18홀(표준 라운드), null은 홀수 기준 미확인",
                 "lat / lng": "WGS84",
                 "tel": "대표 전화",
                 "homepage": "공식 홈페이지",
