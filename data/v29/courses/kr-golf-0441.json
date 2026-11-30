@@ -196,11 +196,11 @@
   "length_m": 6369
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": "실시간(일자·시간대별) 그린피 — 예약 페이지에서 확인",
-  "weekend_text": "실시간(일자·시간대별)",
-  "basis": "1인·18홀. 기후·시간·시즌별 차등 운영, 고정 요금표 없어요",
+  "weekday": 110000,
+  "weekend": 150000,
+  "weekday_text": "110,000원~170,000원",
+  "weekend_text": "150,000원~240,000원",
+  "basis": "공식 홈페이지 공지 요금표",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -212,9 +212,14 @@
    "none": false
   },
   "as_of": "2026-11-30",
-  "source_url": "https://hantancc.co.kr/m43.php",
-  "note": "기후·시간·시즌별 차등 요금으로 고정 그린피표 없어요\n• 카트비 100,000원/팀(5인승)\n• 캐디피 으뜸 150,000원·친절 130,000원/팀(후불)",
+  "source_url": "https://hantancc.co.kr/board/board.php?bo_table=notice&idx=1101",
+  "note": "11월 비회원 18홀 1인 요금이고 일자별로 달라져요. 11월 말에는 주중 90,000~140,000원으로 내려가요.",
   "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://hantancc.co.kr/board/board.php?bo_table=notice&idx=1101",
+    "checked_at": "2026-11-30"
+   },
    {
     "source": "수신 조사(공식·공개 예약정보)",
     "url": "https://hantancc.co.kr/m43.php",
@@ -237,7 +242,10 @@
    "url": "https://teepickgolf.com/course/%ED%95%9C%ED%83%84%EA%B0%95cc",
    "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
    "checked_at": "2026-11-30"
-  }
+  },
+  "official_green_evidence": [
+   "11월 그린피: 1부 주중 11~17만·토 17~24만·일 15~22만, 2부 주중 13~20만·토 18~23만·일 15~20만"
+  ]
  },
  "cancel": {
   "cancel_policy": "예약일 기준 10일 전까지 취소 가능해요",
@@ -564,10 +572,10 @@
     "membership_type": "Public course"
    },
    "fee": {
-    "weekday_text": "Real-time (by date/time) green fee – check on the reservation page",
-    "weekend_text": "Real time (by date/time)",
-    "basis": "1 person, 18 holes. Differential operation depending on climate, time, and season, no fixed fee schedule",
-    "note": "There is no fixed green fee with differential rates depending on climate, time, and season.\n• Cart fee 100,000 won/team (5 seats)\n• Caddy fee: Best 150,000 won/Friendly 130,000 won/team (postpaid)",
+    "weekday_text": "KRW 110,000–170,000",
+    "weekend_text": "KRW 150,000–240,000",
+    "basis": "Official price list",
+    "note": "November non-member 18-hole rate per person, changing by date. Late in November weekdays fall to 90,000–140,000.",
     "cart": {
      "text": "100,000 won/team (electric cart for 5 people, postpaid)"
     },
@@ -698,10 +706,10 @@
     "membership_type": "大衆制（パブリック）"
    },
    "fee": {
-    "weekday_text": "リアルタイム（日付・時間帯別）グリーンフィー — 予約ページで確認",
-    "weekend_text": "リアルタイム（日付・時間帯別）",
-    "basis": "1人・18ホール。気候・時間・シーズン別差分運営、固定料金表はありません",
-    "note": "気候・時間・シーズン別差分料金で固定グリーン被表はありません\n•カート料金100,000ウォン/チーム（5人乗り）\n•キャディー料金150,000ウォン、親切130,000ウォン/チーム（後払い）",
+    "weekday_text": "110,000〜170,000ウォン",
+    "weekend_text": "150,000〜240,000ウォン",
+    "basis": "公式料金表",
+    "note": "11月の非会員18ホール1人料金で、日ごとに変わります。11月下旬は平日90,000〜140,000ウォンになります。",
     "cart": {
      "text": "100,000ウォン/チーム(電動カート5人用、後払い)"
     },

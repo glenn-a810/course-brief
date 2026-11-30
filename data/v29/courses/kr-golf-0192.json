@@ -292,18 +292,24 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 230000,
+  "weekend": 290000,
+  "weekday_text": "230,000원",
+  "weekend_text": "290,000원",
+  "basis": "공식 홈페이지 기준요금",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
-  "sources": [],
+  "source_url": "https://www.midasgolf.co.kr/Reservation/ReservPrice",
+  "note": "기준요금 18홀 1인 요금이고 월별·시간대별로 달라질 수 있어요. 캐디피 150,000원, 카트료 100,000원은 따로예요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.midasgolf.co.kr/Reservation/ReservPrice",
+    "checked_at": "2026-11-30"
+   }
+  ],
   "checked_at": "2026-11-30",
   "market": {
    "weekday_min": 90000,
@@ -314,7 +320,10 @@
    "url": "https://teepickgolf.com/course/%EB%A7%88%EC%9D%B4%EB%8B%A4%EC%8A%A4%EB%A0%88%EC%9D%B4%ED%81%AC%EC%9D%B4%EC%B2%9C",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
    "checked_at": "2026-11-30"
-  }
+  },
+  "official_green_evidence": [
+   "기준요금(2025-03-01 적용): 그린피 1인 18홀 주중 230,000·주말 및 공휴일 290,000, 캐디피 150,000, 카트료 100,000"
+  ]
  },
  "cancel": {
   "cancel_policy": {
@@ -858,7 +867,11 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "weekday_text": "KRW 230,000",
+    "weekend_text": "KRW 290,000",
+    "basis": "Official price list",
+    "note": "Standard 18-hole rate per person; monthly and tee-time rates can differ. Caddie 150,000 and cart 100,000 are separate."
    }
   },
   "jp": {
@@ -1024,7 +1037,11 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "weekday_text": "230,000ウォン",
+    "weekend_text": "290,000ウォン",
+    "basis": "公式料金表",
+    "note": "基準料金の18ホール1人料金で、月別・時間帯別に変わる場合があります。キャディ代150,000ウォン、カート代100,000ウォンは別です。"
    }
   }
  }

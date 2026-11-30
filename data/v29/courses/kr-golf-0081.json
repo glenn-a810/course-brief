@@ -152,20 +152,25 @@
   "par": 36
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 홈페이지에 그린피 표가 없고 '주중 그린피 바겐세일' 등 공지로 게시. 공개 예약 정보로도 확정 요금 확인 불가",
+  "weekday": 80000,
+  "weekend": 100000,
+  "weekday_text": "80,000원",
+  "weekend_text": "100,000원",
+  "basis": "공식 홈페이지 요금안내",
   "tax_included": null,
   "cart": {
    "text": null
   },
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": "http://www.goldgreen.co.kr/",
-  "note": "공식 홈페이지에 그린피 표가 없고 \"주중 그린피 바겐세일\" 같은 이벤트 공지로만 게시돼요. 예약할 때 확인이 필요해요.",
+  "source_url": "https://www.goldgreen.co.kr/swp/charge",
+  "note": "11월 적용 18홀 1인 요금이고 주중 3부는 60,000원이에요. 카트비는 인당 20,000원, 캐디피는 팀당 140,000원이에요.",
   "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.goldgreen.co.kr/swp/charge",
+    "checked_at": "2026-11-30"
+   },
    {
     "source": "수신 조사(공식·공개 예약정보)",
     "url": "http://www.goldgreen.co.kr/",
@@ -182,7 +187,10 @@
    "url": "https://teepickgolf.com/course/%EC%82%BC%EB%82%A8%EA%B3%A8%ED%94%84%EC%9E%A5",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
    "checked_at": "2026-11-30"
-  }
+  },
+  "official_green_evidence": [
+   "11월 요금안내: 18홀 주중 1·2부 80,000·3부 60,000, 주말 1부 100,000·2부 110,000·3부 90,000"
+  ]
  },
  "cancel": {
   "cancel_policy": "3일 전 18:00까지 위약 없이 취소할 수 있어요",
@@ -534,12 +542,14 @@
     "night_light": "Night rounds offered (LED lighting, 2026)"
    },
    "fee": {
-    "note": "The official website has no green-fee table, only event notices such as a \"weekday green fee bargain sale\". Confirm when booking.",
-    "basis": "The official website has no green-fee table, only notices such as a \"weekday green fee bargain sale\". Public booking information does not give a confirmed price either.",
+    "note": "November rate for 18 holes per person; the third round on weekdays is 60,000. Cart fee is 20,000 per person and the caddie fee 140,000 per team.",
+    "basis": "Official price list",
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
-    }
+    },
+    "weekday_text": "KRW 80,000",
+    "weekend_text": "KRW 100,000"
    },
    "cancel": {
     "open_cycle": "Opens at 09:00 14 days before the play date (internet and phone, first come, first served)",
@@ -669,12 +679,14 @@
     "night_light": "ナイターラウンド運営（LED照明、2026）"
    },
    "fee": {
-    "note": "公式サイトにグリーンフィ表がなく、「平日グリーンフィ・バーゲンセール」などのイベント案内のみ掲載です。予約時にご確認ください。",
-    "basis": "公式サイトにグリーンフィ表がなく「平日グリーンフィ・バーゲンセール」などの案内で掲載。公開予約情報でも確定料金は確認できません",
+    "note": "11月適用の18ホール1人料金で、平日3部は60,000ウォンです。カート代は1人20,000ウォン、キャディ代は1組140,000ウォンです。",
+    "basis": "公式料金表",
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
-    }
+    },
+    "weekday_text": "80,000ウォン",
+    "weekend_text": "100,000ウォン"
    },
    "cancel": {
     "open_cycle": "利用日の14日前09:00にオープン（インターネット・電話、先着順）",
