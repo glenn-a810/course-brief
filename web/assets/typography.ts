@@ -80,9 +80,12 @@ function wrapText(node: Text): void {
 
   // flex 칩에서 맨 텍스트는 '익명 flex 아이템'이 되는데, 이때 min-content 가 문장 폭까지
   // 커져 좁은 칸이 밀려난다. 텍스트 전체를 한 요소로 묶으면 문장이 정상적으로 접힌다.
+  // 이 래퍼는 글자 스타일을 그대로 물려받아야 하므로 `.nb`(nowrap) 를 붙이지 않고 이름만
+  // 두어, `부모 > span` 같은 선택자가 래퍼를 단위·라벨로 오인하지 않게 한다.
   const display = getComputedStyle(parent).display;
   if (display === "flex" || display === "inline-flex") {
     const run = document.createElement("span");
+    run.className = "nb-run";
     run.append(frag);
     node.replaceWith(run);
     return;

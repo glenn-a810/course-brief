@@ -1311,7 +1311,7 @@ async function renderDetail(id: string): Promise<void> {
           ${course.length ? `<div class="kpi"><dt>${icon("ruler")}${esc(t("detail.kpiLength"))}</dt><dd><b>${fmtNum(course.length)}</b><span class="kpi-unit">m</span></dd></div>` : ""}
           ${typeLabel ? `<div class="kpi"><dt>${icon("building")}${esc(t("detail.kpiType"))}</dt><dd class="kpi-text">${esc(typeLabel)}</dd></div>` : ""}
           ${course.rating !== undefined ? `<div class="kpi kpi-rating"><dt>${icon("star")}${esc(t("detail.kpiRating"))}</dt><dd>${ratingBar(course.rating, course.reviews)}</dd></div>` : ""}
-          ${course.slope?.value != null ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("course.kgaSlope"))}</dt><dd class="kpi-text" title="${esc(t("detail.slopeBadgeTitle"))}">${esc(String(course.slope.value))}</dd></div>` : ""}
+          ${course.slope?.value != null ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("course.kgaSlope"))}</dt><dd title="${esc(t("detail.slopeBadgeTitle"))}"><b>${esc(String(course.slope.value))}</b></dd></div>` : ""}
         </dl>
 
         <div class="hero-actions">
