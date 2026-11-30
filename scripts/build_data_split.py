@@ -315,6 +315,15 @@ def index_record(course: dict) -> dict:
         "homepage": m.get("homepage"),
         "detail": bool((course.get("meta") or {}).get("has_detail")),
     }
+    # 혼재 구장 배지 — 목록 카드가 값 하나로 표시한다(주소는 상세 JSON 에만 둔다: index.json 크기 예산)
+    if m.get("membership_sections"):
+        rec["mixed"] = True
+    # 상세가 없는 구장(미착공·사업 예정지)은 상세 화면이 master 를 못 읽으니 주소를 인덱스에 싣는다(25곳뿐이라 増분이 작다)
+    if not rec["detail"]:
+        rec["address_road"] = m.get("address_road")
+        rec["address_lot"] = m.get("address_lot")
+        if m.get("address_flag"):
+            rec["address_flag"] = m.get("address_flag")
     if m.get("status") != "operating":
         rec["status_label"] = STATUS_LABEL.get(m.get("status"), m.get("status"))
         rec["status_note"] = m.get("status_note") or m.get("expected_open")

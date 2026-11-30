@@ -1287,6 +1287,7 @@ async function renderDetail(id: string): Promise<void> {
           ${badge(st.tone, st.label)}
           ${course.holes ? badge("neutral", t("filter.holesValue", { n: course.holes })) : ""}
           ${typeLabel ? badge("neutral", typeLabel) : ""}
+          ${course.mixed ? badge("info", t("detail.badgeMixed")) : ""}
           ${course.detail ? "" : badge("neutral", t("detail.summaryData"))}
         </div>
         <h1 class="detail-title" id="detail-title" tabindex="-1">${esc(course.name)}</h1>
@@ -1412,8 +1413,11 @@ function detailSkeleton(name: string): string {
 function factsHTML(c: CourseIndexItem, d: CourseDetail | null): string {
   const m = d?.master;
   const rows: Array<[string, string]> = [];
-  const address = m?.address;
-  if (address) rows.push([t("facts.address"), esc(address)]);
+  const road = m?.address_road ?? m?.address ?? c.address_road;
+  if (road) rows.push([t("loc.road"), esc(road)]);
+  else if (m?.address_flag === "road_unassigned" || c.address_flag === "road_unassigned") rows.push([t("loc.road"), esc(t("loc.roadUnassigned"))]);
+  const lotAddr = m?.address_lot ?? c.address_lot;
+  if (lotAddr) rows.push([t("loc.lot"), esc(lotAddr)]);
   if (m?.opened) rows.push([t("facts.opened"), esc(m.opened)]);
   if (m?.area_sqm) rows.push([t("facts.area"), `${fmtNum(m.area_sqm)}㎡ (${fmtNum(Math.round(m.area_sqm / 3.3058))}평)`]);
   if (m?.operators?.length) {
@@ -2068,8 +2072,19 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
     id: c.id,
     name: c.name,
     region: [c.sido, c.sigungu].filter(Boolean).join(" "),
-    address: valCell(m.address) ?? "",
-    addressNote: m.address_note ? visibleText(m.address_note) : "",
+    addressRoad: valCell(m.address_road) ?? valCell(m.address) ?? "",
+    addressLot: valCell(m.address_lot) ?? "",
+    addressFlag: m.address_flag ?? "",
+    addressSource: valCell(m.address_source) ?? "",
+    addressCheckedAt: m.address_checked_at ?? "",
+    sections: (m.membership_sections ?? []).map((s) => ({
+      type: s.type,
+      holes: s.holes,
+      addressRoad: s.address_road ?? "",
+      addressLot: s.address_lot ?? "",
+      tel: s.tel ?? null,
+      separate: Boolean(s.separate),
+    })),
     ic: m.nearest_ic?.name
       ? { name: m.nearest_ic.name, km: m.nearest_ic.distance_km ?? null }
       : null,
@@ -2844,7 +2859,7 @@ async function renderPrepPage(id: string, dateParam: string | null): Promise<voi
     id: course.id,
     name: course.name,
     region: [course.sido, course.sigungu].filter(Boolean).join(" "),
-    address: detail?.master?.address ?? "",
+    address: detail?.master?.address_road ?? detail?.master?.address ?? "",
     ic: detail?.master?.nearest_ic?.name
       ? `${detail.master.nearest_ic.name}${detail.master.nearest_ic.distance_km ? ` ${detail.master.nearest_ic.distance_km}km` : ""}`
       : "",
