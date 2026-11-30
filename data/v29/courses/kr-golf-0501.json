@@ -234,18 +234,23 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 100000,
+  "weekend": 120000,
+  "weekday_text": "100,000원~105,000원",
+  "weekend_text": "120,000원~135,000원",
+  "basis": "공식 홈페이지 공지 요금표",
   "tax_included": null,
   "cart": null,
   "caddie": null,
   "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
+  "source_url": "https://www.jangsugolf.com/blt/notice_view",
+  "note": "12월 1부 기준 18홀 1인 요금이고 12/7부터는 단부제로 월~목 105,000원, 금 115,000원, 주말·공휴일 135,000원이에요. 카트 90,000원과 캐디피 150,000원은 팀당 따로예요.",
   "sources": [
+   {
+    "source": "공식 홈페이지",
+    "url": "https://www.jangsugolf.com/blt/notice_view",
+    "checked_at": "2026-11-30"
+   },
    {
     "source": "공식(브라우저 수집)",
     "url": "https://www.jangsugolf.com/guide/guide01"
@@ -273,7 +278,9 @@
    "url": "https://www.jangsugolf.com/guide/guide01",
    "checked_at": "2026-11-26"
   },
-  "official_green_evidence": [],
+  "official_green_evidence": [
+   "2026년 12월 그린피: 12/1~6·12/11~13 1부 월~목 100,000·토일공휴일 120,000, 2부 105,000·115,000·135,000 / 12/7~10·12/14~31 단부제 105,000·115,000·135,000, 카트 90,000·캐디 150,000(팀)"
+  ],
   "official_rental": null
  },
  "cancel": {
@@ -706,7 +713,11 @@
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
      "note": "This is the lowest price Teepick Golf shows, observed on Nov 29, including resale and discounted tee times. No fresh observation has come in today yet."
-    }
+    },
+    "weekday_text": "KRW 100,000–105,000",
+    "weekend_text": "KRW 120,000–135,000",
+    "basis": "Official price list",
+    "note": "First-round 18-hole rate per person for December; from 7 December a single round runs 105,000 Monday to Thursday, 115,000 on Friday and 135,000 at weekends. Cart 90,000 and caddie 150,000 are per team."
    }
   },
   "jp": {
@@ -809,7 +820,11 @@
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
      "note": "ティーピックゴルフに11月29日の観測値として表示されている最低価格です。譲渡・割引ティーも含む金額で、今日の新しい観測はまだありません。"
-    }
+    },
+    "weekday_text": "100,000〜105,000ウォン",
+    "weekend_text": "120,000〜135,000ウォン",
+    "basis": "公式料金表",
+    "note": "12月1部の18ホール1人料金で、12/7からは1部制となり月〜木105,000ウォン、金115,000ウォン、週末・祝日135,000ウォンです。カート90,000ウォンとキャディ代150,000ウォンは1組あたり別です。"
    }
   }
  }

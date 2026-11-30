@@ -16,7 +16,7 @@ IDS = [
     "kr-golf-0065", "kr-golf-0081", "kr-golf-0096", "kr-golf-0098", "kr-golf-0121", "kr-golf-0126",
     "kr-golf-0127", "kr-golf-0133", "kr-golf-0134", "kr-golf-0142", "kr-golf-0144", "kr-golf-0162",
     "kr-golf-0192", "kr-golf-0196", "kr-golf-0199", "kr-golf-0194", "kr-golf-0214", "kr-golf-0218", "kr-golf-0220",
-    "kr-golf-0244", "kr-golf-0441",
+    "kr-golf-0244", "kr-golf-0441", "kr-golf-0501", "kr-golf-0506",
 ]
 FEE_KEYS = ("weekday", "weekend", "weekday_text", "weekend_text", "basis", "as_of",
             "source_url", "note", "checked_at", "sources", "official_green_evidence")
