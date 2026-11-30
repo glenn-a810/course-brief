@@ -6,6 +6,8 @@
  *  - 없는 값은 '미확인'이며 0원이 아니다. 계산에서 빼고, 뺐다는 사실을 화면에 적는다.
  *  - 카트·캐디는 팀(4인 1팀) 기준 1회 청구로 계산하고, 그 가정을 카드에 밝힌다.
  *  - 2·3·5인은 '4인 요금이 적용되는 곳'이 많아 계산값과 함께 원문을 병기한다.
+ *  - 그린피는 **공식 요금표**와 **부킹 채널 관측 최저가**를 섞지 않는다. 기준을 골라
+ *    그 기준 안에서만 계산하고, 한쪽에만 있는 요일은 다른 기준을 권하는 한 줄로 안내한다.
  */
 import { cleanNote, shareOrCopy, won } from "./text.js";
 import { esc } from "./util.js";
@@ -15,6 +17,8 @@ import { t } from "./i18n.js";
 export type PlayerCount = 2 | 3 | 4 | 5;
 export type PlayerState = "yes" | "conditional" | "no" | "unknown";
 export type CostDay = "weekday" | "weekend";
+/** 그린피 기준 — 공식 요금표(`official`) 또는 부킹 채널 관측 최저가(`market`) */
+export type FeeBasisKey = "official" | "market";
 
 export interface PlayerInfo {
   state: PlayerState;
@@ -28,30 +32,41 @@ export interface NineHoleFees {
   cart: number | null;
 }
 
+/** 한 기준의 1인 18홀 그린피 — 요일별로 따로 둔다 */
+export interface DayFees {
+  weekday: number | null;
+  weekend: number | null;
+}
+
 export interface CostModel {
   id: string;
   name: string;
-  weekday: number | null;
-  weekend: number | null;
-  greenSource: "official" | "market" | null;
+  /** 기준별 그린피. 공식 요금표는 official 칸에만, 관측 최저가는 market 칸에만 넣는다 */
+  fees: Record<FeeBasisKey, DayFees>;
+  /** 기준별 확인일(화면 표기용, 모르면 빈 문자열) */
+  checkedAt: Record<FeeBasisKey, string>;
+  /** 기본 기준 — 공식 요금표가 있으면 official, 관측 최저가만 있으면 market */
+  defaultBasis: FeeBasisKey;
   cart: number | null;
   cartNote: string;
   caddie: number | null;
   caddieNote: string;
   caddieNone: boolean;
-  asOf: string;
   players: Record<PlayerCount, PlayerInfo>;
   nine: NineHoleFees;
   note: string;
 }
 
 interface CostState {
+  basis: FeeBasisKey;
   players: PlayerCount;
   day: CostDay;
   holes: 18 | 9;
   cart: boolean;
   caddie: boolean;
 }
+
+const BASIS_ORDER: FeeBasisKey[] = ["official", "market"];
 
 const PLAYER_ORDER: PlayerCount[] = [2, 3, 4, 5];
 const PLAYER_STATE_LABEL: Record<PlayerState, string> = {
@@ -129,9 +144,20 @@ interface CostResult {
   cartPrice: number | null;
 }
 
+/** 값이 하나라도 있는 기준인가 — 없는 기준은 버튼을 세우지 않는다 */
+function hasFees(pair: DayFees | undefined): boolean {
+  return pair != null && (pair.weekday != null || pair.weekend != null);
+}
+
+/** 화면에 세울 수 있는 기준(요일 값이 하나라도 있는 것) */
+function availableBases(model: CostModel): FeeBasisKey[] {
+  return BASIS_ORDER.filter((basis) => hasFees(model.fees[basis]));
+}
+
 function greenUnit(model: CostModel, st: CostState): number | null {
-  if (st.holes === 9) return model.nine[st.day];
-  return st.day === "weekday" ? model.weekday : model.weekend;
+  // 9홀 요금은 공식 요금표 원문에서만 읽는다 — 관측 최저가는 18홀 실거래가라 9홀에 쓰지 않는다
+  if (st.holes === 9) return st.basis === "official" ? model.nine[st.day] : null;
+  return model.fees[st.basis][st.day];
 }
 
 function compute(model: CostModel, st: CostState): CostResult {
@@ -183,8 +209,13 @@ function compute(model: CostModel, st: CostState): CostResult {
 }
 
 function initialState(model: CostModel): CostState {
-  const day: CostDay = model.weekday != null ? "weekday" : "weekend";
+  const bases = availableBases(model);
+  // 기본값: 공식 요금표가 있으면 공식, 관측 최저가만 있으면 관측(모델이 정해 준다)
+  const basis = bases.includes(model.defaultBasis) ? model.defaultBasis : bases[0] ?? "official";
+  const pair = model.fees[basis];
+  const day: CostDay = pair.weekday != null ? "weekday" : "weekend";
   return {
+    basis,
     players: 4,
     day,
     holes: 18,
@@ -197,10 +228,14 @@ function dayLabel(day: CostDay): string {
   return day === "weekday" ? t("common.weekday") : t("common.weekend");
 }
 
-function sourceLabel(source: CostModel["greenSource"]): string {
-  if (source === "official") return t("common.official");
-  if (source === "market") return t("common.marketLong");
-  return "";
+/** 카드 아래 출처 줄에 쓰는 긴 이름 — "공식 요금표 기준 …" */
+function basisLongLabel(basis: FeeBasisKey): string {
+  return basis === "official" ? t("common.official") : t("common.marketLong");
+}
+
+/** 기준 버튼에 들어가는 짧은 이름 — 좁은 칸에서도 한 줄에 서야 한다 */
+function basisShortLabel(basis: FeeBasisKey): string {
+  return basis === "official" ? t("cost.basisOfficial") : t("cost.basisMarket");
 }
 
 /** 정산·공유에 쓰는 한 줄 요약 */
@@ -210,7 +245,7 @@ export function settlementText(model: CostModel, st: CostState): string {
   if (st.cart && r.cartPrice != null) opts.push(t("cost.optCart"));
   if (model.caddieNone) opts.push(t("fee.noCaddie"));
   else if (st.caddie && model.caddie != null) opts.push(t("cost.optCaddie"));
-  const head = `${model.name} · ${t("cost.playersN", { n: st.players })} ${dayLabel(st.day)} ${t("filter.holesValue", { n: st.holes })}`;
+  const head = `${model.name} · ${t("cost.playersN", { n: st.players })} ${dayLabel(st.day)} ${t("filter.holesValue", { n: st.holes })} · ${basisShortLabel(st.basis)}`;
   if (r.total == null || r.perPerson == null) {
     return `${head} · ${t("cost.totalPending")}`;
   }
@@ -278,14 +313,65 @@ function fixedRow(label: string, main: string, sub = ""): string {
   </div>`;
 }
 
+/**
+ * 기준 버튼 아래 작은 값 — 지금 고른 요일·홀수에서 그 기준이 내는 1인 요금.
+ * 값이 없으면 '미확인'을 세운다(빈 칸으로 두면 오류처럼 보인다).
+ */
+function basisSubPrice(model: CostModel, st: CostState, basis: FeeBasisKey): string {
+  const value = st.holes === 9
+    ? (basis === "official" ? model.nine[st.day] : null)
+    : model.fees[basis][st.day];
+  return won(value) || t("common.unknown");
+}
+
+/**
+ * 요금 기준 전환 — 공식 요금표와 부킹 채널 관측 최저가를 나란히 세운다.
+ *  - 둘 다 있으면 토글로, 한쪽만 있으면 그 기준으로만 계산한다는 것을 고정 표시로 밝힌다.
+ *  - 버튼 한가운데 아래에는 지금 고른 요일의 1인 요금을 세워, 바꿀 때 차이가 바로 보이게 한다.
+ */
+function basisHTML(model: CostModel, st: CostState): string {
+  const bases = availableBases(model);
+  if (bases.length < 2) {
+    const only = bases[0] ?? st.basis;
+    return fixedRow(
+      t("cost.basis"),
+      basisShortLabel(only),
+      only === "market" ? t("cost.basisOnlyMarket") : t("cost.basisOnlyOfficial"),
+    );
+  }
+  const buttons = bases.map((basis) =>
+    // 그 기준·그 선택에서 나오는 1인 요금을 세운다 — 9홀은 공식 요금표에만 값이 있다
+    segButton(
+      basisShortLabel(basis),
+      basisSubPrice(model, st, basis),
+      st.basis === basis,
+      ` data-cost-basis="${basis}"`,
+    ),
+  ).join("");
+  return `<div class="calc-row">
+    <span class="calc-label">${esc(t("cost.basis"))}</span>
+    <div class="seg" role="group" aria-label="${esc(t("cost.basisAria"))}">${buttons}</div>
+  </div>`;
+}
+
 function dayHTML(model: CostModel, st: CostState): string {
-  const dayValue = (day: CostDay): number | null =>
-    st.holes === 9 ? model.nine[day] : day === "weekday" ? model.weekday : model.weekend;
+  const pair = model.fees[st.basis];
+  const dayValue = (day: CostDay): number | null => (st.holes === 9 ? model.nine[day] : pair[day]);
   // 확인된 요금이 있는 요일만 버튼으로 띄운다. 하나뿐이면 버튼 대신 고정 표시.
   const days = (["weekday", "weekend"] as CostDay[]).filter((d) => dayValue(d) != null);
   let dayRow = "";
+  let dayHint = "";
   if (days.length === 1) {
     dayRow = fixedRow(t("cost.day"), dayLabel(days[0]), won(dayValue(days[0]) as number));
+    // 한 요일만 있는 기준 — 반대쪽 기준에 그 요일이 있으면 "기준을 바꾸면 볼 수 있다"고 알린다
+    const missing: CostDay = days[0] === "weekday" ? "weekend" : "weekday";
+    const other = BASIS_ORDER.find((b) => b !== st.basis && model.fees[b][missing] != null);
+    if (other != null) {
+      const hintText = other === "market"
+        ? t("cost.hintDayOfficialMissing", { day: dayLabel(missing) })
+        : t("cost.hintDayMarketMissing", { day: dayLabel(missing) });
+      dayHint = `<p class="calc-hint">${esc(hintText)}</p>`;
+    }
   } else if (days.length > 1) {
     const buttons = days.map((day) =>
       segButton(dayLabel(day), won(dayValue(day) as number), st.day === day, ` data-cost-day="${day}"`),
@@ -294,9 +380,11 @@ function dayHTML(model: CostModel, st: CostState): string {
       <span class="calc-label">${esc(t("cost.day"))}</span>
       <div class="seg" role="group" aria-label="${esc(t("cost.dayAria"))}">${buttons}</div>
     </div>`;
+  } else {
+    dayRow = fixedRow(t("cost.day"), t("common.unknown"));
   }
-  // 9홀 요금이 확인된 구장에서만 9홀 버튼을 낸다. 18홀 하나뿐이면 고정 표시.
-  const nineOk = model.nine[st.day] != null;
+  // 9홀 요금은 공식 요금표에서만 확인된다 — 관측 최저가 기준에서는 18홀 하나로 고정된다
+  const nineOk = st.basis === "official" && model.nine[st.day] != null;
   const holesRow = nineOk
     ? `<div class="calc-row">
       <span class="calc-label">${esc(t("cost.holes"))}</span>
@@ -307,7 +395,7 @@ function dayHTML(model: CostModel, st: CostState): string {
       }</div>
     </div>`
     : fixedRow(t("cost.holes"), t("filter.holesValue", { n: 18 }));
-  return dayRow + holesRow;
+  return dayRow + dayHint + holesRow;
 }
 
 function optionsHTML(model: CostModel, st: CostState): string {
@@ -372,10 +460,8 @@ function notesHTML(model: CostModel, st: CostState, r: CostResult): string {
   }
   if (model.note) notes.push(model.note);
   notes.push(t("cost.noteTax"));
-  const srcLabel = sourceLabel(model.greenSource);
-  const src = srcLabel
-    ? `<p class="calc-src">${esc(t("cost.srcLine", { src: srcLabel }))}${model.asOf ? esc(t("cost.srcChecked", { date: model.asOf })) : ""}</p>`
-    : "";
+  const checked = model.checkedAt[st.basis];
+  const src = `<p class="calc-src">${esc(t("cost.srcLine", { src: basisLongLabel(st.basis) }))}${checked ? esc(t("cost.srcChecked", { date: checked })) : ""}</p>`;
   return `${src}<ul class="calc-notes">${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
 }
 
@@ -391,6 +477,8 @@ function cardHTML(model: CostModel, st: CostState, status: string): string {
       <span class="calc-badge">${icon("card")}${esc(t("cost.badge"))}</span>
     </div>
     <div class="calc-controls">
+      ${basisHTML(model, st)}
+      ${st.basis === "market" ? `<p class="calc-hint">${esc(t("cost.hintMarket"))}</p>` : ""}
       ${playersHTML(model, st)}
       ${playerNoteHTML(model, st)}
       ${dayHTML(model, st)}
@@ -449,6 +537,20 @@ export function mountCostCard(container: HTMLElement, model: CostModel): void {
       }
       return;
     }
+    const basis = btn.dataset.costBasis;
+    if (basis === "official" || basis === "market") {
+      st.basis = basis;
+      const pair = model.fees[basis];
+      // 그 기준에 고른 요일이 없으면 있는 요일로 옮긴다(없는 요일로 계산하지 않는다)
+      if (pair[st.day] == null) st.day = pair.weekday != null ? "weekday" : "weekend";
+      // 관측 최저가는 18홀 실거래가 — 9홀로는 계산하지 않는다
+      if (basis === "market" && st.holes === 9) {
+        st.holes = 18;
+        st.cart = st.cart && model.cart != null;
+      }
+      draw();
+      return;
+    }
     const day = btn.dataset.costDay;
     if (day === "weekday" || day === "weekend") {
       st.day = day;
@@ -505,32 +607,38 @@ export function mountCostCard(container: HTMLElement, model: CostModel): void {
 export function costModelFrom(parts: {
   id: string;
   name: string;
-  weekday: number | null;
-  weekend: number | null;
-  greenSource: "official" | "market" | null;
+  /** 기준별 1인 18홀 요금 — 공식 요금표와 관측 최저가를 섞지 않고 그대로 받는다 */
+  fees: Record<FeeBasisKey, DayFees>;
+  checkedAt?: Partial<Record<FeeBasisKey, string>>;
   cart: number | null;
   cartNote: string;
   caddie: number | null;
   caddieNote: string;
   caddieNone: boolean;
-  asOf: string;
   players: Record<PlayerCount, PlayerInfo>;
   greenDetail: string | null;
   cartDetail: string | null;
   note: string;
 }): CostModel {
+  const fees: Record<FeeBasisKey, DayFees> = {
+    official: { weekday: parts.fees.official.weekday, weekend: parts.fees.official.weekend },
+    market: { weekday: parts.fees.market.weekday, weekend: parts.fees.market.weekend },
+  };
   return {
     id: parts.id,
     name: parts.name,
-    weekday: parts.weekday,
-    weekend: parts.weekend,
-    greenSource: parts.greenSource,
+    fees,
+    checkedAt: {
+      official: parts.checkedAt?.official ?? "",
+      market: parts.checkedAt?.market ?? "",
+    },
+    // 기본 기준: 공식 요금표가 하나라도 있으면 공식, 없으면 관측 최저가
+    defaultBasis: hasFees(fees.official) || !hasFees(fees.market) ? "official" : "market",
     cart: parts.cart,
     cartNote: cleanNote(parts.cartNote),
     caddie: parts.caddie,
     caddieNote: cleanNote(parts.caddieNote),
     caddieNone: parts.caddieNone,
-    asOf: parts.asOf,
     players: parts.players,
     nine: parseNineHole(parts.greenDetail, parts.cartDetail),
     note: cleanNote(parts.note),
