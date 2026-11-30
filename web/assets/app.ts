@@ -1142,22 +1142,24 @@ function buildCostModel(c: CourseIndexItem, d: CourseDetail, fees: FeeView): Cos
   const ops: CourseOps = d.ops ?? {};
   const tags = c.tags ?? "";
   const od = d.fee?.official_detail ?? {};
-  // 계산기는 공식 요금표를 먼저 쓰고, 공식이 없으면 관측 최저가로 계산한다(카드에 '관측 최저가 기준'을 적는다)
-  const bestWeekday = withMarket(fees.weekday, fees.marketWeekday);
-  const bestWeekend = withMarket(fees.weekend, fees.marketWeekend);
-  const source = bestWeekend.source ?? bestWeekday.source;
   return costModelFrom({
     id: c.id,
     name: c.name,
-    weekday: bestWeekday.value,
-    weekend: bestWeekend.value,
-    greenSource: source,
+    // 공식 요금표와 관측 최저가를 각각 따로 넘긴다 — 계산기가 그 기준 안에서만 합산한다
+    fees: {
+      official: { weekday: fees.weekday.value, weekend: fees.weekend.value },
+      market: { weekday: fees.marketWeekday, weekend: fees.marketWeekend },
+    },
+    checkedAt: {
+      official: fmtDate(d.fee?.as_of ?? d.fee?.checked_at),
+      // 관측 최저가는 관측일 → 요금 확인일 순서로 고른다(같은 수집 회차)
+      market: fmtDate(d.fee?.market?.checked_at ?? d.fee?.as_of ?? d.fee?.checked_at),
+    },
     cart: fees.cart,
     cartNote: d.fee?.cart?.note ?? "",
     caddie: fees.caddie,
     caddieNote: d.fee?.caddie?.note ?? "",
     caddieNone: fees.caddieNone,
-    asOf: fmtDate(d.fee?.as_of ?? d.fee?.checked_at),
     players: {
       2: playerInfoOf(ops.two_player?.value, tags.includes("2")),
       3: playerInfoOf(ops.three_player?.value),
