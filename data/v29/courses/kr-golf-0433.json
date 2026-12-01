@@ -112,7 +112,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -123,7 +123,8 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0433",
@@ -246,7 +247,7 @@
    "text": "160,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0213/",
   "note": null,
   "sources": [
@@ -262,7 +263,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 55000,
    "weekend_min": 70000,
@@ -270,7 +271,7 @@
    "part2": null,
    "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%84%BC%EC%B6%94%EB%A6%AC21(%ED%8D%BC)",
-   "note": "공시가가 아니라 오늘 티픽골프장과 공개 예약 채널에 올라온 실제 최저가예요.",
+   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요.",
    "checked_at": "2026-11-30"
   }
  },
@@ -471,6 +472,10 @@
    "confidence": "high",
    "source_type": "official_site",
    "checked_at": "2026-11-27"
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -557,7 +562,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "동계 휴장과 12월 운영 소식이 올라와 있어요.\n• 동계 휴장 안내(2026-11-20) — 휴장 기간은 공지 본문에서 확인하지 못했어요(지난 시즌은 12/22~1/22 휴장)\n• 12월 올인원 패키지·1박2일 몽땅 패키지 안내(2026-11-20)\n• 12월 그린피 할인 이벤트를 12/1~13과 12/14~31로 나눠 진행해요",
+  "recent_notice_text": "12월 올인원·1박2일 몽땅 패키지 안내가 올라와 있어요\n• 12월 그린피 할인 이벤트는 12/1~13과 12/14~31로 나뉘어 있어요",
   "course_notes": "9홀 퍼블릭 코스. 회원제·대중제 18홀과 같은 클럽하우스 사용",
   "review": {
    "score_5": 3.8,
@@ -571,15 +576,15 @@
   "alert": {
    "type": "winter_closure",
    "level": "closure",
-   "summary": "12/21~2027-01-21 동계휴장, 2027-01-22 개장",
-   "detail": "단지 보호와 시설 정비를 위해 2026-12-21부터 2027-01-21까지 동계휴장해요. 개장일은 2027-01-22(금)예요.",
+   "summary": "동계휴장 확정 (2026.12.21~2027.01.21)",
+   "detail": "단지 보호와 시설 정비를 위해 2026년 12월 21일(월)부터 2027년 1월 21일(목)까지 동계휴장하고, 2027년 1월 22일(금)에 개장해요.",
    "period": {
     "from": "2026-12-21",
     "to": "2027-01-21",
     "reopen": "2027-01-22"
    },
    "confirmed": true,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "source_url": "https://www.century21cc.co.kr/notice/view/179",
    "raw": "휴장기간 2026년 12월 21일(월)~2027년 01월 21일(목), 개장일 2027년 01월 22일(금)",
    "currently_closed": false
@@ -614,7 +619,7 @@
    "https://todaygolfgo.com/regions/gangwon/",
    "https://www.century21cc.co.kr/"
   ],
-  "collected_at": "2026-11-30T05:45:00+09:00"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -679,7 +684,7 @@
     },
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted today on Teepick Golf and public booking channels."
+     "note": "It is not a list price but the lowest actual price posted today on public booking channels."
     }
    },
    "cancel": {
@@ -762,7 +767,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "There is news about winter closure and December operation.\n• Winter closure notice (2026-11-20) — The closure period was not confirmed in the text of the notice (last season was closed from 12/22 to 1/22)\n• December All-in-One Package/2 Days & 1 Night Package Information (2026-11-20)\n• The December green fee discount event will be divided into 12/1~13 and 12/14~31.",
+    "recent_notice_text": "December all-in-one and one-night-two-day package notices are up\n• December green fee discounts are split into 12/1–13 and 12/14–31",
     "course_notes": "9 hole public course. Membership/public Use of the same clubhouse as 18 holes",
     "unconfirmed": [
      "Night lighting",
@@ -785,7 +790,11 @@
      "Left-handed clubs",
      "Golf shoe rental",
      "Taxes"
-    ]
+    ],
+    "alert": {
+     "summary": "Winter closure Dec 21 – Jan 21, 2027; reopening Jan 22, 2027",
+     "detail": "The club closes for the winter from Monday, December 21, 2026 to Thursday, January 21, 2027 to protect the course and carry out maintenance, and reopens on Friday, January 22, 2027."
+    }
    }
   },
   "jp": {
@@ -830,7 +839,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、今日ティーピックゴルフと公開予約チャネルに掲載された実際の最低価格です。"
+     "note": "定価ではなく、今日公開予約チャネルに掲載された実際の最低価格です。"
     }
    },
    "cancel": {
@@ -913,7 +922,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "冬季休場と12月の運営ニュースが上がっています。\n• 冬季休場案内(2026-11-20) — 休場期間はお知らせ本文で確認できませんでした（昨シーズンは12/22～1/22休場）\n• 12月 オールインワンパッケージ・1泊2日 モントーンパッケージ案内(2026-11-20)\n•12月のグリーンフィー割引イベントを12/1～13と12/14～31に分けて進行します。",
+    "recent_notice_text": "12月のオールインワン・1泊2日パッケージ案内が掲載されています\n• 12月のグリーンフィー割引は12/1〜13と12/14〜31に分かれています",
     "course_notes": "9ホールパブリックコース。会員制・パブリック18ホールと同じクラブハウス使用",
     "unconfirmed": [
      "ナイトライト",
@@ -936,7 +945,11 @@
      "左利き用クラブ",
      "ゴルフシューズレンタル",
      "税・公課"
-    ]
+    ],
+    "alert": {
+     "summary": "12/21〜2027年1月21日 冬季クローズ、2027年1月22日開場",
+     "detail": "コース保護と施設整備のため、2026年12月21日（月）から2027年1月21日（木）まで冬季クローズし、2027年1月22日（金）に開場します。"
+    }
    }
   }
  }

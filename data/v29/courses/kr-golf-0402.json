@@ -90,7 +90,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -102,7 +102,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0402",
@@ -200,7 +201,7 @@
    "text": "150,000원(9홀 80,000원, 2022-12-01부터)",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://greenfieldcc.co.kr/swp/charge",
   "note": null,
   "sources": [
@@ -217,16 +218,16 @@
    }
   ],
   "resident": null,
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
-   "weekday_min": 107000,
-   "weekend_min": 117000,
+   "weekday_min": 122000,
+   "weekend_min": 152000,
    "part1": null,
    "part2": null,
-   "source": "인원 + 티픽 교차",
-   "url": "https://inwon.kr/c/k384",
-   "note": "인원(카카오골프·티스캐너)과 티픽골프장에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-30"
+   "source": "티픽골프장(실거래 관측)",
+   "url": "https://teepickgolf.com/course/%EA%B7%B8%EB%A6%B0%ED%95%84%EB%93%9CGC",
+   "note": "공개 예약 채널을 모아 집계한 최근 관측 최저가예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-12-01"
   }
  },
  "cancel": {
@@ -398,6 +399,10 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -548,7 +553,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -605,7 +610,8 @@
      "text": "KRW 150,000 (9 holes KRW 80,000, from 2022-12-01)"
     },
     "market": {
-     "source": "Inwon + Teepick cross-check"
+     "source": "Teepick Golf (observed street price)",
+     "note": "The latest observed low price compiled across public booking channels. It varies by time slot, hole count and number of players."
     }
    },
    "cancel": {
@@ -746,7 +752,8 @@
      "text": "150,000ウォン（9ホール80,000ウォン、2022-12-01から）"
     },
     "market": {
-     "source": "インワン＋ティーピック照合"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "公開予約チャネルを集計した最新の観測最低価格です。時間帯・ホール数・人数によって変わります。"
     }
    },
    "cancel": {

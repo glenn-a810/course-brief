@@ -46,7 +46,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -56,7 +56,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0405",
@@ -175,10 +176,10 @@
    "weekend_min": 140000,
    "part1": null,
    "part2": null,
-   "source": "인원(카카오골프·티스캐너 티타임)",
+   "source": "인원·카카오골프·티스캐너(티타임 관측)",
    "url": "https://inwon.kr/c/k381",
-   "note": "이번 주 날짜별 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요. 12월 1일 하루짜리 특가가 섞여 있어요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널에 올라온 이번 주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "checked_at": "2026-12-01"
   }
  },
  "cancel": {
@@ -291,6 +292,10 @@
    "evidence": []
   },
   "shuttle": {
+   "value": null,
+   "evidence": []
+  },
+  "ev_charge": {
    "value": null,
    "evidence": []
   }
@@ -442,7 +447,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -499,7 +504,8 @@
      "text": "KRW 150,000 per team (4 bags and 1 caddie, from 2022-11-14)"
     },
     "market": {
-     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among this week's tee times listed on public booking channels. It varies by time slot, hole count and number of players."
     }
    },
    "cancel": {
@@ -622,7 +628,8 @@
      "text": "150,000ウォン／組（4バッグ1キャディ、2022-11-14〜）"
     },
     "market": {
-     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約チャネルに掲載された今週のティータイムのうち、最も安い1人グリーンフィーです。時間帯・ホール数・人数によって変わります。"
     }
    },
    "cancel": {

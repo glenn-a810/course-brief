@@ -76,7 +76,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -88,7 +88,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0285",
@@ -187,11 +188,11 @@
   "extra_courses": null
  },
  "fee": {
-  "weekday": 197000,
-  "weekend": 259000,
-  "weekday_text": "1·2부 140,000~197,000원 (11/16~30 주중, VAT 포함 기준요금)",
-  "weekend_text": "토 259,000원 / 일 230,000~240,000원",
-  "basis": "• VAT 포함 1인·18홀 기준요금\n• 11/1~15 주중 150,000~197,000원 · 토 259,000원 · 일 250,000원\n• 3부(11/1~15) 화~목 130,000원 · 금 140,000원 · 토 150,000원 · 일 130,000원",
+  "weekday": 190000,
+  "weekend": 240000,
+  "weekday_text": "12/1~6 1부 140,000~190,000원 / 12/7~31 단부제 1부 130,000~140,000원 (1인·18홀, VAT 포함)",
+  "weekend_text": "12/1~6 토 240,000원·일 230,000원 / 12/7~31 토 180,000원·일 170,000원",
+  "basis": "• 1인·18홀, VAT 포함 기준요금이에요\n• 12/1~6 1부(06:45~08:37): 월 140,000·화~목 160,000·금 170,000·토 240,000·일 230,000원\n• 12/1~6 2부(11:20~13:27): 160,000~190,000원\n• 12/7~31 단부제 1부(09:30~11:52): 월 130,000·화~목 140,000·금 140,000·토 180,000·일 170,000원\n• 12/25는 일요일 요금이고, 카트 100,000원·캐디 150,000원·클럽대여 50,000원·시설이용료 15,000원은 따로예요",
   "tax_included": "포함(VAT)",
   "cart": {
    "value": 100000,
@@ -202,9 +203,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
-  "source_url": "https://www.arumdaunresort.com/",
-  "note": null,
+  "as_of": "2026-12-01",
+  "source_url": "https://www.arumdaunresort.com/html/guide03.asp",
+  "note": "12월 1~6일과 7일 이후 요금이 달라요. 7일부터는 1부만 운영하는 단부제로 바뀌어요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -218,7 +219,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 170000,
    "weekend_min": 240000,
@@ -226,7 +227,7 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/SG%EC%95%84%EB%A6%84%EB%8B%A4%EC%9A%B4",
-   "note": "티픽골프장에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
+   "note": "공개 예약 채널에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요.",
    "checked_at": "2026-11-30"
   }
  },
@@ -489,6 +490,10 @@
    "confidence": "high",
    "source_type": "official_site",
    "checked_at": "2026-11-29"
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -588,7 +593,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -639,9 +644,9 @@
     }
    },
    "fee": {
-    "weekday_text": "Rounds 1 and 2 KRW 140,000–197,000 (11/16–30 weekdays, VAT-included base rate)",
-    "weekend_text": "Sat KRW 259,000 / Sun KRW 230,000–240,000",
-    "basis": "• VAT-included base rate per person, 18 holes\n• 11/1–15 weekdays KRW 150,000–197,000, Sat KRW 259,000, Sun KRW 250,000\n• Third round (11/1–15) Tue–Thu KRW 130,000, Fri KRW 140,000, Sat KRW 150,000, Sun KRW 130,000",
+    "weekday_text": "1–6 Dec first round KRW 140,000–190,000 / 7–31 Dec single-tee first round KRW 130,000–140,000 (per person, 18 holes, VAT included)",
+    "weekend_text": "1–6 Dec Sat KRW 240,000, Sun KRW 230,000 / 7–31 Dec Sat KRW 180,000, Sun KRW 170,000",
+    "basis": "• Per person, 18 holes, VAT-included base rate\n• 1–6 Dec first round (06:45–08:37): Mon KRW 140,000, Tue–Thu KRW 160,000, Fri KRW 170,000, Sat KRW 240,000, Sun KRW 230,000\n• 1–6 Dec second round (11:20–13:27): KRW 160,000–190,000\n• 7–31 Dec single-tee first round (09:30–11:52): Mon KRW 130,000, Tue–Thu KRW 140,000, Fri KRW 140,000, Sat KRW 180,000, Sun KRW 170,000\n• 25 December uses Sunday rates; cart KRW 100,000, caddie KRW 150,000, club rental KRW 50,000 and facility fee KRW 15,000 are separate",
     "tax_included": "Included (VAT)",
     "cart": {
      "text": "KRW 100,000 per team"
@@ -651,7 +656,8 @@
     },
     "market": {
      "source": "Teepick Golf (observed transactions)"
-    }
+    },
+    "note": "Rates differ between 1–6 December and from 7 December. From 7 December the course runs a single-tee (first round only) schedule."
    },
    "cancel": {
     "cancel_policy": "Booking and entry suspension by cancellation timing\n• Cancellation six days before: 1 month\n• Five days before: 2 months\n• Four days before: 3 months\n• Three days before: 4 months\n• Two days before: 5 months\n• One day before: 6 months\n• On the day or non-entry: 12 months (or 10–30% of the team fee)",
@@ -812,9 +818,9 @@
     }
    },
    "fee": {
-    "weekday_text": "1・2部140,000〜197,000ウォン（11/16〜30の平日、VAT込み基準料金）",
-    "weekend_text": "土259,000ウォン／日230,000〜240,000ウォン",
-    "basis": "• VAT込みの1人・18ホール基準料金\n• 11/1〜15 平日150,000〜197,000ウォン・土259,000ウォン・日250,000ウォン\n• 3部（11/1〜15）火〜木130,000ウォン・金140,000ウォン・土150,000ウォン・日130,000ウォン",
+    "weekday_text": "12/1〜6 1部140,000〜190,000ウォン／12/7〜31 単部制1部130,000〜140,000ウォン（1人・18ホール、VAT込み）",
+    "weekend_text": "12/1〜6 土240,000ウォン・日230,000ウォン／12/7〜31 土180,000ウォン・日170,000ウォン",
+    "basis": "• 1人・18ホール、VAT込みの基準料金\n• 12/1〜6 1部（06:45〜08:37）：月140,000・火〜木160,000・金170,000・土240,000・日230,000ウォン\n• 12/1〜6 2部（11:20〜13:27）：160,000〜190,000ウォン\n• 12/7〜31 単部制1部（09:30〜11:52）：月130,000・火〜木140,000・金140,000・土180,000・日170,000ウォン\n• 12/25は日曜料金、カート100,000・キャディ150,000・クラブレンタル50,000・施設利用料15,000ウォンは別途",
     "tax_included": "込み（VAT）",
     "cart": {
      "text": "100,000ウォン／組"
@@ -824,7 +830,8 @@
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）"
-    }
+    },
+    "note": "12月1〜6日と7日以降で料金が変わります。7日からは1部のみの単部制になります。"
    },
    "cancel": {
     "cancel_policy": "キャンセル時点別の予約・入場停止期間\n• 6日前キャンセル：1か月\n• 5日前：2か月\n• 4日前：3か月\n• 3日前：4か月\n• 2日前：5か月\n• 1日前：6か月\n• 当日・未入場：12か月（または組利用料金の10〜30%）",

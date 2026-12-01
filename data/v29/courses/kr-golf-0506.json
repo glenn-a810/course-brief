@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0506",
@@ -114,11 +115,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 110000,
-  "weekend": 150000,
-  "weekday_text": "110,000원~160,000원",
-  "weekend_text": "150,000원~260,000원",
-  "basis": "공식 홈페이지 공지 요금표",
+  "weekday": 90000,
+  "weekend": 130000,
+  "weekday_text": "90,000원~130,000원",
+  "weekend_text": "130,000원~190,000원",
+  "basis": "공식 홈페이지 공지 요금표(11/30~12/13)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -133,9 +134,9 @@
    "url": "https://www.creasvalley.com/info/price",
    "note": "팀당"
   },
-  "as_of": "2026-11-30",
-  "source_url": "https://www.creasvalley.com/lounge/notice/detail/566",
-  "note": "11/23~11/29 기준 18홀 1팀 요금이고 1부는 월 110,000원부터예요. 카트피 100,000원, 캐디피 150,000원은 따로이고 4인 필수(3인은 4인 요금)예요. 홈페이지 회원이 아니면 10,000원이 더 붙어요.",
+  "as_of": "2026-12-01",
+  "source_url": "https://www.creasvalley.com/lounge/notice/detail/588",
+  "note": "12월 1일~4일은 1부 07:30 이전이 90,000원부터이고 시간대에 따라 130,000원까지예요. 12월 5~6일은 토요일 150,000~190,000원, 일요일 130,000~170,000원이고, 12월 7일부터는 단부제로 주중 100,000원, 토요일 150,000원, 일요일 130,000원이에요. 카트비 100,000원과 캐디피 150,000원은 따로이고 4인 필수(3인은 4인 요금)예요. 홈페이지 회원이 아니면 10,000원이 더 붙어요.",
   "sources": [
    {
     "source": "공식 홈페이지",
@@ -148,16 +149,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
-   "weekday_min": 90000,
+   "weekday_min": 80000,
    "weekend_min": 130000,
    "part1": "4.5만 ~ 27만",
    "part2": "4만 ~ 24만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%B0%B8%EB%A6%ACcc",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-11-30"
+   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-12-01"
   },
   "official_green_evidence": [
    "11월 그린피(11/23~11/29): 1부 월 11만·화수 12만·목 12만·금 12만·토 20만·일 19만, 2부 12~17만, 토 17~21만, 일 15~18만, 18홀 1팀 기준"
@@ -430,7 +431,7 @@
    "url": "https://www.creasvalley.com/lounge/notice/list",
    "items": [
     {
-     "title": "12/14(월)~12/20(일) 그린피 안내",
+     "title": "12/14(월)~12/27(일) 그린피 안내",
      "date": "2026-11-23",
      "url": "https://www.creasvalley.com/lounge/notice/list"
     },
@@ -466,8 +467,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:45:00+09:00",
-  "recent_notice_text": "11/30~12/13·12/14~12/20 그린피 안내 게시\n• 2027년 연단체 모집 마감\n• 예약 인원 안내 상단 고정",
+  "collected_at": "2026-12-01",
+  "recent_notice_text": "12월 1일~13일과 12월 14일~27일 그린피 안내가 올라와 있어요\n• 12월 7일부터는 단부제로 운영해요\n• 2027년 연단체 모집은 마감됐어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -530,14 +531,14 @@
     ]
    },
    "fee": {
-    "note": "18-hole team rate per person for 23–29 November, from 110,000 on Monday mornings. Cart 100,000 and caddie 150,000 are separate, four players are required (three pay as four), and non-members add 10,000.",
+    "note": "From December 1 to 4 the first round before 07:30 starts at KRW 90,000 and rises to 130,000 by tee time. December 5–6 costs 150,000–190,000 on Saturday and 130,000–170,000 on Sunday. From December 7 the course runs one round a day: KRW 100,000 on weekdays, 150,000 on Saturdays and 130,000 on Sundays. Cart 100,000 and caddie 150,000 are separate, four players are required (three pay as four), and non-members of the website pay 10,000 more.",
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times."
+     "note": "Not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
     },
-    "weekday_text": "KRW 110,000–160,000",
-    "weekend_text": "KRW 150,000–260,000",
-    "basis": "Official price list"
+    "weekday_text": "KRW 90,000–130,000",
+    "weekend_text": "KRW 130,000–190,000",
+    "basis": "Official notice price table (Nov 30 – Dec 13)"
    },
    "ops": {
     "mat": {
@@ -583,7 +584,26 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Green fee information posted for 11/30~12/13·12/14~12/20\n• Recruitment deadline for joint organizations in 2027\n• Reservation number information fixed at the top"
+    "recent_notice_text": "Green fee notices are up for December 1–13 and December 14–27\n• From December 7 the course runs a single-round schedule\n• Recruitment of 2027 annual groups has closed",
+    "notices": {
+     "items": [
+      {
+       "title": "Green fee notice, Dec 14 (Mon) – Dec 27 (Sun)"
+      },
+      {
+       "title": "Green fee notice, Nov 30 (Mon) – Dec 13 (Sun)"
+      },
+      {
+       "title": "Green fee notice, Nov 16 – Nov 29 and close of 2027 annual group recruitment"
+      },
+      {
+       "title": "Green fee notice, Nov 2 – Nov 15"
+      },
+      {
+       "title": "Creas Valley booking headcount notice (pinned)"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -610,14 +630,14 @@
     ]
    },
    "fee": {
-    "note": "11/23〜11/29基準の18ホール1組料金で、1部は月曜110,000ウォンからです。カート代100,000ウォン、キャディ代150,000ウォンは別で4人必須（3人は4人料金）です。ホームページ会員でないと10,000ウォンが加算されます。",
+    "note": "12月1日〜4日は1部07:30以前が90,000ウォンからで、時間帯によって130,000ウォンまでです。12月5〜6日は土曜150,000〜190,000ウォン、日曜130,000〜170,000ウォンで、12月7日からは単部制で平日100,000ウォン、土曜150,000ウォン、日曜130,000ウォンです。カート代100,000ウォンとキャディフィ150,000ウォンは別で、4名必須（3名は4名料金）です。ホームページ会員でない場合は10,000ウォンが加算されます。",
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
+     "note": "定価ではなく、本日公開予約チャネルに掲載された実際の最安値です。譲渡・割引チケットも含みます。"
     },
-    "weekday_text": "110,000〜160,000ウォン",
-    "weekend_text": "150,000〜260,000ウォン",
-    "basis": "公式料金表"
+    "weekday_text": "90,000〜130,000ウォン",
+    "weekend_text": "130,000〜190,000ウォン",
+    "basis": "公式サイト掲載の料金表（11/30〜12/13）"
    },
    "ops": {
     "mat": {
@@ -663,7 +683,26 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "11/30～12/13・12/14～12/20 グリーンフィー案内掲示\n•2027年の団体募集締め切り\n• 予約者案内の上部固定"
+    "recent_notice_text": "12月1日〜13日と12月14日〜27日のグリーンフィー案内が掲載されています\n• 12月7日からは単部制で運営します\n• 2027年の年間団体募集は終了しました",
+    "notices": {
+     "items": [
+      {
+       "title": "グリーンフィー案内 12/14（月）〜12/27（日）"
+      },
+      {
+       "title": "グリーンフィー案内 11/30（月）〜12/13（日）"
+      },
+      {
+       "title": "グリーンフィー案内 11/16〜11/29・2027年 年間団体募集終了"
+      },
+      {
+       "title": "グリーンフィー案内 11/2〜11/15"
+      },
+      {
+       "title": "クレスバレー予約人数のご案内（上部固定）"
+      }
+     ]
+    }
    }
   }
  }

@@ -100,7 +100,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -111,7 +111,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0247",
@@ -233,7 +234,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://www.golfzoncounty.com/",
   "note": null,
   "sources": [
@@ -249,7 +250,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 51000,
    "weekend_min": 75000,
@@ -257,8 +258,8 @@
    "part2": null,
    "source": "인원(예약 채널 최저가)",
    "url": "https://inwon.kr/c/k667",
-   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-12-01"
   }
  },
  "cancel": {
@@ -468,11 +469,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee",
+   "items": [
+    {
+     "title": "화랑_12월 그린피 안내",
+     "date": "2026-12-01",
+     "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee?golfclub=hwarang"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "11/16부터 2부제로 운영해요\n• 3부는 11/29까지 운영하고, 12월 그린피는 따로 공지할 예정이에요",
+  "recent_notice_text": "12월 그린피를 공지했어요 — 이달의 그린피에서 날짜와 시간대별 요금을 확인해 주세요",
   "course_notes": "진천 문백면에 있는 18홀이에요. 금요일 요금이 주중보다 1만원 높아요.",
   "review": {
    "score_5": 4.1,
@@ -516,7 +523,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30T05:20:00+09:00"
+  "collected_at": "2026-12-01T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -536,7 +543,7 @@
   "fee": 1.0,
   "ops": 0.29,
   "facility": 0.3,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -580,11 +587,11 @@
     },
     "market": {
      "source": "Inwon (lowest on booking channels)",
-     "note": "The lowest one-person green fee for the next seven days across booking channels (Kakao Golf, Tscaner and others). Nine-hole and join products are included."
+     "note": "The lowest one-person green fee for the next seven days across public booking channels. Nine-hole and join products are included."
     }
    },
    "briefing": {
-    "recent_notice_text": "Two-flight operation from 11/16\n• The 3rd tee time runs until 11/29, and December green fees will be announced separately",
+    "recent_notice_text": "The December green fee is posted — check this month's green fees for rates by date and tee time",
     "course_notes": "An 18-hole course in Munbaek-myeon, Jincheon. Friday rates are 10,000 won higher than other weekdays."
    },
    "rental": {
@@ -689,11 +696,11 @@
     },
     "market": {
      "source": "インワン（予約チャネル最安値）",
-     "note": "予約チャネル（カカオゴルフ・ティースキャナーなど）に掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
+     "note": "公開予約チャネルに掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
     }
    },
    "briefing": {
-    "recent_notice_text": "11/16から2部制で運営します。\n• 3部は11/29まで運営し、12月のグリーンフィは別途案内予定です",
+    "recent_notice_text": "12月のグリーンフィーを案内しました — 今月のグリーンフィーで日付・時間帯別の料金をご確認ください",
     "course_notes": "鎮川郡文白面にある18ホールです。金曜の料金が平日より1万ウォン高いです。"
    },
    "rental": {

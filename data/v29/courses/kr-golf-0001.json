@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0001",
@@ -125,24 +126,29 @@
    "source": "공식 요금표"
   },
   "caddie": {
-   "value": 100000,
-   "raw": "100,000원",
-   "label": "월별 그린피 바로가기 / 카트비 / 1캐디 4백",
+   "value": 160000,
+   "raw": "160,000원",
+   "label": "캐디피 / 일반",
    "url": "https://inseoul27.co.kr/m52.php",
-   "source": "공식 요금표",
+   "source": "공식 요금안내",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=201",
-  "note": "주중 1부 150,000~180,000원, 2부 160,000~200,000원이고 토요일은 230,000~260,000원, 일요일은 200,000~250,000원이에요. 11/23부터는 1부가 140,000~170,000원으로 내려가요. 카트비 100,000원과 캐디피 160,000원은 따로예요.",
+  "note": "주중 1부 150,000~180,000원, 2부 160,000~200,000원이고 토요일은 230,000~260,000원, 일요일은 200,000~250,000원이에요. 12월 요금표는 아직 올라오지 않아 가장 최근 공지인 11월 요금을 기준으로 적었으니 12월 그린피는 예약 페이지에서 확인해 주세요. 카트비 100,000원과 캐디피 160,000원은 따로예요.",
   "sources": [
    {
     "source": "공식 홈페이지",
     "url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=201",
     "checked_at": "2026-11-30"
+   },
+   {
+    "source": "공식 요금안내(카트·캐디피)",
+    "url": "https://inseoul27.co.kr/m52.php",
+    "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 110000,
    "weekend_min": 170000,
@@ -150,8 +156,8 @@
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%9D%B8%EC%84%9C%EC%9A%B827",
-   "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
+   "checked_at": "2026-12-01"
   },
   "official_green": {
    "value": 100000,
@@ -196,7 +202,8 @@
     }
    ],
    "url": "https://inseoul27.co.kr/m52.php"
-  }
+  },
+  "official_detail": null
  },
  "cancel": {
   "cancel_policy": {
@@ -276,17 +283,14 @@
   },
   "two_player": {
    "evidence": [
-    "날씨 흐림 10.0℃ 강수없음 3.0m/s 코스 East 자연 습지 경관과 조화를 이루는 코스 West 자연 습지 경관과 조화를 이루는 코스 South 자연 습지 경관과 조화를 이루는 코스 공지사항 동계기간 3인 플레이 가능 안내 2026.11.16 2027년 연단체 2차 모집 2026.11.11 쇼골프 40분 타석 이용권 무료증정 2026.11.11 오시는 길 인서울27에 찾아 오시는 길입니다.",
-    "- 개인예약 : 3주전 월요일 AM9시~ (주단위오픈 실시간예약) - 단체예약 : 전달 1일 인터넷접수 오픈(마감시 까지 수시모집) *이용가이드/ 예약규정 참고 모든 예약타임은 1팀 4인 필수입니다.",
-    "3인 내장시, 1인당 2만원 추가 요금이 발생됩니다.",
-    "■ 내용 : 2~3인 플레이 가능 (추가금X)"
+    "동계기간 2~3인 플레이 가능 안내(2026-11-27 공지)"
    ],
    "value": "2~3인 플레이 가능(추가금 없음)",
-   "source_url": "https://inseoul27.co.kr/board/board.php?bo_table=notice",
+   "source_url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=238",
    "source_type": "official_site",
-   "confidence": "medium",
+   "confidence": "high",
    "value_from": "batch1_2026_11_27(외부 검수본 재확인)",
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-01"
   },
   "three_player": {
    "value": "동계기간에는 3인 플레이가 추가금 없이 가능하고, 그 외에는 3인 내장 시 1인당 2만 원이 더 붙어요",
@@ -604,8 +608,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 동계기간에는 2~3인 플레이가 가능해요(2026-11-27 공지)\n• 2027년 연단체 2차 모집과 쇼골프 40분 타석 이용권 무료 증정 소식이 있어요(2026-11-11)",
+  "collected_at": "2026-12-01T05:20:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 동계기간에는 2~3인 플레이가 가능해요\n• 2027년 연단체 2차 모집과 쇼골프 40분 타석 이용권 무료 증정 소식이 있어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -691,13 +695,14 @@
      ]
     },
     "market": {
-     "source": "Teepick booking · Teepick Golf"
+     "source": "Teepick booking · Teepick Golf",
+     "note": "This is the latest observed low price compiled across public booking channels."
     },
     "cart": {
      "label": "Monthly green fee page / cart fee / 1 caddie for 4 bags"
     },
     "caddie": {
-     "label": "Monthly green fee page / cart fee / 1 caddie for 4 bags"
+     "label": "Caddie fee / standard"
     },
     "official_green": {
      "label": "Monthly green fee page / cart fee / 1 caddie for 4 bags"
@@ -705,7 +710,7 @@
     "weekday_text": "KRW 150,000–180,000",
     "weekend_text": "KRW 230,000–260,000",
     "basis": "Official price list",
-    "note": "Weekdays KRW 150,000–180,000 for the first round and 160,000–200,000 for the second; Saturdays 230,000–260,000, Sundays 200,000–250,000. The cart fee (100,000) and caddie fee (160,000) are separate."
+    "note": "Weekdays KRW 150,000–180,000 for the first round and 160,000–200,000 for the second; Saturdays 230,000–260,000 and Sundays 200,000–250,000. The December price table has not been posted yet, so the figures follow the latest November notice — check the booking page for December rates. The cart fee (100,000) and caddie fee (160,000) are charged separately."
    },
    "cancel": {
     "open_cycle": "Opens three weeks ahead at 09:00, a whole week at a time",
@@ -721,7 +726,7 @@
      "value": "Offered on a trial basis"
     },
     "two_player": {
-     "value": "2–3 players allowed, no extra charge"
+     "value": "Two or three players allowed, no extra charge"
     },
     "three_player": {
      "value": "In winter, three players can play with no surcharge; otherwise 20,000 won per player is added for a three-player entry"
@@ -760,7 +765,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• 2- and 3-player play is available in winter (notice of 2026-11-27)\n• Second round of 2027 annual group bookings, and free 40-minute Show Golf bay vouchers (2026-11-11)",
+    "recent_notice_text": "Recent notices include:\n• 2- and 3-player play is available in winter (notice of 2026-11-27)\n• Second round of 2027 annual group bookings, and free 40-minute Show Golf bay vouchers",
     "notices": {
      "items": [
       {
@@ -880,13 +885,14 @@
      ]
     },
     "market": {
-     "source": "ティーピック予約・ティーピックゴルフ"
+     "source": "ティーピック予約・ティーピックゴルフ",
+     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
     },
     "cart": {
      "label": "月別グリーンフィー / カート代 / 1キャディ4バッグ"
     },
     "caddie": {
-     "label": "月別グリーンフィー / カート代 / 1キャディ4バッグ"
+     "label": "キャディフィ / 一般"
     },
     "official_green": {
      "label": "月別グリーンフィー / カート代 / 1キャディ4バッグ"
@@ -894,7 +900,7 @@
     "weekday_text": "150,000〜180,000ウォン",
     "weekend_text": "230,000〜260,000ウォン",
     "basis": "公式料金表",
-    "note": "平日1部150,000〜180,000ウォン、2部160,000〜200,000ウォン、土曜230,000〜260,000ウォン、日曜200,000〜250,000ウォンです。カート代100,000ウォンとキャディ代160,000ウォンは別です。"
+    "note": "平日1部150,000〜180,000ウォン、2部160,000〜200,000ウォン、土曜230,000〜260,000ウォン、日曜200,000〜250,000ウォンです。12月の料金表はまだ掲載されていないため、最新の11月のお知らせの料金を基準にしています。12月のグリーンフィーは予約ページでご確認ください。カート代100,000ウォンとキャディフィ160,000ウォンは別です。"
    },
    "cancel": {
     "open_cycle": "3週間前の午前9時に週単位でまとめてオープン",

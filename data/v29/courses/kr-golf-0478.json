@@ -133,7 +133,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -143,7 +143,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0478",
@@ -261,7 +262,7 @@
   "caddie": null,
   "as_of": "2026-11-30",
   "source_url": "https://todaygolfgo.com/regions/gangwon/",
-  "note": null,
+  "note": "동계휴장 중이라 12월에는 라운드할 수 없어요. 요금은 마지막으로 확인된 18홀 비회원 기준으로 평일 220,000원, 주말·공휴일 270,000원이에요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -281,10 +282,10 @@
    "weekend_min": 140000,
    "part1": "7.9만 ~ 21만",
    "part2": "5만 ~ 51.9만",
-   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
+   "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%9B%B0%EB%A6%AC%ED%9E%90%EB%A6%ACcc",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요. 지금은 휴장 중이라 실제 예약은 어려워요.",
-   "checked_at": "2026-11-30"
+   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-12-01"
   }
  },
  "cancel": {
@@ -453,6 +454,10 @@
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
    "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -533,17 +538,17 @@
   "alert": {
    "type": "winter_closure",
    "level": "closure",
-   "summary": "임시휴장 11/30~12/6, 동계휴장 12/7부터",
-   "detail": "공식 공지사항과 예약 앱 공지로 임시휴장(2026-11-30~12-06)과 동계휴장(2026-12-07부터)이 안내돼 있어요. 2026-11-30부터 임시휴장에 들어갔어요.",
+   "summary": "11월 30일부터 동계휴장, 개장일은 따로 공지",
+   "detail": "코스 보호와 안전사고 예방을 위해 2026년 11월 30일부터 동계휴장에 들어갔어요. 2027년 개장일은 기상 여건을 보고 따로 알려 준다고 해요.",
    "period": {
     "from": "2026-11-30",
     "to": null,
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-11-30",
-   "source_url": "https://www.kakao.golf/golf/160",
-   "raw": "임시휴장 11월30일~12월06일, 동계휴장 12월07일부터(카카오골프 공지)",
+   "checked_at": "2026-12-01",
+   "source_url": "https://www.wellihillipark.com/home/customer/notice/detail?seq=923",
+   "raw": "11월 30일(월)부터 동계휴장 / 2027년 개장일은 기상여건에 따라 별도 공지",
    "currently_closed": true
   },
   "unconfirmed": [
@@ -587,7 +592,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30T05:45:00+09:00"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -649,9 +654,10 @@
      "text": "100,000 won/unit"
     },
     "market": {
-     "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times. The course is currently closed, so booking is not possible right now."
-    }
+     "source": "Teepick Golf (observed transactions)",
+     "note": "Not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
+    },
+    "note": "The course is closed for the winter, so no rounds are available in December. The last confirmed 18-hole non-member rates are KRW 220,000 on weekdays and 270,000 on weekends and holidays."
    },
    "ops": {
     "locker": {
@@ -747,7 +753,11 @@
      "Golf shoe rental",
      "Taxes",
      "Booking notes"
-    ]
+    ],
+    "alert": {
+     "summary": "Winter closure from November 30; reopening to be announced separately",
+     "detail": "The course closed for the winter from November 30, 2026 to protect the turf and prevent accidents. The 2027 opening date will be announced separately after weather conditions are reviewed."
+    }
    }
   },
   "jp": {
@@ -788,9 +798,10 @@
      "text": "100,000ウォン/台"
     },
     "market": {
-     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。 現在はクローズ中のため、予約はできません。"
-    }
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "定価ではなく、本日公開予約チャネルに掲載された実際の最安値です。譲渡・割引チケットも含みます。"
+    },
+    "note": "冬季クローズ中のため12月はラウンドできません。最後に確認できた18ホール非会員料金は平日220,000ウォン、週末・祝日270,000ウォンです。"
    },
    "ops": {
     "locker": {
@@ -886,7 +897,11 @@
      "ゴルフシューズレンタル",
      "税・公課",
      "予約備考"
-    ]
+    ],
+    "alert": {
+     "summary": "11月30日から冬季クローズ、開場日は別途案内",
+     "detail": "コース保護と安全事故防止のため、2026年11月30日から冬季クローズに入りました。2027年の開場日は気象状況を見て別途案内するとのことです。"
+    }
    }
   }
  }

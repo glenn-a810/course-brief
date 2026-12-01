@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0191",
@@ -449,7 +450,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0091/"
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": null,
   "note": null,
   "sources": [
@@ -459,16 +460,16 @@
     "checked_at": "2026-11-04"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 207000,
+   "weekday_min": 100000,
+   "weekend_min": 180000,
    "part1": "3.9만 ~ 29.7만",
    "part2": "3.9만 ~ 28.7만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%8D%94%ED%81%AC%EB%A1%9C%EC%8A%A4%EB%B9%84",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   "official_green": {
    "value": 197000,
@@ -575,18 +576,26 @@
    "value": null
   },
   "two_player": {
-   "evidence": [],
-   "value": null,
+   "evidence": [
+    "- 모든 티타임은 4인필수로 3인 내장 시 골프장 직접 문의"
+   ],
+   "value": "4인으로만 예약할 수 있어요",
    "third_party": {
     "two": null,
     "three": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0091/"
-   }
+   },
+   "source_url": "https://www.kakao.golf/golf/336",
+   "checked_at": "2026-12-01"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인으로 내장하려면 골프장에 직접 문의해야 해요",
+   "evidence": [
+    "- 모든 티타임은 4인필수로 3인 내장 시 골프장 직접 문의"
+   ],
+   "source_url": "https://www.kakao.golf/golf/336",
+   "checked_at": "2026-12-01"
   },
   "five_player": {
    "value": null,
@@ -936,7 +945,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
+  "collected_at": "2026-12-01T05:20:00+09:00",
   "recent_notice_text": "11월 그린피와 스마트 셀프 키오스크 운영 안내를 게시했어요",
   "course_notes": null,
   "alert": null,
@@ -970,7 +979,7 @@
   "basic": 1.0,
   "course": 1.0,
   "fee": 1.0,
-  "ops": 0.43,
+  "ops": 0.57,
   "facility": 0.3,
   "briefing": 0.75,
   "rental": 0.25
@@ -1183,6 +1192,12 @@
     },
     "pace": {
      "value": "Excessive or deliberate slow play or insufficient ability brings removal."
+    },
+    "two_player": {
+     "value": "Bookings are taken for four players only."
+    },
+    "three_player": {
+     "value": "To play as three, ask the course directly."
     }
    },
    "facilities": {
@@ -1407,6 +1422,12 @@
     },
     "pace": {
      "value": "極端な遅延や故意の遅延、競技能力の不足があると退場となります。"
+    },
+    "two_player": {
+     "value": "4名でのみ予約できます。"
+    },
+    "three_player": {
+     "value": "3名で入場するにはゴルフ場へ直接お問い合わせください。"
     }
    },
    "facilities": {

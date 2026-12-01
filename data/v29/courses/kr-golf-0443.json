@@ -104,7 +104,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -115,7 +115,8 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0443",
@@ -219,11 +220,11 @@
   "extra_courses": null
  },
  "fee": {
-  "weekday": 210000,
-  "weekend": 250000,
-  "weekday_text": "210,000원",
-  "weekend_text": "250,000원",
-  "basis": "1인·18홀 비회원(2026-11-05 공식 요금표). 춘천시민·홍천군민 10,000원 할인",
+  "weekday": 120000,
+  "weekend": 160000,
+  "weekday_text": "120,000원",
+  "weekend_text": "160,000원",
+  "basis": "공식 홈페이지 요금안내(12월)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -234,9 +235,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0203/",
-  "note": null,
+  "as_of": "2026-12-01",
+  "source_url": "https://www.clubd.com/theplayers/guide/charge.do",
+  "note": "12월 그린피는 18홀 1인 기준 주중 120,000원, 주말·공휴일 160,000원이에요. 3인 플레이면 1인당 주중 10,000원, 주말 20,000원이 더 붙어요. 카트비 100,000원(리무진 200,000원)과 캐디피 150,000원은 따로이고, 춘천시민·홍천군민은 신분증을 확인하면 10,000원 할인돼요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -250,7 +251,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 130000,
@@ -258,7 +259,7 @@
    "part2": "3만 ~ 26만",
    "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%8D%94%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%8A%A4",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
    "checked_at": "2026-11-30"
   }
  },
@@ -466,6 +467,10 @@
    "source_type": "official_site",
    "confidence": "high",
    "checked_at": "2026-11-29"
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -577,7 +582,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30T05:45:00+09:00"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -640,9 +645,9 @@
     }
    },
    "fee": {
-    "weekday_text": "210,000 won",
-    "weekend_text": "250,000 won",
-    "basis": "1 person, 18 holes, non-member (2026-11-05 official rate table). Chuncheon citizens and Hongcheon residents receive 10,000 won discount",
+    "weekday_text": "KRW 120,000",
+    "weekend_text": "KRW 160,000",
+    "basis": "Official price guide (December)",
     "cart": {
      "text": "100,000 won/vehicle (limousine cart 200,000 won/vehicle)"
     },
@@ -651,8 +656,9 @@
     },
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times."
-    }
+     "note": "It is not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
+    },
+    "note": "December green fees are KRW 120,000 on weekdays and 160,000 on weekends and holidays per person for 18 holes. A three-player round adds 10,000 per person on weekdays and 20,000 at weekends. Cart 100,000 (limousine 200,000) and caddie 150,000 are separate, and Chuncheon or Hongcheon residents get 10,000 off with an ID."
    },
    "cancel": {
     "cancel_policy": "3 days before weekdays, 4 days before weekends",
@@ -791,9 +797,9 @@
     }
    },
    "fee": {
-    "weekday_text": "210,000ウォン",
-    "weekend_text": "250,000ウォン",
-    "basis": "1人・18ホール非会員（2026-11-05公式料金表）。春川市民・洪川郡民10,000ウォン割引",
+    "weekday_text": "120,000ウォン",
+    "weekend_text": "160,000ウォン",
+    "basis": "公式サイト料金案内（12月）",
     "cart": {
      "text": "100,000ウォン/台（リムジンカート200,000ウォン/台）"
     },
@@ -802,8 +808,9 @@
     },
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
-    }
+     "note": "定価ではなく、今日公開予約チャネルに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
+    },
+    "note": "12月のグリーンフィーは18ホール1名で平日120,000ウォン、週末・祝日160,000ウォンです。3名プレーは1名につき平日10,000ウォン、週末20,000ウォンが加算されます。カート代100,000ウォン（リムジン200,000ウォン）とキャディフィ150,000ウォンは別で、春川市・洪川郡の住民は身分証の確認で10,000ウォン割引になります。"
    },
    "cancel": {
     "cancel_policy": "平日3日前・週末4日前まで",

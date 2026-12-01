@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0163",
@@ -426,11 +427,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 220000,
+  "weekday": 150000,
   "weekend": 280000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday_text": "150,000원(12/14~12/31) · 190,000원~210,000원(12/1~12/11)",
+  "weekend_text": "280,000원",
+  "basis": "공식 요금표(12월 비회원 입장요금)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -444,9 +445,9 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0020/"
   },
-  "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-01",
+  "source_url": "https://www.swcc.co.kr/board/notice",
+  "note": "12월 비회원 입장요금이에요. 회원 동반이나 추천을 받은 비회원만 내장할 수 있어요.\n• 12월 1~11일은 첫 팀~8시 7분 19만 원, 2부 21만 원이에요\n• 12월 14~31일은 전 시간대 15만 원이에요\n• 주말과 12월 25일은 28만 원이고, 카트비는 1대당 10만 원이에요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -454,7 +455,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -463,7 +464,7 @@
    "source": "티픽골프장(등급 기준 추정)",
    "url": "https://teepickgolf.com/course/%EC%8B%A0%EC%9B%90cc",
    "note": "아직 실거래 기록이 적어서 등급 기준으로 추정한 참고가가 18.5만 원이에요. 실제 예약 가격과 다를 수 있어요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   "official_green_evidence": [
    "제목▶ 주중1팀 정상그린피 50% 할인권(11만원) 안내 ◀ 2026-09-16 COPYRIGHT@2003 SHINWON COUNTRY CLUB."
@@ -1003,8 +1004,19 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://www.swcc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=25250",
-   "items": [],
+   "url": "https://www.swcc.co.kr/board/notice",
+   "items": [
+    {
+     "title": "12월 & 27/1월 중복예약 일정 안내",
+     "date": "2026-11-27",
+     "url": "https://www.swcc.co.kr/board/notice"
+    },
+    {
+     "title": "12월 비회원 입장요금 & 이용요금",
+     "date": "2026-11-22",
+     "url": "https://www.swcc.co.kr/board/notice"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -1016,8 +1028,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-01T05:20:00+09:00",
+  "recent_notice_text": "12월 비회원 입장요금을 공지했어요 — 12월 14일부터 31일까지 주중은 15만 원이에요\n• 12월과 2027년 1월 중복예약 일정 안내도 게시했어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -1052,7 +1064,7 @@
   "fee": 1.0,
   "ops": 0.71,
   "facility": 0.5,
-  "briefing": 0.25,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -1146,7 +1158,7 @@
     }
    },
    "fee": {
-    "basis": "Official rate sheet",
+    "basis": "Official rate sheet (December non-member green fee)",
     "cart": {
      "note": "Per team (one cart for four players)"
     },
@@ -1225,7 +1237,10 @@
     "market": {
      "source": "Teepick Golf (estimated from grade)",
      "note": "Transaction records are still thin, so this KRW 185,000 is an estimate from the course grade. It may differ from the actual booking price."
-    }
+    },
+    "weekday_text": "150,000 won (14–31 Dec) · 190,000–210,000 won (1–11 Dec)",
+    "weekend_text": "280,000 won",
+    "note": "December non-member green fee. Only non-members accompanied or recommended by a member may play.\n• From 1 to 11 December the first tee times up to 08:07 cost 190,000 won and the second block 210,000 won\n• From 14 to 31 December every tee time costs 150,000 won\n• Weekends and 25 December cost 280,000 won, and the cart fee is 100,000 won per cart"
    },
    "rental": {
     "available": "Rental available",
@@ -1323,6 +1338,9 @@
     "lodging": {
      "value": "On-site lodging available"
     }
+   },
+   "briefing": {
+    "recent_notice_text": "The December non-member green fee is posted — weekdays from 14 to 31 December cost 150,000 won\n• A notice on overlapping bookings for December and January 2027 is also up"
    }
   },
   "jp": {
@@ -1415,7 +1433,7 @@
     }
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式料金表（12月ビジターグリーンフィー）",
     "cart": {
      "note": "1チーム（4名1台）"
     },
@@ -1494,7 +1512,10 @@
     "market": {
      "source": "ティーピックゴルフ（格付け基準の推定）",
      "note": "実取引の記録がまだ少ないため、格付け基準で推定した参考価格は18.5万ウォンです。実際の予約価格と異なる場合があります。"
-    }
+    },
+    "weekday_text": "15万ウォン（12/14～12/31）・19万～21万ウォン（12/1～12/11）",
+    "weekend_text": "28万ウォン",
+    "note": "12月のビジターグリーンフィーです。会員の同伴または推薦があるビジターのみ入場できます。\n• 12月1～11日は最初の組～8時7分が19万ウォン、第2部が21万ウォンです\n• 12月14～31日は全ての時間帯が15万ウォンです\n• 週末と12月25日は28万ウォンで、カート代は1台10万ウォンです"
    },
    "rental": {
     "available": "レンタルできます",
@@ -1592,6 +1613,9 @@
     "lodging": {
      "value": "宿泊施設を運営しています"
     }
+   },
+   "briefing": {
+    "recent_notice_text": "12月のビジターグリーンフィーを案内しました — 12月14日から31日の平日は15万ウォンです\n• 12月と2027年1月の重複予約に関する案内も掲載されました"
    }
   }
  }

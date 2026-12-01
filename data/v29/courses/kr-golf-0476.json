@@ -106,7 +106,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -119,7 +119,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0476",
@@ -227,7 +228,7 @@
    "text": "160,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0236/",
   "note": null,
   "sources": [
@@ -243,7 +244,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 50000,
@@ -251,7 +252,7 @@
    "part2": "3만 ~ 59만",
    "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%95%8C%ED%94%84%EC%8A%A4%EB%8C%80%EC%98%81cc",
-   "note": "공시가가 아니라 오늘 티픽골프장에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
    "checked_at": "2026-11-30"
   }
  },
@@ -315,12 +316,24 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "동계 기간에는 2인 플레이도 할 수 있어요",
+   "evidence": [
+    "동계 2인/3인플레이 허용 공지(2026-11-30)"
+   ],
+   "source_url": "http://www.alpsdy.com/Board/BoardView.aspx?post=2003&cfgid=notice&page=1",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "checked_at": "2026-12-01"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "동계 기간에는 3인 플레이도 할 수 있어요",
+   "evidence": [
+    "동계 2인/3인플레이 허용 공지(2026-11-30)"
+   ],
+   "source_url": "http://www.alpsdy.com/Board/BoardView.aspx?post=2003&cfgid=notice&page=1",
+   "source_type": "official_site",
+   "confidence": "medium",
+   "checked_at": "2026-12-01"
   },
   "five_player": {
    "value": "가능해요(리무진 카트 이용)",
@@ -447,6 +460,10 @@
   "shuttle": {
    "value": null,
    "evidence": []
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -503,11 +520,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "http://www.alpsdy.com/Board/BoardList.aspx?cfgid=notice",
+   "items": [
+    {
+     "title": "동계 2인/3인플레이 허용",
+     "date": "2026-11-30",
+     "url": "http://www.alpsdy.com/Board/BoardView.aspx?post=2003&cfgid=notice&page=1"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "12·1·2월 월별 요금 공지 게시\n• 2026-27 동계 일정은 아직 공지 없어요",
+  "recent_notice_text": "동계 기간 2인·3인 플레이를 허용한다는 공지가 올라와 있어요\n• 12월 식사 이벤트도 함께 진행해요\n• 12·1·2월 월별 그린피 공지는 따로 올라와 있어요",
   "course_notes": "티·페어웨이·그린·러프 잔디 구분이 공개된 코스. 야간 라운드 운영해요",
   "review": {
    "score_5": 3.5,
@@ -557,7 +580,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30T05:45:00+09:00"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -575,9 +598,9 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.36,
+  "ops": 0.5,
   "facility": 0.4,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -623,7 +646,7 @@
     },
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted on Teepick Golf today, including resale and discounted tee times."
+     "note": "It is not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
     }
    },
    "cancel": {
@@ -645,6 +668,12 @@
     "pace": {
      "value": "If you interfere with play by excessively delaying the game or not cooperating with the game, you will be ejected (lack of playing ability, gambling, etc.)",
      "note": "It was based on public information compiled from official golf course information."
+    },
+    "two_player": {
+     "value": "Two-player rounds are allowed during the winter"
+    },
+    "three_player": {
+     "value": "Three-player rounds are allowed during the winter"
     }
    },
    "facilities": {
@@ -694,7 +723,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Posting of monthly fee notices for December, January, and February\n• The 2026-27 winter schedule has not been announced yet.",
+    "recent_notice_text": "A notice says two- and three-player rounds are allowed during the winter\n• A December dining event is running as well\n• Monthly green fee notices for December, January and February are posted separately",
     "course_notes": "A course with open tee, fairway, green, and rough grass divisions. We run night rounds.",
     "unconfirmed": [
      "Booking opening cycle",
@@ -718,7 +747,14 @@
      "Course layout",
      "Taxes",
      "Booking notes"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "Two- and three-player rounds allowed in winter"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -763,7 +799,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、今日ティーピックゴルフに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
+     "note": "定価ではなく、今日公開予約チャネルに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
     }
    },
    "cancel": {
@@ -785,6 +821,12 @@
     "pace": {
      "value": "過度なプレー進行遅延・進行非協力でプレイに支障を与えれば退場（プレー能力不足、賭博性賭けなど）",
      "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
+    },
+    "two_player": {
+     "value": "冬季期間は2名プレーも可能です"
+    },
+    "three_player": {
+     "value": "冬季期間は3名プレーも可能です"
     }
    },
    "facilities": {
@@ -834,7 +876,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12・1・2月月別料金お知らせ投稿\n•2026-27冬季スケジュールはまだ発表されていません",
+    "recent_notice_text": "冬季期間は2名・3名プレーを許可する案内が出ています\n• 12月の食事イベントも実施しています\n• 12月・1月・2月の月別グリーンフィー案内は別に掲載されています",
     "course_notes": "ティー・フェアウェイ・グリーン・ラフ草区分が公開されたコース。夜のラウンド運営",
     "unconfirmed": [
      "予約受付開始サイクル",
@@ -858,7 +900,14 @@
      "コース構成",
      "税・公課",
      "予約備考"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "冬季 2名/3名プレーの許可"
+      }
+     ]
+    }
    }
   }
  }

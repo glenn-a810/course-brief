@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -112,7 +112,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0301",
@@ -391,7 +392,7 @@
    "none": false,
    "note": "3부 야간은 노캐디 셀프 라운드(예약 시간 30분 전 입장)"
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": null,
   "note": null,
   "sources": [
@@ -401,7 +402,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "official_green": {
    "value": 15000,
    "raw": "시설이용료 15,000원",
@@ -551,7 +552,7 @@
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k275",
-   "note": "카카오골프예약과 골프존 티스캐너에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
+   "note": "공개 예약 채널에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
    "checked_at": "2026-11-30"
   }
  },
@@ -886,6 +887,11 @@
    "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5263",
    "items": [
     {
+     "title": "주주회원 예약 공정성 확보를 위한 매크로 프로그램 사용 금지 공지문",
+     "date": "2026-11-30",
+     "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5305"
+    },
+    {
      "title": "동절기 휴장일 안내",
      "date": "2026-11-24",
      "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5293"
@@ -912,8 +918,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30",
-  "recent_notice_text": "동절기 휴장일을 안내했어요(2026-11-24) — 휴장 기간은 공지에서 확인해 주세요\n• 동절기 클럽하우스 식음시설 통합 운영 안내(2026-11-27)\n• 12월 그린피 안내(2026-11-23)",
+  "collected_at": "2026-12-01",
+  "recent_notice_text": "예약 공정성을 위해 매크로 프로그램 사용을 금지하는 공지를 올렸어요\n• 동절기 휴장일과 12월 그린피도 함께 안내했어요",
   "course_notes": "경북 경주시에 있는 회원제 36홀 골프장이에요. 경부고속도로 경주IC에서 보문단지로 들어가면 돼요.",
   "alert": null,
   "unconfirmed": [],
@@ -1162,6 +1168,9 @@
     "notices": {
      "items": [
       {
+       "title": "Notice banning macro programs to keep shareholder-member bookings fair"
+      },
+      {
        "title": "Winter closing day notice"
       },
       {
@@ -1172,7 +1181,7 @@
       }
      ]
     },
-    "recent_notice_text": "Winter closure announced (2026-11-24) — please check the notice for the closure period\n• Notice on consolidated clubhouse food and beverage operations for winter (2026-11-27)\n• December green fee notice (2026-11-23)",
+    "recent_notice_text": "A notice banning macro programs for fair booking was posted\n• Winter closure dates and December green fees were also announced",
     "course_notes": "A 36-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Dong-Yeoju IC, about 4.2 km away."
    }
   },
@@ -1395,6 +1404,9 @@
     "notices": {
      "items": [
       {
+       "title": "株主会員予約の公平性確保のためのマクロプログラム使用禁止のお知らせ"
+      },
+      {
        "title": "冬季休場日のご案内"
       },
       {
@@ -1405,7 +1417,7 @@
       }
      ]
     },
-    "recent_notice_text": "冬季休場日をご案内しました（2026-11-24）— 休場期間はお知らせでご確認ください\n• 冬季クラブハウス飲食施設の統合運営のお知らせ（2026-11-27）\n• 12月のグリーンフィー案内（2026-11-23）",
+    "recent_notice_text": "予約の公平性のためマクロプログラムの使用を禁止するお知らせを掲載しました（2026-11-30）\n• 冬季休場日と12月のグリーンフィーも案内しています",
     "course_notes": "慶北慶州市にあるメンバー制36ホールのゴルフ場です。最寄りICは東驪州ICで距離は約4.2kmです。"
    }
   }

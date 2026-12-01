@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch5_supplement_2026_11_27": "누락 필드 보완 배치5(호남권) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0023",
@@ -125,7 +126,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0451/",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": null,
   "note": null,
   "sources": [
@@ -139,7 +140,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "official_green_evidence": [
    "순천부영컨트리클럽 클럽소개 클럽소개 인사말 CI소개 시설안내 오시는길 코스소개 코스소개 우정코스 사랑코스 코스갤러리 이용안내 골프장 호텔 골프연습장 인터넷예약 골프실시간예약 골프대기신청 호텔예약 골프단체예약 회원라운지 조인게시판 내장현황 위약현황 골프예약현황 호텔예약현황 회원정보변경 정보마당 공지사항 그린피 및 이벤트 자료실 포토갤러리 인재채용 날씨정보 입찰계약공고 오늘 허루 보지 않기 닫기 Login 아이디 비밀번호 아이디 저장 아이디/비밀번호 찾기 로그인 회원가입을 하시면더욱 다양한 혜택을 누리실 수 있습니다.",
    "순천부영컨트리클럽 클럽소개 클럽소개 인사말 CI소개 시설안내 오시는길 코스소개 코스소개 우정코스 사랑코스 코스갤러리 이용안내 골프장 호텔 골프연습장 인터넷예약 골프실시간예약 골프대기신청 호텔예약 골프단체예약 회원라운지 조인게시판 내장현황 위약현황 골프예약현황 호텔예약현황 회원정보변경 정보마당 공지사항 그린피 및 이벤트 자료실 포토갤러리 인재채용 날씨정보 입찰계약공고 정보마당 공지사항 그린피 및 이벤트 자료실 포토갤러리 인재채용 날씨정보 입찰계약공고 공지사항 > 정보마당 > 공지사항 게시글 읽기 2027년 연단체 모집 안내(마감) 관"
@@ -156,14 +157,14 @@
    "url": "https://greenfeeguide.co.kr/region/jeonnam/"
   },
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 85000,
+   "weekend_min": 115000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": null,
-   "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
+   "checked_at": "2026-12-01"
   }
  },
  "cancel": {
@@ -703,7 +704,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
+  "collected_at": "2026-12-01T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -763,7 +764,7 @@
     "basis": "Official price list",
     "market": {
      "source": "Teepick Golf",
-     "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
+     "note": "This is the latest observed low price compiled across public booking channels."
     }
    },
    "cancel": {
@@ -989,7 +990,7 @@
     "basis": "公式料金表",
     "market": {
      "source": "ティーピックゴルフ",
-     "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
+     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
     }
    },
    "cancel": {

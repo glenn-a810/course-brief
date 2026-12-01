@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -18,7 +18,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0480",
@@ -284,10 +285,10 @@
    "weekend_min": 110000,
    "part1": "3.5만 ~ 21만",
    "part2": "4만 ~ 38.3만",
-   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
+   "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B3%A0%EC%B0%BD",
-   "note": "티픽골프장에 11/29 관측치로 표시된 최저가예요. 양도·할인 티까지 포함한 금액이고, 오늘 새 관측은 아직 없어요.",
-   "checked_at": "2026-11-30"
+   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-12-01"
   },
   "region_table": {
    "weekday": 125000,
@@ -683,8 +684,8 @@
    "fee": {
     "basis": "Official rate sheet",
     "market": {
-     "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "This is the lowest price Teepick Golf shows, observed on Nov 29, including resale and discounted tee times. No fresh observation has come in today yet."
+     "source": "Teepick Golf (observed transactions)",
+     "note": "Not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
     }
    },
    "cancel": {
@@ -801,8 +802,8 @@
    "fee": {
     "basis": "公式料金表",
     "market": {
-     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "ティーピックゴルフに11月29日の観測値として表示されている最低価格です。譲渡・割引ティーも含む金額で、今日の新しい観測はまだありません。"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "定価ではなく、本日公開予約チャネルに掲載された実際の最安値です。譲渡・割引チケットも含みます。"
     }
    },
    "cancel": {

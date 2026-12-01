@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0093",
@@ -242,7 +243,7 @@
   "weekend": 290000,
   "weekday_text": null,
   "weekend_text": null,
-  "basis": null,
+  "basis": "공식 요금표(2024-01-01 시행)",
   "tax_included": null,
   "cart": {
    "value": 120000,
@@ -255,17 +256,22 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0152/",
    "none": false
   },
-  "as_of": "2026-11-30",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-01",
+  "source_url": "https://www.crystalvalley.co.kr/html/guide/guide03.asp",
+  "note": "비회원 1인 18홀 기준으로 주중 230,000원, 주말 290,000원이에요. 4인 팀으로만 예약되고 2인 플레이는 안 돼요. 9홀을 더 치면 주중 125,560원, 주말 155,560원이고 카트비는 팀당 120,000원(리무진 200,000원), 캐디피는 팀당 160,000원이에요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0152/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 요금표",
+    "url": "https://www.crystalvalley.co.kr/html/guide/guide03.asp",
+    "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -357,21 +363,19 @@
   },
   "two_player": {
    "evidence": [
-    "크리스탈밸리 본문바로가기 HOME > 예약/이용안내 > 요금표 | 이용요금※ 2024년 1월 1일부터 시행 공지사항 구분 주중 주말 카트료 캐디피 정회원 105,000 120,000 120,000리무진카트200,000 160,000리무진160,000 주중회원 115,000 290,000 비회원 230,000 290,000 3인 플레이 4인 팀 요금 적용 9홀 추가 125,560 155,560 60,000 80,000 | NO-SHOW 패널티 - 주중 : 569,700원 - 주말 : 733,400원 * 내장인원 4인 필수입니다.",
-    "* 2인플레이는 불가합니다.",
-    "2인 플레이: 불가"
+    "내장인원 4인 필수입니다. 2인플레이는 불가합니다."
    ],
-   "value": "2인 — 어려워요",
+   "value": "불가",
    "third_party": {
     "two": "불가",
     "three": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0152/"
    },
-   "source_url": "https://crystalvalley.co.kr/html/guide/guide03.asp",
+   "source_url": "https://www.crystalvalley.co.kr/html/guide/guide03.asp",
    "confidence": "high",
-   "checked_at": "2026-10-15",
-   "source_type": "greenfee_guide",
+   "checked_at": "2026-12-01",
+   "source_type": "official_site",
    "reference": "https://greenfeeguide.co.kr/guides/two-player-golf-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
   },
@@ -678,7 +682,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
+  "collected_at": "2026-12-01T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -788,7 +792,9 @@
     "market": {
      "source": "Teepick Golf",
      "note": "This is a members-only course, so no tee times are listed on public booking channels and we could not confirm a market price."
-    }
+    },
+    "basis": "Official price list (effective 2024-01-01)",
+    "note": "Non-member rate per person for 18 holes: KRW 230,000 on weekdays and 290,000 at weekends. Booking is for a four-player team only; two players cannot play. Nine extra holes cost 125,560 on weekdays and 155,560 at weekends, the cart fee is 120,000 per team (limousine 200,000) and the caddie fee 160,000 per team."
    },
    "cancel": {
     "open_cycle": "Mon–Fri bookings are made online from 09:00 until the day before play; Sat, Sun and holidays are accepted in bulk and assigned in bulk.",
@@ -801,7 +807,7 @@
    },
    "ops": {
     "two_player": {
-     "value": "Two players — difficult"
+     "value": "Not available"
     },
     "three_player": {
      "value": "A three-player entry is still charged the four-player rate"
@@ -950,7 +956,9 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "会員制ゴルフ場のため公開予約チャネルにティーが出ておらず、相場を確認できませんでした。"
-    }
+    },
+    "basis": "公式料金表（2024年1月1日施行）",
+    "note": "非会員1名18ホールで平日230,000ウォン、週末290,000ウォンです。4名1組でのみ予約でき、2名プレーはできません。9ホール追加は平日125,560ウォン、週末155,560ウォン、カート代は1チーム120,000ウォン（リムジン200,000ウォン）、キャディフィは1チーム160,000ウォンです。"
    },
    "cancel": {
     "open_cycle": "月〜金曜の予約は午前9時から競技日前日までインターネットで、土・日・祝日は一括受付後に一括割当",
@@ -963,7 +971,7 @@
    },
    "ops": {
     "two_player": {
-     "value": "2名 — 難しい"
+     "value": "不可"
     },
     "three_player": {
      "value": "3名入場でも4名料金が適用"

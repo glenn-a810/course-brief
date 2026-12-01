@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0140",
@@ -279,7 +280,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0120/",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": null,
   "note": null,
   "sources": [
@@ -289,7 +290,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "official_green_evidence": [
    "요금안내 구분 회원 그린피 비회원 골프카 캐디피 정회원 주중/지정 회원 주중 23,000원 50,000원 250,000원 120,000원 170,000원 주말(토/일/공휴일) 160,000원 320,000원 악천후시 이용요금 안내 구분 그린피 카트비 캐디피 1홀~9홀 홀별정산 60,000원 90,000원 10홀~18홀 홀별정산 120,000원 170,000원 ※ 고객 사정으로 인한 경기종료시 그린피, 카트비, 캐디피는 전액 징수합니다."
   ],
@@ -424,7 +425,7 @@
    "source": "공개 예약 시세 없음(회원제)",
    "url": null,
    "note": "회원제 골프장이라 공개 예약 시세가 없어요. 공식 요금표로 안내해 드려요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   }
  },
  "cancel": {
@@ -804,10 +805,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
-  "recent_notice_text": "동계휴장 안내와 신규 작품 전시 소식을 게시했어요\n• 휴장 날짜는 예약 전에 공지에서 확인해 주세요",
+  "collected_at": "2026-12-01T05:20:00+09:00",
+  "recent_notice_text": "신규 작품 전시 소식을 게시했어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장 중이에요 (2026.12.01부터)",
+   "detail": "클럽하우스 리모델링 공사로 휴장을 앞당겨 시작했어요. 재개장일은 아직 공지되지 않았어요.",
+   "period": {
+    "from": "2026-12-01",
+    "to": null,
+    "reopen": null
+   },
+   "checked_at": "2026-12-01",
+   "source_url": "https://www.thestarhue.com/multi_board/site/board/sview.asp?cmd=view&cmval=0&cmkind=&page_num=1&calltype=AJAX&gonexturl=.%2Fslist.asp&groupcode=NOTICE&kind=0&bbsno=76&seq=0&depth=0&open_state=1"
+  },
   "unconfirmed": [
    "야간(3부) 운영 여부 미확인"
   ],
@@ -971,7 +985,11 @@
       }
      ]
     },
-    "recent_notice_text": "The winter closure notice and a new art exhibition are posted.\n• Check the notice for the exact closure dates before booking."
+    "recent_notice_text": "A new artwork exhibition is posted",
+    "alert": {
+     "summary": "Winter closure under way from 1 December 2026.",
+     "detail": "The clubhouse remodelling brought the winter closure forward. The reopening date has not been announced yet."
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -1181,7 +1199,11 @@
       }
      ]
     },
-    "recent_notice_text": "冬季クローズのお知らせと新しい作品展示のニュースを掲載しました。\n• 休場日は予約前に告知でご確認ください。"
+    "recent_notice_text": "新しい作品展示のお知らせを掲載しました",
+    "alert": {
+     "summary": "2026年12月1日から冬季休業中です。",
+     "detail": "クラブハウス改修工事のため冬季休業を前倒ししました。再開日はまだ案内されていません。"
+    }
    },
    "rental": {
     "nearby_delivery": {

@@ -145,7 +145,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -156,7 +156,8 @@
   "batch3_supplement_2026_11_27": "누락 필드 보완 배치3(강원·제주) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0468",
@@ -268,11 +269,11 @@
   "length_m": 6400
  },
  "fee": {
-  "weekday": 190000,
-  "weekend": 280000,
-  "weekday_text": "월 160,000~190,000원, 화~목 180,000~220,000원, 금 200,000~230,000원",
-  "weekend_text": "토·공휴일 230,000~280,000원, 일요일(2부) 210,000~250,000원",
-  "basis": "1인·18홀 비회원, 2026년 11월 그린피 공지",
+  "weekday": 170000,
+  "weekend": 230000,
+  "weekday_text": "170,000원",
+  "weekend_text": "230,000원",
+  "basis": "1인·18홀 비회원, 12월 운영 안내(단부제 09:50~12:30)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -283,9 +284,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
-  "source_url": "https://todaygolfgo.com/regions/gangwon/",
-  "note": null,
+  "as_of": "2026-12-01",
+  "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=673",
+  "note": "12월 1일~13일은 단부제(09:50~12:30)로 월~금 170,000원, 토·일 230,000원이에요. 카트비는 일반 100,000원, 리무진 200,000원이에요. 12월 14일부터 동계휴장에 들어가고 2027년 개장일은 따로 알려 준다고 해요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -293,7 +294,7 @@
     "checked_at": "2026-11-26(11월 그린피 공지)"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 85000,
    "weekend_min": 115000,
@@ -518,6 +519,10 @@
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
    "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+  },
+  "ev_charge": {
+   "value": null,
+   "evidence": []
   }
  },
  "rental": {
@@ -589,7 +594,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 운영 소식이 올라와 있어요.\n• 이스트·웨스트 12월 일괄 오픈 안내(2026-10-27)\n• 12월 운영 안내(2026-11-01)",
+  "recent_notice_text": "12월 단부제 운영 안내가 올라와 있어요\n• 12월 그린피는 월~금 170,000원, 토·일 230,000원이에요\n• 리무진 카트는 200,000원이에요",
   "course_notes": "비발디파크 내 18홀 이스트 코스. 3부(야간) 노캐디 운영해요",
   "review": {
    "score_5": 4.6,
@@ -600,7 +605,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "summary": "12월 14일부터 동계휴장, 개장일은 추후 공지",
+   "detail": "이스트 코스는 12월 13일까지 운영하고 12월 14일부터 동계휴장에 들어가요. 2027년 개장일은 추후 공지예요.",
+   "period": {
+    "from": "2026-12-14",
+    "to": null,
+    "reopen": null
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-01",
+   "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=673",
+   "raw": "비발디파크 EAST / 기간 11/30(월)~12/13(일) / 동계휴장 26년 12월 14일(월)~ / 27년 개장일 추후 공지",
+   "currently_closed": false
+  },
   "unconfirmed": [
    "야간 라이트",
    "예약 오픈 주기",
@@ -635,7 +655,7 @@
    "https://greenfeeguide.co.kr/course/gc-0227/",
    "https://1n2d-golf.co.kr/vivaldipark/course/"
   ],
-  "collected_at": "2026-11-30T05:45:00+09:00"
+  "collected_at": "2026-12-01"
  },
  "collection": {
   "official_site": "ok",
@@ -692,9 +712,9 @@
     ]
    },
    "fee": {
-    "weekday_text": "Monthly 160,000~190,000 won, Tue~Thu 180,000~220,000 won, Fri 200,000~230,000 won",
-    "weekend_text": "Saturdays and holidays 230,000~280,000 won, Sundays (Session 2) 210,000~250,000 won",
-    "basis": "1 person, 18 holes, non-member, green fee notice in November 2026",
+    "weekday_text": "KRW 170,000",
+    "weekend_text": "KRW 230,000",
+    "basis": "18-hole non-member rate, December operation notice (single round 09:50–12:30)",
     "cart": {
      "text": "100,000 won/team (limousine 180,000 won)"
     },
@@ -704,7 +724,8 @@
     "market": {
      "source": "Public booking channels (observed transactions)",
      "note": "This is the lowest price over the next two weeks aggregated by public booking channels, per person without restricting to 18 holes or party size, so it can differ from the 18-hole regular price."
-    }
+    },
+    "note": "From December 1 to 13 the course runs one round a day (09:50–12:30) at KRW 170,000 on weekdays and 230,000 on Saturdays and Sundays. The cart fee is 100,000 for a standard cart and 200,000 for a limousine cart. The course closes for the winter from December 14 and the 2027 opening date will be announced separately."
    },
    "cancel": {
     "cancel_policy": "3 days before weekdays and 4 days before weekends (based on terms of use)",
@@ -780,7 +801,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December operation news has been posted.\n• Notice of East and West openings in December (2026-10-27)\n• December operation information (2026-11-01)",
+    "recent_notice_text": "A December single-round schedule is posted\n• December green fees are 170,000 on weekdays and 230,000 on Saturdays and Sundays\n• A limousine cart costs 200,000",
     "course_notes": "18-hole East Course in Vivaldi Park. Session 3 (night) we operate no caddy",
     "unconfirmed": [
      "Night lighting",
@@ -805,7 +826,11 @@
      "Course layout",
      "Taxes",
      "Booking notes"
-    ]
+    ],
+    "alert": {
+     "summary": "Winter closure from December 14; opening date to be announced",
+     "detail": "The East course runs until December 13 and closes for the winter from December 14. The 2027 opening date will be announced later."
+    }
    }
   },
   "jp": {
@@ -842,9 +867,9 @@
     ]
    },
    "fee": {
-    "weekday_text": "月160,000～190,000ウォン、火～木180,000～220,000ウォン、金200,000～230,000ウォン",
-    "weekend_text": "土・祝日 230,000～280,000ウォン、日曜日（2部） 210,000～250,000ウォン",
-    "basis": "1人・18ホール非会員、2026年11月グリーンフィーのお知らせ",
+    "weekday_text": "170,000ウォン",
+    "weekend_text": "230,000ウォン",
+    "basis": "18ホール非会員料金、12月運営案内（単部制 09:50〜12:30）",
     "cart": {
      "text": "100,000ウォン/チーム（リムジン180,000ウォン）"
     },
@@ -854,7 +879,8 @@
     "market": {
      "source": "公開予約チャネル（実取引の観測）",
      "note": "公開予約チャネルが集計した今後2週間の最低価格です。9ホールや人数の条件を問わない1人基準のため、18ホールの通常料金とは異なる場合があります。"
-    }
+    },
+    "note": "12月1日〜13日は単部制（09:50〜12:30）で平日170,000ウォン、土日230,000ウォンです。カート代は一般100,000ウォン、リムジン200,000ウォンです。12月14日から冬季クローズに入り、2027年の開場日は別途案内するとのことです。"
    },
    "cancel": {
     "cancel_policy": "平日3日前・週末4日前まで（利用規約基準）",
@@ -930,7 +956,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月の運営ニュースが上がっています。\n• イースト・ウエスト 12月一括オープン案内（2026-10-27）\n•12月の運営案内（2026-11-01）",
+    "recent_notice_text": "12月の単部制運営案内が掲載されています\n• 12月のグリーンフィーは平日170,000ウォン、土日230,000ウォンです\n• リムジンカートは200,000ウォンです",
     "course_notes": "ビバルディパーク内18ホールイーストコース。パート3（ナイト）ノーキャディ運営",
     "unconfirmed": [
      "ナイトライト",
@@ -955,7 +981,11 @@
      "コース構成",
      "税・公課",
      "予約備考"
-    ]
+    ],
+    "alert": {
+     "summary": "12月14日から冬季クローズ、開場日は追って案内",
+     "detail": "イーストコースは12月13日まで運営し、12月14日から冬季クローズに入ります。2027年の開場日は追って案内します。"
+    }
    }
   }
  }

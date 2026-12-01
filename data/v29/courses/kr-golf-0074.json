@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0074",
@@ -159,20 +160,20 @@
    "url": "https://www.onetheclub.com/reservation/golf",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
-   "weekday_min": 60000,
+   "weekday_min": 70000,
    "weekend_min": 110000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%81%B4%EB%9F%BD72%28%ED%95%98%EB%8A%98%29",
-   "note": "티픽골프장이 집계한 오늘 기준 최저가예요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
+   "checked_at": "2026-12-01"
   },
   "official_green_evidence": [
    "확인 취소 Close 알펜시아리조트 호텔/콘도 분양회원의 그린피 결제 안내 레저플러스에서 알펜시아700GC를 이용하시는 KH강원개발의 알펜시아리조트 호텔/콘도 분양회원(이하 \"분양회원\")께 그린피 결제 등에 대해 안내 말씀 올립니다.",
@@ -555,7 +556,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
+  "collected_at": "2026-12-01T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -639,7 +640,8 @@
      "text": "Per team (per the official website)"
     },
     "market": {
-     "source": "Teepick booking · Teepick Golf"
+     "source": "Teepick booking · Teepick Golf",
+     "note": "This is the latest observed low price compiled across public booking channels."
     }
    },
    "cancel": {
@@ -766,7 +768,8 @@
      "text": "チーム当たり（公式サイト案内）"
     },
     "market": {
-     "source": "ティーピック予約・ティーピックゴルフ"
+     "source": "ティーピック予約・ティーピックゴルフ",
+     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
     }
    },
    "cancel": {

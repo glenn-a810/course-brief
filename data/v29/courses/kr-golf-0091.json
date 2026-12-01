@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "user_supplement_batch1245_2026_11_27": "2차(일반 사용자 자료) 배치1·2·4·5 검수 반영",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0091",
@@ -137,14 +138,14 @@
   ],
   "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 120000,
+   "weekday_min": 139000,
    "weekend_min": 180000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%8D%AC%ED%9E%90cc",
-   "note": "티픽골프장이 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요. 주말에 7만 원대 티도 잡히지만 9홀·특가 상품이라 빼고 이전에 확인한 주말 최저가를 그대로 적었어요.",
+   "checked_at": "2026-12-01"
   },
   "official_green_evidence": [],
   "official_rental": {
@@ -743,7 +744,8 @@
      ]
     },
     "market": {
-     "source": "Teepick booking · Teepick Golf"
+     "source": "Teepick booking · Teepick Golf",
+     "note": "This is the latest observed low price compiled across public booking channels. Weekend times in the 70,000 range were left out as nine-hole or special offers, so the weekend low we confirmed earlier is kept."
     }
    },
    "cancel": {
@@ -910,7 +912,8 @@
      ]
     },
     "market": {
-     "source": "ティーピック予約・ティーピックゴルフ"
+     "source": "ティーピック予約・ティーピックゴルフ",
+     "note": "公開予約チャネルを集計した最新の観測最低価格です。週末の7万ウォン台は9ホール・特価商品のため除き、以前に確認した週末の最低価格をそのまま記載しています。"
     }
    },
    "cancel": {

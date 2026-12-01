@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch2_supplement_2026_11_27": "누락 필드 보완 배치2(수도권 B) 검수 반영",
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0218",
@@ -135,7 +136,7 @@
    "source": "공식 요금표"
   },
   "caddie": null,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://www.adoniscc.co.kr/public/notice/11819",
   "note": "9홀 1인 요금이고 18홀은 전·후반 요금을 따로 더해요. 12/1~12/11 주중 45,000~60,000원, 12/14부터는 40,000~55,000원이에요.",
   "sources": [
@@ -145,7 +146,7 @@
     "checked_at": "2026-11-30"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "official_green": {
    "value": 0,
    "raw": "[ 9시이전 1+1이벤트 정상가적용 (정상가 65.000원)]",
@@ -207,8 +208,8 @@
    "part2": null,
    "source": "인원(예약 채널 최저가)",
    "url": "https://inwon.kr/c/k46",
-   "note": "예약 채널(카카오골프·티스캐너 등)에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약 채널에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-12-01"
   },
   "holes": 9
  },
@@ -642,10 +643,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-11-30T05:20:00+09:00",
+  "collected_at": "2026-12-01T05:20:00+09:00",
   "recent_notice_text": "26년 12월 이벤트와 11~12월 스팟 그린피(11/26~12/06) 수정본을 게시했어요\n• 2027년도 연단체도 모집 중이에요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계 휴장 확정 (2026.12.24~2027.01.12)",
+   "detail": "휴장 기간에는 예약과 라운드가 어려워요. 2027년 1월 13일부터 다시 이용할 수 있어요.",
+   "period": {
+    "from": "2026-12-24",
+    "to": "2027-01-12",
+    "reopen": "2027-01-13"
+   },
+   "checked_at": "2026-12-01",
+   "source_url": "https://www.adoniscc.co.kr/public/notice/11825"
+  },
   "unconfirmed": [
    "그린피(주중/주말) 미확인: 공식 채널에서 비회원 요금표를 확인하지 못함"
   ],
@@ -725,7 +739,7 @@
     },
     "market": {
      "source": "Inwon (lowest on booking channels)",
-     "note": "The lowest one-person green fee for the next seven days across booking channels (Kakao Golf, Tscaner and others). Nine-hole and join products are included."
+     "note": "The lowest one-person green fee for the next seven days across public booking channels. Nine-hole and join products are included."
     },
     "weekday_text": "KRW 45,000–60,000",
     "weekend_text": "KRW 65,000–80,000",
@@ -788,6 +802,10 @@
        "title": "Current Adonis course photos"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure confirmed (24 Dec 2026 – 12 Jan 2027).",
+     "detail": "Bookings and rounds are unavailable during the closure. Play resumes from 13 January 2027."
     }
    },
    "rental": {
@@ -895,7 +913,7 @@
     },
     "market": {
      "source": "インワン（予約チャネル最安値）",
-     "note": "予約チャネル（カカオゴルフ・ティースキャナーなど）に掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
+     "note": "公開予約チャネルに掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
     },
     "weekday_text": "45,000〜60,000ウォン",
     "weekend_text": "65,000〜80,000ウォン",
@@ -958,6 +976,10 @@
        "title": "アドニス 現在のコース写真"
       }
      ]
+    },
+    "alert": {
+     "summary": "冬季休業が確定しました（2026年12月24日～2027年1月12日）。",
+     "detail": "休業期間中は予約・ラウンドができません。2027年1月13日から利用できます。"
     }
    },
    "rental": {

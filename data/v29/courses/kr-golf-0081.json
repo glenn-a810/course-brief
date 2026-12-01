@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-01T05:20:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -54,7 +54,8 @@
   "user_supplement_batch7_2026_11_27": "2차(일반 사용자 자료) 배치7(부울경) 검수 반영",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
  },
  "master": {
   "course_id": "kr-golf-0081",
@@ -156,15 +157,15 @@
   "weekend": 100000,
   "weekday_text": "80,000원",
   "weekend_text": "100,000원",
-  "basis": "공식 홈페이지 요금안내",
+  "basis": "공식 홈페이지 요금안내(11월 적용)",
   "tax_included": null,
   "cart": {
    "text": null
   },
   "caddie": null,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_url": "https://www.goldgreen.co.kr/swp/charge",
-  "note": "11월 적용 18홀 1인 요금이고 주중 3부는 60,000원이에요. 카트비는 인당 20,000원, 캐디피는 팀당 140,000원이에요.",
+  "note": "18홀 1인 기준이에요. 주중 1부·2부 80,000원, 3부 60,000원이고 주말은 1부 100,000원, 2부 110,000원, 3부 90,000원이에요. 9홀은 평일 40,000원, 주말 50,000원이에요. 12월 요금표는 아직 게시되지 않아 11월 30일까지 적용된 요금이고, 12월 요금은 예약 페이지에서 확인해 주세요. 카트비는 1인 20,000원, 캐디피는 팀당 140,000원이에요.",
   "sources": [
    {
     "source": "공식 홈페이지",
@@ -175,9 +176,14 @@
     "source": "수신 조사(공식·공개 예약정보)",
     "url": "http://www.goldgreen.co.kr/",
     "checked_at": "2026-11(공지 기준)"
+   },
+   {
+    "source": "공식 홈페이지 요금안내",
+    "url": "https://www.goldgreen.co.kr/swp/charge",
+    "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -379,16 +385,16 @@
   }
  },
  "rental": {
-  "available": null,
-  "full_set": null,
-  "fee_text": null,
-  "brand": null,
+  "available": true,
+  "full_set": 50000,
+  "fee_text": "대여채 18홀 50,000원, 9홀 30,000원이고 대여화는 5,000원이에요",
+  "brand": "혼마(HONMA)",
   "left_handed": null,
-  "shoes": null,
+  "shoes": true,
   "nine_hole": null,
   "range_finder": null,
   "reservation": null,
-  "source_url": null,
+  "source_url": "https://www.goldgreen.co.kr/swp/charge",
   "nearby_delivery": {
    "region": "영남",
    "sido": "울산광역시",
@@ -428,6 +434,16 @@
    "not_verified": "전화·문자·카카오톡 상담으로만 확인 가능한 항목(재고, 개별 견적, 권역별 실제 배송 가능 여부)은 '미확인'으로 남김",
    "source_file": "5-rental_8_coverage_verified.json",
    "note_code": "해외 골퍼용 골프채 렌탈·딜리버리 업체. 같은 권역이라도 실제 배송 가능 여부·재고·견적은 전화 확인 필요."
+  },
+  "evidence": [
+   "대여채 9H 30,000원 · 18H 50,000원 · HONMA CLUB / 대여화 5,000원"
+  ],
+  "official": {
+   "value": 50000,
+   "raw": "50,000원",
+   "label": "대여채 18H",
+   "url": "https://www.goldgreen.co.kr/swp/charge",
+   "source": "공식 요금안내"
   }
  },
  "briefing": {
@@ -490,7 +506,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30T05:20:00+09:00"
+  "collected_at": "2026-12-01T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -511,7 +527,7 @@
   "ops": 0.36,
   "facility": 0.5,
   "briefing": 0.75,
-  "rental": 0.25
+  "rental": 1.0
  },
  "i18n": {
   "en": {
@@ -542,8 +558,8 @@
     "night_light": "Night rounds offered (LED lighting, 2026)"
    },
    "fee": {
-    "note": "November rate for 18 holes per person; the third round on weekdays is 60,000. Cart fee is 20,000 per person and the caddie fee 140,000 per team.",
-    "basis": "Official price list",
+    "note": "Rates are per person for 18 holes. Weekdays are KRW 80,000 for the first and second rounds and 60,000 for the third; weekends are 100,000, 110,000 and 90,000. Nine holes cost 40,000 on weekdays and 50,000 at weekends. The December table has not been posted yet, so these are the rates through November 30 — check the booking page for December. Cart fee is 20,000 per person and the caddie fee 140,000 per team.",
+    "basis": "Official price list (November rates)",
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
@@ -648,7 +664,12 @@
      },
      "not_verified": "Items confirmable only by phone, text or KakaoTalk (stock, individual quotes, actual delivery by area) are left as \"not verified\".",
      "note_code": "Club rental and delivery for visiting golfers. Even within the same area, confirm actual delivery, stock and quotes by phone."
-    }
+    },
+    "fee_text": "Clubs KRW 50,000 for 18 holes and 30,000 for 9 holes; golf shoes KRW 5,000",
+    "official": {
+     "label": "Club rental, 18 holes"
+    },
+    "brand": "HONMA"
    }
   },
   "jp": {
@@ -679,8 +700,8 @@
     "night_light": "ナイターラウンド運営（LED照明、2026）"
    },
    "fee": {
-    "note": "11月適用の18ホール1人料金で、平日3部は60,000ウォンです。カート代は1人20,000ウォン、キャディ代は1組140,000ウォンです。",
-    "basis": "公式料金表",
+    "note": "18ホール1名料金です。平日は1部・2部80,000ウォン、3部60,000ウォン、週末は1部100,000ウォン、2部110,000ウォン、3部90,000ウォンです。9ホールは平日40,000ウォン、週末50,000ウォンです。12月の料金表はまだ掲載されていないため11月30日までの料金で、12月分は予約ページでご確認ください。カート代は1名20,000ウォン、キャディフィは1チーム140,000ウォンです。",
+    "basis": "公式サイト料金案内（11月適用）",
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
@@ -785,7 +806,12 @@
      },
      "not_verified": "電話・SMS・カカオトークの相談でのみ確認できる項目（在庫、個別見積、エリア別の実際の配送可否）は「未確認」のままです。",
      "note_code": "海外ゴルファー向けのクラブレンタル・配送業者です。同じエリアでも実際の配送可否・在庫・見積は電話でご確認ください。"
-    }
+    },
+    "fee_text": "レンタルクラブ18ホール50,000ウォン、9ホール30,000ウォン、レンタルシューズ5,000ウォン",
+    "official": {
+     "label": "レンタルクラブ 18ホール"
+    },
+    "brand": "本間（HONMA）"
    }
   }
  }
