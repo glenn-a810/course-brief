@@ -1606,14 +1606,29 @@ function confirmedSegments(text: string): string {
     .join(" · ");
 }
 
+/** 문자열이 아닌 값(`{ value: … }` 객체 등)이 데이터에 섞여 들어와도 화면 문장으로 읽는다 */
+function asText(text: unknown): string {
+  if (typeof text === "string") return text;
+  if (typeof text === "number") return String(text);
+  if (text && typeof text === "object") {
+    const o = text as Record<string, unknown>;
+    if (typeof o.value === "string") return o.value;
+    if (typeof o.value === "number") return String(o.value);
+    if (typeof o.text === "string") return o.text;
+    if (typeof o.note === "string") return o.note;
+  }
+  return "";
+}
+
 /** 문장형 값(공지 요약·메모 등) — 일반 화면에서는 미확인·수집 상태 메모가 섞인 문장을 값으로 쓰지 않는다 */
-function visibleText(text: string | null | undefined): string {
-  if (!text || !text.trim()) return "";
+function visibleText(text: unknown): string {
+  const raw = asText(text);
+  if (!raw.trim()) return "";
   if (!isAdmin()) {
-    const kept = INTERNAL_NOTE.test(text) ? confirmedSegments(text) : text.trim();
+    const kept = INTERNAL_NOTE.test(raw) ? confirmedSegments(raw) : raw.trim();
     return kept ? publicNote(kept) : "";
   }
-  return text;
+  return raw;
 }
 
 const SOURCE_NAMES: Array<[RegExp, string]> = [
@@ -1664,10 +1679,10 @@ interface BriefLines { lead: string; items: string[] }
  * esc() 만 하면 줄바꿈이 사라져 한 덩어리 줄글로 붙으므로, 첫 줄은 리드 문장,
  * "•"로 시작하는 줄은 목록 항목으로 나눈다(첫 줄이 불릿이면 전부 목록).
  */
-function briefLines(text: string): BriefLines {
+function briefLines(text: unknown): BriefLines {
   const lead: string[] = [];
   const items: string[] = [];
-  for (const raw of text.split(/\r?\n/)) {
+  for (const raw of asText(text).split(/\r?\n/)) {
     const line = raw.trim();
     if (!line) continue;
     const isBullet = /^[•·▪●○\u2022]\s*/.test(line);
@@ -1679,7 +1694,7 @@ function briefLines(text: string): BriefLines {
   return { lead: lead.join(" "), items };
 }
 
-function briefBodyHTML(text: string): string {
+function briefBodyHTML(text: unknown): string {
   const { lead, items } = briefLines(text);
   if (!lead && !items.length) return "";
   return `${lead ? `<p class="brief-lead">${esc(lead)}</p>` : ""}${
