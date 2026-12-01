@@ -1336,7 +1336,7 @@ tbody tr:last-child td { border-bottom: 0; }
 }
 /* 라벨은 좁은 칸(320px·영어)에서 두 줄로 접힐 수 있다 — 가격(.seg-sub)만 한 줄로 지킨다.
    max-width: 100% 는 칸이 모자랄 때 버튼 밖으로 삐져나오지 않게 한다. */
-.seg-main { font-size: 14px; font-weight: 600; line-height: 1.25; max-width: 100%; }
+.seg-main { font-size: 14px; font-weight: 600; line-height: 1.25; max-width: 100%; overflow-wrap: normal; }
 .seg-sub { font-size: 11px; line-height: 1.2; color: var(--text-3); white-space: nowrap; max-width: 100%; }
 .seg-btn.is-on { background: var(--accent-soft); border-color: transparent; color: var(--accent-ink); }
 .seg-btn.is-on .seg-main { font-weight: 700; }
