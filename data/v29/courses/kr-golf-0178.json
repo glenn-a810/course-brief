@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0178",
@@ -129,7 +130,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0009/"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -139,7 +140,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 140000,
@@ -148,7 +149,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%96%91%EC%A7%80%ED%8C%8C%EC%9D%B8cc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   },
   "official_green": {
    "value": 50000,
@@ -589,6 +590,11 @@
    "url": "https://www.pineresort.com/Board/FAQList.aspx?cfgid=faq",
    "items": [
     {
+     "title": "1월 그린피 안내",
+     "date": "2026-12-01",
+     "url": "https://www.pineresort.com/Board/BoardView.aspx?post=10284&cfgid=notice"
+    },
+    {
      "title": "양지CC 2027년 연단체 신청 안내",
      "date": "2026-11-02",
      "url": "https://www.pineresort.com/Board/BoardView.aspx?cfgid=notice&post=10282"
@@ -643,8 +649,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
-  "recent_notice_text": "2027년 연단체 신청과 카트 드라이버 모집 안내를 게시했어요",
+  "collected_at": "2026-12-02T05:40:00+09:00",
+  "recent_notice_text": "1월 그린피를 공지했어요 — 주중 6만~8만 원, 토요일 9만~13만 원, 일요일 9만~11만 원이고 카트비 10만 원·캐디피 15만 원이에요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -748,6 +754,9 @@
     "notices": {
      "items": [
       {
+       "title": "January green fee notice"
+      },
+      {
        "title": "Yangji CC 2027 annual group applications"
       },
       {
@@ -764,7 +773,7 @@
       }
      ]
     },
-    "recent_notice_text": "2027 annual group applications and cart driver recruitment are posted."
+    "recent_notice_text": "January green fees are posted — KRW 60,000–80,000 on weekdays, KRW 90,000–130,000 on Saturdays and KRW 90,000–110,000 on Sundays, with cart KRW 100,000 and caddy KRW 150,000"
    },
    "rental": {
     "fee_text": "No club or shoe rental",
@@ -935,6 +944,9 @@
     "notices": {
      "items": [
       {
+       "title": "1月のグリーンフィ案内"
+      },
+      {
        "title": "ヤンジCC 2027年 年間団体申請案内"
       },
       {
@@ -951,7 +963,7 @@
       }
      ]
     },
-    "recent_notice_text": "2027年年間団体の申し込みとカートドライバー募集のご案内を掲載しました。"
+    "recent_notice_text": "1月のグリーンフィを案内しました — 平日6万～8万ウォン、土曜9万～13万ウォン、日曜9万～11万ウォンで、カート代10万ウォン・キャディフィ15万ウォンです"
    },
    "rental": {
     "fee_text": "クラブ・シューズのレンタルはありません",

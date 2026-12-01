@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0104",
@@ -111,26 +112,31 @@
   "par": null
  },
  "fee": {
-  "weekday": 220000,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "1인·18홀 비회원(공개 요금 정보, 블로그·후기 인용)",
+  "weekday": 150000,
+  "weekend": 270000,
+  "weekday_text": "150,000원",
+  "weekend_text": "270,000원~290,000원",
+  "basis": "공식 12월 그린피 공지(12/1~12/20)",
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-01",
-  "source_url": "https://parkgolfinfo.co.kr/%ea%b7%b8%eb%a6%b0%ed%9e%90cc-%ea%b3%a8%ed%94%84%ec%9e%a5-%ec%98%88%ec%95%bd-%ec%a0%84-%ea%bc%ad-%ed%99%95%ec%9d%b8-%ed%9a%8c%ec%9b%90%ec%a0%9c-18%ed%99%80-%ec%9a%94%ea%b8%88%c2%b7%ec%98%88%ec%95%bd/",
-  "note": "비회원 18홀은 평일 220,000원·휴일 300,000원이고, 회원가는 62,000원이에요",
+  "as_of": "2026-12-02",
+  "source_url": "https://www.shinangolf.com/info/event/detail/408",
+  "note": "12월 1일~6일 비회원 그린피는 월요일 전 시간대와 화~금요일 08:00 이전·13:00 이후가 150,000원이고 주말은 270,000~290,000원으로 할인이 없어요. 12월 7일~20일은 주중 150,000원, 주말 200,000원이에요. 카트비는 대당 100,000원, 캐디피는 주간 150,000원이에요.",
   "sources": [
    {
     "source": "블로그(공개 정리글)",
     "url": "https://parkgolfinfo.co.kr/%ea%b7%b8%eb%a6%b0%ed%9e%90cc-%ea%b3%a8%ed%94%84%ec%9e%a5-%ec%98%88%ec%95%bd-%ec%a0%84-%ea%bc%ad-%ed%99%95%ec%9d%b8-%ed%9a%8c%ec%9b%90%ec%a0%9c-18%ed%99%80-%ec%9a%94%ea%b8%88%c2%b7%ec%98%88%ec%95%bd/",
     "checked_at": "2026-11-27",
     "note": "비회원 18홀 그린피는 평일 220,000원 / 휴일 300,000원, 회원가는 평일·휴일 62,000원, 캐디피 130,000원, 카트비 100,000원"
+   },
+   {
+    "source": "공식 공지 '그린힐CC 2026년 12월 그린피 안내'",
+    "url": "https://www.shinangolf.com/info/event/detail/408",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 110000,
    "weekend_min": 130000,
@@ -139,10 +145,17 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B7%B8%EB%A6%B0%ED%9E%90cc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   },
   "official_green_evidence": [],
-  "official_rental": null
+  "official_rental": null,
+  "official_green": {
+   "value": 150000,
+   "raw": "150,000원",
+   "label": "12월 1~6일 비회원 할인 그린피",
+   "url": "https://www.shinangolf.com/info/event/detail/408",
+   "source": "공식 12월 그린피 공지"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -529,7 +542,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
+  "collected_at": "2026-12-02T05:26:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 그린피+카트비 현장 선불 결제\n• 4인필수 조건(3인 내장 시 4인 그린피)\n• 예약실 주중 9~17시 운영, 주말·공휴일 미운영하고 있어요",
   "course_notes": null,
   "alert": null,
@@ -589,7 +602,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.4,
-  "fee": 0.25,
+  "fee": 0.5,
   "ops": 0.07,
   "facility": 0.4,
   "briefing": 0.5,
@@ -620,11 +633,16 @@
     }
    },
    "fee": {
-    "note": "Non-member 18 holes cost KRW 220,000 on weekdays and KRW 300,000 on holidays; the member rate is KRW 62,000",
-    "basis": "Per player, 18 holes, non-member (public price information cited from blogs and reviews)",
+    "note": "From 1 to 6 December the non-member green fee is KRW 150,000 all day on Mondays and before 08:00 or after 13:00 Tuesday to Friday, while weekends stay at KRW 270,000–290,000 with no discount. From 7 to 20 December it is KRW 150,000 on weekdays and KRW 200,000 at weekends. The cart fee is KRW 100,000 per cart and the daytime caddie fee is KRW 150,000.",
+    "basis": "Official December green-fee notice (1–20 December)",
     "market": {
      "source": "Teepick booking · Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
+    },
+    "weekday_text": "KRW 150,000",
+    "weekend_text": "KRW 270,000–290,000",
+    "official_green": {
+     "label": "Discounted non-member green fee, 1–6 December"
     }
    },
    "cancel": {
@@ -762,11 +780,16 @@
     }
    },
    "fee": {
-    "note": "非会員18ホールは平日220,000ウォン・休日300,000ウォン、会員料金は62,000ウォンです",
-    "basis": "1名・18ホール非会員（公開料金情報、ブログ・口コミ引用）",
+    "note": "12月1日〜6日の非会員グリーンフィーは月曜が終日、火〜金曜が08:00以前と13:00以降で150,000ウォン、週末は270,000〜290,000ウォンで割引はありません。12月7日〜20日は平日150,000ウォン、週末200,000ウォンです。カート代は1台100,000ウォン、キャディフィは昼間150,000ウォンです。",
+    "basis": "公式12月グリーンフィー案内（12/1〜20）",
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+    },
+    "weekday_text": "150,000ウォン",
+    "weekend_text": "270,000〜290,000ウォン",
+    "official_green": {
+     "label": "12月1〜6日 非会員割引グリーンフィー"
     }
    },
    "cancel": {

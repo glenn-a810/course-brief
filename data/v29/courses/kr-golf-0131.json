@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -17,7 +17,8 @@
   "batch1_supplement_2026_11_27": "누락 필드 보완 배치1(수도권 A) 검수 반영",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0131",
@@ -195,11 +196,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 220000,
-  "weekend": 280000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 100000,
+  "weekend": 170000,
+  "weekday_text": "100,000원~120,000원",
+  "weekend_text": "140,000원~170,000원",
+  "basis": "공식 12월 그린피 특별할인 안내",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -213,9 +214,9 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
-  "as_of": "2026-12-01",
-  "source_url": "https://www.ansungcc.co.kr/Guide/Fees.aspx",
-  "note": null,
+  "as_of": "2026-12-02",
+  "source_url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1765&cfgid=notice&page=1",
+  "note": "12월 1일~6일 주중 1부 100,000원·2부 120,000원, 주말 170,000원이고, 12월 7일~31일은 공휴일 포함 주중 100,000원·주말 140,000원이에요. 12월 7일부터 09:42~12:10 단부제로 운영해요. 정상 그린피는 주중 220,000원, 주말 280,000원이고 카트비 100,000원, 캐디피 150,000원은 따로 받아요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -227,15 +228,20 @@
     "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx",
     "checked_at": "2026-11-27",
     "note": "비회원 그린피 평일 220,000원 / 주말·공휴일 280,000원, 캐디피 15~18홀 150,000원(팀), 카트비 10~18홀 100,000원(팀)"
+   },
+   {
+    "source": "공식 공지 '12월 그린피 특별할인 이벤트'",
+    "url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1765&cfgid=notice&page=1",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "official_green": {
-   "value": 50000,
-   "raw": "1~5홀 50,000원6~9홀 80,000원10~14홀 120,000원15~18홀 150,000원",
-   "label": "카트비(팀당) / 당클럽에서 휴장을 결정할 경우 / 프로모션 그린피의홀별정산(세금포함)",
-   "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx",
-   "source": "공식 요금표"
+   "value": 100000,
+   "raw": "100,000원",
+   "label": "12월 1~6일 주중 1부 할인",
+   "url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1765&cfgid=notice&page=1",
+   "source": "공식 12월 그린피 특별할인"
   },
   "official_green_evidence": [],
   "official_rental": null,
@@ -985,7 +991,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
+  "collected_at": "2026-12-02T05:26:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -1059,7 +1065,7 @@
     }
    },
    "fee": {
-    "basis": "Official price list",
+    "basis": "Official December green-fee discount notice",
     "cart": {
      "note": "Holes 10–18 per team (holes 1–9 KRW 50,000)"
     },
@@ -1151,6 +1157,12 @@
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price. It is a different course from Golfzon County Anseong W."
+    },
+    "note": "From 1 to 6 December the weekday rate is KRW 100,000 for the first round and KRW 120,000 for the second, and weekends are KRW 170,000. From 7 to 31 December, public holidays included, it is KRW 100,000 on weekdays and KRW 140,000 at weekends, with a single-tee schedule from 09:42 to 12:10. The standard green fee is KRW 220,000 on weekdays and KRW 280,000 at weekends, and the cart fee (KRW 100,000) and caddie fee (KRW 150,000) are charged separately.",
+    "weekday_text": "KRW 100,000–120,000",
+    "weekend_text": "KRW 140,000–170,000",
+    "official_green": {
+     "label": "Discounted weekday first round, 1–6 December"
     }
    },
    "cancel": {
@@ -1404,7 +1416,7 @@
     }
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式12月グリーンフィー特別割引案内",
     "cart": {
      "note": "10〜18ホール1チーム当たり（1〜9ホール50,000ウォン）"
     },
@@ -1496,6 +1508,12 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーがなく、相場を確認できませんでした。ゴルフゾンカウンティ安城Wとは別のゴルフ場です。"
+    },
+    "note": "12月1日〜6日の平日は1部100,000ウォン・2部120,000ウォン、週末は170,000ウォンです。12月7日〜31日は祝日を含め平日100,000ウォン、週末140,000ウォンで、09:42〜12:10の単部制で運営します。通常のグリーンフィーは平日220,000ウォン、週末280,000ウォンで、カート代100,000ウォン、キャディフィ150,000ウォンは別です。",
+    "weekday_text": "100,000〜120,000ウォン",
+    "weekend_text": "140,000〜170,000ウォン",
+    "official_green": {
+     "label": "12月1〜6日 平日1部割引"
     }
    },
    "cancel": {

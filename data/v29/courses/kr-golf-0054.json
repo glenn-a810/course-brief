@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -33,7 +33,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0054",
@@ -144,11 +145,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 200000,
-  "weekend": 240000,
-  "weekday_text": "200,000원 (비회원 18홀, 월~금)",
-  "weekend_text": "240,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원(2026-11-01 공식 요금표)",
+  "weekday": 170000,
+  "weekend": 220000,
+  "weekday_text": "170,000원~200,000원",
+  "weekend_text": "220,000원~240,000원",
+  "basis": "공식 12월 그린피 공지",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -159,17 +160,22 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-01",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0158/",
-  "note": null,
+  "as_of": "2026-12-02",
+  "source_url": "http://www.asiadcc.co.kr/images/main/fee_261116.jpg",
+  "note": "12월 그린피는 월요일 1부 170,000원·2부 180,000원, 화요일 1부 180,000원·2부 200,000원, 수~금요일 1부·2부 200,000원, 토·일·공휴일 1부 220,000원·2부 240,000원이에요. 정상 그린피는 주중 200,000원, 주말 240,000원이에요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0158/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 12월 그린피 공지",
+    "url": "http://www.asiadcc.co.kr/images/main/fee_261116.jpg",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -179,6 +185,13 @@
    "url": null,
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
    "checked_at": "2026-11-30"
+  },
+  "official_green": {
+   "value": 170000,
+   "raw": "170,000원",
+   "label": "12월 월요일 1부",
+   "url": "http://www.asiadcc.co.kr/images/main/fee_261116.jpg",
+   "source": "공식 12월 그린피 공지"
   }
  },
  "cancel": {
@@ -554,7 +567,7 @@
    "https://www.asiadcc.co.kr/html/company/company_03_01.asp",
    "https://wondergolf.co.kr/courses/new-asiad-cc"
   ],
-  "collected_at": "2026-12-01T05:20:00+09:00"
+  "collected_at": "2026-12-02T05:26:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -615,9 +628,9 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 200,000 (non-member 18 holes, Mon–Fri)",
-    "weekend_text": "KRW 240,000 (Sat, Sun and public holidays)",
-    "basis": "Per player, 18 holes, non-member (official price list of 2026-11-01)",
+    "weekday_text": "KRW 170,000–200,000",
+    "weekend_text": "KRW 220,000–240,000",
+    "basis": "Official December green-fee notice",
     "cart": {
      "text": "KRW 100,000 per team (one cart for four players)"
     },
@@ -627,6 +640,10 @@
     "market": {
      "source": "Teepick Golf",
      "note": "This is a members-only course, so no tee times are listed on public booking channels and we could not confirm a market price."
+    },
+    "note": "December green fees are KRW 170,000 for the first round and KRW 180,000 for the second on Mondays, KRW 180,000 and KRW 200,000 on Tuesdays, KRW 200,000 for both rounds Wednesday to Friday, and KRW 220,000 for the first round and KRW 240,000 for the second at weekends and on public holidays. The standard rates are KRW 200,000 on weekdays and KRW 240,000 at weekends.",
+    "official_green": {
+     "label": "December Monday first round"
     }
    },
    "cancel": {
@@ -801,9 +818,9 @@
     }
    },
    "fee": {
-    "weekday_text": "200,000ウォン（非会員18ホール、月〜金）",
-    "weekend_text": "240,000ウォン（土・日・祝日）",
-    "basis": "1名・18ホール非会員（2026-11-01公式料金表）",
+    "weekday_text": "170,000〜200,000ウォン",
+    "weekend_text": "220,000〜240,000ウォン",
+    "basis": "公式12月グリーンフィー案内",
     "cart": {
      "text": "100,000ウォン/チーム（4名1台）"
     },
@@ -813,6 +830,10 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "会員制ゴルフ場のため公開予約チャネルにティーが出ておらず、相場を確認できませんでした。"
+    },
+    "note": "12月のグリーンフィーは月曜が1部170,000ウォン・2部180,000ウォン、火曜が1部180,000ウォン・2部200,000ウォン、水〜金曜が1部・2部とも200,000ウォン、土日・祝日が1部220,000ウォン・2部240,000ウォンです。通常料金は平日200,000ウォン、週末240,000ウォンです。",
+    "official_green": {
+     "label": "12月月曜1部"
     }
    },
    "cancel": {

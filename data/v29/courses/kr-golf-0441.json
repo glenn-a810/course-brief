@@ -92,7 +92,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -105,7 +105,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0441",
@@ -197,11 +198,11 @@
   "length_m": 6369
  },
  "fee": {
-  "weekday": 110000,
-  "weekend": 150000,
-  "weekday_text": "110,000원~170,000원",
-  "weekend_text": "150,000원~240,000원",
-  "basis": "공식 홈페이지 공지 요금표",
+  "weekday": 80000,
+  "weekend": 100000,
+  "weekday_text": "80,000원~100,000원 (12월, 1부 09:20~12:10)",
+  "weekend_text": "100,000원~140,000원 (12월, 토·일)",
+  "basis": "공식 홈페이지 12월 그린피 공지(1부 단부제)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -212,9 +213,9 @@
    "text": "으뜸 캐디 150,000원 / 친절 캐디 130,000원(팀당, 후불)",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": "https://hantancc.co.kr/board/board.php?bo_table=notice&idx=1101",
-  "note": "12월 그린피 공지는 아직 올라오지 않아서 가장 최근 공지인 11월 요금으로 적었어요. 일자별·시간대별로 달라지는 18홀 비회원 1인 요금이고, 주중 110,000원부터, 주말 150,000원부터예요. 12월 요금은 예약 페이지에서 확인해 주세요. 카트비 100,000원(5인승)과 캐디피 150,000원(으뜸)·130,000원(친절)은 따로예요.",
+  "note": "• 12월 1~20일은 1부(09:20~12:10)만 운영해요\n• 주중은 12월 1~4일 100,000원, 7~11일 90,000원, 14~18일 80,000원이에요\n• 토요일은 5일 140,000원·12일 120,000원·19일 110,000원이고, 일요일은 6일 120,000원·13일 110,000원·20일 100,000원이에요\n• 12월 21일 이후 일정은 아직 공지되지 않았어요\n• 카트비 100,000원(5인승)과 캐디피 150,000원(으뜸)·130,000원(친절)은 따로예요\n• 비회원(인터넷 미가입자)은 정상 그린피를 적용해요",
   "sources": [
    {
     "source": "공식 홈페이지",
@@ -231,9 +232,14 @@
     "url": "https://hantancc.co.kr/m43.php",
     "quote": "기후·시간·시즌별 차등 요금으로 고정 그린피표가 없습니다. 2026-11 기준 카트비 100,000원/팀(5인승), 캐디피 으뜸 150,000원·친절 130,000원/팀(후불).",
     "checked_at": "2026-11-27"
+   },
+   {
+    "source": "공식 홈페이지 12월 그린피 공지(이미지 확인)",
+    "url": "https://hantancc.co.kr/board/board.php?bo_table=notice&idx=1101",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 120000,
@@ -242,10 +248,10 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%95%9C%ED%83%84%EA%B0%95cc",
    "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   },
   "official_green_evidence": [
-   "11월 그린피: 1부 주중 11~17만·토 17~24만·일 15~22만, 2부 주중 13~20만·토 18~23만·일 15~20만"
+   "12월 그린피: 1부(09:20~12:10) 주중 8~10만·토 11~14만·일 10~12만, 12월 1~20일 운영"
   ]
  },
  "cancel": {
@@ -476,7 +482,7 @@
    "items": [],
    "tags": {}
   },
-  "recent_notice_text": "동계 기간 2~3인 플레이 가능 — 11/16~11/29은 3인, 11/30부터 2~3인(추가금 없음, 18홀 기준)",
+  "recent_notice_text": "12월 1~20일 그린피를 공지했어요\n• 1부(09:20~12:10)만 운영하고 주중 80,000~100,000원, 토·일 100,000~140,000원이에요",
   "course_notes": "2001년 2월 개장. 철원 한탄강 주상절리 조망. 카트는 도우미만 운전",
   "review": {
    "score_5": 4.2,
@@ -525,7 +531,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -577,10 +583,10 @@
     "membership_type": "Public course"
    },
    "fee": {
-    "weekday_text": "KRW 110,000–170,000",
-    "weekend_text": "KRW 150,000–240,000",
-    "basis": "Official price list",
-    "note": "The December green fee notice is not up yet, so these are the latest November rates for 18 holes per non-member, which change by date and tee time: from KRW 110,000 on weekdays and 150,000 at weekends. Check the booking page for December rates. Cart 100,000 (five-seater) and caddie 150,000 (top) or 130,000 (friendly) are separate.",
+    "weekday_text": "KRW 80,000–100,000 (December, first block 09:20–12:10)",
+    "weekend_text": "KRW 100,000–140,000 (December, Sat–Sun)",
+    "basis": "Official website December green fee notice (single first block)",
+    "note": "• From December 1 to 20 the course runs only the first block (09:20–12:10).\n• Weekdays: KRW 100,000 on December 1–4, KRW 90,000 on December 7–11 and KRW 80,000 on December 14–18.\n• Saturdays: KRW 140,000 on December 5, KRW 120,000 on December 12 and KRW 110,000 on December 19. Sundays: KRW 120,000 on December 6, KRW 110,000 on December 13 and KRW 100,000 on December 20.\n• The schedule after December 20 has not been announced yet.\n• The cart fee of KRW 100,000 (5-seater) and caddie fee of KRW 150,000 (top) or KRW 130,000 (regular) are separate.\n• Non-members (not signed up online) pay the regular green fee.",
     "cart": {
      "text": "100,000 won/team (electric cart for 5 people, postpaid)"
     },
@@ -656,7 +662,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "During the winter period, 2-3 players can play — 3 players from 11/16 to 11/29, 2-3 players from 11/30 (no additional fee, based on 18 holes)",
+    "recent_notice_text": "December 1–20 green fees are posted\n• Only the first block (09:20–12:10) runs, with weekday fees of KRW 80,000–100,000 and weekend fees of KRW 100,000–140,000",
     "course_notes": "Opened in February 2001. View of the columnar joints of the Hantangang River in Cheorwon. The cart is driven only by an assistant.",
     "unconfirmed": [
      "Night lighting",
@@ -711,10 +717,10 @@
     "membership_type": "大衆制（パブリック）"
    },
    "fee": {
-    "weekday_text": "110,000〜170,000ウォン",
-    "weekend_text": "150,000〜240,000ウォン",
-    "basis": "公式料金表",
-    "note": "12月のグリーンフィー案内はまだ掲載されておらず、最新の11月料金で記載しています。日付・時間帯で変わる18ホール非会員1名料金で、平日110,000ウォンから、週末150,000ウォンからです。12月の料金は予約ページでご確認ください。カート代100,000ウォン（5人乗り）とキャディフィ150,000ウォン（上級）・130,000ウォン（親切）は別です。",
+    "weekday_text": "80,000～100,000ウォン（12月・1部 09:20～12:10）",
+    "weekend_text": "100,000～140,000ウォン（12月・土日）",
+    "basis": "公式ホームページの12月グリーンフィー案内（1部のみ）",
+    "note": "• 12月1～20日は1部（09:20～12:10）のみ運営します。\n• 平日は12月1～4日が100,000ウォン、7～11日が90,000ウォン、14～18日が80,000ウォンです。\n• 土曜日は5日が140,000ウォン・12日が120,000ウォン・19日が110,000ウォン、日曜日は6日が120,000ウォン・13日が110,000ウォン・20日が100,000ウォンです。\n• 12月21日以降の日程はまだ案内されていません。\n• カート代100,000ウォン（5人乗り）とキャディフィー150,000ウォン（上級）・130,000ウォン（一般）は別です。\n• 非会員（インターネット未登録）は正規グリーンフィーが適用されます。",
     "cart": {
      "text": "100,000ウォン/チーム(電動カート5人用、後払い)"
     },
@@ -790,7 +796,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "冬季期間2～3人プレイ可能 — 11/16～11/29は3人、11/30から2～3人（追加金なし、18ホール基準）",
+    "recent_notice_text": "12月1～20日のグリーンフィーが案内されました\n• 1部（09:20～12:10）のみ運営し、平日80,000～100,000ウォン、土日100,000～140,000ウォンです",
     "course_notes": "2001年2月開場。チョルウォンハンタン川柱状節理の眺め。カートはヘルパーのみ運転",
     "unconfirmed": [
      "ナイトライト",

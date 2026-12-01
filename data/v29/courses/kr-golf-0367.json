@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0367",
@@ -142,32 +143,37 @@
   "par": 72
  },
  "fee": {
-  "weekday": 199000,
-  "weekend": 259000,
-  "weekday_text": "199,000원 (비회원 18홀, 월~금)",
-  "weekend_text": "259,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원(2026-11-01 공식 요금표)",
+  "weekday": 150000,
+  "weekend": 170000,
+  "weekday_text": "90,000~150,000원 (12월 1~18일, 비회원 18홀)",
+  "weekend_text": "150,000~170,000원 (12월 1~18일, 토·일)",
+  "basis": "• 1인·18홀 비회원 기준이에요(12월 상반기 요금표 2026-10-29, 12월 하반기·1월 요금표 2026-11-23·12-01)\n• 12월 1~18일 주중 1부 6시대 90,000원·7시대 100,000원·8시대 110,000원, 2부 13시 이전 140,000~150,000원·이후 130,000~140,000원\n• 12월 1~18일 주말 1부 150,000~170,000원, 2부 150,000~170,000원\n• 3부(17시 이후)는 주중 70,000~80,000원, 금·토 80,000~90,000원, 일 75,000~85,000원이에요",
   "tax_included": null,
   "cart": {
    "value": 90000,
-   "text": "90,000원/팀(4인 1대)"
+   "text": "18홀 90,000원/팀 · 셀프(노캐디) 18홀 110,000원"
   },
   "caddie": {
    "value": 140000,
-   "text": "140,000원/팀(4인 기준)",
+   "text": "18홀 140,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0398/",
-  "note": null,
+  "note": "• 12월 19~31일은 하반기 요금표로 주중 1부 85,000~105,000원·2부 120,000~140,000원, 주말 1부 135,000~155,000원·2부 140,000~160,000원이에요\n• 2027년 1월 요금표도 올라왔어요(주중 70,000~120,000원, 주말 100,000~140,000원, 1월 1일은 일요일 요금)\n• 18홀 기준 카트비 90,000원, 캐디피 140,000원이고 셀프(노캐디) 18홀은 카트비 110,000원이에요\n• GOLD회원 5만원·SILVER회원 2만원·양산시민 2만원 할인, 여성은 매주 월요일 2만원 할인, 만 60세 이상은 매주 월요일 2부 2만원 할인(1부 제외)이에요",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0398/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 요금표(이미지 확인: 12월 상·하반기, 1월)",
+    "url": "https://www.diamondcc.co.kr/Board/BoardView.aspx?post=10207&cfgid=notice&page=1",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 161000,
    "weekend_min": 70500,
@@ -422,22 +428,27 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
+   "url": "https://www.diamondcc.co.kr/Board/BoardList.aspx?cfgid=notice",
    "items": [
+    {
+     "title": "1월 티오프시간 및 요금안내 (2027.01.01~2027.01.31)",
+     "date": "2026-12-01",
+     "url": "https://www.diamondcc.co.kr/Board/BoardView.aspx?post=10232&cfgid=notice&page=1"
+    },
     {
      "title": "12월 하반기 티오프시간 및 요금안내 (2026.12.19~2026.12.31)",
      "date": "2026-11-23",
-     "url": "http://www.diamondcc.co.kr/Board/BoardView.aspx?post=10227&cfgid=notice&page=1"
+     "url": "https://www.diamondcc.co.kr/Board/BoardView.aspx?post=10227&cfgid=notice&page=1"
     },
     {
-     "title": "12월 상반기 티오프시간 및 요금안내 (2026.12.01~2026.12.20)",
+     "title": "12월 상반기 티오프시간 및 요금안내 (2026.12.01~2026.12.18)",
      "date": "2026-10-29",
-     "url": "http://www.diamondcc.co.kr/Board/BoardList.aspx?cfgid=notice"
+     "url": "https://www.diamondcc.co.kr/Board/BoardView.aspx?post=10207&cfgid=notice&page=1"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 티오프 시간과 요금을 상·하반기로 나눠 안내해요(상반기 12/1~12/20, 하반기 12/19~12/31)",
+  "recent_notice_text": "12월 상·하반기와 2027년 1월 티오프·요금표를 확인했어요\n• 12월 25일은 토요일 요금, 1월 1일은 일요일 요금이에요",
   "course_notes": "18홀이 모두 남북 방향이라 라운드 중 역광이 없어요. 여름에는 양산천 쪽 바람이, 겨울에는 능결산이 찬바람을 막아 주는 지형이에요",
   "review": {
    "score_5": 3.8,
@@ -487,7 +498,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -545,19 +556,22 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 199,000 (non-member 18 holes, Monday to Friday)",
-    "weekend_text": "KRW 259,000 (Sat, Sun and public holidays)",
-    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "weekday_text": "KRW 90,000–150,000 (1–18 December, non-member 18 holes)",
+    "weekend_text": "KRW 150,000–170,000 (1–18 December, Sat/Sun)",
+    "basis": "• Per person, 18 holes, non-member (December first-half table of 29 October 2026; second-half and January tables of 23 November and 1 December 2026)\n• 1–18 December weekdays: first round 90,000 at 06:00, 100,000 at 07:00, 110,000 at 08:00; second round 140,000–150,000 before 13:00 and 130,000–140,000 after\n• 1–18 December weekends: first round 150,000–170,000, second round 150,000–170,000\n• Third round after 17:00 is 70,000–80,000 on weekdays, 80,000–90,000 on Fri/Sat and 75,000–85,000 on Sunday",
     "cart": {
-     "text": "KRW 90,000 per team (one cart for 4 players)"
+     "text": "KRW 90,000 per team (18 holes) · KRW 110,000 for a self no-caddie 18-hole round"
     },
     "caddie": {
-     "text": "KRW 140,000 per team (4 players)"
+     "text": "KRW 140,000 per team (18 holes)"
     },
     "market": {
      "source": "Teepick Golf (observed street price)",
      "note": "The latest observed low price compiled across public booking channels. It varies by time slot, hole count and number of players."
-    }
+    },
+    "weekday": 150000,
+    "weekend": 170000,
+    "note": "• 19–31 December uses the second-half table: weekdays 85,000–105,000 (first round) and 120,000–140,000 (second), weekends 135,000–155,000 and 140,000–160,000\n• The January 2027 table is also posted (weekdays 70,000–120,000, weekends 100,000–140,000; 1 January uses Sunday rates)\n• For 18 holes the cart fee is 90,000 and caddie fee 140,000; a self (no-caddie) 18-hole round has a 110,000 cart fee\n• Discounts: GOLD member 50,000, SILVER member 20,000, Yangsan residents 20,000, women 20,000 every Monday, and players aged 60+ 20,000 on the Monday second round (not the first)"
    },
    "cancel": {
     "cancel_policy": "• Normal cancellation: by 17:00 three days before on weekdays and four days before at weekends\n• Thereafter: 10%, 20% or 30% of the team fee, or a 1–3 month or permanent booking suspension\n• Strong-wind cancellation and refunds apply from 14 m per second (10-minute average)",
@@ -645,14 +659,17 @@
     "notices": {
      "items": [
       {
-       "title": "December second-half tee-off times and fees (2026.12.19–2026.12.31)"
+       "title": "January tee times and fees (1–31 January 2027)"
       },
       {
-       "title": "December first-half tee-off times and fees (2026.12.01–2026.12.20)"
+       "title": "December second-half tee times and fees (19–31 December 2026)"
+      },
+      {
+       "title": "December first-half tee times and fees (1–18 December 2026)"
       }
      ]
     },
-    "recent_notice_text": "December tee-off times and fees for the first and second half of the month (first half 12/1–12/20, second half 12/19–12/31)",
+    "recent_notice_text": "December first/second-half and January 2027 tee time and fee tables were checked\n• 25 December uses Saturday rates and 1 January uses Sunday rates",
     "course_notes": "All 18 holes run north–south, so there is no backlight during the round. In summer the breeze comes from the Yangsancheon river and in winter Neunggyeolsan blocks the cold wind"
    }
   },
@@ -690,19 +707,22 @@
     }
    },
    "fee": {
-    "weekday_text": "199,000ウォン（ビジター18ホール、月〜金）",
-    "weekend_text": "259,000ウォン（土・日・祝日）",
-    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "weekday_text": "90,000〜150,000ウォン（12月1〜18日、非会員18ホール）",
+    "weekend_text": "150,000〜170,000ウォン（12月1〜18日、土日）",
+    "basis": "• 1人・18ホール非会員（12月前半料金表2026年10月29日、後半・1月料金表2026年11月23日・12月1日）\n• 12月1〜18日 平日1部6時台90,000・7時台100,000・8時台110,000ウォン、2部13時以前140,000〜150,000・以降130,000〜140,000ウォン\n• 12月1〜18日 週末1部150,000〜170,000ウォン、2部150,000〜170,000ウォン\n• 3部（17時以降）は平日70,000〜80,000、金土80,000〜90,000、日曜75,000〜85,000ウォンです",
     "cart": {
-     "text": "90,000ウォン／組（4名1台）"
+     "text": "1組18ホール90,000ウォン・セルフ18ホール110,000ウォン"
     },
     "caddie": {
-     "text": "140,000ウォン／組（4名基準）"
+     "text": "1組18ホール140,000ウォン"
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。時間帯・ホール数・人数によって変わります。"
-    }
+    },
+    "weekday": 150000,
+    "weekend": 170000,
+    "note": "• 12月19〜31日は後半料金表で、平日1部85,000〜105,000・2部120,000〜140,000、週末1部135,000〜155,000・2部140,000〜160,000ウォンです\n• 2027年1月の料金表も掲載されました（平日70,000〜120,000、週末100,000〜140,000、1月1日は日曜料金）\n• 18ホールのカート代90,000ウォン、キャディフィ140,000ウォン、セルフ（ノーキャディ）18ホールはカート代110,000ウォンです\n• GOLD会員5万ウォン・SILVER会員2万ウォン・梁山市民2万ウォン割引、女性は毎週月曜2万ウォン、60歳以上は毎週月曜2部2万ウォン（1部除く）割引です"
    },
    "cancel": {
     "cancel_policy": "• 通常キャンセル：平日3日前・週末4日前17:00まで\n• 以降の違約：組利用料金の10%・20%・30%または1〜3か月・永久予約停止\n• 強風によるキャンセル・返金は秒速14m（10分平均）から適用",
@@ -790,14 +810,17 @@
     "notices": {
      "items": [
       {
-       "title": "12月後半のティーオフ時間と料金案内（2026.12.19〜2026.12.31）"
+       "title": "1月ティーオフ時間・料金のご案内（2027年1月1日〜31日）"
       },
       {
-       "title": "12月前半のティーオフ時間と料金案内（2026.12.01〜2026.12.20）"
+       "title": "12月後半ティーオフ時間・料金のご案内（2026年12月19日〜31日）"
+      },
+      {
+       "title": "12月前半ティーオフ時間・料金のご案内（2026年12月1日〜18日）"
       }
      ]
     },
-    "recent_notice_text": "12月のティーオフ時間と料金を前半・後半に分けて案内します（前半12/1〜12/20、後半12/19〜12/31）",
+    "recent_notice_text": "12月前半・後半と2027年1月のティーオフ・料金表を確認しました\n• 12月25日は土曜料金、1月1日は日曜料金です",
     "course_notes": "18ホールすべてが南北方向のため、ラウンド中の逆光がありません。夏は梁山川側からの風、冬は能傑山が冷たい風を遮る地形です"
    }
   }

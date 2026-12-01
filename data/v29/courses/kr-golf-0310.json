@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -114,7 +114,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0310",
@@ -312,7 +313,7 @@
   "weekend": 100000,
   "weekday_text": null,
   "weekend_text": null,
-  "basis": null,
+  "basis": "• 9홀 기준 요금이에요(2026년 12월 그린피 안내, 2026-11-26)\n• 9시 이전: 주중 30,000원 · 주말·공휴일 45,000원\n• 9시 이후 16시 이전: 주중 45,000원 · 주말·공휴일 60,000원\n• 16시 이후: 주중·주말 30,000원\n• 카트비 9홀 12,000원(1인), 캐디피 9홀 70,000원(팀)은 따로예요",
   "tax_included": null,
   "cart": {
    "value": 50000,
@@ -327,17 +328,22 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0330/",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
-  "note": null,
+  "note": "• 12월 25일은 공휴일 요금을 적용해요\n• 18홀을 예약하면 전·후반 요금이 다를 수 있어요\n• 10회 이상 내장하면 1만원 할인권을 주는 이벤트를 2027년 1월 31일까지 해요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0330/",
     "checked_at": "2026-10-06"
+   },
+   {
+    "source": "공식 12월 그린피 안내(이미지 확인)",
+    "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3755",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "official_green_evidence": [],
   "official_rental": null,
   "official_table": {
@@ -838,113 +844,23 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc",
+   "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice",
    "items": [
-    {
-     "title": "※12월 그린피 & 이벤트 안내",
-     "date": "2026-11-26",
-     "url": "http://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3755"
-    },
     {
      "title": "12월 그린피 & 이벤트 안내",
      "date": "2026-11-26",
      "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3755"
     },
     {
-     "title": "SHOW ME THE MONEY 이벤트 (`26년 11월 ~ `27년 2월까지)",
+     "title": "SHOW ME THE MONEY 이벤트(2026년 11월~2027년 2월)",
      "date": "2026-11-07",
      "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3750"
-    },
-    {
-     "title": "마지막 가을 라운드 최상의 그린 스피드",
-     "date": "2026-10-29",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "11월 그린피 안내 (`26.11.01~`26.11.30)",
-     "date": "2026-10-18",
-     "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3750"
-    },
-    {
-     "title": "백 투 백 할인 릴레이!",
-     "date": "2026-10-12",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "10월 그린피 안내 (`26.10.01~`26.10.31)",
-     "date": "2026-10-12",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "의약품 지급 관련 안내",
-     "date": "2026-10-12",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "코스 내 식재 안내",
-     "date": "2026-10-12",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "의약품 지급 관련 안내",
-     "date": "2026-10-03",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "9월 그린피 안내 (`26.09.14~`26.09.30)",
-     "date": "2026-09-01",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "창립 기념 카트비 면제 이벤트",
-     "date": "2026-09-01",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "추석 당일 (노캐디) 영업 안내",
-     "date": "2026-09-01",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "스마트 스코어 이용안내",
-     "date": "2026-08-30",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "스마트 스코어 이용안내",
-     "date": "2026-08-28",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "9월 그린피 안내('26.09.01 ~ '26.09.13)",
-     "date": "2026-08-19",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice"
-    },
-    {
-     "title": "온열 질환 대비 여름을 시원하게 지내는 방법",
-     "date": "2026-07-30",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "프로샵 리뉴얼 오픈",
-     "date": "2026-07-30",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "파고라 고객쉼터 설치완료 및 이용안내",
-     "date": "2026-07-30",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
-    },
-    {
-     "title": "락카 및 화장실 리모델링 공사안내",
-     "date": "2026-07-27",
-     "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=WeGc"
     }
    ],
    "tags": {
     "이벤트": [
      {
-      "title": "★ SHOW ME THE MONEY 이벤트 ★ (`26년 11월 ~ `27년 2월까지)",
+      "title": "SHOW ME THE MONEY 이벤트 (`26년 11월 ~ `27년 2월까지)",
       "date": "2026-11-07",
       "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3750"
      },
@@ -1011,8 +927,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01",
-  "recent_notice_text": "※12월 그린피 & 이벤트 안내\n• 12월 그린피 & 이벤트 안내\n• SHOW ME THE MONEY 이벤트 (`26년 11월 ~ `27년 2월까지)\n• 마지막 가을 라운드 최상의 그린 스피드",
+  "collected_at": "2026-12-02T05:20:00+09:00",
+  "recent_notice_text": "12월 그린피와 내장 횟수 할인 이벤트를 알렸어요\n• 9홀 기준 30,000~60,000원이고 카트비·캐디피는 따로예요",
   "course_notes": "경북 경주시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 왕신IC이고 거리는 약 30.8km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -1244,66 +1160,52 @@
     "notices": {
      "items": [
       {
-       "title": "※December green fees & event notice"
-      },
-      {
-       "title": "December green fees and events"
+       "title": "December green fees and event notice"
       },
       {
        "title": "SHOW ME THE MONEY event (November 2026 to February 2027)"
-      },
-      {
-       "title": "The best green speed for the last autumn round"
-      },
-      {
-       "title": "November green fee notice (26.11.01–26.11.30)"
-      },
-      {
-       "title": "Back-to-back discount relay!"
-      },
-      {
-       "title": "October green fee notice (26.10.01–26.10.31)"
-      },
-      {
-       "title": "Medicine dispensing notice"
-      },
-      {
-       "title": "Course planting notice"
-      },
-      {
-       "title": "Medicine dispensing notice"
-      },
-      {
-       "title": "September green fee notice (26.09.14–26.09.30)"
-      },
-      {
-       "title": "Founding anniversary cart fee waiver event"
-      },
-      {
-       "title": "Chuseok Day (no-caddie) operation notice"
-      },
-      {
-       "title": "Smart Score usage notice"
-      },
-      {
-       "title": "Smart Score usage notice"
-      },
-      {
-       "title": "September green fee notice (26.09.01–26.09.13)"
-      },
-      {
-       "title": "How to spend a cool summer while guarding against heat illness"
-      },
-      {
-       "title": "Pro shop renewal opening"
-      },
-      {
-       "title": "Pergola customer rest area completed and usage notice"
-      },
-      {
-       "title": "Locker and restroom remodelling work notice"
       }
-     ]
+     ],
+     "tags": {
+      "이벤트": [
+       {
+        "title": "Show Me the Money event (November 2026 – February 2027)"
+       },
+       {
+        "title": "Back-to-back discount relay"
+       },
+       {
+        "title": "Anniversary cart fee waiver event"
+       }
+      ],
+      "요금": [
+       {
+        "title": "November green fees (1–30 November 2026)"
+       },
+       {
+        "title": "October green fees (1–31 October 2026)"
+       },
+       {
+        "title": "September green fees (14–30 September 2026)"
+       },
+       {
+        "title": "September green fees (1–13 September 2026)"
+       }
+      ],
+      "하절기": [
+       {
+        "title": "How to stay cool and avoid heat illness in summer"
+       }
+      ],
+      "공사": [
+       {
+        "title": "Pro shop renewal opening"
+       },
+       {
+        "title": "Locker and restroom remodelling notice"
+       }
+      ]
+     }
     },
     "recent_notice_text": "December green fees and events",
     "course_notes": "A 9-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 30.8 km away."
@@ -1511,66 +1413,52 @@
     "notices": {
      "items": [
       {
-       "title": "※12月グリーンフィー＆イベント案内"
-      },
-      {
        "title": "12月グリーンフィー＆イベント案内"
       },
       {
        "title": "SHOW ME THE MONEYイベント（2026年11月〜2027年2月まで）"
-      },
-      {
-       "title": "最後の秋ラウンドに最高のグリーンスピード"
-      },
-      {
-       "title": "11月のグリーンフィー案内（26.11.01〜26.11.30）"
-      },
-      {
-       "title": "バック・トゥ・バック割引リレー！"
-      },
-      {
-       "title": "10月のグリーンフィー案内（26.10.01〜26.10.31）"
-      },
-      {
-       "title": "医薬品支給に関するご案内"
-      },
-      {
-       "title": "コース内植栽のご案内"
-      },
-      {
-       "title": "医薬品支給に関するご案内"
-      },
-      {
-       "title": "9月のグリーンフィー案内（26.09.14〜26.09.30）"
-      },
-      {
-       "title": "創立記念カート代免除イベント"
-      },
-      {
-       "title": "チュソク当日（キャディなし）営業のご案内"
-      },
-      {
-       "title": "スマートスコア利用案内"
-      },
-      {
-       "title": "スマートスコア利用案内"
-      },
-      {
-       "title": "9月のグリーンフィー案内（26.09.01〜26.09.13）"
-      },
-      {
-       "title": "熱中症に備えて夏を涼しく過ごす方法"
-      },
-      {
-       "title": "プロショップリニューアルオープン"
-      },
-      {
-       "title": "パーゴラ休憩所の設置完了と利用案内"
-      },
-      {
-       "title": "ロッカー・トイレリモデリング工事のご案内"
       }
-     ]
+     ],
+     "tags": {
+      "이벤트": [
+       {
+        "title": "SHOW ME THE MONEYイベント（2026年11月〜2027年2月）"
+       },
+       {
+        "title": "バック・トゥ・バック割引リレー"
+       },
+       {
+        "title": "創立記念カート代無料イベント"
+       }
+      ],
+      "요금": [
+       {
+        "title": "11月グリーンフィーのご案内（2026年11月1日〜30日）"
+       },
+       {
+        "title": "10月グリーンフィーのご案内（2026年10月1日〜31日）"
+       },
+       {
+        "title": "9月グリーンフィーのご案内（2026年9月14日〜30日）"
+       },
+       {
+        "title": "9月グリーンフィーのご案内（2026年9月1日〜13日）"
+       }
+      ],
+      "하절기": [
+       {
+        "title": "夏を涼しく過ごし熱中症を防ぐ方法"
+       }
+      ],
+      "공사": [
+       {
+        "title": "プロショップリニューアルオープン"
+       },
+       {
+        "title": "ロッカー・トイレ改装工事のお知らせ"
+       }
+      ]
+     }
     },
     "recent_notice_text": "12月のグリーンフィーとイベント",
     "course_notes": "慶北慶州市にあるパブリック9ホールのゴルフ場です。最寄りICは王信ICで距離は約30.8kmです。"

@@ -80,7 +80,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -92,7 +92,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0249",
@@ -247,7 +248,7 @@
    "text": "회원제 150,000원/팀, 퍼블릭 9홀 80,000원",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": "https://www.crcc.co.kr/guide/guide03.asp",
   "note": "• 회원제 비회원 비수기(2·3·4·7·8·12월): 190,000/250,000원\n• 성수기(5·6·9·10·11월): 1부 200,000 · 2부 220,000/270,000원\n• 퍼블릭 9홀: 60,000(주중) · 80,000(주말)",
   "sources": [
@@ -263,7 +264,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 160000,
    "weekend_min": 270000,
@@ -272,7 +273,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%B2%9C%EB%A3%A1",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   }
  },
  "cancel": {
@@ -485,21 +486,21 @@
    "url": "https://www.crcc.co.kr/",
    "items": [
     {
+     "title": "동계 휴장 안내",
      "date": "2026-11-16",
-     "title": "동계 휴장 안내(겨울 1~2월 혹한기 운영 중단, 추석 당일 휴장)",
-     "url": "https://www.crcc.co.kr/"
+     "url": "https://www.crcc.co.kr/community/community01_view.asp?board_idx=3380&page=1&sumpage=1&board_num=1"
     },
     {
-     "date": "2026-11-23",
      "title": "동계 비회원 그린피 안내",
-     "url": "https://www.crcc.co.kr/"
+     "date": "2026-11-23",
+     "url": "https://www.crcc.co.kr/community/community01_view.asp?board_idx=3382&page=1&sumpage=1&board_num=1"
     }
    ],
    "tags": {
     "동계휴장": "confirmed"
    }
   },
-  "recent_notice_text": "동계 휴장 안내 — 1~2월 혹한기에 운영을 멈춰요\n• 동계 비회원 그린피와 반바지 라운드 허용 기간도 함께 공지했어요",
+  "recent_notice_text": "동계 비회원 그린피를 공지했어요 — 휴장 전 12월 라운드 요금을 확인해 주세요",
   "course_notes": "진천 이월면에 있는 36홀 단지예요(회원제 27홀 + 퍼블릭 9홀). 옛 이름은 이월CC예요. 퍼블릭 9홀은 2인까지 라운드할 수 있는 저가 코스예요.",
   "review": {
    "score_5": 4.5,
@@ -510,7 +511,20 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계 휴장 확정 (2026.12.14~2027.02.24)",
+   "detail": "코스와 클럽하우스 보수공사로 2026년 12월 14일(월)부터 2027년 2월 24일(수)까지 쉬고, 2월 25일(목)에 다시 문을 열어요. 날씨에 따라 일정이 바뀔 수 있어요.",
+   "period": {
+    "from": "2026-12-14",
+    "to": "2027-02-24",
+    "reopen": "2027-02-25"
+   },
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.crcc.co.kr/community/community01_view.asp?board_idx=3380&page=1&sumpage=1&board_num=1"
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -548,7 +562,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01T05:20:00+09:00"
+  "collected_at": "2026-12-02T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -623,17 +637,21 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Winter closure notice — operation stops in the coldest weeks of January and February\n• Winter non-member green fees and the period when shorts are allowed are also announced",
+    "recent_notice_text": "Winter non-member green fees are posted — check the December rates before the closure",
     "course_notes": "A 36-hole complex in Iwol-myeon, Jincheon (27 members' holes plus 9 public holes). Its former name was Iwol CC. The public nine is a low-cost course where up to two players may play.",
     "notices": {
      "items": [
       {
-       "title": "Winter closure (closed in the coldest weeks of January–February, and on Chuseok Day)"
+       "title": "Winter closure notice"
       },
       {
-       "title": "Winter non-member green fees"
+       "title": "Winter non-member green fee notice"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure confirmed (14 Dec 2026 – 24 Feb 2027).",
+     "detail": "The course closes from Monday 14 December 2026 to Wednesday 24 February 2027 for course and clubhouse repairs and reopens on Thursday 25 February. Dates may change with the weather."
     }
    },
    "rental": {
@@ -753,17 +771,21 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "冬季クローズ案内 — 1〜2月の厳寒期に営業を停止します。\n• 冬季の非会員グリーンフィと短パン着用が認められる期間も併せて案内しました",
+    "recent_notice_text": "冬季の非会員グリーンフィを案内しました — 休業前の12月の料金をご確認ください",
     "course_notes": "鎮川郡梨月面にある36ホールの施設です（会員制27ホール＋パブリック9ホール）。旧名称は梨月CCです。パブリック9ホールは2名までラウンドできる低料金コースです。",
     "notices": {
      "items": [
       {
-       "title": "冬季クローズ案内（冬の1〜2月の厳寒期は運営停止、秋夕当日は休場）"
+       "title": "冬季休業の案内"
       },
       {
-       "title": "冬季 非会員グリーンフィ案内"
+       "title": "冬季 非会員グリーンフィの案内"
       }
      ]
+    },
+    "alert": {
+     "summary": "冬季休業が確定しました（2026年12月14日～2027年2月24日）。",
+     "detail": "コースとクラブハウスの補修工事のため2026年12月14日（月）から2027年2月24日（水）まで休業し、2月25日（木）に再開します。天候により日程が変わる場合があります。"
     }
    },
    "rental": {

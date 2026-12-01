@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -55,7 +55,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0378",
@@ -200,11 +201,11 @@
   "length_m": 6695
  },
  "fee": {
-  "weekday": 170000,
-  "weekend": 200000,
-  "weekday_text": "100,000~170,000원 (11월 대중제, 코스·시간대별)",
-  "weekend_text": "160,000~200,000원 (11월 대중제 토·일·공휴일)",
-  "basis": "• 1인·18홀, 11월 공식 그린피 공지(2026-11-01~30, 이미지)를 따랐어요\n• 동서코스 월 100,000~150,000· 화~목 100,000~160,000· 금 110,000~170,000\n• 남북코스 월 110,000~160,000· 화~목 110,000~170,000· 금 120,000~180,000\n• 토·(대체)공휴일 동서 160,000~190,000· 남북 170,000~200,000\n• 일요일 동서 160,000~180,000· 남북 170,000~190,000\n• 3부(16:30~19:00) 화~목 100,000/110,000· 금 110,000/120,000\n• 시설이용기본료(2만원)가 포함돼요",
+  "weekday": 150000,
+  "weekend": 175000,
+  "weekday_text": "100,000~150,000원 (12월, 코스·시간대별)",
+  "weekend_text": "140,000~175,000원 (12월 토·일·공휴일)",
+  "basis": "• 1인·18홀 대중제 기준이에요(2026년 12월 그린피 안내, 2026-12-01)\n• 12월 1~13일: 주중 1부 100,000~130,000원·2부 125,000~150,000원, 토·(대체)공휴일 150,000~175,000원, 일요일 150,000~170,000원\n• 12월 14~31일: 주중 1부 100,000~120,000원·2부 115,000~140,000원, 토·(대체)공휴일 140,000~165,000원, 일요일 140,000~155,000원\n• 동서코스와 남북코스로 나뉘어 있고 시간대별로 달라요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -217,9 +218,9 @@
    "unit": "팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "source_url": "http://www.hillmaru.com/Board/View.aspx?bid=notice&postIdx=354",
-  "note": "• 2010년 10월에 개장했어요\n• 11·12월 비수기 요금이 성수기(주중 180,000·주말 210,000원 정상가)보다 크게 낮아요\n• 골프텔과 사우나가 함께 있어요\n• 11·12월 1박2일 패키지(36홀+골프텔 4인실+조식)는 주중 405,000원·주말 505,000원이에요",
+  "note": "• 12월 25일(크리스마스)은 공휴일 요금을 적용해요\n• 카트비는 대당 18홀 100,000원·27홀 150,000원, 캐디피는 팀당 18홀 150,000원·27홀 230,000원이에요\n• 요금에는 시설이용기본료(2만원)가 포함돼 있어요\n• 2인·5인 플레이는 안 돼요\n• 11·12월 1박2일 패키지(36홀+골프텔 4인실+조식)는 주중 405,000원·주말 505,000원이에요",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
@@ -231,6 +232,11 @@
     "url": "http://www.hillmaru.com/Board/View.aspx?bid=notice&postIdx=354",
     "checked_at": "2026-11-26",
     "note": "공식 요금표(이미지 포함) 판독 + 공개 요금 사이트 보조"
+   },
+   {
+    "source": "공식 12월 그린피 안내(이미지 확인)",
+    "url": "https://www.hillmaru.com/Board/View.aspx?postIdx=355&bid=notice&page=1",
+    "checked_at": "2026-12-02"
    }
   ],
   "previous": {
@@ -336,7 +342,7 @@
   },
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 160000,
@@ -598,11 +604,22 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.hillmaru.com/Board/List.aspx?bid=notice",
+   "items": [
+    {
+     "title": "2026 힐마루 12월 그린피 안내",
+     "date": "2026-12-01",
+     "url": "https://www.hillmaru.com/Board/View.aspx?postIdx=355&bid=notice&page=1"
+    },
+    {
+     "title": "THE SPEED 3.0 WEEK 운영안내",
+     "date": "2026-09-30",
+     "url": "https://www.hillmaru.com/Board/View.aspx?postIdx=350&bid=notice&page=1"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "12월 그린피를 새로 올렸어요\n• 12월 1~13일과 14~31일 요금이 나뉘어 있고 25일은 공휴일 요금이에요",
   "course_notes": "2010년 10월 개장. 고저차가 적고 지세에 변화가 있어 샷의 가치가 살아 있는 코스. 힐코스는 숲속 개울·호수, 마루코스는 암석·숲·호수를 끌어들인 전략형. 페어웨이가 넓어 쉬워 보이지만 난이도는 중상급",
   "review": {
    "score_5": 4.2,
@@ -662,7 +679,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -682,7 +699,7 @@
   "fee": 1.0,
   "ops": 0.29,
   "facility": 0.8,
-  "briefing": 0.5,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -733,19 +750,21 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 100,000–170,000 (November public rates, by course and time slot)",
-    "weekend_text": "KRW 160,000–200,000 (November public rates for Sat, Sun and public holidays)",
-    "basis": "• Per person, 18 holes, following the official November green fee notice (2026-11-01 to 11-30, image)\n• East–West course Mon KRW 100,000–150,000, Tue–Thu KRW 100,000–160,000, Fri KRW 110,000–170,000\n• South–North course Mon KRW 110,000–160,000, Tue–Thu KRW 110,000–170,000, Fri KRW 120,000–180,000\n• Sat and substitute holidays: East–West KRW 160,000–190,000, South–North KRW 170,000–200,000\n• Sunday: East–West KRW 160,000–180,000, South–North KRW 170,000–190,000\n• Third round (16:30–19:00) Tue–Thu KRW 100,000/110,000, Fri KRW 110,000/120,000\n• Includes the facility base fee (KRW 20,000)",
+    "weekday_text": "KRW 100,000–150,000 (December, by course and time)",
+    "weekend_text": "KRW 140,000–175,000 (December Sat/Sun/holidays)",
+    "basis": "• Per person, 18 holes, public course (official December green fee notice, 1 December 2026)\n• 1–13 December: weekdays first round 100,000–130,000 and second round 125,000–150,000; Sat/(substitute) holidays 150,000–175,000; Sunday 150,000–170,000\n• 14–31 December: weekdays first round 100,000–120,000 and second round 115,000–140,000; Sat/holidays 140,000–165,000; Sunday 140,000–155,000\n• The East-West and South-North courses are priced separately by time",
     "cart": {
      "text": "Per cart 18 holes KRW 100,000 / 27 holes KRW 150,000"
     },
     "caddie": {
      "text": "Per team 18 holes KRW 150,000 / 27 holes KRW 230,000"
     },
-    "note": "• Opened in October 2010\n• November and December low-season rates are much lower than the high season (regular weekdays KRW 180,000, weekends KRW 210,000)\n• Golf tel and sauna on site\n• The November–December two-day package (36 holes + golf tel quad room + breakfast) is KRW 405,000 on weekdays and KRW 505,000 at weekends",
+    "note": "• Holiday rates apply on 25 December\n• Cart fee is 100,000 per cart for 18 holes (150,000 for 27) and caddie fee 150,000 per team for 18 holes (230,000 for 27)\n• The rate includes the KRW 20,000 basic facility fee\n• Two- and five-player rounds are not allowed\n• The November–December one-night package (36 holes + golftel four-person room + breakfast) is KRW 405,000 on weekdays and 505,000 at weekends",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)"
-    }
+    },
+    "weekday": 150000,
+    "weekend": 175000
    },
    "cancel": {
     "cancel_policy": "No penalty when cancelling up to 3 days before on weekdays and 4 days before at weekends (per public course terms)",
@@ -841,7 +860,18 @@
     "alert": {
      "summary": "Two- and five-player rounds are difficult — the third round closes with fewer than five teams",
      "detail": "The third round (night) may be closed at the course's discretion if fewer than five teams are booked."
-    }
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "Hillmaru December 2026 green fees"
+      },
+      {
+       "title": "THE SPEED 3.0 WEEK operation"
+      }
+     ]
+    },
+    "recent_notice_text": "The December green fee notice was posted\n• Rates differ for 1–13 and 14–31 December, with holiday rates on the 25th"
    }
   },
   "jp": {
@@ -891,19 +921,21 @@
     }
    },
    "fee": {
-    "weekday_text": "100,000〜170,000ウォン（11月パブリック、コース・時間帯別）",
-    "weekend_text": "160,000〜200,000ウォン（11月パブリックの土・日・祝日）",
-    "basis": "• 1人・18ホール、11月の公式グリーンフィー告知（2026-11-01〜30、画像）に準拠\n• 東西コース 月100,000〜150,000・火〜木100,000〜160,000・金110,000〜170,000\n• 南北コース 月110,000〜160,000・火〜木110,000〜170,000・金120,000〜180,000\n• 土・（振替）祝日 東西160,000〜190,000・南北170,000〜200,000\n• 日曜 東西160,000〜180,000・南北170,000〜190,000\n• 3部（16:30〜19:00）火〜木100,000/110,000・金110,000/120,000\n• 施設利用基本料（2万ウォン）込み",
+    "weekday_text": "100,000〜150,000ウォン（12月、コース・時間帯別）",
+    "weekend_text": "140,000〜175,000ウォン（12月 土日祝）",
+    "basis": "• 1人・18ホール公有コース（2026年12月グリーンフィー案内、2026年12月1日）\n• 12月1〜13日：平日1部100,000〜130,000・2部125,000〜150,000、土曜（代替）祝日150,000〜175,000、日曜150,000〜170,000ウォン\n• 12月14〜31日：平日1部100,000〜120,000・2部115,000〜140,000、土曜・祝日140,000〜165,000、日曜140,000〜155,000ウォン\n• 東西コースと南北コースに分かれ、時間帯により異なります",
     "cart": {
      "text": "1台18ホール100,000ウォン／27ホール150,000ウォン"
     },
     "caddie": {
      "text": "組あたり18ホール150,000ウォン／27ホール230,000ウォン"
     },
-    "note": "• 2010年10月に開場\n• 11・12月の閑散期料金は繁忙期（平日180,000・週末210,000ウォンの正規料金）より大幅に低い\n• ゴルフテルとサウナが併設\n• 11・12月の1泊2日パッケージ（36ホール＋ゴルフテル4人部屋＋朝食）は平日405,000ウォン・週末505,000ウォン",
+    "note": "• 12月25日は祝日料金です\n• カート代は1台18ホール100,000ウォン（27ホール150,000ウォン）、キャディフィは1組18ホール150,000ウォン（27ホール230,000ウォン）です\n• 料金には施設利用基本料（2万ウォン）が含まれます\n• 2人・5人プレーはできません\n• 11・12月の1泊2日パッケージ（36ホール＋ゴルフテル4人部屋＋朝食）は平日405,000ウォン・週末505,000ウォンです",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
-    }
+    },
+    "weekday": 150000,
+    "weekend": 175000
    },
    "cancel": {
     "cancel_policy": "平日3日前・週末4日前まで違約なくキャンセル（パブリック利用規約基準）",
@@ -999,7 +1031,18 @@
     "alert": {
      "summary": "2名・5名のプレーは難しいです — 3部は5組未満の場合休場します",
      "detail": "3部（ナイト）は予約組が5組未満の場合、ゴルフ場の都合により任意で休場することがあります。"
-    }
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "2026 ヒルマル12月グリーンフィーのお知らせ"
+      },
+      {
+       "title": "THE SPEED 3.0 WEEK運営のご案内"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のグリーンフィーを新たに掲載しました\n• 12月1〜13日と14〜31日で料金が分かれ、25日は祝日料金です"
    }
   }
  }

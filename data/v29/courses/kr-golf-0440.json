@@ -103,7 +103,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -116,7 +116,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0440",
@@ -235,7 +236,7 @@
   },
   "as_of": "2026-12-01",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0247/",
-  "note": null,
+  "note": "• 2026 시즌 영업은 12월 7일(월)에 끝나요. 그 전까지만 라운드할 수 있어요\n• 18홀 비회원 요금은 주중·주말 모두 110,000~140,000원이고 시즌·시간대별로 달라져요\n• 카트비와 캐디피는 따로예요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -252,13 +253,13 @@
   "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 120000,
-   "weekend_min": 328000,
+   "weekend_min": null,
    "part1": "3만 ~ 31.4만",
    "part2": "9.9만 ~ 59.5만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%95%98%EC%9D%B4%EC%9B%90",
-   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-01"
+   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요.\n• 주말 최저가가 정가(140,000원)의 두 배가 넘어 4인 18홀 정상 라운드로 보기 어려워 비워 두었어요\n• 평일 최저가는 오늘 관측값이에요",
+   "checked_at": "2026-12-02"
   }
  },
  "cancel": {
@@ -542,11 +543,21 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.high1.com/www/selectBbsNttList.do?bbsNo=85&key=611",
+   "items": [
+    {
+     "title": "하이원CC 시즌영업 종료 안내",
+     "date": "2026-12-01",
+     "url": "https://www.high1.com/www/selectBbsNttView.do?key=611&bbsNo=85&nttNo=163348&searchCnd=all&pageIndex=1"
+    },
+    {
+     "title": "2026/27 겨울 시즌 하이원 스키장 슬로프 오픈 안내",
+     "date": "2026-11-26",
+     "url": "https://www.high1.com/www/selectBbsNttList.do?bbsNo=85&key=611"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "2025-26 시즌 동계 휴장 11/26~3/21",
   "course_notes": "2005년 7월 개장. 해발 1,100m 고지대 산악 코스로 여름 라운드 수요가 많음",
   "review": {
    "score_5": 4.4,
@@ -557,7 +568,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "summary": "2026 시즌 영업이 12월 7일로 끝나요",
+   "detail": "하이원CC가 2026년 시즌 영업을 12월 7일(월)에 마감해요. 기상이 나빠지면 더 일찍 끝날 수 있고, 2027년 봄에 다시 문을 열어요.",
+   "period": {
+    "from": null,
+    "to": "2026-12-07",
+    "reopen": null
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.high1.com/www/selectBbsNttView.do?key=611&bbsNo=85&nttNo=163348&searchCnd=all&pageIndex=1",
+   "raw": "종료일: '26. 12. 7.(월) / 기상악화로 인해 조기 종료 될 수 있습니다.",
+   "currently_closed": false
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -600,7 +626,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -672,8 +698,9 @@
     },
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "Not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
-    }
+     "note": "This is not a list price but the lowest actual price posted on public booking channels.\n• The weekend low was more than double the list price of KRW 140,000, so it did not look like a normal four-person 18-hole round and was left blank.\n• The weekday low is today’s observation."
+    },
+    "note": "• The 2026 season ends on Monday, December 7, so rounds are available only before that.\n• Non-member 18-hole rates are KRW 110,000–140,000 on both weekdays and weekends and vary by season and tee time.\n• Cart and caddie fees are separate."
    },
    "cancel": {
     "open_cycle": "Regular reservations accepted every Tuesday (scheduled approximately 3 months in advance) — ‘Open at 10:00 on the 1st of every month’ information also appears on the same page"
@@ -747,7 +774,6 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2025-26 season winter closure 11/26~3/21",
     "course_notes": "Opened in July 2005. There is a lot of demand for summer rounds as it is a mountain course at an altitude of 1,100m above sea level.",
     "unconfirmed": [
      "Night lighting",
@@ -773,7 +799,21 @@
      "Course layout",
      "Taxes",
      "Booking notes"
-    ]
+    ],
+    "alert": {
+     "summary": "The 2026 season ends on December 7",
+     "detail": "High1 CC closes its 2026 season on Monday, December 7. It may close earlier in bad weather and will reopen in spring 2027."
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "High1 CC 2026 season closing notice"
+      },
+      {
+       "title": "Winter 2026/27 High1 ski slope opening notice"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -824,8 +864,9 @@
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "定価ではなく、本日公開予約チャネルに掲載された実際の最安値です。譲渡・割引チケットも含みます。"
-    }
+     "note": "公示価格ではなく、公開予約チャネルに掲載された実際の最安値です。\n• 週末最安値が正規料金（140,000ウォン）の2倍を超え、4人18ホールの通常ラウンドとは見なしにくいため空欄にしました。\n• 平日最安値は本日の観測値です。"
+    },
+    "note": "• 2026年シーズンの営業は12月7日（月）で終了するため、それ以前のみラウンドできます。\n• 18ホール非会員料金は平日・週末とも110,000～140,000ウォンで、シーズンや時間帯によって異なります。\n• カート代とキャディフィーは別です。"
    },
    "cancel": {
     "open_cycle": "毎週火曜日定期予約受付（約3ヶ月前の日程） — 同じページに「毎月1日10:00オープン」案内も併存"
@@ -899,7 +940,6 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2025-26シーズン冬季休場11/26～3/21",
     "course_notes": "2005年7月開場。海抜1,100mの高地山岳コースで夏ラウンドの需要が多い",
     "unconfirmed": [
      "ナイトライト",
@@ -925,7 +965,21 @@
      "コース構成",
      "税・公課",
      "予約備考"
-    ]
+    ],
+    "alert": {
+     "summary": "2026年シーズンの営業は12月7日で終了します",
+     "detail": "ハイワンCCは2026年シーズンの営業を12月7日（月）に終了します。天候が悪化すると早く終わる場合があり、2027年の春に再開します。"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "ハイワンCC 2026年シーズン営業終了のお知らせ"
+      },
+      {
+       "title": "2026/27 冬シーズン ハイワンスキー場スロープオープンのお知らせ"
+      }
+     ]
+    }
    }
   }
  }

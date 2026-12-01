@@ -88,7 +88,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -100,7 +100,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0294",
@@ -534,32 +535,27 @@
  },
  "briefing": {
   "notices": {
-   "url": "http://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE",
+   "url": "https://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE",
    "items": [
+    {
+     "title": "동계시즌 코스 운영안내",
+     "date": "2026-11-06",
+     "url": "https://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
+    },
     {
      "title": "연단체 챔피언십",
      "date": "2026-11-26",
-     "url": "http://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
+     "url": "https://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
     },
     {
      "title": "따뜻한 겨울나기 이벤트",
      "date": "2026-11-19",
-     "url": "http://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
-    },
-    {
-     "title": "27년 연단체 모집안내",
-     "date": "2026-11-19",
-     "url": "http://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
-    },
-    {
-     "title": "동계시즌 코스 운영안내",
-     "date": "2026-11-06",
-     "url": "http://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
+     "url": "https://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "동계시즌 코스 운영안내\n• 연단체 챔피언십\n• 따뜻한 겨울나기 이벤트\n• 27년 연단체 모집안내",
+  "recent_notice_text": "동절기에는 27홀로 운영한다고 알렸어요\n• 작업 코스에 따라 18홀(솔+라고)로 운영할 수 있어요",
   "course_notes": "태안읍 36홀 단지의 1코스예요. 노캐디와 야간 라운드가 가능하고 연습장 요금은 시간 단위로 매겨요. 경기가 지연되면 강제 종료와 예약 30일 정지 규정이 있어요.",
   "review": {
    "score_5": 4.1,
@@ -570,7 +566,19 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "course_work",
+   "level": "caution",
+   "summary": "12월 14일부터 1월 31일까지는 27홀로 운영해요",
+   "detail": "동절기 수목 식재와 코스 보수로 2026년 12월 14일~2027년 1월 31일은 27홀로 운영해요. 작업 코스에 따라 18홀(솔+라고)로 운영할 수 있으니 예약 전에 운영 코스를 확인해 주세요.",
+   "period": {
+    "from": "2026-12-14",
+    "to": "2027-01-31"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.sollago.co.kr/multi_board/site/board/list.asp?groupcode=NOTICE"
+  },
   "unconfirmed": [
    "잔디(티)",
    "잔디(페어웨이)",
@@ -597,7 +605,7 @@
    "https://greenfeeguide.co.kr/course/gc-0318/",
    "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0497/"
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -767,20 +775,21 @@
     "notices": {
      "items": [
       {
-       "title": "Inter-company team championship"
+       "title": "Winter season course operation notice"
+      },
+      {
+       "title": "Inter-company championship"
       },
       {
        "title": "Warm winter event"
-      },
-      {
-       "title": "2027 inter-company team recruitment"
-      },
-      {
-       "title": "Winter season course operation notice"
       }
      ]
     },
-    "recent_notice_text": "Winter season course operation notice"
+    "recent_notice_text": "The club announced 27-hole operation for the winter season\n• It may run 18 holes (Sol + Lago) depending on the work",
+    "alert": {
+     "summary": "The course runs 27 holes from 14 December to 31 January",
+     "detail": "Because of winter planting and course maintenance, the course operates 27 holes from 14 December 2026 to 31 January 2027. Depending on the work it may run 18 holes (Sol + Lago), so check the operating course before booking."
+    }
    }
   },
   "jp": {
@@ -930,20 +939,21 @@
     "notices": {
      "items": [
       {
-       "title": "団体チーム選手権"
+       "title": "冬季シーズン コース運営のお知らせ"
       },
       {
-       "title": "あたたかい冬イベント"
+       "title": "団体会員チャンピオンシップ"
       },
       {
-       "title": "2027年団体チーム募集案内"
-      },
-      {
-       "title": "冬季シーズンのコース運営案内"
+       "title": "温かい冬イベント"
       }
      ]
     },
-    "recent_notice_text": "冬季シーズンのコース運営案内"
+    "recent_notice_text": "冬季は27ホールで運営すると案内しました\n• 作業内容により18ホール（Sol＋Lago）になる場合があります",
+    "alert": {
+     "summary": "12月14日から1月31日までは27ホールで運営します",
+     "detail": "冬季の植栽とコース補修のため、2026年12月14日〜2027年1月31日は27ホールで運営します。作業コースにより18ホール（Sol＋Lago）になる場合があるため、予約前に運営コースをご確認ください。"
+    }
    }
   }
  }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0003",
@@ -428,11 +429,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 160000,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "1인·18홀 비회원(공개 요금 정보, 블로그·후기 인용)",
+  "weekday": 110000,
+  "weekend": 150000,
+  "weekday_text": "110,000원~150,000원",
+  "weekend_text": "150,000원~175,000원",
+  "basis": "공식 12월 그린피 공지(12/1~31)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -449,18 +450,23 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-12-01",
-  "source_url": "https://golfjang.kr/courses/dbegl-597-광주/",
-  "note": "공식 정상가는 평일 160,000원·주말 200,000원이에요",
+  "as_of": "2026-12-02",
+  "source_url": "https://www.kjcc.co.kr/html/board/event_view.asp?b_idx=380&GotoPage=1&strSearchWord=&strSearchString=",
+  "note": "12월 그린피는 주중 1부 08:00 이전 110,000원·08:00 이후 125,000원, 2부 150,000원이고, 주말·공휴일은 1부 08:00 이전 150,000원·08:00 이후 165,000원, 2부 175,000원이에요. 공휴일은 토요일 요금을 적용해요. 카트비는 팀당 100,000원(4인·18홀 기준)이고 5인 플레이는 25,000원이 더 붙어요. 캐디피는 팀당 150,000원이에요. 정상 그린피는 평일 160,000원, 주말 200,000원이에요.",
   "sources": [
    {
     "source": "예약 플랫폼(공개 정책·요금표)",
     "url": "https://golfjang.kr/courses/dbegl-597-광주/",
     "checked_at": "2026-11-27",
     "note": "공식 정상가 평일 16만원 / 주말 20만원"
+   },
+   {
+    "source": "공식 12월 그린피 공지",
+    "url": "https://www.kjcc.co.kr/html/board/event_view.asp?b_idx=380&GotoPage=1&strSearchWord=&strSearchString=",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -514,6 +520,13 @@
     }
    ],
    "url": "https://www.kjcc.co.kr/html/guide02.asp"
+  },
+  "official_green": {
+   "value": 110000,
+   "raw": "110,000원",
+   "label": "12월 주중 1부(08:00 이전)",
+   "url": "https://www.kjcc.co.kr/html/board/event_view.asp?b_idx=380&GotoPage=1&strSearchWord=&strSearchString=",
+   "source": "공식 12월 그린피 공지"
   }
  },
  "cancel": {
@@ -912,7 +925,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
+  "collected_at": "2026-12-02T05:26:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -941,7 +954,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.6,
-  "fee": 0.75,
+  "fee": 1.0,
   "ops": 0.36,
   "facility": 0.5,
   "briefing": 0.5,
@@ -981,8 +994,8 @@
     }
    },
    "fee": {
-    "note": "The official standard rate is KRW 160,000 on weekdays and KRW 200,000 at weekends",
-    "basis": "Per player, 18 holes, non-member (public price information cited from blogs and reviews)",
+    "note": "December green fees are KRW 110,000 before 08:00 and KRW 125,000 after 08:00 for the weekday first round, and KRW 150,000 for the weekday second round. At weekends and on public holidays they are KRW 150,000 before 08:00 and KRW 165,000 after 08:00 for the first round, and KRW 175,000 for the second round. Public holidays use the Saturday rate. The cart fee is KRW 100,000 per team (four players, 18 holes) with KRW 25,000 extra for a fifth player, and the caddie fee is KRW 150,000 per team. The standard green fee is KRW 160,000 on weekdays and KRW 200,000 at weekends.",
+    "basis": "Official December green-fee notice (1–31 December)",
     "official_table": {
      "rows": [
       {
@@ -1002,6 +1015,11 @@
     "market": {
      "source": "Teepick Golf",
      "note": "Gwangju CC in Gokseong, Jeonnam has no tee times on public booking channels, so we could not confirm a market price. It is a different course from the one in Gwangju City, Gyeonggi."
+    },
+    "weekday_text": "KRW 110,000–150,000",
+    "weekend_text": "KRW 150,000–175,000",
+    "official_green": {
+     "label": "December weekday first round (before 08:00)"
     }
    },
    "cancel": {
@@ -1156,8 +1174,8 @@
     }
    },
    "fee": {
-    "note": "公式の通常料金は平日160,000ウォン・週末200,000ウォン",
-    "basis": "1名・18ホール非会員（公開料金情報、ブログ・口コミ引用）",
+    "note": "12月のグリーンフィーは平日1部が08:00以前110,000ウォン・08:00以降125,000ウォン、2部150,000ウォンです。週末・祝日は1部08:00以前150,000ウォン・08:00以降165,000ウォン、2部175,000ウォンです。祝日は土曜の料金を適用します。カート代は1チーム100,000ウォン（4名・18ホール基準）で5名プレーは25,000ウォン追加、キャディフィは1チーム150,000ウォンです。通常のグリーンフィーは平日160,000ウォン、週末200,000ウォンです。",
+    "basis": "公式12月グリーンフィー案内（12/1〜31）",
     "official_table": {
      "rows": [
       {
@@ -1177,6 +1195,11 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "全南 谷城の広州CCは公開予約チャネルにティーがなく、相場を確認できませんでした。京畿道 広州市の同名ゴルフ場とは別の施設です。"
+    },
+    "weekday_text": "110,000〜150,000ウォン",
+    "weekend_text": "150,000〜175,000ウォン",
+    "official_green": {
+     "label": "12月平日1部（08:00以前）"
     }
    },
    "cancel": {

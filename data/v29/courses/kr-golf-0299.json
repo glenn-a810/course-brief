@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -192,7 +192,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0299",
@@ -425,13 +426,13 @@
   },
   "two_player": {
    "evidence": [
-    "4인 미만 예약의 경우 다른 고객님과 조인이 우선이며, 최소 플레이 인원은 2인 부터 가능"
+    "조인없는 2인 플레이 12.01~12.13, 1부 06:06~08:54·3부 15:02~18:54, 주중 10만·주말 15만(카트비 포함), 9홀 이벤트"
    ],
-   "value": "2인부터가 가능해요(4인 미만은 조인 우선)",
-   "source_url": "https://www.kolongolf.com/swp/useGuide",
+   "value": "12월 1일~13일에는 조인 없는 2인 플레이(9홀)를 유선 예약으로 운영해요",
+   "source_url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=373",
    "confidence": "high",
    "source_type": "official_site",
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-02"
   },
   "three_player": {
    "value": "1인 예약은 3인이 예약된 티업 시간에만 할 수 있어요(2·3인 예약은 라운딩 당일 현장에서 조인해요)",
@@ -570,14 +571,14 @@
    "evidence": []
   },
   "other": {
-   "value": "스타트하우스",
+   "value": "12월 14일~28일 내부 CCTV 공사를 진행해요(라운드에는 지장이 없어요)",
    "evidence": [
-    "스타트하우스, 락카룸, 사우나, 주차장"
+    "공사 일정 안내 — 12/14(월)~12/28(월) 내부 CCTV 공사"
    ],
-   "source_url": "https://www.kolongolf.com/swp/club",
+   "source_url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=375",
    "confidence": "high",
    "source_type": "official_site",
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-02"
   },
   "night": {
    "evidence": [
@@ -590,9 +591,13 @@
    "checked_at": "2026-11-27"
   },
   "closed_days": {
-   "evidence": [],
+   "evidence": [
+    "골프장 휴장안내 — 12월 23일(수) 골프장 내부 기계 정비로 휴장, 사우나 동반 휴장(2026-11-23 공지)"
+   ],
    "third_party": null,
-   "value": null
+   "value": "2026-12-23(수)은 내부 기계 정비로 휴장해요(사우나도 함께 휴장해요)",
+   "source_url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=371",
+   "checked_at": "2026-12-02"
   },
   "shuttle": {
    "evidence": [],
@@ -672,8 +677,24 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://kolongolf.com/board/notice",
-   "items": [],
+   "url": "https://www.kolongolf.com/board/notice",
+   "items": [
+    {
+     "title": "공사 일정 안내",
+     "date": "2026-12-01",
+     "url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=375"
+    },
+    {
+     "title": "조인없는 2인 플레이(12.01~12.13)",
+     "date": "2026-11-28",
+     "url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=373"
+    },
+    {
+     "title": "골프장 휴장안내(12월 23일)",
+     "date": "2026-11-23",
+     "url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=371"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -685,10 +706,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01",
-  "recent_notice_text": "골프장 휴장을 안내해요\n• 12월 1~13일 이용요금·프로모션\n• 2인 30일 패키지\n• 골프클럽 대여·골프 딜리버리를 운영해요",
+  "collected_at": "2026-12-02T05:20:00+09:00",
+  "recent_notice_text": "12월 23일은 내부 기계 정비로 휴장한다고 알렸어요\n• 12월 1일~13일에는 조인 없는 2인 플레이(9홀)를 유선으로 예약할 수 있어요",
   "course_notes": "경북 경주시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 북경주IC이고 거리는 약 8.9km예요.",
-  "alert": null,
+  "alert": {
+   "type": "closure",
+   "level": "caution",
+   "summary": "12월 23일(수)은 내부 기계 정비로 휴장해요",
+   "detail": "12월 23일은 골프장 내부 기계 정비로 휴장하고 사우나도 함께 쉬어요. 12월 14일~28일에는 내부 CCTV 공사를 진행해요.",
+   "period": {
+    "from": "2026-12-23",
+    "to": "2026-12-23"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=371"
+  },
   "unconfirmed": [],
   "sources": [
    "https://www.kolongolf.com/swp/club",
@@ -717,8 +750,8 @@
   "course": 0.4,
   "fee": 0.5,
   "ops": 0.64,
-  "facility": 0.5,
-  "briefing": 0.75,
+  "facility": 0.6,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -776,7 +809,7 @@
      "value": "No caddie throughout (every round self-play)"
     },
     "two_player": {
-     "value": "From two players (teams of fewer than four are joined first)"
+     "value": "From 1 to 13 December, two-player rounds without joining (9 holes) can be booked by phone"
     },
     "three_player": {
      "value": "Single-player bookings are only possible at tee times booked for three players (two- and three-player bookings are joined on the day)"
@@ -811,13 +844,16 @@
      "value": "Available · sauna also on site"
     },
     "other": {
-     "value": "Start house"
+     "value": "Internal CCTV work runs 14–28 December (rounds are not affected)"
     },
     "night": {
      "value": "All holes with LED lighting"
     },
     "parking": {
      "value": "Several parking areas (use the second and third car parks when the one by the cart bay is full)"
+    },
+    "closed_days": {
+     "value": "Closed on Wednesday 23 December for internal machine maintenance (the sauna closes too)"
     }
    },
    "rental": {
@@ -850,8 +886,25 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Course closure notice\n• Fees and promotions for 1–13 December\n• Two-player 30-day package\n• Club rental and golf delivery operate",
-    "course_notes": "A 9-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Buk-Gyeongju IC, about 8.9 km away."
+    "recent_notice_text": "The course is closed on 23 December for internal machine maintenance\n• Two-player 9-hole rounds without joining can be booked by phone from 1 to 13 December",
+    "course_notes": "A 9-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Buk-Gyeongju IC, about 8.9 km away.",
+    "notices": {
+     "items": [
+      {
+       "title": "Construction schedule notice"
+      },
+      {
+       "title": "Two-player round without joining (1–13 December)"
+      },
+      {
+       "title": "Course closure notice (23 December)"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "Closed on Wednesday 23 December for internal machine maintenance",
+     "detail": "The course and sauna are closed on 23 December for maintenance. Internal CCTV work runs from 14 to 28 December."
+    }
    }
   },
   "jp": {
@@ -908,7 +961,7 @@
      "value": "全ラウンドキャディなし（すべてセルフプレー）"
     },
     "two_player": {
-     "value": "2名から可能（4名未満はジョイン優先）"
+     "value": "12月1日〜13日は組み合わせなしの2人プレー（9ホール）を電話予約で受け付けます"
     },
     "three_player": {
      "value": "1名予約は3名が予約されたティータイムのみ可能（2・3名予約はラウンド当日に現場でジョイン）"
@@ -943,13 +996,16 @@
      "value": "あり・サウナもあり"
     },
     "other": {
-     "value": "スタートハウス"
+     "value": "12月14日〜28日は内部CCTV工事を行います（ラウンドには影響ありません）"
     },
     "night": {
      "value": "全ホールLED照明"
     },
     "parking": {
      "value": "駐車場が複数あります（カート置き場前が混雑しているときは第2・第3駐車場をご利用ください）"
+    },
+    "closed_days": {
+     "value": "2026年12月23日（水）は内部機械整備のため休場します（サウナも休み）"
     }
    },
    "rental": {
@@ -982,8 +1038,25 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "ゴルフ場休場のご案内\n• 12月1〜13日の利用料金・プロモーション\n• 2名30日パッケージ\n• ゴルフクラブレンタル・ゴルフデリバリーを運営しています",
-    "course_notes": "慶北慶州市にあるパブリック9ホールのゴルフ場です。最寄りICは北慶州ICで距離は約8.9kmです。"
+    "recent_notice_text": "12月23日は内部機械整備のため休場と案内しました\n• 12月1日〜13日は組み合わせなしの2人プレー（9ホール）を電話で予約できます",
+    "course_notes": "慶北慶州市にあるパブリック9ホールのゴルフ場です。最寄りICは北慶州ICで距離は約8.9kmです。",
+    "notices": {
+     "items": [
+      {
+       "title": "工事日程のお知らせ"
+      },
+      {
+       "title": "組み合わせなし2人プレー（12月1日〜13日）"
+      },
+      {
+       "title": "ゴルフ場休場のお知らせ（12月23日）"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "12月23日（水）は内部機械整備のため休場します",
+     "detail": "12月23日はゴルフ場とサウナが休みです。12月14日〜28日は内部CCTV工事を行います。"
+    }
    }
   }
  }

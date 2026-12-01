@@ -156,7 +156,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -169,7 +169,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0423",
@@ -305,13 +306,13 @@
   "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 160000,
-   "weekend_min": 403000,
+   "weekend_min": null,
    "part1": "5만 ~ 19만",
    "part2": "9.9만 ~ 50.4만",
    "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%95%9C%ED%99%94%20%EC%84%A4%EC%95%85%ED%94%8C%EB%9D%BC%EC%9E%90CC",
-   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요.",
-   "checked_at": "2026-11-30"
+   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요.\n• 주말 최저가가 정가(240,000원)보다 크게 높아 4인 18홀 정상 라운드로 보기 어려워 비워 두었어요\n• 평일 최저가는 오늘 관측값이에요",
+   "checked_at": "2026-12-02"
   }
  },
  "cancel": {
@@ -656,7 +657,7 @@
    "https://www.plazacc.co.kr/plzcc/irsweb/golf2/course/yongin/yongin_club.do",
    "https://1n2d-golf.co.kr/seorak-plaza/course/"
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -726,7 +727,7 @@
     },
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted today on public booking channels."
+     "note": "This is not a list price but the lowest actual price posted on public booking channels.\n• The weekend low was far above the list price of KRW 240,000, so it did not look like a normal four-person 18-hole round and was left blank.\n• The weekday low is today’s observation."
     }
    },
    "cancel": {
@@ -881,7 +882,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、今日公開予約チャネルに掲載された実際の最低価格です。"
+     "note": "公示価格ではなく、公開予約チャネルに掲載された実際の最安値です。\n• 週末最安値が正規料金（240,000ウォン）を大きく上回り、4人18ホールの通常ラウンドとは見なしにくいため空欄にしました。\n• 平日最安値は本日の観測値です。"
     }
    },
    "cancel": {

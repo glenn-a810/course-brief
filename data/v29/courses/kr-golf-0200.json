@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0200",
@@ -233,11 +234,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 180000,
+  "weekday": 170000,
   "weekend": 220000,
-  "weekday_text": "180,000원 ~ 220,000원",
-  "weekend_text": "220,000원 ~ 240,000원",
-  "basis": "공식 요금표",
+  "weekday_text": "170,000원 ~ 210,000원",
+  "weekend_text": "200,000원 ~ 220,000원",
+  "basis": "공식 요금표(12월 전반)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -251,9 +252,9 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0062/"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
-  "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
+  "note": "11월 30일~12월 6일 공지 기준이에요. 주중 1부 170,000원·2부 210,000원, 토요일·공휴일 1부 220,000원, 일요일 1부 200,000원이고, 3인 내장 시 1인당 3만~4만 원이 더 붙어요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -261,7 +262,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 160000,
@@ -270,7 +271,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%85%B8%EC%8A%A4%ED%8C%9C",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   },
   "official_green_evidence": [
    "※ 최종 적용 요금은 예약 진행 시 표시되는 그린피 금액을 기준으로 합니다.",
@@ -668,7 +669,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
+  "collected_at": "2026-12-02T05:40:00+09:00",
   "recent_notice_text": "3인 플레이를 하면 1인당 주중 3만원·주말 4만원을 더 내요\n• 특가·이벤트 상품은 4인 내장으로 18홀을 끝내야 적용돼요",
   "course_notes": null,
   "alert": null,
@@ -758,10 +759,10 @@
     }
    },
    "fee": {
-    "weekday_text": "180,000–220,000 won",
-    "weekend_text": "220,000–240,000 won",
-    "note": "Weekday and weekend green fees are a low-to-high range by tee time and season (the lowest value is shown as the headline)",
-    "basis": "Official rate sheet",
+    "weekday_text": "KRW 170,000–210,000",
+    "weekend_text": "KRW 200,000–220,000",
+    "note": "Based on the notice for 30 November – 6 December: weekday first tee time KRW 170,000 and second KRW 210,000, Saturday and holiday first tee time KRW 220,000, Sunday first tee time KRW 200,000. A three-player group pays KRW 30,000–40,000 more per player.",
+    "basis": "Official rate sheet (first half of December)",
     "cart": {
      "note": "Per team (one cart for four players)"
     },
@@ -894,10 +895,10 @@
     }
    },
    "fee": {
-    "weekday_text": "180,000〜220,000ウォン",
-    "weekend_text": "220,000〜240,000ウォン",
-    "note": "平日／週末のグリーンフィは時間帯・シーズン別の最低〜最高範囲（最低値を代表値として記載）",
-    "basis": "公式料金表",
+    "weekday_text": "170,000ウォン～210,000ウォン",
+    "weekend_text": "200,000ウォン～220,000ウォン",
+    "note": "11月30日～12月6日の案内に基づきます。平日1部170,000ウォン・2部210,000ウォン、土曜・祝日1部220,000ウォン、日曜1部200,000ウォンで、3名で登録すると1名あたり3万～4万ウォンが追加されます。",
+    "basis": "公式料金表（12月前半）",
     "cart": {
      "note": "1チーム（4名1台）"
     },

@@ -80,7 +80,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -92,7 +92,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0290",
@@ -140,7 +141,7 @@
   "tel_conflict": false,
   "tel_source": "KGA",
   "tel_note": null,
-  "homepage": "https://www.sangnokresort.com/",
+  "homepage": "https://www.sangnokresort.co.kr/",
   "homepage_master": "https://www.sangnokresort.com/",
   "operators": [
    "공무원연금관리공단"
@@ -433,30 +434,39 @@
    "evidence": []
   },
   "food": {
-   "value": "대식당·한식당",
-   "evidence": []
+   "value": "12월 6일~13일 클럽하우스 환경개선 공사로 대식당 운영을 잠시 멈춰요(스타트하우스는 정상 운영해요)",
+   "evidence": [
+    "천안상록골프장 내부 공사안내(2026-11-30) — 대식당·프로샵 운영 중단, 스타트하우스 정상"
+   ],
+   "source_url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=GF&code=S06&grp=&companyCd=S06&bbsno=600&seq=8501",
+   "checked_at": "2026-12-02"
   },
   "snack_bar": {
    "value": null,
    "evidence": []
   },
   "locker_sauna": {
-   "value": "락커룸과 사우나를 운영해요",
+   "value": "락카 공사가 진행 중이라 12월 6일~13일에는 락카·환복·사우나 이용이 제한돼요",
    "evidence": [
-    "운영해요(시설이용 요금)"
+    "락카 공사 계속 진행 중, 락카·환복·사우나 이용제한 동일 적용(2026-11-30 공지)"
    ],
    "source_type": "internal_consistency(ops·course 필드)",
    "confidence": "medium",
    "value_from": "facilities_full_2026_11_30",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=GF&code=S06&grp=&companyCd=S06&bbsno=600&seq=8501"
   },
   "lodging": {
    "value": "천안상록리조트 호텔",
    "evidence": []
   },
   "other": {
-   "value": "잔디대운동장·컨벤션센터",
-   "evidence": []
+   "value": "프로샵은 12월 6일~13일 운영을 잠시 멈춰요",
+   "evidence": [
+    "운영중단 시설: 대식당, 프로샵(2026-11-30 공지)"
+   ],
+   "source_url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=GF&code=S06&grp=&companyCd=S06&bbsno=600&seq=8501",
+   "checked_at": "2026-12-02"
   },
   "night": {
    "value": null,
@@ -541,17 +551,21 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://www.sangnokresort.com/board/event/eventBoardView.do?cat=&code=&grp=&companyCd=S06&bbsno=593&seq=8344",
+   "url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=GF&code=S06&grp=&companyCd=S06&bbsno=600&seq=8501",
    "items": [
     {
-     "date": "2026-09-13",
+     "title": "천안상록골프장 내부 공사안내",
+     "date": "2026-11-30",
+     "url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=GF&code=S06&grp=&companyCd=S06&bbsno=600&seq=8501"
+    },
+    {
      "title": "천안상록골프장 클럽하우스 환경개선 공사 안내",
-     "url": "https://www.sangnokresort.com/board/event/eventBoardView.do?cat=&code=&grp=&companyCd=S06&bbsno=593&seq=8344"
+     "date": "2026-09-13",
+     "url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=&code=&grp=&companyCd=S06&bbsno=593&seq=8344"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "클럽하우스 환경개선 공사 진행",
   "course_notes": "천안 수신면의 리조트형 27홀이에요. 추첨제로 예약하고 취소 시 예약 제한이 강한 편이에요. 만 75세 이상·공무원 등 자격별 요금이 따로 있어요.",
   "review": {
    "score_5": 4.6,
@@ -562,7 +576,19 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "facility_work",
+   "level": "caution",
+   "summary": "12월 6일~13일 클럽하우스 공사로 대식당·프로샵을 운영하지 않아요",
+   "detail": "이 기간에는 대식당과 프로샵이 문을 닫고 스타트하우스만 운영해요. 락카·환복·사우나도 공사로 이용이 제한돼요.",
+   "period": {
+    "from": "2026-12-06",
+    "to": "2026-12-13"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.sangnokresort.co.kr/board/event/eventBoardView.do?cat=GF&code=S06&grp=&companyCd=S06&bbsno=600&seq=8501"
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -595,7 +621,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-11-30"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -615,7 +641,7 @@
   "fee": 1.0,
   "ops": 0.36,
   "facility": 0.5,
-  "briefing": 1.0,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -724,19 +750,19 @@
      "value": "Driving range (golf practice range)"
     },
     "food": {
-     "value": "Main dining room and Korean restaurant"
+     "value": "The main restaurant is closed 6–13 December for clubhouse renovation (the start house stays open)"
     },
     "lodging": {
      "value": "Cheonan Sangnok Resort hotel"
     },
     "other": {
-     "value": "Grass sports field and convention centre"
+     "value": "The pro shop is closed 6–13 December"
     },
     "proshop": {
      "value": "Pro shop on site"
     },
     "locker_sauna": {
-     "value": "Locker rooms and sauna available"
+     "value": "Locker, changing and sauna use is limited 6–13 December while locker work continues"
     }
    },
    "rental": {
@@ -776,12 +802,18 @@
     "notices": {
      "items": [
       {
-       "title": "Cheonan Sangnok Golf Course clubhouse improvement work notice"
+       "title": "Cheonan Sangnok internal construction notice"
+      },
+      {
+       "title": "Cheonan Sangnok clubhouse improvement work notice"
       }
      ]
     },
-    "recent_notice_text": "Clubhouse improvement work in progress",
-    "course_notes": "A resort-style 27 holes in Susin-myeon, Cheonan. Bookings are by lottery and booking restrictions after cancellation are on the strict side. There are separate rates by eligibility such as aged 75 or over and public officials."
+    "course_notes": "A resort-style 27 holes in Susin-myeon, Cheonan. Bookings are by lottery and booking restrictions after cancellation are on the strict side. There are separate rates by eligibility such as aged 75 or over and public officials.",
+    "alert": {
+     "summary": "The main restaurant and pro shop are closed 6–13 December for clubhouse work",
+     "detail": "Only the start house serves food during this period. Lockers, changing rooms and the sauna are also limited by the work."
+    }
    }
   },
   "jp": {
@@ -889,19 +921,19 @@
      "value": "ドライビングレンジ（ゴルフ練習場）"
     },
     "food": {
-     "value": "大食堂・韓国食堂"
+     "value": "12月6日〜13日はクラブハウス改修工事のため大食堂の営業を休止します（スタートハウスは通常営業）"
     },
     "lodging": {
      "value": "天安常緑リゾートホテル"
     },
     "other": {
-     "value": "芝生運動場・コンベンションセンター"
+     "value": "プロショップは12月6日〜13日営業を休止します"
     },
     "proshop": {
      "value": "プロショップを運営しています"
     },
     "locker_sauna": {
-     "value": "ロッカールームとサウナを運営しています"
+     "value": "ロッカー工事のため12月6日〜13日はロッカー・着替え・サウナの利用が制限されます"
     }
    },
    "rental": {
@@ -941,12 +973,18 @@
     "notices": {
      "items": [
       {
-       "title": "天安常緑ゴルフ場クラブハウス環境改善工事のご案内"
+       "title": "天安サンロクゴルフ場 内部工事のお知らせ"
+      },
+      {
+       "title": "天安サンロクゴルフ場 クラブハウス環境改善工事のお知らせ"
       }
      ]
     },
-    "recent_notice_text": "クラブハウス環境改善工事を実施中",
-    "course_notes": "天安・修新面のリゾート型27ホールです。抽選制で予約し、キャンセル後の予約制限が厳しめです。75歳以上・公務員など資格別の料金が別にあります。"
+    "course_notes": "天安・修新面のリゾート型27ホールです。抽選制で予約し、キャンセル後の予約制限が厳しめです。75歳以上・公務員など資格別の料金が別にあります。",
+    "alert": {
+     "summary": "12月6日〜13日はクラブハウス工事のため大食堂とプロショップを休業します",
+     "detail": "この期間はスタートハウスのみ営業します。ロッカー・着替え室・サウナも工事のため利用が制限されます。"
+    }
    }
   }
  }

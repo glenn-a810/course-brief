@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0176",
@@ -292,7 +293,7 @@
    "url": "https://greenfeeguide.com/course/gc-0034/",
    "note": "2026년 11월에도 운영\n• 3부: 16시 이후\n• 야간 그린피 3부: 주중 135,000~175,000원 · 토 165,000~185,000원 · 일·공휴일 155,000~175,000원\n• 야간 캐디피: 주간 150,000원 · 야간 160,000원\n• 2026년 10·11월 요금표 기준, 인터넷 회원가입 조건 요금(이하 원문 생략)"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -302,16 +303,16 @@
     "checked_at": "2026-11-03"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 85000,
-   "weekend_min": 195000,
+   "weekend_min": 185000,
    "part1": "5.6만 ~ 28.5만",
    "part2": "5만 ~ 27만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%8D%A8%EB%8B%9D%ED%8F%AC%EC%9D%B8%ED%8A%B8cc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   },
   "official_green_evidence": [
    "이용요금 (2026년 12월) 구분 주중 주말 카트이용료 캐디피 토요일 일요일, 공휴일 일반 리무진 주간 야간 이용료(원) 이용료(원) 이용료(원) 1부(7시~9시대) 125,000~155,000 215,000~245,000 195,000~215,000 100,000 150,000 150,000 160,000 2부(11시~14시대) 125,000~155,000 215,000~245,000 195,000~215,000 유의사항 ※ 외국어 가능 캐디: 200,000원※ 이용 요금은 인터넷 회원가입 조건으로, 미가입 시 1만원 추가됩니다",
@@ -340,7 +341,7 @@
    "source": "공식 홈페이지",
    "url": "https://sunningpoint.com/guide/penalty.asp"
   },
-  "open_cycle": "이용예정일 30일 전까지 예약할 수 있어요.",
+  "open_cycle": "동계 기간에는 라운드일 2주 전 오전 9시부터 인터넷으로 예약할 수 있어요. 2027년 1월 1일 라운드부터 적용되고, 12월 18일 오전 9시에 1월 1일 예약이 열린 뒤로는 하루 단위로 순차 오픈해요.",
   "notes": null,
   "evidence": [
    "- 예약자가 라운드일로 부터 8일 전 오후 5시 이전까지 예약을 취소하는 경우 정상 취소 가능합니다.",
@@ -406,23 +407,23 @@
    "rules": [
     {
      "scope": "both",
-     "unit": "day",
-     "before": 30,
+     "unit": "week",
+     "before": 2,
      "weekday": null,
-     "time": null,
+     "time": "09:00",
      "member": null,
-     "text": "30일 전"
+     "text": "2주 전"
     }
    ],
    "monthly": [],
    "weekly": null,
-   "method": null,
+   "method": "online",
    "recurring": false,
    "member_only": false,
    "scope": "unknown",
    "ambiguous": false,
    "confidence": "medium",
-   "text": "이용예정일 30일 전까지 예약할 수 있어요."
+   "text": "동계 기간에는 라운드일 2주 전 오전 9시부터 인터넷으로 예약할 수 있어요. 2027년 1월 1일 라운드부터 적용되고, 12월 18일 오전 9시에 1월 1일 예약이 열린 뒤로는 하루 단위로 순차 오픈해요."
   }
  },
  "ops": {
@@ -734,6 +735,11 @@
    "url": "https://sunningpoint.com/customer/notice_list.asp",
    "items": [
     {
+     "title": "동계 기간 인터넷 예약 오픈 일정 변경 안내",
+     "date": "2026-12-01",
+     "url": "https://sunningpoint.com/customer/notice_view.asp?idx=129"
+    },
+    {
      "title": "2027년 연단체 모집 안내",
      "date": "2026-10-16",
      "url": "https://sunningpoint.com/customer/notice_list.asp"
@@ -756,26 +762,6 @@
     {
      "title": "인터넷 예약 오픈 일정",
      "date": "2026-02-13",
-     "url": "https://sunningpoint.com/customer/notice_list.asp"
-    },
-    {
-     "title": "이용약관 변경 고지 안내",
-     "date": "2025-06-26",
-     "url": "https://sunningpoint.com/customer/notice_list.asp"
-    },
-    {
-     "title": "이용약관 및 개인정보 처리방침 변경 고지 안내",
-     "date": "2023-05-09",
-     "url": "https://sunningpoint.com/customer/notice_list.asp"
-    },
-    {
-     "title": "마일리지 이벤트 종료 및 적립기준 변경안내",
-     "date": "2021-12-30",
-     "url": "https://sunningpoint.com/customer/notice_list.asp"
-    },
-    {
-     "title": "2021년 예약 선점 이용제한 안내",
-     "date": "2020-11-12",
      "url": "https://sunningpoint.com/customer/notice_list.asp"
     }
    ],
@@ -817,8 +803,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-02T05:40:00+09:00",
+  "recent_notice_text": "동계 기간에는 예약이 라운드일 2주 전에 열린다고 안내했어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -853,7 +839,7 @@
   "fee": 1.0,
   "ops": 0.43,
   "facility": 0.4,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -941,6 +927,9 @@
     "notices": {
      "items": [
       {
+       "title": "Winter internet booking opening schedule change"
+      },
+      {
        "title": "2027 annual group recruitment notice"
       },
       {
@@ -954,21 +943,10 @@
       },
       {
        "title": "Online booking opening schedule"
-      },
-      {
-       "title": "Notice of changes to the terms of use"
-      },
-      {
-       "title": "Notice of changes to the terms of use and privacy policy"
-      },
-      {
-       "title": "Mileage event ends; earning rules change"
-      },
-      {
-       "title": "2021 limits on holding bookings early"
       }
      ]
-    }
+    },
+    "recent_notice_text": "The club says winter bookings open two weeks before the play date"
    },
    "rental": {
     "fee_text": "50,000 won for 18 holes",
@@ -1012,7 +990,7 @@
     "cancel_policy": {
      "value": "Normal cancellation is available until 17:00 eight days before the round.\n• After that: six to seven days before, one-month suspension; five to four days, two months; three days, three months\n• Three cancellations in a month or eight in a year bring a three-month suspension"
     },
-    "open_cycle": "Bookings are accepted up to 30 days before the intended date."
+    "open_cycle": "In winter, online booking opens at 09:00 two weeks before the play date. This applies from rounds on 1 January 2027; bookings for 1 January open at 09:00 on 18 December, and later dates open one day at a time."
    },
    "ops": {
     "three_player": {
@@ -1139,6 +1117,9 @@
     "notices": {
      "items": [
       {
+       "title": "冬季期間のインターネット予約オープン日程変更の案内"
+      },
+      {
        "title": "2027年 年間団体募集案内"
       },
       {
@@ -1152,21 +1133,10 @@
       },
       {
        "title": "インターネット予約オープン日程"
-      },
-      {
-       "title": "利用規約変更告知の案内"
-      },
-      {
-       "title": "利用規約および個人情報処理方針の変更告知の案内"
-      },
-      {
-       "title": "マイレージイベント終了および積立基準変更の案内"
-      },
-      {
-       "title": "2021年 予約の先行確保に関する利用制限案内"
       }
      ]
-    }
+    },
+    "recent_notice_text": "冬季期間はラウンド日の2週間前に予約がオープンすると案内しています"
    },
    "rental": {
     "fee_text": "18ホール基準で50,000ウォン",
@@ -1210,7 +1180,7 @@
     "cancel_policy": {
      "value": "ラウンド日の8日前17時までは通常のキャンセルが可能です。\n• それ以降は6〜7日前1か月、5〜4日前2か月、3日前3か月の予約停止です\n• 1か月3回または年間8回キャンセルすると3か月の予約停止です"
     },
-    "open_cycle": "利用予定日の30日前まで予約できます。"
+    "open_cycle": "冬季期間はラウンド日の2週間前の午前9時からインターネット予約できます。2027年1月1日のラウンド分から適用され、12月18日午前9時に1月1日分がオープンした後は1日ずつ順次オープンします。"
    },
    "ops": {
     "three_player": {

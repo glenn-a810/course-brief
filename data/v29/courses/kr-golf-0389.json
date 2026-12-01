@@ -90,7 +90,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -103,7 +103,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0389",
@@ -572,11 +573,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.lotteskyhill.com/golfnews/notice",
+   "items": [
+    {
+     "title": "제주CC 1인 싱글 카트 도입 안내",
+     "date": "2026-10-30",
+     "url": "https://www.lotteskyhill.com/golfnews/notice/detail?id=a7cd0ac3-fe12-4f03-8a7e-7ec5361dd71b"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "2025-26 시즌은 연중무휴로 운영해요",
+  "recent_notice_text": "11월 2일부터 1인 싱글 카트를 운영한다고 알렸어요\n• 유선 예약으로 하루 선착순 16명이고 보기 플레이 이상이어야 해요",
   "course_notes": "SKY·OCEAN 코스는 마라도·산방산·한라산 조망, HILL·FOREST는 중산간 숲 지형. 한라산 영향으로 그린에 착시 경사가 많고, 해발 250~300m 평지에 나무 바람막이를 둬 바람 영향을 줄임. 중문관광단지 바로 위.",
   "review": {
    "score_5": 4.3,
@@ -616,7 +623,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -636,7 +643,7 @@
   "fee": 1.0,
   "ops": 0.64,
   "facility": 0.7,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -823,8 +830,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The 2025–26 season operates year-round",
-    "course_notes": "The SKY and OCEAN courses look out to Marado, Sanbangsan and Hallasan; HILL and FOREST are mid-mountain forest terrain. Hallasan creates many optical illusions of slope on the greens, and tree windbreaks on the flat land at 250–300 m reduce the wind. It sits directly above the Jungmun tourist complex."
+    "recent_notice_text": "A single-rider cart has run since 2 November\n• Book by phone, first 16 players a day, bogey golf or better",
+    "course_notes": "The SKY and OCEAN courses look out to Marado, Sanbangsan and Hallasan; HILL and FOREST are mid-mountain forest terrain. Hallasan creates many optical illusions of slope on the greens, and tree windbreaks on the flat land at 250–300 m reduce the wind. It sits directly above the Jungmun tourist complex.",
+    "notices": {
+     "items": [
+      {
+       "title": "Jeju CC single-rider cart introduction"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -1010,8 +1024,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2025-26シーズンは年中無休で運営します",
-    "course_notes": "SKY・OCEANコースは馬羅島・山房山・漢拏山を望み、HILL・FORESTは中山間の森の地形です。漢拏山の影響でグリーンに錯覚を起こす傾斜が多く、標高250〜300mの平地に樹木の防風林を置いて風の影響を抑えています。中文観光団地のすぐ上にあります。"
+    "recent_notice_text": "11月2日から1人乗りシングルカートを運営しています\n• 電話予約で1日先着16名、ボギープレー以上が条件です",
+    "course_notes": "SKY・OCEANコースは馬羅島・山房山・漢拏山を望み、HILL・FORESTは中山間の森の地形です。漢拏山の影響でグリーンに錯覚を起こす傾斜が多く、標高250〜300mの平地に樹木の防風林を置いて風の影響を抑えています。中文観光団地のすぐ上にあります。",
+    "notices": {
+     "items": [
+      {
+       "title": "済州CC 1人乗りシングルカート導入のお知らせ"
+      }
+     ]
+    }
    }
   }
  }

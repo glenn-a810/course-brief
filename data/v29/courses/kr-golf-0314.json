@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -47,7 +47,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0314",
@@ -241,36 +242,43 @@
   "par": null
  },
  "fee": {
-  "weekday": 60000,
-  "weekend": 80000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 80000,
+  "weekend": 110000,
+  "weekday_text": "60,000~80,000원 (12월, 비회원 18홀)",
+  "weekend_text": "100,000~110,000원 (12월 토·일·공휴일, 비회원 18홀)",
+  "basis": "• 1인·18홀 비회원 기준이에요(2026년 12월 그린피 안내, 2026-11-17)\n• 주중 1부 8시 이전 60,000원 · 8시 이후 70,000원 · 2부 80,000원\n• 주말·공휴일 1부 100,000원 · 2부 110,000원\n• 12월 25일(성탄절)은 주말·공휴일 요금을 적용해요",
   "tax_included": null,
   "cart": {
    "value": 90000,
    "source": "그린피가이드",
-   "url": "https://greenfeeguide.co.kr/course/gc-0367/"
+   "url": "https://www.daegayacc.com/Info/PayInfo.aspx",
+   "text": "18홀 90,000원/팀 · 9홀 60,000원/팀"
   },
   "caddie": {
-   "value": 10000,
+   "value": 140000,
    "raw": "그린피 10,000원 할인",
    "label": "*교육생캐디는 팀원 모두 100타/18홀 이하의 고객만 이용가능해요. / 카트비 : 90,000 (팀당) / 지역주민 할인",
    "url": "https://www.daegayacc.com/Info/PayInfo.aspx",
-   "source": "공식 요금표",
-   "none": false
+   "source": "공식 이용요금",
+   "none": false,
+   "text": "일반캐디 140,000원/팀(9홀 80,000원), 교육생캐디 90,000원/팀(9홀 50,000원)"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
-  "note": null,
+  "note": "• 카트비는 18홀 90,000원(팀)·9홀 60,000원(팀)이고 캐디피는 따로예요\n• 인터넷 회원과 밴드 회원은 1만원 할인돼요(3인 이상, 중복할인 불가)\n• 일반캐디와 교육생캐디를 예약할 때 골라야 하고, 교육생캐디는 팀원 모두 100타/18홀 이하일 때 이용할 수 있어요\n• 9홀과 2인 플레이는 예약 2일 전에 전화로 문의해 주세요\n• 외부 음식은 반입할 수 없어요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0367/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 12월 그린피 안내(이미지 확인) · 이용요금",
+    "url": "https://www.daegayacc.com/Board/BoardView.aspx?post=3992&cfgid=notice&page=1",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 60000,
@@ -905,8 +913,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01",
-  "recent_notice_text": "12월 그린피 안내 (12월1일~12월31일)\n• 12월 그린피 안내 (12월 1일~12월 31일)\n• 11월 그린피 안내 (11월1일~11월30일)\n• 그린 에어레이션 작업 안내",
+  "collected_at": "2026-12-02T05:20:00+09:00",
+  "recent_notice_text": "12월 그린피를 다시 확인했어요\n• 주중 60,000~80,000원, 주말·공휴일 100,000~110,000원이고 12월 25일은 공휴일 요금이에요",
   "course_notes": "경북 고령군에 있는 대중제 9홀 골프장이에요. 최근접 IC는 고령IC이고 거리는 약 2.0km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -1055,6 +1063,18 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    },
+    "weekday": 80000,
+    "weekend": 110000,
+    "weekday_text": "KRW 60,000–80,000 (December, non-member 18 holes)",
+    "weekend_text": "KRW 100,000–110,000 (December Sat/Sun/holidays, non-member 18 holes)",
+    "basis": "• Per person, 18 holes, non-member (official December green fee notice, 17 November 2026)\n• Weekday first round before 08:00 60,000 · after 08:00 70,000 · second round 80,000\n• Weekend/holiday first round 100,000 · second round 110,000\n• Weekend and holiday rates apply on 25 December",
+    "note": "• The cart fee is 90,000 per team for 18 holes (60,000 for 9 holes) and the caddie fee is separate\n• Online and band members get KRW 10,000 off (three players or more, no combined discounts)\n• Choose a regular or trainee caddie when booking; a trainee caddie is available only when every player scores 100 or better over 18 holes\n• For 9-hole or two-player rounds, call two days before booking\n• Outside food may not be brought in",
+    "cart": {
+     "text": "KRW 90,000 per team (18 holes) · KRW 60,000 per team (9 holes)"
+    },
+    "caddie": {
+     "text": "Regular caddie KRW 140,000 per team (80,000 for 9 holes); trainee caddie KRW 90,000 per team (50,000 for 9 holes)"
     }
    },
    "cancel": {
@@ -1172,7 +1192,7 @@
      ]
     },
     "course_notes": "A 9-hole public course in Goryeong-gun, Gyeongbuk. The nearest IC is Goryeong IC, about 2.0 km away.",
-    "recent_notice_text": "December green fees (1–31 December)"
+    "recent_notice_text": "December green fees were rechecked\n• Weekdays KRW 60,000–80,000 and weekends/holidays KRW 100,000–110,000, with holiday rates on 25 December"
    }
   },
   "jp": {
@@ -1290,6 +1310,18 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    },
+    "weekday": 80000,
+    "weekend": 110000,
+    "weekday_text": "60,000〜80,000ウォン（12月、非会員18ホール）",
+    "weekend_text": "100,000〜110,000ウォン（12月 土日祝、非会員18ホール）",
+    "basis": "• 1人・18ホール非会員（2026年12月グリーンフィー案内、2026年11月17日）\n• 平日1部8時以前60,000・8時以降70,000・2部80,000ウォン\n• 土日祝1部100,000・2部110,000ウォン\n• 12月25日（クリスマス）は土日祝料金です",
+    "note": "• カート代は18ホール1組90,000ウォン（9ホール60,000ウォン）、キャディフィは別です\n• インターネット会員・バンド会員は1万ウォン割引（3人以上、重複割引不可）\n• 予約時に一般キャディか研修生キャディを選択し、研修生キャディは全員が18ホール100打以内の場合のみ利用できます\n• 9ホール・2人プレーは予約2日前に電話でお問い合わせください\n• 外部の飲食物の持ち込みはできません",
+    "cart": {
+     "text": "18ホール1組90,000ウォン・9ホール1組60,000ウォン"
+    },
+    "caddie": {
+     "text": "一般キャディ1組140,000ウォン（9ホール80,000ウォン）、研修生キャディ1組90,000ウォン（9ホール50,000ウォン）"
     }
    },
    "cancel": {
@@ -1407,7 +1439,7 @@
      ]
     },
     "course_notes": "慶北高霊郡にあるパブリック9ホールのゴルフ場です。最寄りICは高霊ICで距離は約2.0kmです。",
-    "recent_notice_text": "12月のグリーンフィー（12月1日〜31日）"
+    "recent_notice_text": "12月のグリーンフィーを再確認しました\n• 平日60,000〜80,000ウォン、土日祝100,000〜110,000ウォン、12月25日は祝日料金です"
    }
   }
  }

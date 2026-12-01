@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -113,7 +113,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0301",
@@ -376,14 +377,15 @@
  "fee": {
   "weekday": 160000,
   "weekend": 190000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday_text": "160,000원 (12월 1·2부 08:06~13:42, 비회원 18홀)",
+  "weekend_text": "190,000원 (12월 1·2부, 토·일·공휴일, 비회원 18홀)",
+  "basis": "• 1인·18홀 비회원 기준이에요(2026년 12월 그린피 공지, 2026-11-09)\n• 06시대(06:00~06:56): 월·화 100,000원 · 수~금 120,000원 · 토·일·공휴일 140,000원\n• 1부(07:03~07:59): 월·화 120,000원 · 수~금 140,000원 · 토·일·공휴일 170,000원\n• 1·2부(08:06~13:42): 월~금 160,000원 · 토·일·공휴일 190,000원\n• 지적회원은 월~금 70,000원 · 토·일·공휴일 110,000원이에요",
   "tax_included": null,
   "cart": {
    "value": 80000,
    "source": "그린피가이드",
-   "url": "https://greenfeeguide.co.kr/course/gc-0324/"
+   "url": "https://greenfeeguide.co.kr/course/gc-0324/",
+   "text": "팀당 80,000원(18홀), 노캐디 선택 시 팀당 120,000원"
   },
   "caddie": {
    "value": 140000,
@@ -392,17 +394,22 @@
    "none": false,
    "note": "3부 야간은 노캐디 셀프 라운드(예약 시간 30분 전 입장)"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
-  "note": null,
+  "note": "• 2026년 12월 1일~31일 요금표예요\n• 카트비는 팀당 80,000원이고, 노캐디로 선택하면 팀당 120,000원이에요\n• 동절기(12월 28일, 2027년 1월 25일, 2월 22일)에는 휴장해요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0324/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 12월 그린피 공지(이미지 확인)",
+    "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5270",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "official_green": {
    "value": 15000,
    "raw": "시설이용료 15,000원",
@@ -596,9 +603,13 @@
  "ops": {
   "nocaddie": {
    "evidence": [
-    "대여료 구 분 금 액 비 고 5인승 유도카트 80,000원 노캐디 선택 시 추가 비용 (공지사항 그린피 안내 참조) 골프채 남성신형 60,000원 테일러메이드(스틸&그라파이트) 풀세트 남성구형 30,000원 캘러웨이(그라파이트) 풀세트 여성신형 60,000원 엘로드 풀세트 퍼터 10,000원 골프화 5,000원 4."
+    "동절기(비수기) 노캐디 셀프 선택제 운영 안내(2026-11-27) — 주중 예약 타임, 주말·공휴일 제외, 연단체·영업용 타임은 변경 불가"
    ],
-   "value": "선택할 수 있어요"
+   "value": "동절기 주중에 노캐디 셀프 라운드를 선택할 수 있어요(2026-12-14~2027-02-12, 주말·공휴일 제외, 예약 확정 후 예약실에 요청)",
+   "source_url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5300",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-12-02"
   },
   "two_player": {
    "evidence": [
@@ -747,12 +758,13 @@
   },
   "food": {
    "evidence": [
-    "동절기 클럽하우스 식음시설 통합 운영 안내"
+    "동절기 클럽하우스 식음시설 통합 운영 안내(2026-11-26)"
    ],
-   "value": "식당을 운영해요",
-   "source_url": "https://sillacc.co.kr/",
+   "value": "동절기(12월 14일~2027년 2월 12일)에는 2층 레스토랑만 운영하고 1층 스타트하우스는 운영을 잠시 멈춰요",
+   "source_url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5297",
    "confidence": "medium",
-   "source_type": "official_site"
+   "source_type": "official_site",
+   "checked_at": "2026-12-02"
   },
   "snack_bar": {
    "value": "그늘집을 운영해요",
@@ -794,16 +806,14 @@
   },
   "closed_days": {
    "evidence": [
-    "조인게시판조인게시판 이용안내요금 및 이용안내 GYEONGJU SILLA CC 아이디 저장 비밀번호 저장 Login 회원가입 아이디/비밀번호 찾기 공지사항 동절기 휴장일 안내 New 2026-11-24 2027년도 공인서클 등록 접수 안내문 New 2026-11-23 12월 그린피 안내 2026-11-09 비회원 3부 그린피 특별할인 2026-10-31 대한민국 권역 베스트10 코스선정 2026-10-24 VIEW MORE 게시물이 없습니다.",
-    "③ 강설, 폭우, 안개, 기타 천재지변 등의 불가항력적인 사유로 본 회사가 골프장 이용이 불가능하다고 판단되어 임시 휴장을 하는 경우에는 예약금을 환불한다.",
-    "정기 휴장일: 매월 마지막 월요일"
+    "동절기 휴장일 안내(2026-11-24 공지)"
    ],
-   "third_party": "매월 마지막 월요일개장",
-   "value": "매월 마지막 월요일",
-   "source_url": "https://greenfeeguide.co.kr/course/gc-0324/",
+   "third_party": null,
+   "value": "2026-12-28(월), 2027-01-25(월), 2027-02-22(월) 동절기 휴장해요",
+   "source_url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5293",
    "confidence": "medium",
    "source_type": "official_summary(greenfeeguide)",
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-02"
   },
   "shuttle": {
    "evidence": [],
@@ -884,7 +894,7 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5263",
+   "url": "https://sillacc.co.kr/board/notice",
    "items": [
     {
      "title": "주주회원 예약 공정성 확보를 위한 매크로 프로그램 사용 금지 공지문",
@@ -892,19 +902,24 @@
      "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5305"
     },
     {
+     "title": "동절기(비수기) 노캐디 셀프 선택제 운영 안내",
+     "date": "2026-11-27",
+     "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5300"
+    },
+    {
+     "title": "동절기 클럽하우스 식음시설 통합 운영 안내",
+     "date": "2026-11-26",
+     "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5297"
+    },
+    {
      "title": "동절기 휴장일 안내",
      "date": "2026-11-24",
      "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5293"
     },
     {
-     "title": "동절기 클럽하우스 식음시설 통합 운영 안내",
-     "date": "2026-11-27",
-     "url": "https://sillacc.co.kr/board/boardList?boardCode=NOTICE"
-    },
-    {
      "title": "12월 그린피 안내",
-     "date": "2026-11-23",
-     "url": "https://sillacc.co.kr/board/boardDetail?boardCode=EVENT&boardPostSeq=5274"
+     "date": "2026-11-09",
+     "url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5270"
     }
    ],
    "tags": {}
@@ -918,10 +933,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01",
-  "recent_notice_text": "예약 공정성을 위해 매크로 프로그램 사용을 금지하는 공지를 올렸어요\n• 동절기 휴장일과 12월 그린피도 함께 안내했어요",
+  "collected_at": "2026-12-02T05:20:00+09:00",
+  "recent_notice_text": "동절기 휴장일과 노캐디 셀프 선택제를 새로 알렸어요\n• 12월 28일·1월 25일·2월 22일은 휴장하고, 12월 14일~2월 12일 주중은 노캐디로 라운드할 수 있어요",
   "course_notes": "경북 경주시에 있는 회원제 36홀 골프장이에요. 경부고속도로 경주IC에서 보문단지로 들어가면 돼요.",
-  "alert": null,
+  "alert": {
+   "type": "winter_notice",
+   "level": "info",
+   "summary": "동절기 휴장일은 12월 28일, 2027년 1월 25일, 2월 22일이에요",
+   "detail": "동절기(12월·1월·2월) 마지막 월요일에 휴장해요. 12월 14일~2027년 2월 12일 주중에는 노캐디 셀프 라운드를 선택할 수 있고, 이 기간 2층 레스토랑만 운영해요.",
+   "period": {
+    "from": "2026-12-28",
+    "to": "2027-02-22"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://sillacc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=5293"
+  },
   "unconfirmed": [],
   "sources": [
    "https://greenfeeguide.co.kr/course/gc-0324/"
@@ -1066,6 +1093,13 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    },
+    "weekday_text": "KRW 160,000 (December first/second round 08:06–13:42, non-member 18 holes)",
+    "weekend_text": "KRW 190,000 (December first/second round, Sat/Sun/holidays, non-member 18 holes)",
+    "basis": "• Per person, 18 holes, non-member (official December green fee notice, 9 November 2026)\n• 06:00–06:56: Mon/Tue 100,000 · Wed–Fri 120,000 · Sat/Sun/holidays 140,000\n• First round 07:03–07:59: Mon/Tue 120,000 · Wed–Fri 140,000 · Sat/Sun/holidays 170,000\n• First and second rounds 08:06–13:42: Mon–Fri 160,000 · Sat/Sun/holidays 190,000\n• Designated members pay 70,000 on weekdays and 110,000 at weekends and on holidays",
+    "note": "• Prices for 1–31 December 2026\n• The cart fee is 80,000 per team, and 120,000 per team when you choose no caddie\n• The course is closed for winter on 28 December, 25 January 2027 and 22 February 2027",
+    "cart": {
+     "text": "KRW 80,000 per team (18 holes); KRW 120,000 per team with no caddie"
     }
    },
    "cancel": {
@@ -1080,7 +1114,7 @@
    },
    "ops": {
     "nocaddie": {
-     "value": "Can be chosen"
+     "value": "A no-caddie self round can be chosen on winter weekdays (14 December 2026 – 12 February 2027, excluding weekends and holidays; ask the reservations desk after booking)"
     },
     "two_player": {
      "value": "Not possible (teams of three to four as a rule)"
@@ -1115,7 +1149,7 @@
      "value": "Driving range"
     },
     "food": {
-     "value": "Restaurant on site"
+     "value": "In winter (14 December 2026 – 12 February 2027) only the second-floor restaurant opens and the first-floor start house pauses"
     },
     "snack_bar": {
      "value": "Course-side snack bar on site"
@@ -1124,7 +1158,7 @@
      "value": "Available"
     },
     "closed_days": {
-     "value": "Last Monday of each month"
+     "value": "Winter closure on 28 December 2026, 25 January 2027 and 22 February 2027"
     },
     "proshop": {
      "value": "Pro shop on site"
@@ -1168,21 +1202,28 @@
     "notices": {
      "items": [
       {
-       "title": "Notice banning macro programs to keep shareholder-member bookings fair"
+       "title": "Notice banning macro programs to keep shareholder bookings fair"
       },
       {
-       "title": "Winter closing day notice"
+       "title": "Winter (low season) optional no-caddie self round"
       },
       {
-       "title": "Winter clubhouse food and beverage consolidated operation notice"
+       "title": "Winter clubhouse dining consolidation notice"
+      },
+      {
+       "title": "Winter closure dates notice"
       },
       {
        "title": "December green fee notice"
       }
      ]
     },
-    "recent_notice_text": "A notice banning macro programs for fair booking was posted\n• Winter closure dates and December green fees were also announced",
-    "course_notes": "A 36-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Dong-Yeoju IC, about 4.2 km away."
+    "recent_notice_text": "The club posted winter closure dates and an optional no-caddie self round\n• Closed 28 December, 25 January and 22 February; no-caddie rounds available on weekdays from 14 December to 12 February",
+    "course_notes": "A 36-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Dong-Yeoju IC, about 4.2 km away.",
+    "alert": {
+     "summary": "Winter closure dates are 28 December, 25 January 2027 and 22 February 2027",
+     "detail": "The course closes on the last Monday of each winter month. From 14 December 2026 to 12 February 2027 a no-caddie self round can be chosen on weekdays, and only the second-floor restaurant operates."
+    }
    }
   },
   "jp": {
@@ -1302,6 +1343,13 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    },
+    "weekday_text": "160,000ウォン（12月1・2部 08:06〜13:42、非会員18ホール）",
+    "weekend_text": "190,000ウォン（12月1・2部、土日・祝日、非会員18ホール）",
+    "basis": "• 1人・18ホール非会員（2026年12月グリーンフィー案内、2026年11月9日）\n• 06時台（06:00〜06:56）：月火100,000・水〜金120,000・土日祝140,000ウォン\n• 1部（07:03〜07:59）：月火120,000・水〜金140,000・土日祝170,000ウォン\n• 1・2部（08:06〜13:42）：月〜金160,000・土日祝190,000ウォン\n• 指定会員は平日70,000、土日祝110,000ウォンです",
+    "note": "• 2026年12月1日〜31日の料金です\n• カート代は1組80,000ウォン、ノーキャディ選択時は1組120,000ウォンです\n• 冬季（12月28日、2027年1月25日、2月22日）は休場します",
+    "cart": {
+     "text": "1組80,000ウォン（18ホール）、ノーキャディ選択時は1組120,000ウォン"
     }
    },
    "cancel": {
@@ -1316,7 +1364,7 @@
    },
    "ops": {
     "nocaddie": {
-     "value": "選択可能"
+     "value": "冬季の平日はノーキャディセルフラウンドを選択できます（2026年12月14日〜2027年2月12日、土日祝を除く、予約確定後に予約室へ依頼）"
     },
     "two_player": {
      "value": "不可（3〜4名の構成が原則）"
@@ -1351,7 +1399,7 @@
      "value": "ドライビングレンジ"
     },
     "food": {
-     "value": "レストランを運営"
+     "value": "冬季（2026年12月14日〜2027年2月12日）は2階レストランのみ営業し、1階スタートハウスは休止します"
     },
     "snack_bar": {
      "value": "コース内の売店（スナックバー）を運営"
@@ -1360,7 +1408,7 @@
      "value": "あり"
     },
     "closed_days": {
-     "value": "毎月最終月曜日"
+     "value": "冬季休場：2026年12月28日、2027年1月25日、2027年2月22日"
     },
     "proshop": {
      "value": "プロショップを運営しています"
@@ -1404,21 +1452,28 @@
     "notices": {
      "items": [
       {
-       "title": "株主会員予約の公平性確保のためのマクロプログラム使用禁止のお知らせ"
+       "title": "株主会員予約の公正性のためのマクロプログラム使用禁止のお知らせ"
       },
       {
-       "title": "冬季休場日のご案内"
+       "title": "冬季（閑散期）ノーキャディセルフ選択制のご案内"
       },
       {
        "title": "冬季クラブハウス飲食施設統合運営のご案内"
       },
       {
-       "title": "12月のグリーンフィー案内"
+       "title": "冬季休場日のお知らせ"
+      },
+      {
+       "title": "12月グリーンフィーのお知らせ"
       }
      ]
     },
-    "recent_notice_text": "予約の公平性のためマクロプログラムの使用を禁止するお知らせを掲載しました（2026-11-30）\n• 冬季休場日と12月のグリーンフィーも案内しています",
-    "course_notes": "慶北慶州市にあるメンバー制36ホールのゴルフ場です。最寄りICは東驪州ICで距離は約4.2kmです。"
+    "recent_notice_text": "冬季休場日とノーキャディセルフ選択制を新たに案内しました\n• 12月28日・1月25日・2月22日は休場、12月14日〜2月12日の平日はノーキャディでラウンドできます",
+    "course_notes": "慶北慶州市にあるメンバー制36ホールのゴルフ場です。最寄りICは東驪州ICで距離は約4.2kmです。",
+    "alert": {
+     "summary": "冬季休場日は12月28日、2027年1月25日、2月22日です",
+     "detail": "冬季（12月・1月・2月）の最後の月曜日に休場します。2026年12月14日〜2027年2月12日の平日はノーキャディセルフラウンドを選択でき、この期間は2階レストランのみ営業します。"
+    }
    }
   }
  }

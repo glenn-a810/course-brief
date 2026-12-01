@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0141",
@@ -498,28 +499,33 @@
   "weekend_text": null,
   "basis": null,
   "tax_included": null,
-  "cart": null,
+  "cart": {
+   "value": 120000,
+   "source": "예약 채널 공개 정보",
+   "url": "https://www.kakao.golf/golf/25",
+   "note": "팀당"
+  },
   "caddie": {
-   "value": null,
+   "value": 160000,
    "none": false,
    "evidence": "고객 편의를 위해 그린피, 식음료, 캐디피 등 모든 비용은 퇴장 시 한 번에 결제하는 후불제로 운영됩니다.",
-   "source": "공식",
-   "url": "https://www.clublonge.com/Club/namyangju/ClubHouse"
+   "source": "예약 채널 공개 정보",
+   "url": "https://www.kakao.golf/golf/25"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
-   "weekday_min": 90000,
+   "weekday_min": 80000,
    "weekend_min": 150000,
    "part1": "3.5만 ~ 30만",
    "part2": "3.5만 ~ 41만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%96%91%ED%8F%89TPCcc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
   },
   "official_green_evidence": [
    "FRONT 품위 있는 고객서비스 프론트는 고객내장시 체크인, 체크아웃 뿐만 아니라 클럽 이용시 각종 문의사항을 안내하는 역할을 담당하고 있습니다.품위있는 고객서비스를 위하여 그린피, 식음료등 모든 요금은 후불제로 운영하고 있습니다.도우미 피도 고객의 편의를 도모코자 현장에서 지불하지 않고 프론트에서 나가실때 정산하도록 운영하고 있습니다.",
@@ -845,6 +851,11 @@
    "url": "https://www.clublonge.com/Board?categoryCode=notice&unit=120",
    "items": [
     {
+     "title": "양평TPC 동계기간 운영 안내",
+     "date": "2026-11-30",
+     "url": "https://www.clublonge.com/Board/Details?id=165&categoryCode=notice&pageNumber=1"
+    },
+    {
      "title": "[양평TPC] 양평 TPC 연예인 자선 골프대회 영상",
      "date": "2026-10-06",
      "url": "https://www.clublonge.com/Board?categoryCode=notice&unit=100"
@@ -874,9 +885,9 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
-  "recent_notice_text": "연예인 자선 골프대회 영상과 보도자료를 게시했어요",
-  "course_notes": null,
+  "collected_at": "2026-12-02T05:40:00+09:00",
+  "recent_notice_text": "동계기간 운영 안내를 게시했어요 — 12월 1일부터 2월 28일까지 OB·해저드 구역을 해저드로 통합 운영해요",
+  "course_notes": "동계기간(12월 1일~2월 28일)에는 전 홀의 OB·해저드 말뚝 구역을 해저드 구역으로 통합해 운영해요.",
   "alert": null,
   "unconfirmed": [
    "카트비 미확인",
@@ -914,10 +925,10 @@
  "coverage": {
   "basic": 1.0,
   "course": 1.0,
-  "fee": 0.0,
+  "fee": 0.5,
   "ops": 0.36,
   "facility": 0.5,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -1023,6 +1034,9 @@
     "notices": {
      "items": [
       {
+       "title": "Yangpyeong TPC winter season operating notice"
+      },
+      {
        "title": "[Yangpyeong TPC] Video of the Yangpyeong TPC celebrity charity golf tournament"
       },
       {
@@ -1030,7 +1044,8 @@
       }
      ]
     },
-    "recent_notice_text": "A celebrity charity golf event video and a press release are posted."
+    "recent_notice_text": "A winter operating notice is posted — from 1 December to 28 February, out-of-bounds and hazard-stake areas are played as hazards",
+    "course_notes": "During the winter season (1 December – 28 February) all out-of-bounds and hazard-stake areas across the course are played as hazard areas."
    },
    "rental": {
     "nearby_delivery": {
@@ -1223,6 +1238,9 @@
     "notices": {
      "items": [
       {
+       "title": "楊平TPC 冬季期間の運営案内"
+      },
+      {
        "title": "[ヤンピョンTPC] ヤンピョンTPC 芸能人チャリティゴルフ大会の映像"
       },
       {
@@ -1230,7 +1248,8 @@
       }
      ]
     },
-    "recent_notice_text": "芸能人チャリティゴルフ大会の映像とプレスリリースを掲載しました。"
+    "recent_notice_text": "冬季期間の運営案内を掲載しました — 12月1日から2月28日まで、OB・ハザード杭の区域をハザードとして統合運営します",
+    "course_notes": "冬季期間（12月1日～2月28日）は、全ホールのOB・ハザード杭の区域をハザード区域として統合して運営します。"
    },
    "rental": {
     "nearby_delivery": {

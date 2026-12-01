@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0348",
@@ -133,23 +134,23 @@
  },
  "fee": {
   "weekday": 125000,
-  "weekend": 150000,
+  "weekend": 155000,
   "weekday_text": "125,000원 (12월 주중 1·2부, 비회원 18홀)",
-  "weekend_text": "150,000원 (12월 토·일·공휴일)",
-  "basis": "1인·18홀 비회원, 'GEOJE VIEW CC 12월 운영시간 및 이용요금 안내'(2026-11-12 공식 공지) 기준. 요금은 매월 공지로 게시하며 12/25(성탄절)은 공휴일 요금",
+  "weekend_text": "155,000원 (12월 토·일·공휴일, 비회원 18홀)",
+  "basis": "• 1인·18홀 비회원 기준이에요(2026년 12월 운영시간 및 이용요금 안내, 2026-11-12)\n• 1부 06:30~08:57 · 2부 11:30~14:04 · 3부 17:20~19:33\n• 주중 125,000원 · 토·일·공휴일 155,000원\n• 12월 25일(성탄절)은 공휴일 요금을 적용해요",
   "tax_included": null,
   "cart": {
    "value": 100000,
-   "text": "100,000원/팀"
+   "text": "100,000원/대"
   },
   "caddie": {
    "value": 150000,
-   "text": "150,000원/팀(5인은 카트 150,000원·캐디 200,000원)",
+   "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "source_url": "https://www.geojeview.co.kr/customer/notice/17326",
-  "note": null,
+  "note": "• 카트비 100,000원(대당), 캐디피 150,000원(팀)은 따로예요\n• 월·화·여성 우대 그린피는 1만원 할인돼요(1·2부 한정, 3부 제외)\n• 주중 2~3인은 3인 그린피+대당 카트비, 주말(금~일) 2~3인은 4인 그린피+대당 카트비예요\n• 3부는 5팀 미만이면 운영하지 않아요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -157,7 +158,7 @@
     "checked_at": "2026-11-12(12월 요금 공지)"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 45000,
    "weekend_min": 45000,
@@ -306,8 +307,12 @@
    "evidence": []
   },
   "food": {
-   "value": "레스토랑(공식 홈페이지 시설·메뉴 안내)",
-   "evidence": []
+   "value": "3부 스타트하우스는 2026 시즌 영업을 종료했어요",
+   "evidence": [
+    "3부 스타트하우스 영업 종료 안내(2026-11-24)"
+   ],
+   "source_url": "https://www.geojeview.co.kr/customer/notice/17329",
+   "checked_at": "2026-12-02"
   },
   "snack_bar": {
    "value": null,
@@ -421,16 +426,11 @@
      "title": "12월 운영시간 및 이용요금 안내",
      "date": "2026-11-12",
      "url": "https://www.geojeview.co.kr/customer/notice/17326"
-    },
-    {
-     "title": "12월 3부(야간) 그린피 안내",
-     "date": "2026-11-12",
-     "url": "https://www.geojeview.co.kr/customer/notice"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 클럽 행사 안내\n• 3부 스타트하우스 영업 종료 안내\n• 12월 운영시간 및 이용요금 안내\n• 12월 3부(야간) 그린피 안내",
+  "recent_notice_text": "12월 운영시간과 요금을 알렸어요\n• 주중 125,000원·주말 155,000원이고 3부 스타트하우스는 영업을 종료했어요",
   "course_notes": "평탄한 지형으로 걷기 골프에 적합하다는 평가. 해송을 홀마다 배치하고 편백나무 숲을 살린 18홀, 초급~상급자를 고려한 코스 레이팅",
   "review": {
    "score_5": 3.7,
@@ -441,7 +441,19 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_notice",
+   "level": "info",
+   "summary": "12월 주말 그린피는 155,000원이고 3부는 5팀 미만이면 운영하지 않아요",
+   "detail": "12월 운영시간은 1부 06:30~08:57, 2부 11:30~14:04, 3부 17:20~19:33이에요. 3부는 예약이 5팀 미만이면 쉬고, 3부 스타트하우스는 2026 시즌 영업을 마쳤어요.",
+   "period": {
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://www.geojeview.co.kr/customer/notice/17326"
+  },
   "unconfirmed": [
    "잔디(티)",
    "잔디(페어웨이)",
@@ -476,7 +488,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -527,18 +539,21 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 125,000 (December weekday rounds 1 and 2, non-member 18 holes)",
-    "weekend_text": "KRW 150,000 (December Sat, Sun and public holidays)",
-    "basis": "Per person, 18 holes, non-member, per 'GEOJE VIEW CC December opening hours and fees' (official notice of 2026-11-12). Rates are posted monthly, and 25 December (Christmas) is charged at the public holiday rate",
+    "weekday_text": "KRW 125,000 (December weekday first/second round, non-member 18 holes)",
+    "weekend_text": "KRW 155,000 (December Sat/Sun/holidays, non-member 18 holes)",
+    "basis": "• Per person, 18 holes, non-member (official December hours and fees notice, 12 November 2026)\n• First round 06:30–08:57 · second round 11:30–14:04 · third round 17:20–19:33\n• Weekdays KRW 125,000 · Sat/Sun/holidays KRW 155,000\n• Holiday rates apply on 25 December",
     "cart": {
-     "text": "KRW 100,000 per team"
+     "text": "KRW 100,000 per cart"
     },
     "caddie": {
-     "text": "KRW 150,000 per team (five players: cart KRW 150,000 and caddie KRW 200,000)"
+     "text": "KRW 150,000 per team"
     },
     "market": {
      "source": "Inwon + Teepick cross-check"
-    }
+    },
+    "weekday": 125000,
+    "weekend": 155000,
+    "note": "• Cart fee KRW 100,000 per cart and caddie fee KRW 150,000 per team are separate\n• Women's discount of KRW 10,000 on Mondays and Tuesdays (first and second rounds only, not the third)\n• Weekday rounds for two or three players are charged three green fees plus one cart; weekend (Fri–Sun) rounds for two or three are charged four green fees plus one cart\n• The third round does not run with fewer than five teams"
    },
    "cancel": {
     "cancel_policy": "• Five-player rounds: cancellable up to 7 days before\n• Rain: a little rain or a forecast alone does not allow cancellation\n• The team may cancel 1–2 hours before play at its discretion (events and discount tees are refunded at the regular rate)\n• If play stops for snow, heavy rain (over 30 minutes or over 10 mm), fog or other natural causes, settlement is by hole",
@@ -583,7 +598,7 @@
    },
    "facilities": {
     "food": {
-     "value": "Restaurant (facilities and menu listed on the official website)"
+     "value": "The third-round start house has finished for the 2026 season"
     },
     "locker_sauna": {
      "value": "Locker and shower room"
@@ -637,18 +652,19 @@
        "title": "December club events"
       },
       {
-       "title": "Third-round start house closing notice"
+       "title": "Third-round start house closure"
       },
       {
-       "title": "December opening hours and rates"
-      },
-      {
-       "title": "December third-round (night) green fees"
+       "title": "December hours and fees"
       }
      ]
     },
-    "recent_notice_text": "December hours, rates and club events",
-    "course_notes": "Rated as suitable for walking golf because of the flat terrain. 18 holes with pines on every hole and a preserved cypress forest, with course ratings that consider beginners to advanced players"
+    "recent_notice_text": "December hours and fees were posted\n• Weekdays KRW 125,000 and weekends KRW 155,000, with the third-round start house now closed",
+    "course_notes": "Rated as suitable for walking golf because of the flat terrain. 18 holes with pines on every hole and a preserved cypress forest, with course ratings that consider beginners to advanced players",
+    "alert": {
+     "summary": "December weekend green fee is KRW 155,000, and the third round does not run with fewer than five teams",
+     "detail": "December rounds start at 06:30–08:57, 11:30–14:04 and 17:20–19:33. The third round is cancelled below five teams, and the third-round start house has closed for the 2026 season."
+    }
    }
   },
   "jp": {
@@ -678,18 +694,21 @@
     }
    },
    "fee": {
-    "weekday_text": "125,000ウォン（12月平日1・2部、ビジター18ホール）",
-    "weekend_text": "150,000ウォン（12月の土・日・祝日）",
-    "basis": "1人・18ホールのビジター、「GEOJE VIEW CC 12月の営業時間および利用料金のご案内」（2026-11-12公式告知）基準。料金は毎月の告知で掲載し、12/25（クリスマス）は祝日料金",
+    "weekday_text": "125,000ウォン（12月平日1・2部、非会員18ホール）",
+    "weekend_text": "155,000ウォン（12月 土日祝、非会員18ホール）",
+    "basis": "• 1人・18ホール非会員（2026年12月運営時間・利用料金案内、2026年11月12日）\n• 1部06:30〜08:57・2部11:30〜14:04・3部17:20〜19:33\n• 平日125,000ウォン・土日祝155,000ウォン\n• 12月25日は祝日料金です",
     "cart": {
-     "text": "100,000ウォン／組"
+     "text": "1台100,000ウォン"
     },
     "caddie": {
-     "text": "150,000ウォン／組（5名はカート150,000ウォン・キャディ200,000ウォン）"
+     "text": "1組150,000ウォン"
     },
     "market": {
      "source": "インワン＋ティーピック照合"
-    }
+    },
+    "weekday": 125000,
+    "weekend": 155000,
+    "note": "• カート代100,000ウォン（1台）とキャディフィ150,000ウォン（1組）は別です\n• 月・火・女性割引は1万ウォン（1・2部限定、3部除く）\n• 平日2〜3人は3人分のグリーンフィー＋カート1台、週末（金〜日）2〜3人は4人分のグリーンフィー＋カート1台です\n• 3部は5組未満では運営しません"
    },
    "cancel": {
     "cancel_policy": "• 5人プレー：7日前までキャンセルできます\n• 雨天：少量の雨や予報だけではキャンセルできません\n• プレー1〜2時間前に組の判断でキャンセル可能（イベント・割引ティーは正規料金基準で返金）\n• 降雪・豪雨（30分以上・10mm以上）・霧など天災で中断した場合はホール別に精算",
@@ -734,7 +753,7 @@
    },
    "facilities": {
     "food": {
-     "value": "レストラン（公式ホームページに施設・メニュー案内）"
+     "value": "3部スタートハウスは2026シーズンの営業を終了しました"
     },
     "locker_sauna": {
      "value": "ロッカー・シャワー室"
@@ -785,21 +804,22 @@
     "notices": {
      "items": [
       {
-       "title": "12月クラブイベント案内"
+       "title": "12月クラブイベントのご案内"
       },
       {
        "title": "3部スタートハウス営業終了のお知らせ"
       },
       {
-       "title": "12月の営業時間・利用料金案内"
-      },
-      {
-       "title": "12月3部（夜間）グリーンフィー案内"
+       "title": "12月運営時間・利用料金のご案内"
       }
      ]
     },
-    "recent_notice_text": "12月の営業時間・料金・クラブイベント",
-    "course_notes": "平坦な地形でウォーキングゴルフに適しているという評価です。ホールごとに松を配置し桧の森を生かした18ホールで、初級者から上級者まで考慮したコースレーティングです"
+    "recent_notice_text": "12月の運営時間と料金を案内しました\n• 平日125,000ウォン・週末155,000ウォンで、3部スタートハウスは営業終了しました",
+    "course_notes": "平坦な地形でウォーキングゴルフに適しているという評価です。ホールごとに松を配置し桧の森を生かした18ホールで、初級者から上級者まで考慮したコースレーティングです",
+    "alert": {
+     "summary": "12月の週末グリーンフィーは155,000ウォン、3部は5組未満では運営しません",
+     "detail": "12月のスタートは06:30〜08:57、11:30〜14:04、17:20〜19:33です。3部は5組未満で休止となり、3部スタートハウスは2026シーズンの営業を終えました。"
+    }
    }
   }
  }

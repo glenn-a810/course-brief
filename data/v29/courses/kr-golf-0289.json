@@ -132,7 +132,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -143,7 +143,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0289",
@@ -471,9 +472,13 @@
    "evidence": []
   },
   "closed_days": {
-   "value": null,
+   "value": "동계 휴장 2026-12-21~2027-02-19 (기간 중 라운드할 수 없어요)",
    "third_party": null,
-   "evidence": []
+   "evidence": [
+    "우정힐스 동계 휴장 안내(2026-12-01 공지) — 휴장 기간 2026.12.21(월)~2027.2.19(금)"
+   ],
+   "source_url": "https://whcc.kolon.co.kr/pagesite/information/notice.asp",
+   "checked_at": "2026-12-02"
   },
   "shuttle": {
    "value": null,
@@ -560,11 +565,21 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://whcc.kolon.co.kr/pagesite/information/notice.asp",
+   "items": [
+    {
+     "title": "우정힐스 동계 휴장 안내",
+     "date": "2026-12-01",
+     "url": "https://whcc.kolon.co.kr/pagesite/information/notice.asp"
+    },
+    {
+     "title": "드라이빙 레인지 이용 안내",
+     "date": "2026-11-17",
+     "url": "https://whcc.kolon.co.kr/pagesite/information/notice.asp"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
   "course_notes": "천안 목천읍의 18홀 회원제예요. 1993-05-09에 개장했고 페리 다이(Perry O. Dye)가 설계했어요. 카트는 페어웨이에 들어갈 수 없어요.",
   "review": {
    "score_5": 4.6,
@@ -575,7 +590,19 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "summary": "2026년 12월 21일부터 2027년 2월 19일까지 동계 휴장해요",
+   "detail": "휴장 기간에는 라운드할 수 없어요. 2027년 2월·3월 예약은 2027년 1월 18일(월)에 함께 열어요. 기후에 따라 일정이 바뀔 수 있어요.",
+   "period": {
+    "from": "2026-12-21",
+    "to": "2027-02-19"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-02",
+   "source_url": "https://whcc.kolon.co.kr/pagesite/information/notice.asp"
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -611,7 +638,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01"
+  "collected_at": "2026-12-02T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -630,8 +657,8 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.29,
-  "facility": 0.3,
-  "briefing": 0.5,
+  "facility": 0.4,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -722,6 +749,9 @@
     },
     "locker_sauna": {
      "value": "Sauna available"
+    },
+    "closed_days": {
+     "value": "Winter closure 21 Dec 2026 – 19 Feb 2027 (no rounds during the closure)"
     }
    },
    "rental": {
@@ -757,7 +787,21 @@
     }
    },
    "briefing": {
-    "course_notes": "18 members-only holes in Mokcheon-eup, Cheonan. Opened on 1993-05-09 and designed by Perry O. Dye. Carts cannot enter the fairway."
+    "course_notes": "18 members-only holes in Mokcheon-eup, Cheonan. Opened on 1993-05-09 and designed by Perry O. Dye. Carts cannot enter the fairway.",
+    "notices": {
+     "items": [
+      {
+       "title": "Woojeong Hills winter closure notice"
+      },
+      {
+       "title": "Driving range use notice"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "Closed for winter from 21 December 2026 to 19 February 2027",
+     "detail": "No rounds are available during the closure. February and March 2027 bookings open together on Monday 18 January 2027. The schedule may change with the weather."
+    }
    }
   },
   "jp": {
@@ -847,6 +891,9 @@
     },
     "locker_sauna": {
      "value": "サウナを運営しています"
+    },
+    "closed_days": {
+     "value": "冬季休場 2026年12月21日〜2027年2月19日（期間中はラウンドできません）"
     }
    },
    "rental": {
@@ -882,7 +929,21 @@
     }
    },
    "briefing": {
-    "course_notes": "天安・木川邑の18ホールメンバー制です。1993-05-09に開場し、ペリー・ダイ（Perry O. Dye）が設計しました。カートはフェアウェイに入れません。"
+    "course_notes": "天安・木川邑の18ホールメンバー制です。1993-05-09に開場し、ペリー・ダイ（Perry O. Dye）が設計しました。カートはフェアウェイに入れません。",
+    "notices": {
+     "items": [
+      {
+       "title": "ウジョンヒルズ冬季休場のお知らせ"
+      },
+      {
+       "title": "ドライビングレンジ利用のご案内"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "2026年12月21日から2027年2月19日まで冬季休場です",
+     "detail": "休場期間中はラウンドできません。2027年2月・3月の予約は2027年1月18日（月）に一斉に受付します。天候により日程が変わる場合があります。"
+    }
    }
   }
  }

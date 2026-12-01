@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -55,7 +55,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0081",
@@ -155,17 +156,17 @@
  "fee": {
   "weekday": 80000,
   "weekend": 100000,
-  "weekday_text": "80,000원",
-  "weekend_text": "100,000원",
-  "basis": "공식 홈페이지 요금안내(11월 적용)",
+  "weekday_text": "50,000원~80,000원",
+  "weekend_text": "70,000원~110,000원",
+  "basis": "공식 12월 그린피(2026.12.1~31)",
   "tax_included": null,
   "cart": {
    "text": null
   },
   "caddie": null,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_url": "https://www.goldgreen.co.kr/swp/charge",
-  "note": "18홀 1인 기준이에요. 주중 1부·2부 80,000원, 3부 60,000원이고 주말은 1부 100,000원, 2부 110,000원, 3부 90,000원이에요. 9홀은 평일 40,000원, 주말 50,000원이에요. 12월 요금표는 아직 게시되지 않아 11월 30일까지 적용된 요금이고, 12월 요금은 예약 페이지에서 확인해 주세요. 카트비는 1인 20,000원, 캐디피는 팀당 140,000원이에요.",
+  "note": "12월 18홀 그린피는 주중 1부·2부 80,000원, 3부 60,000원이고 주말은 1부 100,000원, 2부 110,000원, 3부 90,000원이에요. 06:00~07:00 주중 50,000원, 07:07~08:14 60,000원, 3부 50,000원짜리 할인 티도 있어요. 9홀은 주중 40,000원, 주말 50,000원이고, 카트비는 1인 20,000원(9홀 10,000원), 캐디피는 140,000원(9홀 70,000원)이에요. 3부는 5팀 이하이면 취소될 수 있고 샤워만 돼요.",
   "sources": [
    {
     "source": "공식 홈페이지",
@@ -183,7 +184,7 @@
     "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -196,7 +197,14 @@
   },
   "official_green_evidence": [
    "11월 요금안내: 18홀 주중 1·2부 80,000·3부 60,000, 주말 1부 100,000·2부 110,000·3부 90,000"
-  ]
+  ],
+  "official_green": {
+   "value": 80000,
+   "raw": "80,000원",
+   "label": "12월 주중 1부·2부(18홀)",
+   "url": "https://www.goldgreen.co.kr/swp/charge",
+   "source": "공식 12월 그린피"
+  }
  },
  "cancel": {
   "cancel_policy": "3일 전 18:00까지 위약 없이 취소할 수 있어요",
@@ -506,7 +514,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01T05:20:00+09:00"
+  "collected_at": "2026-12-02T05:26:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -558,14 +566,17 @@
     "night_light": "Night rounds offered (LED lighting, 2026)"
    },
    "fee": {
-    "note": "Rates are per person for 18 holes. Weekdays are KRW 80,000 for the first and second rounds and 60,000 for the third; weekends are 100,000, 110,000 and 90,000. Nine holes cost 40,000 on weekdays and 50,000 at weekends. The December table has not been posted yet, so these are the rates through November 30 — check the booking page for December. Cart fee is 20,000 per person and the caddie fee 140,000 per team.",
-    "basis": "Official price list (November rates)",
+    "note": "December 18-hole green fees are KRW 80,000 for the weekday first and second rounds and KRW 60,000 for the third, and KRW 100,000, KRW 110,000 and KRW 90,000 for the weekend first, second and third rounds. Discounted weekday tees run KRW 50,000 from 06:00 to 07:00, KRW 60,000 from 07:07 to 08:14 and KRW 50,000 for the third round. Nine holes cost KRW 40,000 on weekdays and KRW 50,000 at weekends, the cart fee is KRW 20,000 per player (KRW 10,000 for nine holes) and the caddie fee is KRW 140,000 (KRW 70,000 for nine holes). The third round may be cancelled when five teams or fewer are booked, and only showers are available.",
+    "basis": "Official December green fees (1–31 December 2026)",
     "market": {
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
     },
-    "weekday_text": "KRW 80,000",
-    "weekend_text": "KRW 100,000"
+    "weekday_text": "KRW 50,000–80,000",
+    "weekend_text": "KRW 70,000–110,000",
+    "official_green": {
+     "label": "December weekday first and second rounds (18 holes)"
+    }
    },
    "cancel": {
     "open_cycle": "Opens at 09:00 14 days before the play date (internet and phone, first come, first served)",
@@ -700,14 +711,17 @@
     "night_light": "ナイターラウンド運営（LED照明、2026）"
    },
    "fee": {
-    "note": "18ホール1名料金です。平日は1部・2部80,000ウォン、3部60,000ウォン、週末は1部100,000ウォン、2部110,000ウォン、3部90,000ウォンです。9ホールは平日40,000ウォン、週末50,000ウォンです。12月の料金表はまだ掲載されていないため11月30日までの料金で、12月分は予約ページでご確認ください。カート代は1名20,000ウォン、キャディフィは1チーム140,000ウォンです。",
-    "basis": "公式サイト料金案内（11月適用）",
+    "note": "12月の18ホールグリーンフィーは平日1部・2部80,000ウォン、3部60,000ウォン、週末は1部100,000ウォン、2部110,000ウォン、3部90,000ウォンです。06:00〜07:00は平日50,000ウォン、07:07〜08:14は60,000ウォン、3部は50,000ウォンの割引ティーもあります。9ホールは平日40,000ウォン、週末50,000ウォンで、カート代は1名20,000ウォン（9ホール10,000ウォン）、キャディフィは140,000ウォン（9ホール70,000ウォン）です。3部は5組以下の場合キャンセルされることがあり、シャワーのみ利用できます。",
+    "basis": "公式12月グリーンフィー（2026.12.1〜31）",
     "market": {
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
     },
-    "weekday_text": "80,000ウォン",
-    "weekend_text": "100,000ウォン"
+    "weekday_text": "50,000〜80,000ウォン",
+    "weekend_text": "70,000〜110,000ウォン",
+    "official_green": {
+     "label": "12月平日1部・2部（18ホール）"
+    }
    },
    "cancel": {
     "open_cycle": "利用日の14日前09:00にオープン（インターネット・電話、先着順）",

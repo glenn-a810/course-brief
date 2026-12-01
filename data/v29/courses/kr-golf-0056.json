@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-02T05:44:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
  },
  "master": {
   "course_id": "kr-golf-0056",
@@ -129,11 +130,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 190000,
+  "weekday": 150000,
   "weekend": 230000,
-  "weekday_text": "175,000~190,000원 (비회원 18홀, 월~금)",
-  "weekend_text": "230,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원, 시간대·시즌별 최저~최고(2026-10-21 공식 요금표)",
+  "weekday_text": "150,000원~190,000원",
+  "weekend_text": "230,000원",
+  "basis": "공식 12월 그린피 공지",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -144,17 +145,22 @@
    "none": false,
    "text": "공식 요금표에 없어요(공개 정보 사이트 기준 140,000원)"
   },
-  "as_of": "2026-12-01",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0159/",
-  "note": null,
+  "as_of": "2026-12-02",
+  "source_url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4924&cfgid=notice",
+  "note": "12월 평일 그린피는 첫 티업~06:59 150,000원, 07:00~07:59 160,000원, 08:00~막틴 170,000원, 2부 190,000원이고 주말·공휴일은 1부·2부 모두 230,000원이에요. 카트비는 따로 받아요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0159/",
     "checked_at": "2026-10-21"
+   },
+   {
+    "source": "공식 공지 '12월 그린피 안내'",
+    "url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4924&cfgid=notice",
+    "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "market": {
    "weekday_min": 108000,
    "weekend_min": 147000,
@@ -163,7 +169,14 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%B4%EC%9A%B4%EB%8C%80%20CC",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-02"
+  },
+  "official_green": {
+   "value": 150000,
+   "raw": "150,000원",
+   "label": "12월 평일 1부(첫 티업~06:59)",
+   "url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4924&cfgid=notice",
+   "source": "공식 12월 그린피 공지"
   }
  },
  "cancel": {
@@ -473,7 +486,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피와 12월 골프장 운영 안내를 공지했어요(2026-11-25·2026-11-09)\n• 매주 월요일은 샷건 방식으로 운영해요",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피와 12월 골프장 운영 안내를 공지했어요(2026-11-25·2026-11-09)\n• 12월 5일(토)과 12일(토)은 행사로 2부 예약이 어려워요\n• 매주 월요일은 샷건 방식으로 운영해요",
   "course_notes": "2005년 9월에 개장했어요. 세 코스 모두 자연 암반과 지형을 살렸고, 로얄은 원지형 페어웨이·벙커, 실크·골드는 호수와 벙커를 배치했어요",
   "review": {
    "score_5": 3.9,
@@ -520,7 +533,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-01T05:20:00+09:00"
+  "collected_at": "2026-12-02T05:26:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -573,9 +586,9 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 175,000–190,000 (non-member 18 holes, Mon–Fri)",
-    "weekend_text": "KRW 230,000 (Sat, Sun and public holidays)",
-    "basis": "Per player, 18 holes, non-member; lowest to highest by time slot and season (official price list of 2026-10-21)",
+    "weekday_text": "KRW 150,000–190,000",
+    "weekend_text": "KRW 230,000",
+    "basis": "Official December green-fee notice",
     "cart": {
      "text": "KRW 100,000 per team (one cart for four players)"
     },
@@ -585,6 +598,10 @@
     "market": {
      "source": "Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
+    },
+    "note": "December weekday green fees are KRW 150,000 from the first tee time to 06:59, KRW 160,000 from 07:00 to 07:59, KRW 170,000 from 08:00 to the last tee time, and KRW 190,000 for the second round. At weekends and on public holidays both rounds are KRW 230,000. The cart fee is charged separately.",
+    "official_green": {
+     "label": "December weekday first round (first tee time–06:59)"
     }
    },
    "cancel": {
@@ -670,7 +687,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• December green fees and the December course operation notice were posted (2026-11-25 and 2026-11-09)\n• Every Monday runs as a shotgun start (notice of 2026-11-25).",
+    "recent_notice_text": "Recent notices include:\n• December green fees and December course operation were announced (2026-11-25 and 2026-11-09)\n• Second-round bookings are difficult on Saturday 5 and Saturday 12 December because of events\n• The course runs a shotgun start every Monday",
     "course_notes": "Opened in September 2005. All three courses use the natural rock and terrain: Royal has original fairways and bunkers, while Silk and Gold place lakes and bunkers.",
     "notices": {
      "items": [
@@ -737,9 +754,9 @@
     }
    },
    "fee": {
-    "weekday_text": "175,000〜190,000ウォン（非会員18ホール、月〜金）",
-    "weekend_text": "230,000ウォン（土・日・祝日）",
-    "basis": "1名・18ホール非会員、時間帯・シーズン別の最低〜最高（2026-10-21公式料金表）",
+    "weekday_text": "150,000〜190,000ウォン",
+    "weekend_text": "230,000ウォン",
+    "basis": "公式12月グリーンフィー案内",
     "cart": {
      "text": "100,000ウォン/チーム（4名1台）"
     },
@@ -749,6 +766,10 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+    },
+    "note": "12月の平日グリーンフィーは最初のティーオフ〜06:59が150,000ウォン、07:00〜07:59が160,000ウォン、08:00〜最終ティーが170,000ウォン、2部が190,000ウォンです。週末・祝日は1部・2部とも230,000ウォンです。カート代は別です。",
+    "official_green": {
+     "label": "12月平日1部（最初のティーオフ〜06:59）"
     }
    },
    "cancel": {
@@ -834,7 +855,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月のグリーンフィーと12月のゴルフ場運営案内が掲載されました（2026-11-25・2026-11-09）\n• 毎週月曜日はショットガン方式で運営します（2026-11-25のお知らせ）",
+    "recent_notice_text": "最近のお知らせです。\n• 12月のグリーンフィーと12月のゴルフ場運営案内が掲載されました（2026-11-25・2026-11-09）\n• 12月5日（土）と12日（土）はイベントのため2部の予約が難しいです\n• 毎週月曜日はショットガン方式で運営しています",
     "course_notes": "2005年9月に開場しました。3コースとも自然の岩盤と地形を活かし、ロイヤルは原地形のフェアウェイ・バンカー、シルク・ゴールドは湖とバンカーを配置しています",
     "notices": {
      "items": [
