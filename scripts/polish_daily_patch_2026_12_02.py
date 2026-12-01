@@ -56,6 +56,28 @@ NOTICE_I18N: dict[str, dict[str, list[str]]] = {
     },
 }
 
+# 구장별 `rental.nearby_delivery` 복사본에 11-29 값으로 남아 있던 문구 — 오늘 렌탈 확인분과 맞춘다.
+# (더비 픽업 매장 목록, 업체 상태의 확인·활동 날짜, 싸이골프 접속 상태)
+RENTAL_TEXT_FIX: list[tuple[str, str]] = [
+    ("동탄·김포·시흥·용인·이천 24시간 무인픽업 매장 5곳",
+     "동탄·시흥·이천·부산·제주 24시간 무인픽업 매장 5곳"),
+    ("(Dongtan, Gimpo, Siheung, Yongin, Icheon)",
+     "(Dongtan, Siheung, Icheon, Busan, Jeju)"),
+    ("東灘・金浦・始興・龍仁・利川", "東灘・始興・利川・釜山・済州"),
+    ("정상 영업(자사 블로그 최신 게시 2026-04-28)", "정상 영업"),
+    ("Operating normally (latest post on their blog 2026-04-28)", "Operating normally"),
+    ("正常営業（自社ブログの最新投稿 2026-04-28）", "正常営業"),
+    ("웹 정상 접속, 단 카탈로그·공지 갱신이 오래됨(공지 최신 2017년) — 예약 전 유선 확인 필요",
+     "사이트 접속이 되지 않아 전화로 영업 여부와 재고를 확인해야 해요"),
+    ("The site is reachable, but the catalogue and notices are long out of date (latest notice 2017) — confirm by phone before booking",
+     "The site is not reachable — confirm by phone whether they are operating and what they have in stock"),
+    ("サイトには正常に接続できますが、カタログ・お知らせの更新が古い（最新2017年）— 予約前に電話でご確認ください",
+     "サイトに接続できないため、営業状況と在庫は電話でご確認ください"),
+    ("정상 영업(밴드 최근 활동 8시간 전)", "정상 영업"),
+    ("Operating normally (last activity on their Band 8 hours ago)", "Operating normally"),
+    ("正常営業（バンドの最新活動は8時間前）", "正常営業"),
+]
+
 RENTAL_CAUTION = {
     "cygolf": "홈페이지가 오늘도 열리지 않아요. 064-743-4208로 영업 여부와 재고를 확인해야 해요.",
 }
@@ -64,6 +86,24 @@ RENTAL_CAUTION = {
 def scrub(text: str) -> str:
     out = DATE_META.sub("", text)
     return re.sub(r"\s{2,}", " ", out).strip()
+
+
+def fix_rental_copies(obj, notes: list[str], cid: str = "") -> None:
+    """구장별 렌탈 복사본의 낡은 문구를 제자리에서 바꾼다(중첩 구조 전체)."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if isinstance(v, str):
+                out = v
+                for a, b in RENTAL_TEXT_FIX:
+                    out = out.replace(a, b)
+                if out != v:
+                    obj[k] = out
+                    notes.append(f"{cid} rental 문구 갱신({k})")
+            else:
+                fix_rental_copies(v, notes, cid)
+    elif isinstance(obj, list):
+        for v in obj:
+            fix_rental_copies(v, notes, cid)
 
 
 def main() -> int:
@@ -117,6 +157,14 @@ def main() -> int:
                 if notices.get("items") != [{"title": t} for t in titles]:
                     notices["items"] = [{"title": t} for t in titles]
                     notes.append(f"{cid} i18n.{lang}.notices.items 길이 맞춤")
+
+        # 2-d) 구장별 렌탈 복사본의 낡은 문구
+        if isinstance(course.get("rental"), dict):
+            fix_rental_copies(course["rental"], notes, cid)
+        for lang in ("en", "jp"):
+            lr = (i18n.get(lang) or {}).get("rental")
+            if isinstance(lr, dict):
+                fix_rental_copies(lr, notes, cid)
 
         # 3) 노출 문구의 날짜 메타
         for holder in (br, (course.get("facilities") or {})):
