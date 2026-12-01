@@ -105,6 +105,32 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "kr-golf-0516": {"briefing.course_notes": "1987년에 개장한 36홀 회원제 골프장이에요."},
 }
 
+# 렌탈 업체 `status` — 수집·게시 날짜 메타를 자연스러운 문장으로
+RENTAL_STATUS: dict[str, str] = {
+    "gangnamclub": "정상 영업해요. 요금표는 올해 4월에 올라온 내용이라 예약 전에 최신 요금을 전화로 확인하는 편이 좋아요.",
+    "rentzone": "정상 영업해요. 최근에도 이용 후기가 올라왔고, 예약하면 재고와 일정을 확인한 뒤 확정을 알려 줘요.",
+    "jejugolfrental": "공개 밴드는 계속 열려 있어요. 업체가 직접 올린 최근 글은 피팅 정보예요.",
+}
+
+
+def polish_rental(notes: list[str], apply: bool) -> None:
+    path = os.path.join(ROOT, "data", "source", "rental_providers_detail.json")
+    if not os.path.exists(path):
+        return
+    doc = json.load(open(path, encoding="utf-8"))
+    dirty = False
+    for p in doc.get("providers") or []:
+        want = RENTAL_STATUS.get(p.get("id"))
+        if want and p.get("status") != want:
+            p["status"] = want
+            notes.append(f"rental {p['id']}.status 날짜 표기")
+            dirty = True
+    if dirty and apply:
+        with open(path, "w", encoding="utf-8") as fp:
+            json.dump(doc, fp, ensure_ascii=False, indent=1)
+            fp.write("\n")
+
+
 
 def apply_overrides(course: dict, notes: list[str]) -> None:
     for path, value in OVERRIDES.get(course["course_id"], {}).items():
@@ -190,6 +216,7 @@ def main() -> int:
         apply_overrides(course, notes)
 
     print(f"변경 {len(notes)}건")
+    polish_rental(notes, args.apply)
     for n in notes[:40]:
         print(" ", n)
     if len(notes) > 40:
