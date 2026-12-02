@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0181",
@@ -442,7 +443,7 @@
    "url": "https://www.jisanresort.co.kr/w/golf/member/price.asp",
    "note": "1팀당 150,000원(4백 1캐디), 우천 시 80,000원"
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -457,7 +458,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "official_green": {
    "value": 65000,
    "raw": "주중 2인플레이 가능(1인 65,000원/중복불가)",
@@ -864,6 +865,11 @@
    "url": "https://www.jisanresort.co.kr/w/event/notice.asp",
    "items": [
     {
+     "title": "골프장 동계 운영 안내",
+     "date": "2026-10-29",
+     "url": "https://www.jisanresort.co.kr/w/event/board_view.asp?board_sw=notice&seq=563"
+    },
+    {
      "title": "월요영업 및 예약스케줄 안내",
      "date": "2026-11-27",
      "url": "https://www.jisanresort.co.kr/w/event/notice.asp"
@@ -918,10 +924,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:40:00+09:00",
-  "recent_notice_text": "월요일 영업과 예약 스케줄을 11/27에 새로 안내했어요",
+  "collected_at": "2026-12-03T06:20:00+09:00",
+  "recent_notice_text": "골프장 동계 운영 일정을 공지했어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계 휴장이에요 (2026.12.21~2027.02.07)",
+   "detail": "11월 30일부터 휴장 전까지는 1부만 운영하고, 첫 티오프는 오전 9시나 9시 30분에 시작할 예정이에요.\n• 기상 여건에 따라 일정이 바뀔 수 있어요",
+   "period": {
+    "from": "2026-12-21",
+    "to": "2027-02-07",
+    "reopen": null
+   },
+   "checked_at": "2026-12-03",
+   "source_url": "https://www.jisanresort.co.kr/w/event/board_view.asp?board_sw=notice&seq=563"
+  },
   "unconfirmed": [],
   "sources": [
    {
@@ -1083,9 +1102,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The Monday opening and booking schedule was updated on 11/27",
+    "recent_notice_text": "The winter operating schedule is posted.",
     "notices": {
      "items": [
+      {
+       "title": "Winter operating schedule notice"
+      },
       {
        "title": "Monday opening and booking schedule"
       },
@@ -1108,6 +1130,10 @@
        "title": "2026 Jisan Golf Academy notice"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure from 21 December 2026 to 7 February 2027",
+     "detail": "From 30 November only the first tee-time band runs, with the first tee-off at 09:00 or 09:30.\n• The schedule may change with the weather"
     }
    },
    "rental": {
@@ -1328,9 +1354,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "月曜の営業と予約スケジュールを11/27に新たに案内しました",
+    "recent_notice_text": "冬季の運営日程を掲載しました。",
     "notices": {
      "items": [
+      {
+       "title": "ゴルフ場冬季運営のご案内"
+      },
       {
        "title": "月曜営業および予約スケジュール案内"
       },
@@ -1353,6 +1382,10 @@
        "title": "2026年 チサンゴルフアカデミー運営案内"
       }
      ]
+    },
+    "alert": {
+     "summary": "冬季休場です（2026.12.21〜2027.02.07）",
+     "detail": "休場前の11月30日からは1部のみの運営で、最初のティーオフは9:00または9:30の予定です。\n• 気象状況により日程が変わる場合があります"
     }
    },
    "rental": {

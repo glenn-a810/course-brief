@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0497",
@@ -257,25 +258,28 @@
   "basis": "공식 요금표",
   "tax_included": null,
   "cart": {
-   "value": 150000,
-   "raw": "150,000원",
-   "label": "카트사용료 / 80,000(팀당) / 캐디피",
+   "value": 80000,
+   "raw": "80,000원",
+   "label": "카트사용료(팀당)",
    "url": "https://www.bearportcc.co.kr/pagesite/use/charge.asp",
-   "source": "공식 요금표"
+   "source": "공식 요금표",
+   "checked_at": "2026-12-03"
   },
   "caddie": {
    "value": 150000,
    "raw": "150,000원",
-   "label": "카트사용료 / 80,000(팀당) / 캐디피",
+   "label": "캐디피(5인 220,000원)",
    "url": "https://www.bearportcc.co.kr/pagesite/use/charge.asp",
    "source": "공식 요금표",
-   "none": false
+   "none": false,
+   "text": "150,000원(5인 플레이 220,000원)",
+   "checked_at": "2026-12-03"
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": null,
-  "note": "그린피는 일자·시간대·코스별 실시간 요금제로 예약페이지에서 확인 필요해요. 카트 80,000원/팀, 캐디 150,000원(5인 220,000원).",
+  "note": "• 그린피는 날짜·시간대·코스·기후에 따라 달라지는 실시간 요금제예요. 예약 페이지에서 확인해 주세요\n• 카트비 80,000원(팀당)과 캐디피 150,000원(5인 220,000원)은 따로예요\n• 2인 플레이하면 3인 그린피가 적용돼요",
   "sources": [],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 110000,
@@ -782,7 +786,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:45:00+09:00",
+  "collected_at": "2026-12-03T05:45:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -859,7 +863,7 @@
    },
    "fee": {
     "basis": "Official rate sheet",
-    "note": "Green fees are based on a real-time rate by date, time, and course, and must be confirmed on the reservation page. Cart 80,000 won/team, caddy 150,000 won (5 people 220,000 won).",
+    "note": "• Green fees run on a live system that varies by date, time, course and weather. Check the booking page.\n• The cart fee of KRW 80,000 per team and caddie fee of KRW 150,000 (KRW 220,000 for five players) are separate.\n• A two-player round is charged at the three-player green fee.",
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
      "note": "It is not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
@@ -962,7 +966,7 @@
    },
    "fee": {
     "basis": "公式料金表",
-    "note": "グリーンフィーは日付・時間帯・コース別リアルタイム料金制で予約ページで確認が必要です。カート80,000ウォン/チーム、キャディー150,000ウォン（5人220,000ウォン）。",
+    "note": "• グリーンフィーは日付・時間帯・コース・気候により変動するリアルタイム制です。予約ページでご確認ください。\n• カート代80,000ウォン（1チーム）とキャディフィー150,000ウォン（5人プレーは220,000ウォン）は別です。\n• 2人プレーは3人分のグリーンフィーが適用されます。",
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
      "note": "定価ではなく、今日公開予約チャネルに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"

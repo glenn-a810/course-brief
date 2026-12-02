@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -90,7 +90,8 @@
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0323",
@@ -233,7 +234,15 @@
    "settlement_rain": "우천·악천후 시 기본 제공 서비스 비용 포함, 이용 홀수에 따라 정산(홀별 정산 요금 안내 별표)"
   },
   "official_green_evidence": [],
-  "official_rental": null
+  "official_rental": null,
+  "market": {
+   "weekday_min": 90000,
+   "weekend_min": 120000,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k254",
+   "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
+   "checked_at": "2026-12-03"
+  }
  },
  "cancel": {
   "cancel_policy": {
@@ -648,6 +657,12 @@
     },
     "recent_notice_text": "Recruiting new 2027 consecutive groups\n• The Rose Park (PAR3, 9-hole) course operates",
     "course_notes": "An 18-hole public course in Sangju, Gyeongbuk. The nearest IC is Hwanggan IC, about 7.6 km away."
+   },
+   "fee": {
+    "market": {
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included.",
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+    }
    }
   },
   "jp": {
@@ -747,6 +762,12 @@
     },
     "recent_notice_text": "2027年の連続団体を新たに募集しています\n• ローズパーク（PAR3 9ホール）コースを運営しています",
     "course_notes": "慶北尚州市にあるパブリック18ホールのゴルフ場です。最寄りICは黄澗ICで距離は約7.6kmです。"
+   },
+   "fee": {
+    "market": {
+     "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。",
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+    }
    }
   }
  }

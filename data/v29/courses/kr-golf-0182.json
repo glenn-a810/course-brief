@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0182",
@@ -123,7 +124,7 @@
    "url": "https://greenfeeguide.com/course/gc-0028/",
    "note": "전면 노캐디(모든 라운드 셀프)"
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -133,7 +134,7 @@
     "checked_at": "2026-10-09"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 200000,
@@ -485,10 +486,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:40:00+09:00",
-  "recent_notice_text": "동계 운영과 월요일 영업·예약 스케줄을 안내해요\n• 그늘집은 무인으로 운영해요",
+  "collected_at": "2026-12-03T06:20:00+09:00",
+  "recent_notice_text": "퍼블릭 코스와 연습장의 동계 휴장 일정을 확인했어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계 휴장이에요 (2026.12.07부터)",
+   "detail": "퍼블릭 코스와 연습장이 12월 7일부터 쉬어요.\n• 재개장일은 따로 공지할 예정이에요\n• 기상 여건에 따라 일정이 바뀔 수 있어요",
+   "period": {
+    "from": "2026-12-07",
+    "to": null,
+    "reopen": null
+   },
+   "checked_at": "2026-12-03",
+   "source_url": "https://www.jisanresort.co.kr/w/event/board_view.asp?board_sw=notice&seq=563"
+  },
   "unconfirmed": [],
   "sources": [
    {
@@ -554,7 +568,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Winter operation and the Monday opening and booking schedule are posted\n• The snack house is unmanned",
+    "recent_notice_text": "The winter closure schedule for the public course and practice range is confirmed.",
     "notices": {
      "items": [
       {
@@ -567,6 +581,10 @@
        "title": "Unmanned snack house: how to use it"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure from 7 December 2026",
+     "detail": "The public course and practice range close from 7 December.\n• The reopening date will be announced separately\n• The schedule may change with the weather"
     }
    },
    "rental": {
@@ -676,7 +694,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "冬季運営と月曜の営業・予約スケジュールを案内します。\n• 日陰小屋は無人で運営します",
+    "recent_notice_text": "大衆コースと練習場の冬季休場日程を確認しました。",
     "notices": {
      "items": [
       {
@@ -689,6 +707,10 @@
        "title": "日陰小屋の無人運営と利用方法の案内"
       }
      ]
+    },
+    "alert": {
+     "summary": "冬季休場です（2026.12.07から）",
+     "detail": "大衆コースと練習場は12月7日から休場します。\n• 再開日は別途お知らせします\n• 気象状況により日程が変わる場合があります"
     }
    },
    "rental": {

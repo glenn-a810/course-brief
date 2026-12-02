@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0168",
@@ -139,7 +140,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0025/",
    "none": false
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": null,
   "note": "9홀 1회 기준 요금",
   "sources": [
@@ -149,7 +150,7 @@
     "checked_at": "2026-08-18"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "official_green_evidence": [],
   "official_rental": null,
   "market": {
@@ -509,7 +510,13 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "코리아퍼블릭 12월 그린피 안내",
+     "date": "2026-11-12",
+     "url": "https://gakorea.com/public/index.asp"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -521,8 +528,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:40:00+09:00",
-  "recent_notice_text": "3인 예약이 가능해요(예약 인원과 실제 내장 인원이 다르면 추가 요금이 붙어요)\n• 전 타임 노캐디이고, 카트피는 1인 12,500원(05:00~18:59)·8,000원(19:00~22:00)이에요\n• 18홀을 치려면 2시간 30분 간격으로 9홀을 더 예약해야 해요",
+  "collected_at": "2026-12-03T06:20:00+09:00",
+  "recent_notice_text": "코리아퍼블릭 12월 그린피를 공지했어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -557,7 +564,7 @@
   "fee": 1.0,
   "ops": 0.57,
   "facility": 0.6,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -594,7 +601,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Three-player bookings are accepted (a difference between booked and registered players carries a surcharge)\n• Every tee time is no-caddy, and the cart fee is 12,500 won per player (05:00–18:59) or 8,000 won (19:00–22:00)\n• To play 18 holes, book another nine holes 2 hours 30 minutes later"
+    "recent_notice_text": "The December green fee for Korea Public is posted.",
+    "notices": {
+     "items": [
+      {
+       "title": "Korea Public December green fee notice"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -722,7 +736,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "3名予約が可能です（予約人数と実際の登録人数が違う場合は追加料金が付きます）。\n• 全時間帯セルフで、カート代は1名12,500ウォン（05:00〜18:59）・8,000ウォン（19:00〜22:00）です\n• 18ホールをプレーするには2時間30分後に9ホールを追加予約する必要があります"
+    "recent_notice_text": "コリアパブリックの12月グリーンフィーを掲載しました。",
+    "notices": {
+     "items": [
+      {
+       "title": "コリアパブリック 12月グリーンフィー案内"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

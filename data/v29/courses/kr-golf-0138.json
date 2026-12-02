@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0138",
@@ -415,7 +416,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0077/",
    "none": false
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": null,
   "note": null,
   "sources": [
@@ -425,7 +426,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "market": {
    "weekday_min": 250000,
    "weekend_min": 250000,
@@ -784,7 +785,13 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "동절기 휴장 안내",
+     "date": "2026-11-18",
+     "url": "https://lakewood.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=228"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -796,10 +803,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:40:00+09:00",
-  "recent_notice_text": "매크로를 쓰면 위약이 붙어요 — 회원은 1회 적발 시 6개월 예약정지·2회면 회원권을 회수하고, 비회원은 영구 내장정지예요\n• 우천 취소·홀별 정산은 현장 시간당 3mm 기준이에요(3mm 미만이면 취소 시 위약금, 플레이 중단 시 18홀 요금)\n• 초등학생 이하는 입장할 수 없어요\n• 리무진카트는 22만원, 우수캐디피는 17만원이에요",
+  "collected_at": "2026-12-03T06:20:00+09:00",
+  "recent_notice_text": "동절기 휴장 안내를 올렸어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동절기 휴장이에요 (2026.12.28~2027.02.10)",
+   "detail": "폭설 같은 기상 상황에 따라 휴장 기간이 길어질 수 있어요.\n• 휴장 기간에도 예약실은 오전 9시~오후 5시에 운영해요(주말·공휴일 제외)\n• 2027년 2월 11일부터 다시 운영해요",
+   "period": {
+    "from": "2026-12-28",
+    "to": "2027-02-10",
+    "reopen": "2027-02-11"
+   },
+   "checked_at": "2026-12-03",
+   "source_url": "https://lakewood.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=228"
+  },
   "unconfirmed": [
    "야간(3부) 운영 여부 미확인"
   ],
@@ -839,7 +859,7 @@
   "fee": 1.0,
   "ops": 0.21,
   "facility": 0.3,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -941,7 +961,18 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Using macros brings penalties — members caught once lose bookings for six months and twice forfeit their membership, while non-members are banned from registering permanently\n• Rain cancellations and per-hole settlement follow the on-site 3 mm per hour rule (below 3 mm, cancelling brings a penalty and stopping means the 18-hole fee)\n• Children of primary school age or younger cannot enter\n• The limousine cart is 220,000 won and the top caddy fee 170,000 won"
+    "recent_notice_text": "A winter closure notice is posted.",
+    "notices": {
+     "items": [
+      {
+       "title": "Winter closure notice"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "Winter closure from 28 Dec 2026 to 10 Feb 2027",
+     "detail": "Heavy snow or other weather can extend the closure.\n• The reservation desk runs 9:00-17:00 during the closure (closed at weekends and holidays)\n• The course reopens on 11 February 2027"
+    }
    },
    "rental": {
     "fee_text": "50,000 won for 18 holes",
@@ -1114,7 +1145,18 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "マクロを使うと違約が付きます — 会員は1回で6か月の予約停止・2回で会員権を回収し、非会員は永久に登録停止です。\n• 雨天キャンセル・ホールごと精算は現地の1時間3mm基準です（3mm未満は、キャンセル時に違約金、プレー中断時は18ホール料金）\n• 小学生以下は入場できません\n• リムジンカートは22万ウォン、優秀キャディフィは17万ウォンです"
+    "recent_notice_text": "冬季休場のお知らせを掲載しました。",
+    "notices": {
+     "items": [
+      {
+       "title": "冬季休場のお知らせ"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "冬季休場です（2026.12.28〜2027.02.10）",
+     "detail": "大雪などの気象状況により休場期間が延びる場合があります。\n• 休場期間中も予約室は9:00〜17:00で運営します（週末・祝日を除く）\n• 2027年2月11日から再開します"
+    }
    },
    "rental": {
     "fee_text": "18ホール基準で50,000ウォン",

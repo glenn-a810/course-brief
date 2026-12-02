@@ -34,7 +34,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -47,7 +47,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0276",
@@ -148,11 +149,11 @@
   "extra_courses": null
  },
  "fee": {
-  "weekday": 100000,
-  "weekend": 140000,
-  "weekday_text": "70,000~100,000원 (월~금, 11월 시간대별)",
-  "weekend_text": "토 80,000~140,000원 / 일 70,000~130,000원",
-  "basis": "• 1인·18홀(9홀 2회) 기준\n• 월~금 7시 이전 80,000원 · 9시 이전 90,000원\n• 9시 이후 100,000원 · 15:30 이후 70,000원",
+  "weekday": 70000,
+  "weekend": 90000,
+  "weekday_text": "70,000원 (12월 주중, 12월 21일~31일은 전 시간)",
+  "weekend_text": "90,000원 (12월 토요일 9시 이전, 일요일은 80,000원부터)",
+  "basis": "• 1인 그린피 기준이고 9홀 코스를 두 번 도는 18홀 라운드예요\n• 12월 1일~20일 주중은 9시 이전 70,000원, 9시 이후 80,000원이에요\n• 12월 1일~20일 토요일은 9시 이전 90,000원·이후 110,000원, 일요일은 80,000원·100,000원이에요\n• 12월 21일~31일은 전 시간 주중 70,000원, 토요일 90,000원, 일요일 80,000원이에요\n• 12월 21일은 1.5부제로 운영하고 12월 25일은 토요일 요금을 적용해요\n• 카트비는 팀당 100,000원, 캐디피는 팀당 150,000원이에요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -163,9 +164,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-03",
   "source_url": "http://panaceagc.com/",
-  "note": null,
+  "note": "• 2026년 12월 운영 안내 기준이에요\n• 12월 1일~20일은 1부 07:00~08:59·2부 09:00~14:30으로 운영해요\n• 12월 21일~31일은 1.5부제 08:00~13:30으로 운영해요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -179,7 +180,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-03",
   "market": {
    "weekday_min": 59000,
    "weekend_min": 119000,
@@ -409,12 +410,12 @@
     {
      "title": "2026년 12월 운영 안내",
      "date": "2026-11-12",
-     "url": "https://panaceagc.com/bbs/notice/notice.asp"
+     "url": "https://panaceagc.com/bbs/notice/noticeView.asp?bbsno=675&kind=NN1&Npage=notice.asp&board=FGW210T"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "2026년 12월 운영 안내를 올렸어요\n• 12월 운영 시간과 요금은 공지에서 확인해 주세요",
+  "recent_notice_text": "12월 운영 시간과 그린피를 알렸어요\n• 12월 1일~20일은 1·2부, 12월 21일~31일은 1.5부제로 운영해요",
   "course_notes": "당진 신평면의 9홀 대중제. 이른 티오프와 늦은 오후 티오프의 가격 차가 큰 시간대 요금제.",
   "review": {
    "score_5": 4.1,
@@ -468,7 +469,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-02T05:20:00+09:00"
+  "collected_at": "2026-12-03T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -519,9 +520,9 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 70,000–100,000 (Monday to Friday, November by time slot)",
-    "weekend_text": "Sat KRW 80,000–140,000 / Sun KRW 70,000–130,000",
-    "basis": "• Per person, 18 holes (two laps of 9)\n• Monday to Friday before 07:00 KRW 80,000, before 09:00 KRW 90,000\n• After 09:00 KRW 100,000, after 15:30 KRW 70,000",
+    "weekday_text": "KRW 70,000 (weekdays in December; all day from 21 to 31 December)",
+    "weekend_text": "KRW 90,000 (Saturday before 9 am in December; Sunday from KRW 80,000)",
+    "basis": "• Per-person green fee for an 18-hole round played as two laps of the 9-hole course\n• 1–20 December weekdays: 70,000 won before 9 am and 80,000 won after 9 am\n• 1–20 December Saturday: 90,000 won before 9 am and 110,000 won after; Sunday: 80,000 won and 100,000 won\n• 21–31 December: 70,000 won all day on weekdays, 90,000 won on Saturday and 80,000 won on Sunday\n• 21 December runs as a 1.5-round system and 25 December uses Saturday rates\n• Cart fee is 100,000 won per team and caddie fee is 150,000 won per team",
     "cart": {
      "text": "KRW 100,000 per team"
     },
@@ -531,7 +532,8 @@
     "market": {
      "source": "Teepick Golf (observed street price)",
      "note": "The latest observed low price compiled across public booking channels. It varies by time slot, hole count and number of players."
-    }
+    },
+    "note": "• Based on the December 2026 operation notice\n• 1–20 December runs round 1 at 07:00–08:59 and round 2 at 09:00–14:30\n• 21–31 December runs a 1.5-round system from 08:00 to 13:30"
    },
    "cancel": {
     "open_cycle": "Online booking from 09:00 Monday four weeks before (weekdays and weekends alike)",
@@ -593,7 +595,7 @@
       }
      ]
     },
-    "recent_notice_text": "A December 2026 operation notice was posted\n• Check the notice for December hours and rates",
+    "recent_notice_text": "The club posted its December hours and green fees\n• Rounds 1 and 2 run from 1 to 20 December and a 1.5-round system from 21 to 31 December",
     "course_notes": "A 9-hole public course in Sinpyeong-myeon, Dangjin. A time-slot system with a large price gap between early and late-afternoon tee times."
    },
    "facilities": {
@@ -629,9 +631,9 @@
     }
    },
    "fee": {
-    "weekday_text": "70,000〜100,000ウォン（月〜金、11月の時間帯別）",
-    "weekend_text": "土80,000〜140,000ウォン／日70,000〜130,000ウォン",
-    "basis": "• 1人・18ホール（9ホール2回）基準\n• 月〜金 7時以前80,000ウォン・9時以前90,000ウォン\n• 9時以降100,000ウォン・15:30以降70,000ウォン",
+    "weekday_text": "70,000ウォン（12月の平日、12月21日〜31日は終日）",
+    "weekend_text": "90,000ウォン（12月の土曜9時前、日曜は80,000ウォンから）",
+    "basis": "• 1人のグリーンフィーで、9ホールコースを2回回る18ホールラウンドです\n• 12月1日〜20日の平日は9時前70,000ウォン、9時以降80,000ウォンです\n• 12月1日〜20日の土曜は9時前90,000ウォン・以降110,000ウォン、日曜は80,000ウォン・100,000ウォンです\n• 12月21日〜31日は終日、平日70,000ウォン、土曜90,000ウォン、日曜80,000ウォンです\n• 12月21日は1.5部制で運営し、12月25日は土曜料金を適用します\n• カート代は1チーム100,000ウォン、キャディ代は1チーム150,000ウォンです",
     "cart": {
      "text": "100,000ウォン／組"
     },
@@ -641,7 +643,8 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。時間帯・ホール数・人数によって変わります。"
-    }
+    },
+    "note": "• 2026年12月の運営案内に基づきます\n• 12月1日〜20日は1部07:00〜08:59・2部09:00〜14:30で運営します\n• 12月21日〜31日は1.5部制08:00〜13:30で運営します"
    },
    "cancel": {
     "open_cycle": "インターネット予約 4週間前の月曜午前09:00（平日・週末同様）",
@@ -703,7 +706,7 @@
       }
      ]
     },
-    "recent_notice_text": "2026年12月の運営案内を掲載しました（2026-11-12）\n• 12月の営業時間と料金はお知らせをご確認ください",
+    "recent_notice_text": "12月の運営時間とグリーンフィーを掲載しました\n• 12月1日〜20日は1・2部、12月21日〜31日は1.5部制で運営します",
     "course_notes": "唐津・新平面の9ホールパブリック。早いティーオフと遅い午後のティーオフの価格差が大きい時間帯料金制です。"
    },
    "facilities": {

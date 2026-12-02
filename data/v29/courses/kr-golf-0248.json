@@ -67,7 +67,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -80,7 +80,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0248",
@@ -194,7 +195,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": "https://ananti.kr/ko/joongang/board/gcNotice/2099",
   "note": "12월 비회원 18홀 요금이에요.\n• 12월 1~4일은 2부제로 13만~15만 원, 12월 7~13일은 단부제로 주중 12만 원·주말 16만 원이에요\n• 12월 14~31일은 주중 10만 원, 주말 13만 원이고 12월 25일은 주말 요금을 받아요\n• 카트비는 1대당 10만 원이에요",
   "sources": [
@@ -210,7 +211,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "market": {
    "weekday_min": 120000,
    "weekend_min": 160000,
@@ -456,7 +457,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 이용요금을 공지했어요 — 12월 14일부터 주중 10만 원, 주말 13만 원이에요\n• 12월 7일부터 단부제로 운영하고 12월 25일은 주말 요금을 받아요",
+  "recent_notice_text": "동계 휴장 안내를 새로 올렸어요",
   "course_notes": "진천 백곡면에 있는 27홀 회원제예요(옛 중앙CC·에머슨GC를 거쳐 2022년 아난티 중앙GC로 개칭). 주말은 추첨제이고 티오프 30분 전에 도착해야 해요(1시간 전 내장을 권장해요). 소프트 스파이크가 의무이고, 9홀은 노캐디로 1시간50분~2시간 걸려요.",
   "review": {
    "score_5": 4.5,
@@ -467,7 +468,20 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계 휴장이에요 (2027.01.01~2027.01.28)",
+   "detail": "안전한 코스 관리와 시설 점검을 위해 쉬어 가요.\n• 기상 상황에 따라 일정이 바뀔 수 있어요\n• 2027년 예약 오픈 일정은 따로 공지할 예정이에요",
+   "period": {
+    "from": "2027-01-01",
+    "to": "2027-01-28",
+    "reopen": null
+   },
+   "checked_at": "2026-12-03",
+   "source_url": "https://ananti.kr/ko/joongang/board/gcNotice/2112"
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -498,7 +512,7 @@
    "https://greenfeeguide.co.kr/course/gc-0257/",
    "https://wondergolf.co.kr/courses/ananti-joongang-gc"
   ],
-  "collected_at": "2026-12-02T05:40:00+09:00"
+  "collected_at": "2026-12-03T06:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -557,7 +571,21 @@
    },
    "briefing": {
     "course_notes": "A 27-hole membership course in Baekgok-myeon, Jincheon (formerly Joongang CC, then Emerson GC, renamed Ananti Joongang GC in 2022). Weekends are allocated by lottery and you must arrive 30 minutes before tee-off (registering an hour ahead is recommended). Soft spikes are compulsory, and nine holes take 1 hour 50 minutes to 2 hours with no caddy.",
-    "recent_notice_text": "December rates are posted — from 14 December weekdays cost 100,000 won and weekends 130,000 won\n• A single tee-time block starts on 7 December, and 25 December is charged at the weekend rate"
+    "recent_notice_text": "A winter closure notice is newly posted.",
+    "alert": {
+     "summary": "Winter closure from 1 to 28 January 2027",
+     "detail": "The course closes for safe course care and facility checks.\n• Dates may change with the weather\n• The 2027 booking opening schedule will be announced separately"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "Ananti Joongang December event"
+      },
+      {
+       "title": "December usage fees (1-31 December)"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -674,7 +702,21 @@
    },
    "briefing": {
     "course_notes": "鎮川郡栢谷面にある27ホールの会員制です（旧中央CC・エマーソンGCを経て2022年にアナンティ中央GCへ改称）。週末は抽選制で、ティーオフ30分前の到着が必要です（1時間前の登録を推奨）。ソフトスパイクが義務で、9ホールはセルフで1時間50分〜2時間です。",
-    "recent_notice_text": "12月の利用料金を案内しました — 12月14日から平日10万ウォン、週末13万ウォンです\n• 12月7日からワンティータイム制で、12月25日は週末料金になります"
+    "recent_notice_text": "冬季休場のお知らせを新しく掲載しました。",
+    "alert": {
+     "summary": "冬季休場です（2027.01.01〜2027.01.28）",
+     "detail": "安全なコース管理と施設点検のため休場します。\n• 気象状況により日程が変わる場合があります\n• 2027年の予約受付開始日は別途お知らせします"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "アナンティ中央 12月イベント"
+      },
+      {
+       "title": "12月利用料金のご案内（12/1〜12/31）"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

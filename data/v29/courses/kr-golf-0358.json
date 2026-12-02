@@ -66,7 +66,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -77,7 +77,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0358",
@@ -221,8 +222,8 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%95%84%EB%82%9C%ED%8B%B0%20%EB%82%A8%ED%95%B4cc",
-   "note": "공개 예약 채널에 쌓인 최근 실거래를 바탕으로 한 최저가예요. 실제 예약할 때와 다를 수 있어요. 성수기·비회원 조건으로 관측된 값이라 공식 평일 요금보다 높아요. 주말 시세는 아직 확인되지 않았어요. 오늘 확인했을 때는 공개 예약처에 새 티타임이 없었어요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약처에 쌓인 최근 실거래를 바탕으로 한 4인 18홀 1인 최저 그린피예요. 실제 예약할 때와 다를 수 있어요.",
+   "checked_at": "2026-12-03"
   }
  },
  "cancel": {
@@ -540,7 +541,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-02T05:20:00+09:00"
+  "collected_at": "2026-12-03T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -599,7 +600,8 @@
     },
     "note": "• Registered with the Ministry of Culture, Sports and Tourism as 9 holes, but the official fee table gives a single price for the 18-hole course\n• With three players one gallery may enter (weekday KRW 110,000, weekend KRW 120,000)",
     "market": {
-     "source": "Teepick Golf (observed transactions)"
+     "source": "Teepick Golf (observed transactions)",
+     "note": "The lowest per-person green fee for a 4-player, 18-hole round based on recent deals listed on public booking channels. It may differ when you actually book."
     }
    },
    "cancel": {
@@ -751,7 +753,8 @@
     },
     "note": "• 文化体育観光部への登録は9ホールだが、公式料金表は18ホール単一コースの単一価格\n• 3人プレーの場合ギャラリー1名の入場が可能（平日110,000・週末120,000）",
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）"
+     "source": "ティーピックゴルフ（実取引の観測）",
+     "note": "公開予約サイトに蓄積された最近の実取引をもとにした4人・18ホールの1人最低グリーンフィーです。実際の予約時とは異なる場合があります。"
     }
    },
    "cancel": {

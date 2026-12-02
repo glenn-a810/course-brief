@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -103,7 +103,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0333",
@@ -324,11 +325,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 150000,
-  "weekend": 190000,
-  "weekday_text": "70,000~150,000원 (11월, 시간대별)",
-  "weekend_text": "80,000~190,000원 (11월 토·일·공휴일)",
-  "basis": "• 1인·18홀, 11월 공지\n• 주중 1부 90,000~110,000원 · 2부 월~목 140,000원·금 150,000원\n• 주중 3부 70,000~80,000원\n• 주말·공휴일 1·2부 190,000원 · 3부 토 90,000원·일 80,000원\n• 표준요금표(이용안내): 그린피 주중 150,000·주말 190,000원 + 기본요금 30,000원 구조\n• 3인 라운드 주중 +10,000원 · 주말 +20,000원",
+  "weekday": 90000,
+  "weekend": 140000,
+  "weekday_text": "90,000원 (12월 주중 2부, 12월 14일부터 2부만 운영)",
+  "weekend_text": "140,000원 (12월 주말·공휴일 2부)",
+  "basis": "• 1인 그린피 기준이에요\n• 12월 주중은 1부 80,000원·2부 90,000원, 주말·공휴일은 1부 120,000원·2부 140,000원이에요\n• 12월 14일부터는 동절기 운영으로 2부만 해요\n• 카트비는 팀당 100,000원, 캐디피는 팀당 150,000원이에요\n• 3인 라운드는 주중 1인 10,000원, 주말 1인 20,000원을 더 내요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -351,9 +352,9 @@
    "note": "팀 캐디피 150,000원. 공식 요금표의 '기본(최저) 30,000원(락카 이용료 포함)'은 1인 기준이에요.",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "source_url": "https://hmcn.co.kr/",
-  "note": "경북 북부 유일 양잔디 18홀(7,317yd). 2026년 11~12월 이벤트 다수(연단체·다자녀·호국보훈·교원·예천군민&여성).",
+  "note": "• 2026년 12월 그린피 공지 기준이에요\n• 12월 14일부터는 2부만 운영해요\n• 2인·5인 플레이 이벤트는 전화예약 신청자에 한해 진행해요",
   "sources": [
    {
     "source": "외부 데이터 검수(16곳 요금표)",
@@ -362,16 +363,16 @@
     "note": "공식 요금표(이미지 포함) 판독 + 공개 요금 사이트 보조"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-03",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 100000,
    "part1": null,
    "part2": null,
-   "source": "인원 + 티픽 교차",
+   "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k259",
-   "note": "공개 예약 채널에서 확인된 값 가운데 가장 낮은 걸 넣었어요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
+   "checked_at": "2026-12-03"
   },
   "official_green": {
    "value": 150000,
@@ -625,11 +626,13 @@
   },
   "two_player": {
    "evidence": [
-    "한맥컨트리클럽 11.26(목) 오늘 VR영상보기 로그인 회원가입 클럽소개 인사말 클럽소개 연혁 이미지갤러리 오시는길 코스소개 코스안내 코스공략 미호안 미호안소개 미호안예약 예약확인 및 취소 시설소개 클럽하우스 프론트/로비 레스토랑/연회장 락커/스파 클럽샵 골프예약 이용안내 요금안내 골프예약 예약확인 및 취소 조인게시판 고객라운지 패키지예약 패키지요금안내 패키지예약 예약확인 및 취소 커뮤니티 공지사항 한맥소식 자료실 날씨안내 FAQ 한맥컨트리클럽 SCROLL DOWN 미호안예약 골프예약 패키지예약 예약취소/확인 예약안내 코스안내 날씨",
-    "한맥컨트리클럽 11.26(목) 오늘 VR영상보기 로그인 회원가입 클럽소개 인사말 클럽소개 연혁 이미지갤러리 오시는길 코스소개 코스안내 코스공략 미호안 미호안소개 미호안예약 예약확인 및 취소 시설소개 클럽하우스 프론트/로비 레스토랑/연회장 락커/스파 클럽샵 골프예약 이용안내 요금안내 골프예약 예약확인 및 취소 조인게시판 고객라운지 패키지예약 패키지요금안내 패키지예약 예약확인 및 취소 커뮤니티 공지사항 한맥소식 자료실 날씨안내 FAQ 요금 안내 11월 그린피 12월 그린피 예약접수 주중예약 (평일 : 월~금요일) 전전주 월요일 9시부터",
-    "(10시경) 입주민팀 3인 라운드 시 그린피1인 정상요금 적용 됩니다."
+    "한맥CC 12월 2인&5인 플레이 안내(2026-11-23) — 2인 플레이 등급 1·2부 시간대 한시 시행, 그린피 2인 정상, 카트비 팀 10만원, 캐디피 팀 15만원, 셀프라운드(노캐디) 가능"
    ],
-   "value": null
+   "value": "가능해요(12월 한시, 전화예약 신청자에 한해 2인 그린피 정상 적용·카트비 팀당 100,000원·캐디피 팀당 150,000원, 셀프라운드 가능)",
+   "source_url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1532",
+   "source_type": "official_notice",
+   "confidence": "high",
+   "checked_at": "2026-12-03"
   },
   "three_player": {
    "value": "가능해요(1인당 주중 1만원·주말 2만원 추가)",
@@ -642,8 +645,14 @@
    "checked_at": "2026-11-30"
   },
   "five_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(12월 한시, 전화예약 신청자에 한해 핸디 90타 이하 팀만, 카트비 팀당 125,000원·캐디피 팀당 210,000원)",
+   "evidence": [
+    "한맥CC 12월 2인&5인 플레이 안내(2026-11-23) — 5인 플레이 등급 1·2부 시간대 한시 시행, LOW 핸디골퍼(90타 이하), 카트비 팀 12만 5천원, 캐디피 팀 21만원, 셀프·혼성팀 불가"
+   ],
+   "source_url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1532",
+   "source_type": "official_notice",
+   "confidence": "high",
+   "checked_at": "2026-12-03"
   },
   "marshal_caddie": {
    "value": null,
@@ -877,74 +886,14 @@
    "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1",
    "items": [
     {
-     "title": "[공지] 추운 겨울, 따뜻한 라운드 혜택 안내",
+     "title": "추운 겨울, 따뜻한 라운드 혜택 안내",
      "date": "2026-11-27",
-     "url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1533"
-    },
-    {
-     "title": "[미호안] 네이버 예약 오픈! 겨울시즌 숙박 특별가",
-     "date": "2026-11-23",
-     "url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1530"
+     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
     },
     {
      "title": "[12월] 2인&5인 플레이 이벤트",
      "date": "2026-11-23",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "[미호안] 네이버 예약 오픈! 겨울시즌 숙박 특별가",
-     "date": "2026-11-12",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "한맥CC × 그린재킷 캐디피 카드결제 OPEN!",
-     "date": "2026-10-06",
-     "url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1530"
-    },
-    {
-     "title": "2027년도 연단체 모집 안내",
-     "date": "2026-09-05",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "[11~12월] 연단체 총무 이벤트",
-     "date": "2026-06-22",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "[11~12월] 다자녀할인",
-     "date": "2026-04-21",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "[11~12월] 호국보훈 이벤트",
-     "date": "2026-04-19",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "한맥컨트리클럽 전원마을 잔여택지 특별분양",
-     "date": "2026-03-27",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "[11~12월] 교원이벤트",
-     "date": "2026-03-01",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "노캐디 셀프라운드 안내",
-     "date": "2026-02-23",
-     "url": "https://www.hmcn.co.kr/Board/BoardList?board_idx=1"
-    },
-    {
-     "title": "[11~12월] 그린피 안내",
-     "date": "2025-07-28",
-     "url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1457"
-    },
-    {
-     "title": "[11~12월] 예천군민&여성이벤트",
-     "date": "2025-03-31",
-     "url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1457"
+     "url": "https://www.hmcn.co.kr/Board/BoardView?board_idx=1&bd_main_seq=1532"
     }
    ],
    "tags": {
@@ -1022,8 +971,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:20:00+09:00",
-  "recent_notice_text": "캐디피 카드결제를 도입했어요\n• 노캐디(셀프) 라운드로 운영해요\n• 2027년 연단체를 모집해요",
+  "collected_at": "2026-12-03T05:45:00+09:00",
+  "recent_notice_text": "12월 2인·5인 플레이 안내를 올렸어요\n• 전화예약 신청자에 한해 2인과 5인 라운드를 받고, 5인은 핸디 90타 이하 팀만 가능해요",
   "course_notes": "경북 북부에서 유일한 양잔디 18홀(7,317yd)이에요. 연단체·다자녀·호국보훈·교원·예천군민·여성 할인을 운영해요.",
   "alert": {
    "type": "winter_operating",
@@ -1068,7 +1017,7 @@
   "basic": 1.0,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.43,
   "facility": 0.6,
   "briefing": 1.0,
   "rental": 0.25
@@ -1100,9 +1049,9 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 70,000–150,000 (November, by time slot)",
-    "weekend_text": "KRW 80,000–190,000 (November Sat, Sun and public holidays)",
-    "basis": "• Per person, 18 holes, November notice\n• Weekday round 1 KRW 90,000–110,000, round 2 Mon–Thu KRW 140,000 and Fri KRW 150,000\n• Weekday round 3 KRW 70,000–80,000\n• Weekends and public holidays: rounds 1 and 2 KRW 190,000, round 3 Sat KRW 90,000 and Sun KRW 80,000\n• Standard fee table (usage guide): green fee weekdays KRW 150,000 and weekends KRW 190,000 plus a base fee of KRW 30,000\n• Three-player rounds +KRW 10,000 on weekdays, +KRW 20,000 at weekends",
+    "weekday_text": "KRW 90,000 (weekday round 2 in December; only round 2 runs from 14 December)",
+    "weekend_text": "KRW 140,000 (weekend and holiday round 2 in December)",
+    "basis": "• Per-person green fee\n• December weekdays: 80,000 won for round 1 and 90,000 won for round 2; weekends and holidays: 120,000 won for round 1 and 140,000 won for round 2\n• Only round 2 runs from 14 December for the winter season\n• Cart fee is 100,000 won per team and caddie fee is 150,000 won per team\n• Three-player rounds add 10,000 won per person on weekdays and 20,000 won at weekends",
     "cart": {
      "text": "KRW 100,000 per team (self cart KRW 120,000 plus KRW 20,000 set-up)",
      "note": "Team cart fee KRW 100,000 (self cart KRW 120,000 plus KRW 20,000 set-up). The 'base (minimum) fee KRW 50,000' in the official table is per person."
@@ -1111,7 +1060,7 @@
      "text": "KRW 150,000 per team",
      "note": "Team caddie fee KRW 150,000. The 'base (minimum) KRW 30,000 (locker included)' in the official table is per person."
     },
-    "note": "The only cool-season grass 18-hole course (7,317 yd) in northern Gyeongbuk. Many events in November–December 2026 (groups, families with many children, veterans, teachers, Yecheon residents and women).",
+    "note": "• Based on the December 2026 green fee notice\n• Only round 2 runs from 14 December\n• Two- and five-player rounds are available only for bookings made by phone",
     "official_table": {
      "rows": [
       {
@@ -1148,7 +1097,8 @@
      ]
     },
     "market": {
-     "source": "Inwon + Teepick cross-check"
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included."
     }
    },
    "cancel": {
@@ -1186,6 +1136,12 @@
     },
     "three_player": {
      "value": "Available (KRW 10,000 extra per person on weekdays, KRW 20,000 on weekends)"
+    },
+    "two_player": {
+     "value": "Available (December only, phone bookings; normal two-player green fee, cart 100,000 won per team, caddie 150,000 won per team, self round allowed)"
+    },
+    "five_player": {
+     "value": "Available (December only, phone bookings; teams with handicap 90 or better, cart 125,000 won per team, caddie 210,000 won per team)"
     }
    },
    "facilities": {
@@ -1247,50 +1203,14 @@
     "notices": {
      "items": [
       {
-       "title": "[Notice] Warm round benefits for the cold winter"
-      },
-      {
-       "title": "[MihOan] NAVER booking open! Winter season lodging special rates"
+       "title": "Warm winter round benefits notice"
       },
       {
        "title": "[December] Two- and five-player round event"
-      },
-      {
-       "title": "[MihOan] NAVER booking open! Winter season lodging special rates"
-      },
-      {
-       "title": "Hanmaek CC × Green Jacket caddie fee card payment OPEN!"
-      },
-      {
-       "title": "2027 consecutive-group recruitment notice"
-      },
-      {
-       "title": "[Nov–Dec] Consecutive-group secretary event"
-      },
-      {
-       "title": "[Nov–Dec] Multi-child discount"
-      },
-      {
-       "title": "[Nov–Dec] Veterans event"
-      },
-      {
-       "title": "Special sale of remaining residential plots in Hanmaek Country Club's rural village"
-      },
-      {
-       "title": "[Nov–Dec] Teachers event"
-      },
-      {
-       "title": "No-caddie self round notice"
-      },
-      {
-       "title": "[Nov–Dec] Green fee notice"
-      },
-      {
-       "title": "[Nov–Dec] Yecheon residents & women event"
       }
      ]
     },
-    "recent_notice_text": "Caddie fee card payment introduced\n• Operated as no-caddie (self) rounds\n• Recruiting 2027 consecutive groups",
+    "recent_notice_text": "The club posted December two- and five-player round notice\n• Two- and five-player rounds are accepted for phone bookings, and five-player teams need a handicap of 90 or better",
     "course_notes": "The only cool-season grass 18-hole course in northern Gyeongbuk (7,317 yd). Consecutive groups, families with many children, veterans, teachers, Yecheon residents and women's discounts operate.",
     "alert": {
      "summary": "All-season cool-season grass course — December two- and five-player event",
@@ -1324,9 +1244,9 @@
     }
    },
    "fee": {
-    "weekday_text": "70,000〜150,000ウォン（11月、時間帯別）",
-    "weekend_text": "80,000〜190,000ウォン（11月の土・日・祝日）",
-    "basis": "• 1人・18ホール、11月の告知\n• 平日1部90,000〜110,000ウォン・2部 月〜木140,000ウォン・金150,000ウォン\n• 平日3部70,000〜80,000ウォン\n• 週末・祝日 1・2部190,000ウォン・3部 土90,000ウォン・日80,000ウォン\n• 標準料金表（利用案内）：グリーンフィー平日150,000・週末190,000ウォン＋基本料金30,000ウォンの構成\n• 3人ラウンドは平日＋10,000ウォン・週末＋20,000ウォン",
+    "weekday_text": "90,000ウォン（12月の平日2部、12月14日から2部のみ運営）",
+    "weekend_text": "140,000ウォン（12月の週末・祝日2部）",
+    "basis": "• 1人のグリーンフィーです\n• 12月の平日は1部80,000ウォン・2部90,000ウォン、週末・祝日は1部120,000ウォン・2部140,000ウォンです\n• 12月14日からは冬季運営で2部のみです\n• カート代は1チーム100,000ウォン、キャディ代は1チーム150,000ウォンです\n• 3人ラウンドは平日1人10,000ウォン、週末1人20,000ウォンを追加します",
     "cart": {
      "text": "100,000ウォン／組（セルフカート120,000ウォン＋セッティング料20,000ウォン）",
      "note": "組カート代100,000ウォン（セルフカート120,000ウォン＋セッティング料20,000ウォン）。公式料金表の「基本（最低）料金50,000ウォン」は1人基準です。"
@@ -1335,7 +1255,7 @@
      "text": "150,000ウォン／組",
      "note": "組キャディフィー150,000ウォン。公式料金表の「基本（最低）30,000ウォン（ロッカー利用料込み）」は1人基準です。"
     },
-    "note": "慶北北部で唯一の洋芝18ホール（7,317yd）。2026年11〜12月に多数のイベント（連続団体・多子家庭・報国報勲・教員・醴泉郡民＆女性）。",
+    "note": "• 2026年12月のグリーンフィー案内に基づきます\n• 12月14日からは2部のみ運営します\n• 2人・5人プレーは電話予約の申込者に限り行います",
     "official_table": {
      "rows": [
       {
@@ -1372,7 +1292,8 @@
      ]
     },
     "market": {
-     "source": "インワン＋ティーピック照合"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。"
     }
    },
    "cancel": {
@@ -1410,6 +1331,12 @@
     },
     "three_player": {
      "value": "可能です（1人につき平日1万・週末2万ウォン追加）"
+    },
+    "two_player": {
+     "value": "可能（12月限定、電話予約のみ。2人グリーンフィー通常適用・カート1チーム100,000ウォン・キャディ1チーム150,000ウォン、セルフラウンド可）"
+    },
+    "five_player": {
+     "value": "可能（12月限定、電話予約のみ。ハンデ90以下のチーム限定、カート1チーム125,000ウォン・キャディ1チーム210,000ウォン）"
     }
    },
    "facilities": {
@@ -1471,50 +1398,14 @@
     "notices": {
      "items": [
       {
-       "title": "[お知らせ] 寒い冬、暖かいラウンド特典のご案内"
+       "title": "寒い冬、暖かいラウンド特典のご案内"
       },
       {
-       "title": "[ミホアン] NAVER予約オープン！冬シーズン宿泊特別価格"
-      },
-      {
-       "title": "[12月] 2名＆5名プレーイベント"
-      },
-      {
-       "title": "[ミホアン] NAVER予約オープン！冬シーズン宿泊特別価格"
-      },
-      {
-       "title": "ハンメクCC×グリーンジャケット キャディフィーカード決済OPEN！"
-      },
-      {
-       "title": "2027年度連続団体募集のご案内"
-      },
-      {
-       "title": "[11〜12月] 連続団体総務イベント"
-      },
-      {
-       "title": "[11〜12月] 多子割引"
-      },
-      {
-       "title": "[11〜12月] 報国報勲イベント"
-      },
-      {
-       "title": "ハンメクカントリークラブの田園村の残余宅地特別分譲"
-      },
-      {
-       "title": "[11〜12月] 教員イベント"
-      },
-      {
-       "title": "キャディなしセルフラウンドのご案内"
-      },
-      {
-       "title": "[11〜12月] グリーンフィー案内"
-      },
-      {
-       "title": "[11〜12月] 醴泉郡民＆女性イベント"
+       "title": "[12月] 2人＆5人プレーイベント"
       }
      ]
     },
-    "recent_notice_text": "キャディフィーのカード決済を導入しました\n• キャディなし（セルフ）ラウンドで運営します\n• 2027年の連続団体を募集しています",
+    "recent_notice_text": "12月の2人・5人プレーの案内を掲載しました\n• 電話予約の申込者に限り2人・5人ラウンドを受け付け、5人はハンデ90以下のチームのみ可能です",
     "course_notes": "慶北北部で唯一の洋芝18ホール（7,317yd）です。連続団体・多子家庭・報国報勲・教員・醴泉郡民・女性の割引を運営しています。",
     "alert": {
      "summary": "四季を通じた洋芝コース — 12月の2名・5名イベント",

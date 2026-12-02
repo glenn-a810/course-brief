@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-03T07:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -114,7 +114,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
  },
  "master": {
   "course_id": "kr-golf-0301",
@@ -559,8 +560,8 @@
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k275",
-   "note": "공개 예약 채널에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-11-30"
+   "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
+   "checked_at": "2026-12-03"
   }
  },
  "cancel": {
@@ -933,8 +934,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:20:00+09:00",
-  "recent_notice_text": "동절기 휴장일과 노캐디 셀프 선택제를 새로 알렸어요\n• 12월 28일·1월 25일·2월 22일은 휴장하고, 12월 14일~2월 12일 주중은 노캐디로 라운드할 수 있어요",
+  "collected_at": "2026-12-03T05:45:00+09:00",
+  "recent_notice_text": null,
   "course_notes": "경북 경주시에 있는 회원제 36홀 골프장이에요. 경부고속도로 경주IC에서 보문단지로 들어가면 돼요.",
   "alert": {
    "type": "winter_notice",
@@ -972,7 +973,7 @@
   "fee": 1.0,
   "ops": 0.71,
   "facility": 0.6,
-  "briefing": 1.0,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -1092,7 +1093,8 @@
      ]
     },
     "market": {
-     "source": "Inwon (Kakao Golf · TeeScanner tee times)"
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included."
     },
     "weekday_text": "KRW 160,000 (December first/second round 08:06–13:42, non-member 18 holes)",
     "weekend_text": "KRW 190,000 (December first/second round, Sat/Sun/holidays, non-member 18 holes)",
@@ -1218,7 +1220,7 @@
       }
      ]
     },
-    "recent_notice_text": "The club posted winter closure dates and an optional no-caddie self round\n• Closed 28 December, 25 January and 22 February; no-caddie rounds available on weekdays from 14 December to 12 February",
+    "recent_notice_text": null,
     "course_notes": "A 36-hole members-only course in Gyeongju, Gyeongbuk. The nearest IC is Dong-Yeoju IC, about 4.2 km away.",
     "alert": {
      "summary": "Winter closure dates are 28 December, 25 January 2027 and 22 February 2027",
@@ -1342,7 +1344,8 @@
      ]
     },
     "market": {
-     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。"
     },
     "weekday_text": "160,000ウォン（12月1・2部 08:06〜13:42、非会員18ホール）",
     "weekend_text": "190,000ウォン（12月1・2部、土日・祝日、非会員18ホール）",
@@ -1468,7 +1471,7 @@
       }
      ]
     },
-    "recent_notice_text": "冬季休場日とノーキャディセルフ選択制を新たに案内しました\n• 12月28日・1月25日・2月22日は休場、12月14日〜2月12日の平日はノーキャディでラウンドできます",
+    "recent_notice_text": null,
     "course_notes": "慶北慶州市にあるメンバー制36ホールのゴルフ場です。最寄りICは東驪州ICで距離は約4.2kmです。",
     "alert": {
      "summary": "冬季休場日は12月28日、2027年1月25日、2月22日です",
