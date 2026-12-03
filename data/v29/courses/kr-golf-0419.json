@@ -156,7 +156,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -171,7 +171,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0419",
@@ -267,8 +268,8 @@
  "fee": {
   "weekday": 180000,
   "weekend": 250000,
-  "weekday_text": "월~목 160,000~180,000원 / 금 180,000~200,000원 (2026-12-01~13 공식 공지, 티오프 시간별)",
-  "weekend_text": "토·일·공휴일 230,000~250,000원 (2026-12-01~13 공식 공지, 티오프 시간별)",
+  "weekday_text": "월~목 160,000~180,000원 / 금 180,000~200,000원 (2026.12.01~13 적용, 티오프 시간별)",
+  "weekend_text": "토·일·공휴일 230,000~250,000원 (2026.12.01~13 적용, 티오프 시간별)",
   "basis": "1인·18홀. 날짜·티오프별 실시간 요금\n• 2026-12-01~13: 월~목 160,000~180,000원, 금 180,000~200,000원, 토·일·공휴일 230,000~250,000원\n• 12-14 이후: 동계 특별요금 별도 공지(단부제 평일 100,000원, 2부제 110,000원)\n• 3부(야간): 월~목 150,000원, 금 170,000원, 토·공휴일 180,000원, 일 170,000원",
   "tax_included": null,
   "cart": {
@@ -281,9 +282,9 @@
    "none": false,
    "note": "2026년 10월 11일까지(10월 12일부터 1·2부만)\n• 3부(수~일) 17:08~18:36, 야간 3부 그린피 월~목 150,000원·금 170,000원·토·공휴일 180,000원·일 170,000원\n• 야간 라운드는 수~일 운영, 전 타임 노캐디·셀프라운드"
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-04",
   "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=674",
-  "note": "12월 운영안내(2026-11-05) 기준 최고가 250,000원. '최대 27만원'은 극성수기(7·8월) 토·일·공휴일 요금. 전 타임 최소 3인, 5일 전 예약 5팀 미만 시 휴장.",
+  "note": "12월 운영안내 기준 최고가 250,000원. '최대 27만원'은 극성수기(7·8월) 토·일·공휴일 요금이에요. 전 타임 최소 3인이고, 5일 전까지 예약이 5팀 미만이면 휴장해요. 12월 14일부터는 동계 운영으로 바뀌어요. 12/14~2/5·2/10~12·2/15~18은 단부제(09:50~12:22)로 일반 100,000원(월~금)·120,000원(토·일·공휴일)이고, 2/6~9·2/13~14·2/19~26은 1·2부제로 110,000원(월~금)·130,000원(토·일·공휴일)이에요. 리조트 회원은 20,000원씩 낮아요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -298,7 +299,7 @@
   ],
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 122000,
    "weekend_min": 185000,
@@ -523,7 +524,7 @@
    "evidence": []
   },
   "night": {
-   "value": "2026-10-11까지 운영, 10-12부터 1·2부만. 3부 수~일 17:08~18:36",
+   "value": "2026.10.11까지 운영, 10-12부터 1·2부만. 3부 수~일 17:08~18:36",
    "evidence": []
   },
   "closed_days": {
@@ -565,14 +566,14 @@
   "nearby_delivery": {
    "region": "강원",
    "sido": "강원특별자치도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기와 화물택배(월~금, 2일 이상 무료)만 적용 가능. 권역별 확정 안내는 없음.",
+     "basis": "강원 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배(월~금, 2일 이상 무료)만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -583,7 +584,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "'전지역 배송 가능합니다(요금은 별도상담)' 문구만 있음. 권역별 확정 안내 없음.",
+     "basis": "강원 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -620,7 +621,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "동계 운영 일정이 공지됐어요.\n• 단부제 운영: 2026-12-14~2027-02-05, 2027-02-10~02-12, 2027-02-15~02-18\n• 2부제 운영: 2027-02-06~02-09, 2027-02-13~02-14, 2027-02-19~02-26\n• 3부 야간라운드는 전 타임 노캐디 셀프로 운영해요\n• 1·2부 티타임은 4인 필수예요\n• 일정은 골프장 사정에 따라 바뀔 수 있어요",
+  "recent_notice_text": "동계 운영 일정이 공지됐어요.\n• 단부제 운영: 2026.12.14~2027.02.05, 2027.02.10~02.12, 2027.02.15~02.18\n• 2부제 운영: 2027.02.06~02.09, 2027.02.13~02.14, 2027.02.19~02.26\n• 3부 야간라운드는 전 타임 노캐디 셀프로 운영해요\n• 1·2부 티타임은 4인 필수예요\n• 일정은 골프장 사정에 따라 바뀔 수 있어요",
   "course_notes": "설악산 울산바위·동해 조망. 전 타임 노캐디·셀프라운드.",
   "review": {
    "score_5": 4.3,
@@ -672,7 +673,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -726,10 +727,10 @@
     }
    },
    "fee": {
-    "weekday_text": "Mon~Thu 160,000~180,000 won / Fri 180,000~200,000 won (2026-12-01~13 official notice, tee-off time)",
-    "weekend_text": "Saturdays, Sundays, and public holidays 230,000~250,000 won (2026-12-01~13 official notice, tee-off time)",
+    "weekday_text": "Mon–Thu KRW 160,000–180,000 / Fri KRW 180,000–200,000 (applies 2026.12.01–13, by tee-off time)",
+    "weekend_text": "Sat, Sun and public holidays KRW 230,000–250,000 (applies 2026.12.01–13, by tee-off time)",
     "basis": "1 person, 18 holes. Real-time rates by date and tee-off\n• 2026-12-01~13: Mon~Thu 160,000~180,000 won, Fri 180,000~200,000 won, Sat, Sun, public holidays 230,000~250,000 won\n• After 12-14: Separate notice of winter special rates (100,000 won for weekdays for single-part system, 110,000 won for two-part system)\n• Session 3 (night): 150,000 won on Mondays to Thursdays, 170,000 won on Fridays, 180,000 won on Saturdays and holidays, 170,000 won on Sundays.",
-    "note": "As of December operation information (2026-11-05), the highest price is 250,000 won. ‘Up to 270,000 won’ is the price for Saturdays, Sundays, and public holidays during peak season (July and August). Minimum of 3 people at all times, closed if less than 5 teams make reservations 5 days in advance.",
+    "note": "The highest price in the December operating guide is KRW 250,000. 'Up to KRW 270,000' applies on Saturdays, Sundays and public holidays in peak season (July and August). At least three players are required at all times, and the course closes if fewer than five teams book five days ahead. Winter operation starts on 14 December. Dec 14–Feb 5, Feb 10–12 and Feb 15–18 use a single block (09:50–12:22) at KRW 100,000 Mon–Fri and KRW 120,000 Sat/Sun/holidays; Feb 6–9, Feb 13–14 and Feb 19–26 use two blocks at KRW 110,000 Mon–Fri and KRW 130,000 Sat/Sun/holidays. Resort members pay KRW 20,000 less.",
     "cart": {
      "text": "100,000 won/team"
     },
@@ -781,7 +782,7 @@
      "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
     },
     "night": {
-     "value": "Available until 2026-10-11, only sessions 1 and 2 from 10-12. Session 3 Wed~Sun 17:08~18:36"
+     "value": "Available until 2026.10.11, only sessions 1 and 2 from 10-12. Session 3 Wed~Sun 17:08~18:36"
     },
     "proshop": {
      "value": "Available",
@@ -819,7 +820,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The winter operation schedule has been announced.\n• Single-session system operation: 2026-12-14~2027-02-05, 2027-02-10~02-12, 2027-02-15~02-18\n• 2-day operation: 2027-02-06~02-09, 2027-02-13~02-14, 2027-02-19~02-26\n• Session 3 night round is operated entirely by self-caddy without caddy.\n• Session 1 and 2 tea time is required for 4 people.\n• Schedule may change depending on golf course conditions.",
+    "recent_notice_text": "The winter operation schedule has been announced.\n• Single-session system: 2026.12.14~2027.02.05, 2027.02.10~02.12, 2027.02.15~02.18\n• Two-session system: 2027.02.06~02.09, 2027.02.13~02.14, 2027.02.19~02.26\n• The third (night) session runs without caddies at all times\n• The first and second sessions require four players\n• The schedule may change depending on course conditions",
     "course_notes": "View of Ulsanbawi Rock and East Sea from Seoraksan Mountain. All time no caddy, self round.",
     "unconfirmed": [
      "Booking opening cycle",
@@ -877,10 +878,10 @@
     }
    },
    "fee": {
-    "weekday_text": "月～木 160,000～180,000ウォン／金 180,000～200,000ウォン（2026-12-01～13の公式案内、ティオフ時間帯別）",
-    "weekend_text": "土・日・祝日 230,000～250,000ウォン（2026-12-01～13の公式案内、ティオフ時間帯別）",
+    "weekday_text": "月〜木 160,000〜180,000ウォン／金 180,000〜200,000ウォン（2026.12.01〜13適用、ティオフ時間帯別）",
+    "weekend_text": "土・日・祝日 230,000〜250,000ウォン（2026.12.01〜13適用、ティオフ時間帯別）",
     "basis": "1人・18ホール。日付・チオフ別リアルタイム料金\n2026-12-01～13：月～木160,000～180,000ウォン、金180,000～200,000ウォン、土・日・祝日230,000～250,000ウォン\n•12-14以降：冬季特別料金別途お知らせ（単部制平日100,000ウォン、2部制110,000ウォン）\n•3部（夜間）：月～木150,000ウォン、金170,000ウォン、土・祝日180,000ウォン、日170,000ウォン",
-    "note": "12月運営案内（2026-11-05）基準最高価格250,000ウォン。 「最大27万ウォン」は極性手記（7・8月）の土・日・祝日料金。全時間最低3人、5日前予約5チーム未満の場合は休場。",
+    "note": "12月運営案内基準の最高価格は250,000ウォンです。「最大27万ウォン」は最盛期（7・8月）の土・日・祝日料金です。全時間3名以上で、5日前までに5組未満の予約なら休場します。12月14日からは冬季運営に変わります。12/14〜2/5・2/10〜12・2/15〜18は1部制（09:50〜12:22）で一般100,000ウォン（月〜金）・120,000ウォン（土・日・祝）、2/6〜9・2/13〜14・2/19〜26は1・2部制で110,000ウォン（月〜金）・130,000ウォン（土・日・祝）です。リゾート会員は20,000ウォンずつ安くなります。",
     "cart": {
      "text": "100,000ウォン/チーム"
     },
@@ -932,7 +933,7 @@
      "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
     },
     "night": {
-     "value": "2026-10-11まで運営、10-12から1・2部のみ。 3部数～日 17:08～18:36"
+     "value": "2026.10.11まで運営、10-12から1・2部のみ。 3部数～日 17:08～18:36"
     },
     "proshop": {
      "value": "運営しています",
@@ -970,7 +971,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "冬季運営日程が公知されました。\n• 単部制運営：2026-12-14～2027-02-05、2027-02-10～02-12、2027-02-15～02-18\n•2部制運営：2027-02-06～02-09、2027-02-13～02-14、2027-02-19～02-26\n•パート3ナイトラウンドは全タイムノーキャディセルフで運営されています。\n• 1・2部ティータイムは4人必須です\n•スケジュールはゴルフ場の状況に応じて変更できます。",
+    "recent_notice_text": "冬季運営日程が公知されました。\n• 単部制運営：2026.12.14～2027.02.05、2027.02.10～02.12、2027.02.15～02.18\n• 2部制運営：2027.02.06～02.09、2027.02.13～02.14、2027.02.19～02.26\n• 3部ナイトラウンドは全時間ノーキャディのセルフで運営します\n• 1・2部のティータイムは4人必須です\n• 日程はゴルフ場の状況により変わることがあります",
     "course_notes": "雪岳山蔚山岩・東海眺望。全タイムノーキャディ・セルフラウンド",
     "unconfirmed": [
      "予約受付開始サイクル",

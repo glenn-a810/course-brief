@@ -78,7 +78,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -93,7 +93,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0284",
@@ -213,7 +214,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": "http://www.dogocc.co.kr",
   "note": "• 2026년 12월 이용요금이에요\n• 12월 7일부터 2027년 2월 19일까지 1부만 운영해요\n• 12월 14일~31일은 주중 80,000원, 주말·성탄절 120,000원이에요",
   "sources": [
@@ -229,7 +230,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -244,7 +245,7 @@
  "cancel": {
   "cancel_policy": "• 취소: 예약일 3일 전 16시까지\n• 위약(주중): 당일 3개월 정지 또는 40만원 · 1일 전 15일 · 2일 전 10일\n• 위약(주말·공휴일): 당일 및 1일 전 3개월 또는 50만원 · 2일 전 30일",
   "open_cycle": "홈페이지 인터넷예약(11월 달력형 예약)과 예약확인·취소 게시판을 운영해요",
-  "notes": "3인 내장 시 1인당 1만원 추가(2020-12-01부터)",
+  "notes": "3인 내장 시 1인당 1만원 추가(2020.12.01부터)",
   "evidence": [
    "https://www.dogocc.co.kr/Guide/PenaltyInfo"
   ],
@@ -479,14 +480,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -497,7 +498,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -524,12 +525,17 @@
     {
      "title": "26년 12월 14일~12월 31일 그린피 이용요금",
      "date": "2026-12-02",
-     "url": "https://www.dogocc.co.kr/Board/Detail?bd_main_seq=441"
+     "url": "http://www.dogocc.co.kr/Board/Detail?bd_main_seq=441"
     },
     {
      "title": "26년 12월 7일~12월 13일 그린피 이용요금",
      "date": "2026-11-20",
-     "url": "https://www.dogocc.co.kr/Board/Detail?bd_main_seq=440"
+     "url": "http://www.dogocc.co.kr/Board/Detail?bd_main_seq=440"
+    },
+    {
+     "title": "26년 11월 30일~12월 06일 그린피 이용요금",
+     "date": "2026-11-16",
+     "url": "http://www.dogocc.co.kr/Board/Detail?bd_main_seq=439"
     }
    ],
    "tags": {}
@@ -575,7 +581,7 @@
    "https://greenfeeguide.co.kr/course/gc-0304/",
    "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0482/"
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -640,7 +646,7 @@
    "cancel": {
     "cancel_policy": "• Cancellation: by 16:00 three days before the booking date\n• Penalty (weekdays): on the day a 3-month suspension or KRW 400,000 · 15 days one day before · 10 days two days before\n• Penalty (weekends and public holidays): on the day and one day before a 3-month suspension or KRW 500,000 · 30 days two days before",
     "open_cycle": "Website internet booking (calendar-style booking for November) and a booking confirmation and cancellation board are operated",
-    "notes": "Three-player entries add KRW 10,000 per person (from 2020-12-01)",
+    "notes": "Three-player entries add KRW 10,000 per person (from 2020.12.01)",
     "parsed_cancel": {
      "penalty": [
       {
@@ -741,10 +747,13 @@
     "notices": {
      "items": [
       {
-       "title": "Green fees for 14–31 December 2026"
+       "title": "Green fee rates for 14–31 December 2026"
       },
       {
-       "title": "Green fees for 7–13 December 2026"
+       "title": "Green fee rates for 7–13 December 2026"
+      },
+      {
+       "title": "Green fee rates for 30 November–6 December 2026"
       }
      ]
     }
@@ -792,7 +801,7 @@
    "cancel": {
     "cancel_policy": "• キャンセル：予約日の3日前16時まで\n• 違約（平日）：当日3か月停止または40万ウォン・1日前15日・2日前10日\n• 違約（週末・祝日）：当日および1日前3か月または50万ウォン・2日前30日",
     "open_cycle": "ホームページのインターネット予約（11月のカレンダー型予約）と予約確認・キャンセル掲示板を運営しています",
-    "notes": "3名入場時は1人につき1万ウォン追加（2020-12-01から）",
+    "notes": "3名入場時は1人につき1万ウォン追加（2020.12.01から）",
     "parsed_cancel": {
      "penalty": [
       {
@@ -893,10 +902,13 @@
     "notices": {
      "items": [
       {
-       "title": "2026年12月14日〜31日のグリーンフィー"
+       "title": "2026年12月14日～31日のグリーンフィー"
       },
       {
-       "title": "2026年12月7日〜13日のグリーンフィー"
+       "title": "2026年12月7日～13日のグリーンフィー"
+      },
+      {
+       "title": "2026年11月30日～12月6日のグリーンフィー"
       }
      ]
     }

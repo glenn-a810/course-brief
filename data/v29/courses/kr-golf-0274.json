@@ -78,7 +78,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -91,7 +91,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0274",
@@ -185,11 +186,11 @@
   "extra_courses": null
  },
  "fee": {
-  "weekday": 50000,
-  "weekend": 90000,
-  "weekday_text": "50,000~110,000원 (주중, 주간·야간 18홀 노캐디 전용(9홀 2회))",
-  "weekend_text": "90,000~115,000원 (토·공휴일, 주간·야간 18홀 노캐디 전용(9홀 2회))",
-  "basis": "원더골프가 각 구장 공식 요금표에서 수집한 공시정상가 범위(2026-10 수집). 요일·시간대·계절별 차등이라 최저~최고로 표기",
+  "weekday": 70000,
+  "weekend": 80000,
+  "weekday_text": "70,000~80,000원 (12월 주중 1·2부, 4인·18홀)",
+  "weekend_text": "80,000~90,000원 (12월 토·공휴일·일, 4인·18홀)",
+  "basis": "• 1인·18홀, 4인 내장 기준이에요(12월 그린피)\n• 주중 1부·2부 70,000~80,000원 · 금요일 75,000~85,000원\n• 토·공휴일·일요일 80,000~90,000원\n• 12월은 3부를 운영하지 않아요",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -203,9 +204,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "http://www.thehill.co.kr/",
-  "note": "노캐디 전용 요금이라 캐디피가 없어요. 계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있어요.",
+  "note": "• 카트비는 18홀 90,000원(팀), 9홀 50,000원(팀)이에요\n• 3인 플레이 시 1인 그린피 10,000원과 카트비 30,000원을 더해요\n• 2인 플레이는 3인 요금과 같아요\n• 캐디피는 18홀 150,000원, 3부 160,000원이에요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -218,16 +219,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-04",
   "market": {
-   "weekday_min": 50000,
-   "weekend_min": 100000,
+   "weekday_min": 40000,
+   "weekend_min": 70000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%8D%94%ED%9E%90%20%EC%BB%A8%ED%8A%B8%EB%A6%AC%ED%81%B4%EB%9F%BD",
    "note": "공개 예약 채널을 모아 집계한 최근 관측 최저가예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -439,14 +440,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -457,7 +458,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -539,7 +540,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -585,16 +586,16 @@
     "night_light": "Open for night rounds"
    },
    "fee": {
-    "weekday_text": "KRW 50,000–110,000 (weekdays, day and night 18 holes no-caddie only, two laps of 9)",
-    "weekend_text": "KRW 90,000–115,000 (Sat and public holidays, day and night 18 holes no-caddie only, two laps of 9)",
-    "basis": "Range of published regular rates that Wondergolf collected from each course's official fee table (collected October 2026). Rates differ by day, time slot and season, so they are shown as lowest to highest",
+    "weekday_text": "KRW 70,000–80,000 (December, weekday rounds 1 and 2, four players, 18 holes)",
+    "weekend_text": "KRW 80,000–90,000 (December, Sat, public holidays and Sun, four players, 18 holes)",
+    "basis": "• Per person, 18 holes, four players (December green fee)\n• Weekday rounds 1 and 2 KRW 70,000–80,000 · Friday KRW 75,000–85,000\n• Sat, public holidays and Sun KRW 80,000–90,000\n• No third round in December",
     "cart": {
      "text": "Per team (official website information)"
     },
     "caddie": {
      "text": "KRW 150,000 per team"
     },
-    "note": "This is a no-caddie-only rate, so there is no caddie fee. The actual price may differ with season, time slot and remaining availability.",
+    "note": "• Cart fee is KRW 90,000 per team for 18 holes and KRW 50,000 for 9 holes\n• For three players add KRW 10,000 per person green fee and KRW 30,000 cart fee\n• Two players pay the same as three players\n• Caddie fee is KRW 150,000 for 18 holes and KRW 160,000 for the third round",
     "market": {
      "source": "Teepick Golf (observed street price)",
      "note": "The latest observed low price compiled across public booking channels. It varies by time slot, hole count and number of players."
@@ -713,16 +714,16 @@
     "night_light": "ナイトラウンドを実施"
    },
    "fee": {
-    "weekday_text": "50,000〜110,000ウォン（平日、昼・夜18ホールのキャディなし専用（9ホール2回））",
-    "weekend_text": "90,000〜115,000ウォン（土・祝日、昼・夜18ホールのキャディなし専用（9ホール2回））",
-    "basis": "ワンダーゴルフが各ゴルフ場の公式料金表から収集した公示正規料金の範囲（2026年10月収集）。曜日・時間帯・季節で異なるため最低〜最高で表記",
+    "weekday_text": "70,000～80,000ウォン（12月・平日1・2部、4人・18ホール）",
+    "weekend_text": "80,000～90,000ウォン（12月・土曜・祝日・日曜、4人・18ホール）",
+    "basis": "• 1人・18ホール、4人プレー基準です（12月グリーンフィー）\n• 平日1・2部70,000～80,000ウォン・金曜75,000～85,000ウォン\n• 土曜・祝日・日曜80,000～90,000ウォン\n• 12月は3部を運営しません",
     "cart": {
      "text": "組あたり（公式ホームページの案内）"
     },
     "caddie": {
      "text": "150,000ウォン／組"
     },
-    "note": "キャディなし専用料金のためキャディフィーはありません。季節・時間帯・残り予約状況により実際の決済額は変わる場合があります。",
+    "note": "• カート代は18ホール90,000ウォン（チーム）、9ホール50,000ウォンです\n• 3人プレーは1人グリーンフィー10,000ウォンとカート代30,000ウォンを追加します\n• 2人プレーは3人料金と同じです\n• キャディフィーは18ホール150,000ウォン、3部160,000ウォンです",
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。時間帯・ホール数・人数によって変わります。"

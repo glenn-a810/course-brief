@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -35,7 +35,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0511",
@@ -110,7 +111,7 @@
   ],
   "type_note": "인수·매각 보도가 모두 「18홀 대중제」로 표기한다(골프산업신문 2026-01-18, 딜사이트 2026-01-07). 종전 회원제 표기는 오류로 정정.",
   "holes_note": "18홀 대중제(루비·사파이어 각 9홀).",
-  "status_note": "2025-07 영업중단(기업회생절차). 2025-12 와이제이 인수, 2026-05-07 대구회생법원 회생절차 종결. 재개장 공지·티타임 판매가 확인되지 않아 「영업중단」으로 둬요.",
+  "status_note": "2025-07 영업중단(기업회생절차). 2025-12 와이제이 인수, 2026.05.07 대구회생법원 회생절차 종결. 재개장 공지·티타임 판매가 확인되지 않아 「영업중단」으로 둬요.",
   "address_note": "지번은 산46-5(문체부·카카오맵)와 산46-3(운영사 공식 오시는길) 표기가 갈려요. 도로명은 서금로 342.",
   "address_road": "대구광역시 군위군 소보면 서금로 342",
   "address_lot": "대구광역시 군위군 소보면 산법리 산46-5"
@@ -293,14 +294,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "대구광역시",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -311,7 +312,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -353,7 +354,7 @@
    "type": "status",
    "level": "caution",
    "summary": "영업중단 중 — 재개장 공지 없어요",
-   "detail": "2025-07 기업회생절차와 함께 영업을 중단했고, 2025-12 영진종합건설 자회사 와이제이가 718억원에 인수했어요. 2026-05-07 대구회생법원이 회생절차 종결을 결정했으나 재개장 공지나 티타임 판매는 확인되지 않아요.",
+   "detail": "2025-07 기업회생절차와 함께 영업을 중단했고, 2025-12 영진종합건설 자회사 와이제이가 718억원에 인수했어요. 2026.05.07 대구회생법원이 회생절차 종결을 결정했으나 재개장 공지나 티타임 판매는 확인되지 않아요.",
    "period": {
     "from": "2025-07",
     "to": null,
@@ -403,7 +404,7 @@
     "name": "Abel CC",
     "type": "Public course",
     "address": "San 46-5, Sanbeop-ri, Sobo-myeon, Gunwi-gun, Daegu Metropolitan City",
-    "status_note": "2025-07 Business suspension (corporate rehabilitation procedures). 2025-12 Acquisition of YJ, 2026-05-07 Daegu Rehabilitation Court rehabilitation procedure concluded. Since the reopening notice and tea time sales have not been confirmed, it is set as “business suspended.”",
+    "status_note": "2025-07 Business suspension (corporate rehabilitation procedures). 2025-12 Acquisition of YJ, 2026.05.07 Daegu Rehabilitation Court rehabilitation procedure concluded. Since the reopening notice and tea time sales have not been confirmed, it is set as “business suspended.”",
     "types": [
      "Public course"
     ],
@@ -465,7 +466,7 @@
     "name": "アベルCC",
     "type": "大衆制（パブリック）",
     "address": "大邱広域市郡衛郡蘇保面山法里山46-5",
-    "status_note": "2025-07営業中断（企業再生手続き）。 2025-12ワイジェイ買収、2026-05-07大邱回生裁判所の回生手続きの終結。再開場のお知らせ・ティータイムの販売が確認されず「営業中断」にしておきます。",
+    "status_note": "2025-07営業中断（企業再生手続き）。 2025-12ワイジェイ買収、2026.05.07大邱回生裁判所の回生手続きの終結。再開場のお知らせ・ティータイムの販売が確認されず「営業中断」にしておきます。",
     "types": [
      "大衆制（パブリック）"
     ],

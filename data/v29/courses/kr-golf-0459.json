@@ -121,7 +121,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -136,7 +136,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0459",
@@ -203,7 +204,7 @@
    "용평버치힐골프클럽"
   ],
   "status": "operating",
-  "status_note": "2026 시즌 영업 4/1~11/15(공지상 11/8 → 연장 운영). 동계 휴장 2026-11-16~2027-03-31. 정기 휴장 월 2회 수요일.",
+  "status_note": "2026 시즌 영업 4/1~11/15(공지상 11/8 → 연장 운영). 동계 휴장 2026.11.16~2027.03.31. 정기 휴장 월 2회 수요일.",
   "provenance": {
    "master": "courses_master.json v2.4 (문체부·KGA·KGBA·티픽·지도 + 강원 검수 정정)",
    "detail": "raw/received_gangwon_65.json (2026-11-26 수신, 검수 2026-11-26)",
@@ -512,14 +513,14 @@
   "nearby_delivery": {
    "region": "강원",
    "sido": "강원특별자치도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기와 화물택배(월~금, 2일 이상 무료)만 적용 가능. 권역별 확정 안내는 없음.",
+     "basis": "강원 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배(월~금, 2일 이상 무료)만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -530,7 +531,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "'전지역 배송 가능합니다(요금은 별도상담)' 문구만 있음. 권역별 확정 안내 없음.",
+     "basis": "강원 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -561,7 +562,7 @@
     },
     {
      "date": "2026-11-24",
-     "title": "용평9 동계휴장 2026-11-16 ~ 2027-03-31",
+     "title": "용평9 동계휴장 2026.11.16 ~ 2027.03.31",
      "url": "https://www.yongpyong.co.kr/kor/guide/notice/read.do?moveYn=Y&noticeId=1711"
     }
    ],
@@ -584,14 +585,14 @@
    "type": "winter_closure",
    "level": "closure",
    "summary": "동계 휴장 중 (2026.11.16~2027.03.31)",
-   "detail": "리조트 내 9홀 대중 코스로, 2026 시즌 종료 후 2027-03-31까지 동계 휴장이라 현재 라운드할 수 없어요.",
+   "detail": "리조트 내 9홀 대중 코스로, 2026 시즌 종료 후 2027.03.31까지 동계 휴장이라 현재 라운드할 수 없어요.",
    "period": {
     "from": "2026-11-16",
     "to": "2027-03-31",
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-03",
+   "checked_at": "2026-12-04",
    "source_url": null,
    "source_file": "기존 수집값(원문 문장)",
    "raw": "2026 시즌은 종료. 동계 휴장 2026-11-16~2027-03-31로 현재 라운드 불가.",
@@ -626,7 +627,7 @@
    "https://greenfeeguide.co.kr/course/gc-0242/",
    "https://todaygolfgo.com/regions/gangwon/"
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -654,7 +655,7 @@
     "name": "Yongpyeong Resort Public Golf Course",
     "type": "Public course",
     "address": "715 Olympic-ro, Daegwallyeong-myeon, Pyeongchang-gun, Gangwon-do",
-    "status_note": "2026 season operating from 4/1 to 11/15 (11/8 → extended operation as announced). Winter closure 2026-11-16~2027-03-31. Regularly closed twice a month on Wednesdays.",
+    "status_note": "2026 season operating from 4/1 to 11/15 (11/8 → extended operation as announced). Winter closure 2026.11.16~2027.03.31. Regularly closed twice a month on Wednesdays.",
     "types": [
      "Public course"
     ],
@@ -806,7 +807,7 @@
     "name": "龍平リゾート大衆ゴルフ場",
     "type": "大衆制（パブリック）",
     "address": "江原特別自治道平昌郡大関嶺面オリンピック路715",
-    "status_note": "2026シーズン営業4/1～11/15（お知らせ賞11/8→延長運営）。冬季休場 2026-11-16~2027-03-31.定期休場月2回水曜日。",
+    "status_note": "2026シーズン営業4/1～11/15（お知らせ賞11/8→延長運営）。冬季休場 2026.11.16~2027.03.31.定期休場月2回水曜日。",
     "types": [
      "大衆制（パブリック）"
     ],

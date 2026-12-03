@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0239",
@@ -137,8 +138,8 @@
  "fee": {
   "weekday": null,
   "weekend": null,
-  "weekday_text": "변동제 — 2026-11-27 실거래 최저 평일 4만원, 최근 134일 관측 4.9만~18.6만원(공개 예약 채널)",
-  "weekend_text": "변동제 — 2026-11-27 실거래 최저 주말 8만원",
+  "weekday_text": "변동제 — 실거래 최저 평일 4만원, 관측된 범위 4.9만~18.6만원(공개 예약 채널)",
+  "weekend_text": "변동제 — 실거래 최저 주말 8만원",
   "basis": "공식 고정 요금표 없이 일자·시간대·기후별 변동제. 아래 값은 공개 예약채널 관측 실거래(공시가 아님)",
   "tax_included": null,
   "cart": {
@@ -150,7 +151,7 @@
    "text": "170,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": "https://www.hildesheimcc.cc/",
   "note": null,
   "sources": [
@@ -165,7 +166,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 70000,
@@ -372,14 +373,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청북도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -390,7 +391,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -467,7 +468,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T06:20:00+09:00"
+  "collected_at": "2026-12-04T05:55:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -508,8 +509,8 @@
     "course_names": "27 holes"
    },
    "fee": {
-    "weekday_text": "Dynamic pricing — lowest weekday transaction on 2026-11-27: 40,000 won; observed range over the last 134 days 49,000–186,000 won (public booking channels)",
-    "weekend_text": "Dynamic pricing — lowest weekend transaction on 2026-11-27: 80,000 won",
+    "weekday_text": "Dynamic pricing — lowest weekday transaction KRW 40,000; observed range KRW 49,000–186,000 (public booking channels)",
+    "weekend_text": "Dynamic pricing — lowest weekend transaction KRW 80,000",
     "basis": "Dynamic pricing by date, tee time and weather rather than a fixed official sheet. The values below are transactions observed on public booking channels (not list prices).",
     "cart": {
      "text": "Up to four players 100,000 won; five players (standard cart) 125,000 won; limousine cart 220,000 won (caddy assignment required)"
@@ -598,8 +599,8 @@
     "course_names": "27ホール"
    },
    "fee": {
-    "weekday_text": "変動制 — 2026-11-27の実取引最安 平日40,000ウォン、直近134日の観測49,000〜186,000ウォン（公開予約チャネル）",
-    "weekend_text": "変動制 — 2026-11-27の実取引最安 週末80,000ウォン",
+    "weekday_text": "変動制 — 実取引最安 平日40,000ウォン、観測レンジ49,000〜186,000ウォン（公開予約チャネル）",
+    "weekend_text": "変動制 — 実取引最安 週末80,000ウォン",
     "basis": "公式の固定料金表はなく、日付・時間帯・気候別の変動制。以下の値は公開予約チャネルで観測された実取引（公示価格ではありません）",
     "cart": {
      "text": "4名以下100,000ウォン、5名（一般カート）125,000ウォン、リムジンカート220,000ウォン（キャディ配置必須）"

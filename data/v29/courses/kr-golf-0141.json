@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0141",
@@ -513,11 +514,11 @@
    "source": "예약 채널 공개 정보",
    "url": "https://www.kakao.golf/golf/25"
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 80000,
    "weekend_min": 150000,
@@ -526,7 +527,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%96%91%ED%8F%89TPCcc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   },
   "official_green_evidence": [
    "FRONT 품위 있는 고객서비스 프론트는 고객내장시 체크인, 체크아웃 뿐만 아니라 클럽 이용시 각종 문의사항을 안내하는 역할을 담당하고 있습니다.품위있는 고객서비스를 위하여 그린피, 식음료등 모든 요금은 후불제로 운영하고 있습니다.도우미 피도 고객의 편의를 도모코자 현장에서 지불하지 않고 프론트에서 나가실때 정산하도록 운영하고 있습니다.",
@@ -796,14 +797,14 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "동탄·시흥·이천·부산·제주 24시간 무인픽업 매장 5곳 + 다마스 퀵/택배 배송. 홈페이지에 '강남·동탄·판교·수지·광교·분당', '시흥·배곧·인천·안산·송도', '이천·여주' 권역 표기.",
+     "basis": "동탄·시흥·이천 24시간 무인픽업 매장과 다마스 퀵·택배 배송을 운영하며, 강남·동탄·판교·수지·광교·분당·시흥·배곧·인천·안산·송도·이천·여주 권역을 안내해요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -814,7 +815,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "O",
-     "basis": "서울 서초구 거점 매장 주소 공개, 자사 블로그 '전지역 배송 가능' 안내.",
+     "basis": "서울 서초구 거점 매장을 운영하며, 공식 블로그에서 전지역 배송이 가능하다고 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -825,7 +826,7 @@
      "id": "apioz",
      "name": "아피오즈 (Apioz)",
      "coverage": "조건부",
-     "basis": "서울 숙소 배송·공항 픽업 옵션 안내. 단 골프세트 Sold Out으로 현재 이용 불가.",
+     "basis": "서울 숙소 배송과 공항 픽업 옵션을 안내하지만, 골프채 세트 Sold Out으로 현재 예약할 수 없어요.",
      "phone": "02-6956-8115",
      "operating_status": "예약 중단(Sold Out) — 골프채 세트 한정",
      "delivery": "미확인",
@@ -886,7 +887,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T06:20:00+09:00",
+  "collected_at": "2026-12-04T05:55:00+09:00",
   "recent_notice_text": "동계기간 운영 안내를 게시했어요 — 12월 1일부터 2월 28일까지 OB·해저드 구역을 해저드로 통합 운영해요",
   "course_notes": "동계기간(12월 1일~2월 28일)에는 전 홀의 OB·해저드 말뚝 구역을 해저드 구역으로 통합해 운영해요.",
   "alert": null,

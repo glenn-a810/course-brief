@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0379",
@@ -162,11 +163,11 @@
    "value": 140000,
    "text": "140,000원/팀(4인 기준)",
    "none": false,
-   "note": "야간 캐디피 1·2부 140,000원 · 3부(야간) 150,000원 (18홀) · 야간(3부) 라운드 입장요금 변경 안내(6/2부터, 2026-06-26 공지)"
+   "note": "야간 캐디피 1·2부 140,000원 · 3부(야간) 150,000원 (18홀) · 야간(3부) 라운드 입장요금 변경 안내(6/2부터, 2026.06.26 공지)"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0375/",
-  "note": null,
+  "note": "• 3부는 12월 1일부터 요금이 바뀌었어요. 화~목 비회원 80,000원, 금·토·공휴일 90,000원이고 카트비 80,000원·캐디피 150,000원이 따로예요\n• 3부는 예약이 5팀 이하이면 휴장할 수 있어요",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
@@ -174,7 +175,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -347,7 +348,7 @@
    "evidence": []
   },
   "night": {
-   "value": "운영해요",
+   "value": "3부(야간)는 화~금·공휴일·토요일에 운영해요 • 비회원 3부 요금은 화~목 80,000원, 금·토·공휴일 90,000원이에요",
    "evidence": []
   },
   "closed_days": {
@@ -391,14 +392,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -409,7 +410,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -501,7 +502,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -571,12 +572,13 @@
     },
     "caddie": {
      "text": "KRW 140,000 per team (4 players)",
-     "note": "Night caddie fee rounds 1 and 2 KRW 140,000, round 3 (night) KRW 150,000 (18 holes) · notice of change to the night (third round) entry fee (from 6/2, notice of 2026-06-26)"
+     "note": "Night caddie fee rounds 1 and 2 KRW 140,000, round 3 (night) KRW 150,000 (18 holes) · notice of change to the night (third round) entry fee (from 6/2, notice of 2026.06.26)"
     },
     "market": {
      "source": "No public booking channel",
      "note": "This course does not list open tee times on online booking channels, so there is no public market price."
-    }
+    },
+    "note": "• Round 3 fees changed on 1 December: KRW 80,000 Tue–Thu and KRW 90,000 Fri, Sat and public holidays for non-members, with cart KRW 80,000 and caddie KRW 150,000 extra\n• Round 3 may close when five or fewer teams book"
    },
    "cancel": {
     "cancel_policy": "On weekdays cancellation is possible up to 6 days before and at weekends up to the Sunday of the previous week. Not entering on the day incurs a KRW 250,000 penalty and entry is refused for all non-members",
@@ -630,7 +632,7 @@
      "value": "Available · sauna also on site"
     },
     "night": {
-     "value": "Available"
+     "value": "Night round 3 runs Tue–Fri, on public holidays and Saturdays • Non-member rate is KRW 80,000 Tue–Thu and KRW 90,000 Fri, Sat and public holidays"
     },
     "closed_days": {
      "value": "First Monday of each month (Tuesday if it is a public holiday)"
@@ -735,12 +737,13 @@
     },
     "caddie": {
      "text": "140,000ウォン／組（4名基準）",
-     "note": "ナイトキャディフィー1・2部140,000ウォン・3部（ナイト）150,000ウォン（18ホール）・ナイト（3部）ラウンド入場料金変更のご案内（6/2から、2026-06-26告知）"
+     "note": "ナイトキャディフィー1・2部140,000ウォン・3部（ナイト）150,000ウォン（18ホール）・ナイト（3部）ラウンド入場料金変更のご案内（6/2から、2026.06.26告知）"
     },
     "market": {
      "source": "公開予約チャネルなし",
      "note": "オンライン予約サイトに空きティータイムを掲載していないため、公開されている市場価格はありません。"
-    }
+    },
+    "note": "• 3部は12月1日から料金が変わりました。火～木の非会員80,000ウォン、金・土・祝日90,000ウォンで、カート代80,000ウォン・キャディフィー150,000ウォンは別です\n• 3部は5チーム以下の予約だと休場する場合があります"
    },
    "cancel": {
     "cancel_policy": "平日は6日前まで、週末は前週の日曜日までキャンセルできます。当日に入場しない場合は違約金250,000ウォンで、全員のビジター入場が拒否されます",
@@ -794,7 +797,7 @@
      "value": "あり・サウナもあり"
     },
     "night": {
-     "value": "あり"
+     "value": "3部（ナイト）は火～金・祝日・土曜に運営します • 非会員の3部料金は火～木80,000ウォン、金・土・祝日90,000ウォンです"
     },
     "closed_days": {
      "value": "毎月第1月曜日（祝日の場合は火曜日）"

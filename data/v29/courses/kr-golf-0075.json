@@ -92,7 +92,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -106,7 +106,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0075",
@@ -228,9 +229,9 @@
    "text": "• 18홀 150,000원/팀(1·2부), 3부 160,000원/팀, 9홀 80,000원\n• 홀별 정산: 1~3홀 35,000원 ~ 16~18홀 150,000원(3부 40,000~160,000원)",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "http://www.hanmircc.com/",
-  "note": "9홀 코스로 그린피는 일자·시간·기후별로 차등이 있어요(예약 페이지에서 확인). 카트·캐디피는 2025-08-01 적용 요금표 기준이고 홀별 정산표를 운영해요.",
+  "note": "9홀 코스로 그린피는 일자·시간·기후별로 차등이 있어요(예약 페이지에서 확인). 카트·캐디피는 2025.08.01 적용 요금표 기준이고 홀별 정산표를 운영해요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -238,7 +239,7 @@
     "checked_at": "2026-11-26 (공식 이용요금·공지 확인, 요금표 적용일 2025-08-01)"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -247,7 +248,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%9C%EB%AF%B8%EB%A5%B4%EB%8C%80%EB%8D%95",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -460,14 +461,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "대전광역시",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -478,7 +479,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -601,7 +602,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:40:00+09:00"
+  "collected_at": "2026-12-04T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -656,7 +657,7 @@
    "fee": {
     "weekday_text": "Live pricing (varies by date, time and weather) — check the booking page",
     "weekend_text": "Live pricing (varies by date, time and weather) — check the booking page",
-    "note": "9-hole course; green fees vary by date, time and weather (check the booking page). Cart and caddie fees follow the price list effective 2025-08-01 and a per-hole settlement table applies.",
+    "note": "9-hole course; green fees vary by date, time and weather (check the booking page). Cart and caddie fees follow the price list effective 2025.08.01 and a per-hole settlement table applies.",
     "basis": "9-hole course. The official guidance sets green fees by date, time and weather, so there is no fixed table — check the booking page. Cart and caddie fees follow the price list effective 2025-08-01",
     "cart": {
      "text": "• 18 holes KRW 100,000 per team, 9 holes KRW 50,000 per team\n• Per-hole settlement table applies (KRW 5,500 for 1 hole up to KRW 100,000 for 18)"
@@ -759,7 +760,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• December green fees (12/1–12/13) were posted (notice of 2026-11-30)\n• A Christmas photo event runs through December 31 (notice of 2026-11-23)",
+    "recent_notice_text": "Recent notices include:\n• December green fees (12/1–12/13) were posted\n• A Christmas photo event runs through December 31",
     "course_notes": "A downtown 9-hole public course inside Daejeon's Daedeok Techno Valley. It opened in 2009 as Geumsil Daedeok Valley CC and was renamed Hanmir Daedeok CC in August 2021 when Cheongsin Leisure took over. Outside food is banned and smoking is not allowed on the course; rounds can start with three players, but the headcount cannot change once four have started.",
     "notices": {
      "items": [
@@ -838,7 +839,7 @@
    "fee": {
     "weekday_text": "リアルタイム料金（日付・時間・気候により変動）— 予約ページでご確認ください",
     "weekend_text": "リアルタイム料金（日付・時間・気候により変動）— 予約ページでご確認ください",
-    "note": "9ホールコースで、グリーンフィは日付・時間・気候により変動します（予約ページで確認）。カート・キャディフィは2025-08-01適用料金表基準で、ホール別精算表を運用しています。",
+    "note": "9ホールコースで、グリーンフィは日付・時間・気候により変動します（予約ページで確認）。カート・キャディフィは2025.08.01適用料金表基準で、ホール別精算表を運用しています。",
     "basis": "9ホールコース。公式案内ではグリーンフィを日付・時間・気候別に設定するため固定表がなく、予約ページで確認。カート・キャディフィは2025-08-01適用料金表",
     "cart": {
      "text": "• 18ホール100,000ウォン/チーム、9ホール50,000ウォン/チーム\n• ホール別精算表を運用（1ホール5,500ウォン〜18ホール100,000ウォン）"
@@ -941,7 +942,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせは次のとおりです。\n• 12月のグリーンフィー案内（12/1〜12/13）が掲載されました（2026-11-30のお知らせ）\n• クリスマスフォトイベントを12月31日まで実施します（2026-11-23のお知らせ）",
+    "recent_notice_text": "最近のお知らせは次のとおりです。\n• 12月のグリーンフィー案内（12/1〜12/13）が掲載されました\n• クリスマスフォトイベントを12月31日まで実施します",
     "course_notes": "大田の大徳テクノバレー内にある都市型9ホール大衆制です。2009年に金実大徳バレーCCとして開場し、2021-08に青新レジャーが買収してハンミル大徳CCに改称しました。外部飲食物の持ち込み禁止・コース内禁煙で、3名からラウンドできますが4名で開始した後は人数を変更できません。",
     "notices": {
      "items": [

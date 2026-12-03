@@ -132,7 +132,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -145,7 +145,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0289",
@@ -273,7 +274,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "https://whcc.kolon.co.kr/",
   "note": "비회원 210,000/260,000원은 수신 조사(공식·예약자료) 기준. 공식 홈페이지는 회원 전용 요금표로 비회원 요금 미게시.",
   "sources": [
@@ -289,7 +290,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -473,7 +474,7 @@
    "evidence": []
   },
   "closed_days": {
-   "value": "동계 휴장 2026-12-21~2027-02-19 (기간 중 라운드할 수 없어요)",
+   "value": "동계 휴장은 2026.12.21~2027.02.19이고, 기간 중에는 라운드할 수 없어요",
    "third_party": null,
    "evidence": [
     "우정힐스 동계 휴장 안내(2026-12-01 공지) — 휴장 기간 2026.12.21(월)~2027.2.19(금)"
@@ -523,14 +524,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -541,7 +542,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -581,7 +582,7 @@
    ],
    "tags": {}
   },
-  "course_notes": "천안 목천읍의 18홀 회원제예요. 1993-05-09에 개장했고 페리 다이(Perry O. Dye)가 설계했어요. 카트는 페어웨이에 들어갈 수 없어요.",
+  "course_notes": "천안 목천읍의 18홀 회원제예요. 1993.05.09에 개장했고 페리 다이(Perry O. Dye)가 설계했어요. 카트는 페어웨이에 들어갈 수 없어요.",
   "review": {
    "score_5": 4.6,
    "count": 639,
@@ -639,7 +640,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -752,7 +753,7 @@
      "value": "Sauna available"
     },
     "closed_days": {
-     "value": "Winter closure 21 Dec 2026 – 19 Feb 2027 (no rounds during the closure)"
+     "value": "Winter closure from 21 Dec 2026 to 19 Feb 2027; no rounds during this period"
     }
    },
    "rental": {
@@ -788,7 +789,7 @@
     }
    },
    "briefing": {
-    "course_notes": "18 members-only holes in Mokcheon-eup, Cheonan. Opened on 1993-05-09 and designed by Perry O. Dye. Carts cannot enter the fairway.",
+    "course_notes": "18 members-only holes in Mokcheon-eup, Cheonan. Opened on 1993.05.09 and designed by Perry O. Dye. Carts cannot enter the fairway.",
     "notices": {
      "items": [
       {
@@ -894,7 +895,7 @@
      "value": "サウナを運営しています"
     },
     "closed_days": {
-     "value": "冬季休場 2026年12月21日〜2027年2月19日（期間中はラウンドできません）"
+     "value": "2026年12月21日～2027年2月19日は冬季休場で、期間中はラウンドできません"
     }
    },
    "rental": {
@@ -930,7 +931,7 @@
     }
    },
    "briefing": {
-    "course_notes": "天安・木川邑の18ホールメンバー制です。1993-05-09に開場し、ペリー・ダイ（Perry O. Dye）が設計しました。カートはフェアウェイに入れません。",
+    "course_notes": "天安・木川邑の18ホールメンバー制です。1993.05.09に開場し、ペリー・ダイ（Perry O. Dye）が設計しました。カートはフェアウェイに入れません。",
     "notices": {
      "items": [
       {

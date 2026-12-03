@@ -46,7 +46,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -59,7 +59,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0405",
@@ -181,7 +182,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k381",
    "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -316,14 +317,14 @@
   "nearby_delivery": {
    "region": "제주",
    "sido": "제주특별자치도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "제주점 24시간 무인픽업 + '제주 전 지역 딜리버리 가능, 2개 이상 무료배송'(렌트비에 딜리버리 포함).",
+     "basis": "제주점 24시간 무인픽업과 제주 전 지역 딜리버리(2개 이상 무료배송)를 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -334,7 +335,7 @@
      "id": "rentzone",
      "name": "렌트존 (RENT ZONE)",
      "coverage": "O",
-     "basis": "'제주 전 지역 배송·골프장 직접 배송·수거'를 홈페이지 첫 화면과 고객센터 FAQ에서 명시.",
+     "basis": "제주 전 지역 배송과 골프장 직접 배송·수거를 공식 안내하고 있어요.",
      "phone": "010-7527-7809",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -345,7 +346,7 @@
      "id": "cygolf",
      "name": "싸이골프 (Cygolf)",
      "coverage": "O",
-     "basis": "렌탈서비스 이용안내: '제주도 내 골프장 29곳 중 선택해 예약, 티오프 30분 전까지 배송'.",
+     "basis": "제주도 내 골프장 29곳 중 선택해 예약하면 티오프 30분 전까지 배송해 드려요.",
      "phone": "064-743-4208",
      "operating_status": "사이트 접속이 되지 않아 전화로 영업 여부와 재고를 확인해야 해요",
      "delivery": "O",
@@ -357,7 +358,7 @@
      "id": "skygolf",
      "name": "스카이골프 (제주스카이골프 / SKY GOLF)",
      "coverage": "O",
-     "basis": "'제주 전지역 골프장으로 무료 배송/수거' 명시(파3·연습장·퍼블릭·호텔 불가).",
+     "basis": "제주 전 지역 골프장 무료 배송·수거를 안내해요(파3·연습장·퍼블릭·호텔 제외).",
      "phone": "064-733-0724",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -368,7 +369,7 @@
      "id": "easyjeju",
      "name": "이지제주",
      "coverage": "조건부",
-     "basis": "골프장 직접배송·배송무료 구조는 확인되나 전 상품 판매기간 마감으로 현재 예약 불가.",
+     "basis": "골프장 무료 직접 배송 구조는 확인되지만, 전 상품 판매 기간이 마감돼 현재 예약할 수 없어요.",
      "phone": "064-747-1235",
      "operating_status": "예약 불가 — 전 상품 '판매대기/판매 기간 마감'",
      "delivery": "조건부",
@@ -381,7 +382,7 @@
      "id": "jejugolfrental",
      "name": "제주골프렌탈",
      "coverage": "조건부",
-     "basis": "매장 직접 수령은 확인(제주시 연동). 배송 서비스는 공개 안내가 없어 확인하지 못했어요.",
+     "basis": "제주시 연동 매장에서 직접 수령할 수 있어요. 배송 서비스는 공개 안내가 없어 확인하지 못했어요.",
      "phone": "064-746-3391",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -449,7 +450,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-02T05:20:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",

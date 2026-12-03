@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-11-30T05:42:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -16,7 +16,8 @@
   "final_pass_2026_11_27": "공개 웹(공식 홈페이지·공개 요금 정보·공개 예약 채널) 재수집 및 표기 통일",
   "briefing_pass_2026_11_28": "공지·브리핑 문구 정리(외부 검수 반영) — 휴장 알림 보강·게시판 잡음 제거",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
-  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신"
+  "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0031",
@@ -85,7 +86,7 @@
    "cosmos 1"
   ],
   "name_note": "문체부 등록명 「cosmos 1」. 영암 삼호읍 에프원로 121-4·18홀 대중제·홈페이지 도메인(cosmoslinks.kr)이 코스모스링스CC와 일치해 같은 구장으로 확인(2026-11-26).",
-  "status_note": "2024-03 개장 후 2025-08-31 영업종료. 공매 13회 유찰 끝에 2026-03-04 BS그룹 계열 대신피플앤피플이 650억원에 소유권 취득했으나, 2026-11 현재에도 운영을 재개하지 않은 상태이며 부지 활용(태양광 등)을 검토 중.",
+  "status_note": "2024-03 개장 후 2025.08.31 영업종료. 공매 13회 유찰 끝에 2026.03.04 BS그룹 계열 대신피플앤피플이 650억원에 소유권 취득했으나, 2026-11 현재에도 운영을 재개하지 않은 상태이며 부지 활용(태양광 등)을 검토 중.",
   "operators_note": "운영사 ㈜파크카운티(서남해안레저 100% 자회사). 2026-03 부지 소유권은 대신피플앤피플로 이전.",
   "homepage_note": "2026-11-27 재확인 결과 접속 불가(HTTP 000). 영업종료 이후 도메인이 응답하지 않는다.",
   "address_road": "전남광주통합특별시 영암군 삼호읍 에프원로 121-4",
@@ -269,14 +270,14 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "호남 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -287,7 +288,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "호남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -328,8 +329,8 @@
   "alert": {
    "type": "closure",
    "level": "closure",
-   "summary": "2025-08-31 영업종료, 이후 운영 중단",
-   "detail": "국내 최초 활주로형 골프장으로 2024-03 개장했으나 자금난으로 2025-08-31 영업을 종료했어요. 공매 13회 유치 후 2026-03-04 BS그룹 계열 대신피플앤피플이 650억원에 소유권을 취득했고, 이후에도 골프장 영업은 재개되지 않았어요. 부지는 태양광 발전 등 에너지 사업으로 활용하는 방안을 검토 중이며 재개장 계획은 없어요.",
+   "summary": "2025.08.31 영업을 마쳤고, 그 뒤로 운영하지 않아요",
+   "detail": "국내 최초 활주로형 골프장으로 2024.03에 개장했지만 자금난으로 2025.08.31 영업을 마쳤어요. 공매 13회가 이뤄지지 않은 뒤 2026.03.04에 BS그룹 계열 대신피플앤피플이 650억원에 소유권을 가져갔고, 그 뒤로도 골프장 영업은 다시 열리지 않았어요. 부지는 태양광 발전 등 에너지 사업으로 쓰는 방안을 검토하고 있고, 재개장 계획은 없어요.",
    "period": {
     "from": "2025-08-31",
     "to": null,
@@ -395,7 +396,7 @@
     },
     "name_note": "The ministry's registered name is \"cosmos 1\". Address (121-4, F1-ro, Samho-eup, Yeongam), 18-hole public course and website domain (cosmoslinks.kr) all match Cosmos Links CC, so they are the same course (2026-11-26).",
     "holes_note": "Registered (ministry) 18 holes, collected 45 holes — a difference in labelling between the register and the collection sources (Teepick, surveys). The registered 18 holes are treated as authoritative and master.holes is used for counts. Whether a complex site is combined is undecided.",
-    "status_note": "Opened March 2024 and closed 2025-08-31. After 13 failed auctions, BS Group affiliate Daesin People & People acquired ownership for KRW 65 billion on 2026-03-04, but operations had not resumed as of November 2026 while uses for the site (solar power etc.) are considered.",
+    "status_note": "Opened March 2024 and closed 2025.08.31. After 13 failed auctions, BS Group affiliate Daesin People & People acquired ownership for KRW 65 billion on 2026.03.04, but operations had not resumed as of November 2026 while uses for the site (solar power etc.) are considered.",
     "address_road": "Jeonnam-Gwangju Integrated Special City Yeongam-gun Samho-eup Epeuwon-ro 121-4",
     "address_lot": "Jeonnam-Gwangju Integrated Special City Yeongam-gun Samho-eup Nanjeon-ri 2167"
    },
@@ -411,8 +412,8 @@
    },
    "briefing": {
     "alert": {
-     "summary": "Business ended on 2025-08-31; operations suspended since",
-     "detail": "Korea's first runway-style golf course opened in March 2024 but ended trading on 2025-08-31 for lack of funds. After 13 failed auctions, BS Group affiliate Daesin People & People acquired ownership for KRW 65 billion on 2026-03-04, and golf operations have not resumed. The site is being considered for energy projects such as solar power, with no reopening plans."
+     "summary": "Business ended on 2025.08.31; operations have been suspended since",
+     "detail": "Korea's first runway-style golf course opened in March 2024 but ended trading on 2025.08.31 for lack of funds. After 13 failed auctions, BS Group affiliate Daesin People & People acquired ownership for KRW 65 billion on 2026.03.04, and golf operations have not resumed. The site is being considered for energy projects such as solar power, with no reopening plans."
     }
    },
    "rental": {
@@ -461,7 +462,7 @@
     },
     "name_note": "文化体育観光部の登録名は「cosmos 1」。霊岩三湖邑エフワン路121-4・18ホール大衆制・ホームページドメイン（cosmoslinks.kr）がコスモスリンクスCCと一致し、同じコースと確認（2026-11-26）。",
     "holes_note": "登録（文化体育観光部）18ホール・収集45ホール — 登録基準と収集先（ティーピック・調査）の表記の違いです。登録18ホールを正本とし、集計にはmaster.holesを使用。複合団地の合算可否は未確定。",
-    "status_note": "2024-03開場後、2025-08-31営業終了。競売13回の不成立の末、2026-03-04にBSグループ系列のデシンピープルアンドピープルが650億ウォンで所有権を取得したが、2026-11現在も運営を再開しておらず、敷地活用（太陽光など）を検討中。",
+    "status_note": "2024-03開場後、2025.08.31営業終了。競売13回の不成立の末、2026.03.04にBSグループ系列のデシンピープルアンドピープルが650億ウォンで所有権を取得したが、2026-11現在も運営を再開しておらず、敷地活用（太陽光など）を検討中。",
     "address_road": "Jeonnam-Gwangju Integrated Special City Yeongam-gun Samho-eup Epeuwon-ro 121-4",
     "address_lot": "Jeonnam-Gwangju Integrated Special City Yeongam-gun Samho-eup Nanjeon-ri 2167"
    },
@@ -477,8 +478,8 @@
    },
    "briefing": {
     "alert": {
-     "summary": "2025-08-31に営業終了、以降運営中止",
-     "detail": "国内初の滑走路型ゴルフ場として2024-03に開場しましたが、資金難で2025-08-31に営業を終了しました。競売13回の不成立後、2026-03-04にBSグループ系列のデシンピープルアンドピープルが650億ウォンで所有権を取得し、その後もゴルフ場営業は再開されていません。敷地は太陽光発電などのエネルギー事業への活用を検討中で、再開場の計画はありません。"
+     "summary": "2025.08.31に営業終了、以降運営中止",
+     "detail": "国内初の滑走路型ゴルフ場として2024年3月に開場しましたが、資金難で2025.08.31に営業を終了しました。競売13回の不成立後、2026.03.04にBSグループ系列のデシンピープルアンドピープルが650億ウォンで所有権を取得し、その後もゴルフ場営業は再開されていません。敷地は太陽光発電などのエネルギー事業への活用を検討中で、再開場の計画はありません。"
     }
    },
    "rental": {

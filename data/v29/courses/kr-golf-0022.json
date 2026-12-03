@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0022",
@@ -110,7 +111,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": "https://www.suncheoncc.co.kr/",
   "note": "정상가 기준이고 12월에는 주중 45,000~60,000원, 주말 75,000~85,000원으로 할인해요. 4인 기준 1인 요금에 카트비는 따로예요.",
   "sources": [
@@ -120,20 +121,20 @@
     "checked_at": "2026-11-30"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "official_green_evidence": [
    "12월 그린피: 정상가 주중 70,000·주말 100,000, 4인 기준 1인 요금(카트비 별도), 12월 할인 45,000~85,000"
   ],
   "official_rental": null,
   "market": {
-   "weekday_min": null,
+   "weekday_min": 81000,
    "weekend_min": null,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": null,
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   },
   "holes": null
  },
@@ -298,14 +299,14 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "호남 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -316,7 +317,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "호남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -351,7 +352,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T05:40:00+09:00",
+  "collected_at": "2026-12-04T05:40:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2·3인 플레이 가능(2인 내장 시 현장 추가요금), 5인 플레이·갤러리 입장 어려워요\n• 3부 야간 라운드는 4~11월 수~토 운영하고 있어요\n• 당일 취소 시 4인 그린피 30% 위약금, 라운드 20분 전 도착",
   "course_notes": null,
   "alert": null,

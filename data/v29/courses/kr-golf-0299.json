@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -194,7 +194,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0299",
@@ -297,10 +298,10 @@
  },
  "fee": {
   "weekday": 49000,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "9홀 비회원(공개 요금 정보, 정보 사이트 인용)",
+  "weekend": 65000,
+  "weekday_text": "49,000원 (12월 1~13일 9홀 비회원, 주중)",
+  "weekend_text": "65,000원 (12월 1~13일 9홀 비회원, 토·일·공휴일)",
+  "basis": "• 9홀 기준 비회원 그린피예요(12월 1~13일)\n• 주중 49,000원 · 토·일·공휴일 65,000원\n• 온라인 회원은 주중 30,000~35,000원 · 주말 45,000~50,000원이에요\n• 이용요금에 입장료와 코스관리비 10,000원이 포함돼 있어요\n• 18홀을 선택하면 9홀 시간대별 요금을 각각 적용해요",
   "tax_included": null,
   "cart": {
    "value": 10000,
@@ -310,9 +311,9 @@
    "url": "https://www.kolongolf.com/swp/useReserv"
   },
   "caddie": null,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-04",
   "source_url": "https://parkgolfinfo.co.kr/경주-코오롱호텔-가든-골프장코오롱-가든-예약방법/",
-  "note": "9홀 주중 2부(08:30~16:30) 비회원 49,000원. 2026-03-01~03-15 예시 요금표, 월별 변동",
+  "note": "• 카트비는 9홀 8,000원 · 18홀 14,000원이에요\n• 사우나 이용료는 따로 받지 않아요\n• 18홀은 9홀 코스를 두 번 도는 방식이에요",
   "sources": [
    {
     "source": "공개 안내",
@@ -327,7 +328,7 @@
     "note": "(예) 주중 2부(08:30~16:30) : 비회원 49,000 / 온라인회원 39,000 / 멤버십 20,000"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 30000,
    "weekend_min": 38000,
@@ -336,7 +337,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k433",
    "note": "공개 예약처에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 9홀·인원 조건이 섞인 값이라 18홀 정상 요금과는 차이가 커요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   },
   "holes": 9
  },
@@ -596,7 +597,7 @@
     "골프장 휴장안내 — 12월 23일(수) 골프장 내부 기계 정비로 휴장, 사우나 동반 휴장(2026-11-23 공지)"
    ],
    "third_party": null,
-   "value": "2026-12-23(수)은 내부 기계 정비로 휴장해요(사우나도 함께 휴장해요)",
+   "value": "2026.12.23(수)은 내부 기계 정비로 휴장해요(사우나도 함께 휴장해요)",
    "source_url": "https://www.kolongolf.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=371",
    "checked_at": "2026-12-02"
   },
@@ -638,14 +639,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -656,7 +657,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -707,7 +708,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T05:45:00+09:00",
+  "collected_at": "2026-12-04T05:19:00+09:00",
   "recent_notice_text": "• 12월 1일~13일에는 조인 없는 2인 플레이(9홀)를 유선으로 예약할 수 있어요",
   "course_notes": "경북 경주시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 북경주IC이고 거리는 약 8.9km예요.",
   "alert": {
@@ -749,7 +750,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.4,
-  "fee": 0.5,
+  "fee": 0.75,
   "ops": 0.64,
   "facility": 0.6,
   "briefing": 1.0,
@@ -777,11 +778,13 @@
     "night_light": "All holes with LED lighting"
    },
    "fee": {
-    "basis": "9 holes non-member (public fee information, cited from an information site)",
+    "basis": "• Non-member green fee for 9 holes (1–13 December)\n• Weekdays KRW 49,000 · Sat, Sun and public holidays KRW 65,000\n• Online members pay KRW 30,000–35,000 on weekdays and KRW 45,000–50,000 at weekends\n• The fee includes the admission and course maintenance fee of KRW 10,000\n• For 18 holes the 9-hole rate for each time slot applies",
     "cart": {
      "text": "Per team (official website information)"
     },
-    "note": "9-hole weekday round 2 (08:30–16:30) non-member KRW 49,000. Example fee table for 2026-03-01 to 03-15, varying monthly"
+    "note": "• Cart fee is KRW 8,000 for 9 holes and KRW 14,000 for 18 holes\n• The sauna is free of charge\n• 18 holes means playing the 9-hole course twice",
+    "weekday_text": "KRW 49,000 (9 holes, non-member, weekdays, 1–13 December)",
+    "weekend_text": "KRW 65,000 (9 holes, non-member, Sat, Sun and public holidays, 1–13 December)"
    },
    "cancel": {
     "cancel_policy": {
@@ -854,7 +857,7 @@
      "value": "Several parking areas (use the second and third car parks when the one by the cart bay is full)"
     },
     "closed_days": {
-     "value": "Closed on Wednesday 23 December for internal machine maintenance (the sauna closes too)"
+     "value": "Closed on Wednesday 23 December 2026 for internal machine maintenance (the sauna is closed too)"
     }
    },
    "rental": {
@@ -929,11 +932,13 @@
     "night_light": "全ホールLED照明"
    },
    "fee": {
-    "basis": "9ホールのビジター（公開料金情報、情報サイト引用）",
+    "basis": "• 9ホールの非会員グリーンフィーです（12月1～13日）\n• 平日49,000ウォン・土日祝65,000ウォン\n• オンライン会員は平日30,000～35,000ウォン、週末45,000～50,000ウォンです\n• 料金には入場料とコース管理費10,000ウォンが含まれます\n• 18ホールは9ホールの時間帯別料金をそれぞれ適用します",
     "cart": {
      "text": "組あたり（公式ホームページの案内）"
     },
-    "note": "9ホール平日2部（08:30〜16:30）ビジター49,000ウォン。2026-03-01〜03-15の例示料金表、月別に変動"
+    "note": "• カート代は9ホール8,000ウォン、18ホール14,000ウォンです\n• サウナは無料です\n• 18ホールは9ホールコースを2回回る方式です",
+    "weekday_text": "49,000ウォン（9ホール・非会員・平日、12月1～13日）",
+    "weekend_text": "65,000ウォン（9ホール・非会員・土日祝、12月1～13日）"
    },
    "cancel": {
     "cancel_policy": {
@@ -1006,7 +1011,7 @@
      "value": "駐車場が複数あります（カート置き場前が混雑しているときは第2・第3駐車場をご利用ください）"
     },
     "closed_days": {
-     "value": "2026年12月23日（水）は内部機械整備のため休場します（サウナも休み）"
+     "value": "2026年12月23日（水）は内部機械の整備で休場します（サウナも休場です）"
     }
    },
    "rental": {

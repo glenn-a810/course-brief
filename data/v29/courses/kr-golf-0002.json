@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0002",
@@ -447,7 +448,7 @@
    "url": "https://www.beachegolf.com/html/guide02.asp",
    "none": false
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": null,
   "note": null,
   "sources": [
@@ -463,6 +464,11 @@
    {
     "source": "공식(브라우저 수집)",
     "url": "https://www.beachegolf.com/html/guide02.asp"
+   },
+   {
+    "source": "공식(브라우저 수집)",
+    "url": "https://www.beachegolf.com/html/guide02.asp",
+    "checked_at": "2026-12-04"
    }
   ],
   "browser_verified": {
@@ -470,7 +476,7 @@
    "url": "https://www.beachegolf.com/html/guide02.asp",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 106000,
    "weekend_min": 428000,
@@ -479,7 +485,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%8B%A4%EC%82%B0%EB%B2%A0%EC%95%84%EC%B1%84cc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   },
   "official_detail": {
    "green_detail": "주중(월~목) 1부 135,000 / 2부 145,000, 금요일 1부 135,000 / 2부 165,000, 주말·공휴일 1부·2부 185,000, 9홀(추가) 주중 62,500~67,500·금 62,500~77,500·주말 87,500",
@@ -773,14 +779,14 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "호남 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -791,7 +797,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "호남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -904,11 +910,25 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T05:40:00+09:00",
+  "collected_at": "2026-12-04T05:40:00+09:00",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": null,
-  "course_notes": null,
-  "alert": null,
+  "course_notes": "12월 예약 오픈 일정 팝업에서 1월 라운드분을 오전 9시에 동시 오픈한다고 안내해요. 주중(월~금)과 주말(토~일) 라운드 오픈 구간을 달력으로 보여 줘요.",
+  "alert": {
+   "type": "event",
+   "level": "info",
+   "confirmed": true,
+   "summary": "12월 13일(일) 2부는 대회 행사로 예약할 수 없어요",
+   "detail": "12월 13일(일요일) 2부 시간대는 골프대회 행사 때문에 예약이 어려워요. 예약할 때 참고해 주세요.",
+   "period": {
+    "from": "2026-12-13",
+    "to": "2026-12-13"
+   },
+   "checked_at": "2026-12-04",
+   "source_url": "https://www.beachegolf.com/",
+   "source_file": "공식 홈페이지 팝업 공지",
+   "raw": "대회 행사로 인하여 12월 13일(일요일) 2부 시간대 예약이 불가능합니다. 예약 시 참고해 주시기 바랍니다."
+  },
   "unconfirmed": [
    "취소·위약 규정",
    "복장",
@@ -952,7 +972,7 @@
   "fee": 1.0,
   "ops": 0.21,
   "facility": 0.1,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -1156,7 +1176,12 @@
      "Pace of play",
      "Restaurant",
      "Closure days"
-    ]
+    ],
+    "alert": {
+     "summary": "No second-round (afternoon) tee times on Sunday 13 December (tournament)",
+     "detail": "Second-round tee times on Sunday 13 December are not available because of a golf tournament. Please keep this in mind when booking."
+    },
+    "course_notes": "A December booking-opening notice says January rounds open at 09:00 at the same time, with the weekday (Mon–Fri) and weekend (Sat–Sun) opening windows shown on a calendar."
    }
   },
   "jp": {
@@ -1359,7 +1384,12 @@
      "進行時間",
      "食堂",
      "休場日"
-    ]
+    ],
+    "alert": {
+     "summary": "12月13日（日）2部は大会行事のため予約できません",
+     "detail": "12月13日（日）の2部時間帯はゴルフ大会行事のため予約ができません。予約の際はご注意ください。"
+    },
+    "course_notes": "12月の予約オープン日程のポップアップでは、1月分のラウンドを午前9時に同時オープンすると案内しています。平日（月〜金）と週末（土〜日）のオープン期間をカレンダーで示しています。"
    }
   }
  }

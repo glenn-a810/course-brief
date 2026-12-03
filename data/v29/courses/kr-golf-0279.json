@@ -89,7 +89,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -102,7 +102,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0279",
@@ -216,7 +217,7 @@
   },
   "as_of": "2026-12-01",
   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&page=1&postidx=3152",
-  "note": "• 대영베이스 계열(모카CC·대영힐스·알프스대영)이에요\n• 보령베이스 콘도가 함께 있어요\n• 오늘부터 12월 그린피가 적용돼요\n• 3인은 주중 1만·주말 1만5천원을 더하고, 5인은 전화로 문의해 주세요",
+  "note": "• 대영베이스 계열(모카CC·대영힐스·알프스대영)이에요\n• 보령베이스 콘도가 함께 있어요\n• 12월 1일부터 12월 그린피가 적용돼요\n• 3인은 주중 1만원·주말 1만 5천원을 더하고, 5인은 전화로 문의해 주세요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -325,7 +326,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k465",
    "note": "공개 예약 채널에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요. 9홀 코스라 18홀 요금과 바로 비교하기는 어려워요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -518,14 +519,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -536,7 +537,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -615,7 +616,7 @@
    "https://www.boryeongbase.co.kr/Board/List.aspx?cfgid=notice",
    "https://www.boryeongbase.co.kr/Golf/UseInfo.aspx"
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -670,7 +671,7 @@
      "text": "• House caddie KRW 150,000 per team (same for rounds 1–3, KRW 220,000 for five players)\n• Senior caddie KRW 100,000\n• Self (no caddie) KRW 120,000",
      "note": "Night caddie fee house caddie rounds 1, 2 and 3 (night) all KRW 150,000"
     },
-    "note": "• Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong)\n• Boryeong Base condominium on site\n• December green fees apply from today\n• Three players add KRW 10,000 on weekdays and KRW 15,000 at weekends; for five players please call",
+    "note": "• Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong)\n• Boryeong Base condominium on site\n• December green fees apply from 1 December\n• Three players add KRW 10,000 on weekdays and KRW 15,000 at weekends; for five players please call",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)"
     }
@@ -810,7 +811,7 @@
      "text": "• ハウスキャディ150,000ウォン／組（1・2・3部共通、5名は220,000ウォン）\n• シニアキャディ100,000ウォン\n• セルフ（キャディなし）120,000ウォン",
      "note": "ナイトキャディフィー ハウスキャディ1・2部・3部（ナイト）ともに150,000ウォン"
     },
-    "note": "• 大英ベース系列（モカCC・大英ヒルズ・アルプス大英）\n• 保寧ベースコンドミニアムが併設\n• 本日から12月のグリーンフィーが適用されます\n• 3名は平日1万・週末1万5千ウォン追加、5名は電話でお問い合わせください",
+    "note": "• 大英ベース系列（モカCC・大英ヒルズ・アルプス大英）\n• 保寧ベースコンドミニアムが併設\n• 12月1日から12月のグリーンフィーが適用されます\n• 3名は平日1万・週末1万5千ウォン追加、5名は電話でお問い合わせください",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
     }

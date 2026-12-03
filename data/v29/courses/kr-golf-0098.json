@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-01T05:20:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영"
+  "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0098",
@@ -109,7 +110,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "https://www.olympicsports.co.kr/community/notice/129",
   "note": "9홀 코스 1인 요금이고 2부는 주중 120,000원, 주말·공휴일 140,000원이에요.",
   "sources": [
@@ -119,7 +120,7 @@
     "checked_at": "2026-11-30"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-04",
   "official_green_evidence": [
    "12월 그린피(상반기): 1부 주중 10만·주말공휴일 12만, 2부 주중 12만·주말공휴일 14만"
   ],
@@ -132,7 +133,7 @@
    "source": "티픽 예약",
    "url": "https://teepickgolf.com/course/%EC%98%AC%EB%A6%BC%ED%94%BD",
    "note": "공개 예약 채널에 올라온 값 가운데 가장 낮은 가격이에요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   },
   "holes": null
  },
@@ -143,7 +144,7 @@
    "url": "https://www.golftopia.com/booking/main/introduce/introducePolicy.jsp",
    "checked_at": "2026-11-27"
   },
-  "open_cycle": "약 3주 전부터 예약할 수 있어요(홈페이지·모바일·전화·카카오골프 등). 당일 예약도 비교적 쉬운 편이에요",
+  "open_cycle": "약 3주 전부터 예약할 수 있어요(홈페이지·모바일·전화). 당일 예약도 비교적 쉬운 편이에요",
   "notes": null,
   "evidence": [
    "올림픽(P9) | 주중 취소·변경 시한 03일 전 17:00 | 주말 04일 전 17:00 | 주중 위약 평일인 이용 예정일 2일 전 : 팀별 이용 요금의 10% 이용예정일 1일 전 : 팀별 이용요금의 20% 이용자가 이용예정일 당일 예약을 취소하거나 아무런 통보 없이 이용예정일에 골프장을 이용하지 않을 경우 : 팀별  | 주말 위약 주말이나 공휴일인 이용예정일 3일 전 ~ 2일 전 : 팀별 이용 요금의 10% 이용예정일 1일 전 : 팀별 이용요금의 20% 이용자가 이용예정일 당일 예약을 취소하거나 아무런 통보 없이 이용예정일에 골프장을 이용하지",
@@ -220,7 +221,7 @@
    "scope": "unknown",
    "ambiguous": false,
    "confidence": "medium",
-   "text": "약 3주 전부터 예약할 수 있어요(홈페이지·모바일·전화·카카오골프 등). 당일 예약도 비교적 쉬운 편이에요"
+   "text": "약 3주 전부터 예약할 수 있어요(홈페이지·모바일·전화). 당일 예약도 비교적 쉬운 편이에요"
   }
  },
  "ops": {
@@ -369,14 +370,14 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "동탄·시흥·이천·부산·제주 24시간 무인픽업 매장 5곳 + 다마스 퀵/택배 배송. 홈페이지에 '강남·동탄·판교·수지·광교·분당', '시흥·배곧·인천·안산·송도', '이천·여주' 권역 표기.",
+     "basis": "동탄·시흥·이천 24시간 무인픽업 매장과 다마스 퀵·택배 배송을 운영하며, 강남·동탄·판교·수지·광교·분당·시흥·배곧·인천·안산·송도·이천·여주 권역을 안내해요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -387,7 +388,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "O",
-     "basis": "서울 서초구 거점 매장 주소 공개, 자사 블로그 '전지역 배송 가능' 안내.",
+     "basis": "서울 서초구 거점 매장을 운영하며, 공식 블로그에서 전지역 배송이 가능하다고 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -398,7 +399,7 @@
      "id": "apioz",
      "name": "아피오즈 (Apioz)",
      "coverage": "조건부",
-     "basis": "서울 숙소 배송·공항 픽업 옵션 안내. 단 골프세트 Sold Out으로 현재 이용 불가.",
+     "basis": "서울 숙소 배송과 공항 픽업 옵션을 안내하지만, 골프채 세트 Sold Out으로 현재 예약할 수 없어요.",
      "phone": "02-6956-8115",
      "operating_status": "예약 중단(Sold Out) — 골프채 세트 한정",
      "delivery": "미확인",
@@ -435,7 +436,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-01T05:20:00+09:00",
+  "collected_at": "2026-12-04T05:40:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 특가·이벤트는 18홀 종료 시 적용(악천후 시 정상가 기준 홀별 정산, 환불금액 없을 수 있음)\n• 선결제 4인필수 상품은 3인 내장 시에도 4인 요금",
   "course_notes": null,
   "alert": null,
@@ -524,7 +525,7 @@
     "night_light": "Night rounds offered (confirmed April 2026)"
    },
    "cancel": {
-    "open_cycle": "Bookable from about three weeks ahead (website, mobile, phone, Kakao Golf and others). Same-day booking is relatively easy.",
+    "open_cycle": "Bookable from about three weeks ahead (website, mobile, phone). Same-day booking is relatively easy.",
     "cancel_policy": {
      "value": "Based on P9 (public 9 holes) — free cancellation by 17:00 three days ahead on weekdays and 17:00 four days ahead at weekends\n• Weekdays: 2 days ahead 10% of the team fee, 1 day 20%, same-day cancellation or unexplained no-show 30%\n• Weekends: 3–2 days ahead 10%, 1 day 20%, same-day cancellation or unexplained no-show 30%"
     },
@@ -638,7 +639,7 @@
     "night_light": "ナイターラウンド運営（2026-04確認）"
    },
    "cancel": {
-    "open_cycle": "約3週前から予約可能（ホームページ・モバイル・電話・カカオゴルフなど）。当日予約も比較的取りやすい方です",
+    "open_cycle": "約3週前から予約可能（ホームページ・モバイル・電話）。当日予約も比較的取りやすい方です",
     "cancel_policy": {
      "value": "P9（パブリック9ホール）基準です — 平日3日前17:00、週末4日前17:00までのキャンセルは違約なし\n• 平日：2日前はチーム別利用料金10％、1日前20％、当日キャンセル・無連絡未来場30％\n• 週末：3〜2日前10％、1日前20％、当日キャンセル・無連絡未来場30％"
     },

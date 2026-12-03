@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -116,7 +116,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0328",
@@ -211,10 +212,10 @@
  },
  "fee": {
   "weekday": 100000,
-  "weekend": 100000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekend": 130000,
+  "weekday_text": "100,000원 (12월 14~31일 주중 1부 08시 이전, 비회원)",
+  "weekend_text": "130,000원 (12월 14~31일 일요일 1부 08시 이전, 비회원)",
+  "basis": "• 1인·18홀 비회원 그린피예요(12월 그린피)\n• 12월 1~13일 주중 1부는 130,000~140,000원, 금요일 140,000~150,000원, 2부 140,000원, 3부 90,000원이에요\n• 12월 14~31일 주중 1부는 100,000~110,000원, 금요일 110,000~120,000원, 2부 110,000원이고 3부는 운영하지 않아요\n• 토·공휴일은 1부 140,000~180,000원, 2부 150,000~180,000원이에요\n• 일요일은 1부 130,000~170,000원, 2부 140,000~170,000원이에요\n• 그린피에 시설이용료 10,000원과 코스이용료가 포함돼 있어요",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -228,9 +229,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0361/",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "https://parkgolfinfo.co.kr/영덕-오션비치cc-골프장-27홀-가이드-이용방법-안내/",
-  "note": null,
+  "note": "• 캐디피는 18홀 팀당 150,000원, 카트비는 팀당 100,000원이에요\n• 노캐디로 예약하면 카트비가 팀당 120,000원이에요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -244,7 +245,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 69000,
    "weekend_min": 120000,
@@ -252,8 +253,8 @@
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k241",
-   "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-03"
+   "note": "공개 예약처에 올라온 4인·18홀 티타임 가운데 가장 싼 1인 그린피예요. 이번 조회 기간에 주말 티타임이 없어 주말 값은 직전 확인값이에요.",
+   "checked_at": "2026-12-04"
   },
   "official_green": {
    "value": 58000,
@@ -642,14 +643,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -660,7 +661,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -684,6 +685,16 @@
   "notices": {
    "url": "https://www.oceanbeachcc.com/Board/HonorList.asp",
    "items": [
+    {
+     "title": "26년 12월 그린피 안내",
+     "date": "2026-12-03",
+     "url": "https://www.oceanbeachcc.com/Board/BoardView.asp?bbstype=1&intIdx=6801"
+    },
+    {
+     "title": "혹한기 운영 시간 안내",
+     "date": "2026-12-03",
+     "url": "https://www.oceanbeachcc.com/Board/BoardList.asp"
+    },
     {
      "title": "2027년 일반 연단체 신청 안내",
      "date": "2026-10-27",
@@ -810,8 +821,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T05:45:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-04T05:19:00+09:00",
+  "recent_notice_text": "12월 그린피와 혹한기 운영 시간을 안내했어요",
   "course_notes": "경북 영덕군에 있는 대중제 27홀 골프장이에요. 최근접 IC는 영덕IC이고 거리는 약 5.0km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -842,7 +853,7 @@
   "fee": 1.0,
   "ops": 0.43,
   "facility": 0.9,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -904,7 +915,11 @@
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included."
-    }
+    },
+    "weekday_text": "KRW 100,000 (14–31 December, weekday round 1 before 08:00, non-member)",
+    "weekend_text": "KRW 130,000 (14–31 December, Sunday round 1 before 08:00, non-member)",
+    "basis": "• Non-member green fee per person for 18 holes (December green fee)\n• 1–13 December weekdays: round 1 KRW 130,000–140,000, Friday KRW 140,000–150,000, round 2 KRW 140,000, round 3 KRW 90,000\n• 14–31 December weekdays: round 1 KRW 100,000–110,000, Friday KRW 110,000–120,000, round 2 KRW 110,000, no third round\n• Sat and public holidays: round 1 KRW 140,000–180,000, round 2 KRW 150,000–180,000\n• Sunday: round 1 KRW 130,000–170,000, round 2 KRW 140,000–170,000\n• The fee includes the KRW 10,000 facility fee and the course fee",
+    "note": "• Caddie fee is KRW 150,000 per team for 18 holes and cart fee KRW 100,000 per team\n• With no caddie the cart fee is KRW 120,000 per team"
    },
    "cancel": {
     "cancel_policy": {
@@ -1011,6 +1026,12 @@
     "notices": {
      "items": [
       {
+       "title": "December 2026 green fee notice"
+      },
+      {
+       "title": "Winter operating hours notice"
+      },
+      {
        "title": "2027 standard consecutive-group application notice"
       },
       {
@@ -1042,7 +1063,8 @@
       }
      ]
     },
-    "course_notes": "A 27-hole public course in Yeongdeok-gun, Gyeongbuk. The nearest IC is Yeongdeok IC, about 5.0 km away."
+    "course_notes": "A 27-hole public course in Yeongdeok-gun, Gyeongbuk. The nearest IC is Yeongdeok IC, about 5.0 km away.",
+    "recent_notice_text": "December green fees and winter operating hours were announced"
    }
   },
   "jp": {
@@ -1103,7 +1125,11 @@
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。"
-    }
+    },
+    "weekday_text": "100,000ウォン（12月14～31日・平日1部8時以前、非会員）",
+    "weekend_text": "130,000ウォン（12月14～31日・日曜1部8時以前、非会員）",
+    "basis": "• 1人・18ホールの非会員グリーンフィーです（12月グリーンフィー）\n• 12月1～13日の平日：1部130,000～140,000ウォン、金曜140,000～150,000ウォン、2部140,000ウォン、3部90,000ウォン\n• 12月14～31日の平日：1部100,000～110,000ウォン、金曜110,000～120,000ウォン、2部110,000ウォン、3部は運営しません\n• 土曜・祝日：1部140,000～180,000ウォン、2部150,000～180,000ウォン\n• 日曜：1部130,000～170,000ウォン、2部140,000～170,000ウォン\n• 料金には施設利用料10,000ウォンとコース利用料が含まれます",
+    "note": "• キャディフィーは18ホール1チーム150,000ウォン、カート代は1チーム100,000ウォンです\n• ノーキャディで予約するとカート代は1チーム120,000ウォンです"
    },
    "cancel": {
     "cancel_policy": {
@@ -1210,6 +1236,12 @@
     "notices": {
      "items": [
       {
+       "title": "2026年12月グリーンフィー案内"
+      },
+      {
+       "title": "厳寒期の運営時間案内"
+      },
+      {
        "title": "2027年一般連続団体申請のご案内"
       },
       {
@@ -1241,7 +1273,8 @@
       }
      ]
     },
-    "course_notes": "慶北盈徳郡にあるパブリック27ホールのゴルフ場です。最寄りICは盈徳ICで距離は約5.0kmです。"
+    "course_notes": "慶北盈徳郡にあるパブリック27ホールのゴルフ場です。最寄りICは盈徳ICで距離は約5.0kmです。",
+    "recent_notice_text": "12月のグリーンフィーと厳寒期の運営時間が案内されました"
    }
   }
  }

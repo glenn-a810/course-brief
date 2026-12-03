@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -59,7 +59,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0300",
@@ -194,7 +195,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k233",
    "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   },
   "official_browser": {
    "green": {
@@ -263,7 +264,7 @@
  },
  "cancel": {
   "cancel_policy": {
-   "value": "• 정상 취소: 3일 전까지\n• 2일 전: 이용요금 10% · 1일 전: 20% · 당일: 30%\n• 2023-02-27 시행, 이용요금=4인 그린피 기준(카트비 제외)",
+   "value": "• 정상 취소: 3일 전까지\n• 2일 전: 이용요금 10% · 1일 전: 20% · 당일: 30%\n• 2023.02.27 시행, 이용요금=4인 그린피 기준(카트비 제외)",
    "source": "공식(브라우저 수집)",
    "url": "https://www.kyongjugolf.co.kr/html/Guide/Fees.asp"
   },
@@ -517,14 +518,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -535,7 +536,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -592,7 +593,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:20:00+09:00",
+  "collected_at": "2026-12-04T05:19:00+09:00",
   "recent_notice_text": null,
   "course_notes": "리무진 카트를 운영해요. 예약은 3주 전 월요일 09:00에 1주 단위로 열어요. 취소는 3일 전까지 무료이고, 2일 전 10%·1일 전 20%·당일 30%예요(4인 그린피 기준, 카트비 제외). 클럽 대여는 18홀 40,000원이에요.",
   "alert": {
@@ -687,7 +688,7 @@
    },
    "cancel": {
     "cancel_policy": {
-     "value": "• Normal cancellation: up to 3 days before\n• Two days before: 10% of the fee · one day before: 20% · on the day: 30%\n• In force from 2023-02-27; the fee is based on the four-player green fee (cart fee excluded)"
+     "value": "• Normal cancellation: up to 3 days before\n• Two days before: 10% of the fee · one day before: 20% · on the day: 30%\n• In force from 2023.02.27; the fee is based on the four-player green fee (cart fee excluded)"
     },
     "open_cycle": "09:00 Monday three weeks before, one week at a time",
     "parsed_cancel": {
@@ -823,7 +824,7 @@
    },
    "cancel": {
     "cancel_policy": {
-     "value": "• 通常キャンセル：3日前まで\n• 2日前：利用料金10%・1日前：20%・当日：30%\n• 2023-02-27施行、利用料金＝4人グリーンフィー基準（カート代除く）"
+     "value": "• 通常キャンセル：3日前まで\n• 2日前：利用料金10%・1日前：20%・当日：30%\n• 2023.02.27施行、利用料金＝4人グリーンフィー基準（カート代除く）"
     },
     "open_cycle": "3週間前の月曜09:00、1週間単位で開放",
     "parsed_cancel": {

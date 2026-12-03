@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-02T05:44:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -57,7 +57,8 @@
   "readability_pass_2026_11_28": "요금·취소·운영 문구 불릿 정리(외부 검수 반영) — 숫자·금액·시각·위약 조건 대조",
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
-  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)"
+  "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0309",
@@ -159,7 +160,7 @@
   "weekend": 100000,
   "weekday_text": "65,000~100,000원 (12월 특가: 1부 65,000·2부 80,000·3부 50,000, 금 3부 55,000)",
   "weekend_text": "• 50,000~100,000원\n• 12월 특가: 1부 85,000 · 2부 100,000\n• 3부 토·공휴일 55,000 · 일 50,000",
-  "basis": "• 1인·18홀, 12월 특별 그린피 공지(2026-11-25 적용)를 따랐어요\n• 정상가 1부: 주중 110,000원· 주말 160,000원\n• 정상가 2부: 주중 130,000원· 주말 170,000원\n• 정상가 3부: 주중 100,000원(금 110,000)· 주말 120,000원(일 110,000)\n• 특가는 정상가보다 25,000~55,000원 낮아요\n• 특가 종료일은 아직 공지되지 않았어요",
+  "basis": "• 1인·18홀, 12월 특별 그린피(11월 25일부터 적용)를 따랐어요\n• 정상가 1부: 주중 110,000원· 주말 160,000원\n• 정상가 2부: 주중 130,000원· 주말 170,000원\n• 정상가 3부: 주중 100,000원(금 110,000)· 주말 120,000원(일 110,000)\n• 특가는 정상가보다 25,000~55,000원 낮아요\n• 특가 종료일은 아직 공지되지 않았어요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -176,7 +177,7 @@
   },
   "as_of": "2026-11-30",
   "source_url": "https://www.legendgolf.co.kr/blt/notice_view",
-  "note": "• 2026-10-02 18홀 오픈\n• 3인 플레이 시 1부(주중)·3부(주중·주말)는 4인 요금 미적용(10/23 공지)\n• 예약 오픈 3주 전 14:00",
+  "note": "• 2026.10.02 18홀 오픈\n• 3인 플레이 시 1부(주중)·3부(주중·주말)는 4인 요금 미적용(10/23 공지)\n• 예약 오픈 3주 전 14:00",
   "sources": [
    {
     "source": "공식 홈페이지(브라우저 수집)",
@@ -258,7 +259,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k276",
    "note": "공개 예약처에 올라온 앞으로 2주 티타임 가운데 가장 싼 1인 그린피예요. 9홀·인원 조건이 섞인 값이라 18홀 정상 요금과는 차이가 커요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -504,14 +505,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상북도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -522,7 +523,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -583,9 +584,9 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-02T05:20:00+09:00",
+  "collected_at": "2026-12-04T05:19:00+09:00",
   "recent_notice_text": null,
-  "course_notes": "2026-10-02에 18홀을 열었어요. 3인 플레이 시 1부(주중)·3부(주중·주말)는 4인 요금을 적용하지 않아요. 예약은 3주 전 14:00에 열어요.",
+  "course_notes": "2026.10.02에 18홀을 열었어요. 3인 플레이 시 1부(주중)·3부(주중·주말)는 4인 요금을 적용하지 않아요. 예약은 3주 전 14:00에 열어요.",
   "alert": {
    "type": "winter_operating",
    "level": "info",
@@ -664,14 +665,14 @@
    "fee": {
     "weekday_text": "KRW 65,000–100,000 (December special: round 1 KRW 65,000, round 2 KRW 80,000, round 3 KRW 50,000 and Friday round 3 KRW 55,000)",
     "weekend_text": "• KRW 50,000–100,000\n• December special: round 1 KRW 85,000, round 2 KRW 100,000\n• Round 3 Sat and public holidays KRW 55,000, Sun KRW 50,000",
-    "basis": "• Per person, 18 holes, following the December special green fee notice (applied 2026-11-25)\n• Regular round 1: weekday KRW 110,000, weekend KRW 160,000\n• Regular round 2: weekday KRW 130,000, weekend KRW 170,000\n• Regular round 3: weekday KRW 100,000 (Fri KRW 110,000), weekend KRW 120,000 (Sun KRW 110,000)\n• Special rates are KRW 25,000–55,000 below the regular rates\n• The end date of the special rates has not been announced",
+    "basis": "• Per person, 18 holes, following the December special green fee (applied from 25 November)\n• Regular round 1: weekday KRW 110,000, weekend KRW 160,000\n• Regular round 2: weekday KRW 130,000, weekend KRW 170,000\n• Regular round 3: weekday KRW 100,000 (Fri KRW 110,000), weekend KRW 120,000 (Sun KRW 110,000)\n• Special rates are KRW 25,000–55,000 below the regular rates\n• The end date of the special rates has not been announced",
     "cart": {
      "text": "KRW 100,000 per team (three players KRW 34,000 each, two players KRW 33,000 each)"
     },
     "caddie": {
      "text": "House caddie KRW 140,000 per team, driving (marshal) caddie rounds 1 and 2 KRW 90,000 and round 3 KRW 100,000"
     },
-    "note": "• 18 holes opened 2026-10-02\n• With three players, round 1 (weekday) and round 3 (weekday and weekend) do not apply the four-player rate (notice of 10/23)\n• Bookings open three weeks ahead at 14:00"
+    "note": "• 18 holes opened 2026.10.02\n• With three players, round 1 (weekday) and round 3 (weekday and weekend) do not apply the four-player rate (notice of 10/23)\n• Bookings open three weeks ahead at 14:00"
    },
    "cancel": {
     "cancel_policy": {
@@ -763,7 +764,7 @@
       }
      ]
     },
-    "course_notes": "18 holes opened on 2026-10-02. With three players, round 1 (weekdays) and round 3 (weekdays and weekends) do not apply the four-player rate. Bookings open three weeks ahead at 14:00.",
+    "course_notes": "18 holes opened on 2026.10.02. With three players, round 1 (weekdays) and round 3 (weekdays and weekends) do not apply the four-player rate. Bookings open three weeks ahead at 14:00.",
     "alert": {
      "summary": "Normal operation in December too — special green fees and a first-round event run",
      "detail": "No winter closure; December special green fees and a first-round event in December operate. No-caddie (self) play was suspended temporarily in the past because of expansion work and icing risk, so please confirm no-caddie availability when booking."
@@ -792,14 +793,14 @@
    "fee": {
     "weekday_text": "65,000〜100,000ウォン（12月特価：1部65,000・2部80,000・3部50,000、金3部55,000）",
     "weekend_text": "• 50,000〜100,000ウォン\n• 12月特価：1部85,000・2部100,000\n• 3部 土・祝日55,000・日50,000",
-    "basis": "• 1人・18ホール、12月の特別グリーンフィー告知（2026-11-25適用）に準拠\n• 正規1部：平日110,000ウォン・週末160,000ウォン\n• 正規2部：平日130,000ウォン・週末170,000ウォン\n• 正規3部：平日100,000ウォン（金110,000）・週末120,000ウォン（日110,000）\n• 特価は正規より25,000〜55,000ウォン低い\n• 特価の終了日はまだ告知されていません",
+    "basis": "• 1人・18ホール、12月の特別グリーンフィー（11月25日から適用）に準拠\n• 正規1部：平日110,000ウォン・週末160,000ウォン\n• 正規2部：平日130,000ウォン・週末170,000ウォン\n• 正規3部：平日100,000ウォン（金110,000）・週末120,000ウォン（日110,000）\n• 特価は正規より25,000〜55,000ウォン低い\n• 特価の終了日はまだ告知されていません",
     "cart": {
      "text": "100,000ウォン／組（3名は1人34,000ウォン、2名は1人33,000ウォン）"
     },
     "caddie": {
      "text": "ハウスキャディ140,000ウォン／組、ドライビング（マーシャル）キャディ1・2部90,000ウォン・3部100,000ウォン"
     },
-    "note": "• 2026-10-02に18ホール開場\n• 3人プレーの場合、1部（平日）・3部（平日・週末）は4人料金を適用しない（10/23の告知）\n• 予約開放は3週間前14:00"
+    "note": "• 2026.10.02に18ホール開場\n• 3人プレーの場合、1部（平日）・3部（平日・週末）は4人料金を適用しない（10/23の告知）\n• 予約開放は3週間前14:00"
    },
    "cancel": {
     "cancel_policy": {
@@ -891,7 +892,7 @@
       }
      ]
     },
-    "course_notes": "2026-10-02に18ホールを開場しました。3人プレーの場合、1部（平日）・3部（平日・週末）は4人料金を適用しません。予約は3週間前14:00に開放します。",
+    "course_notes": "2026.10.02に18ホールを開場しました。3人プレーの場合、1部（平日）・3部（平日・週末）は4人料金を適用しません。予約は3週間前14:00に開放します。",
     "alert": {
      "summary": "12月も通常営業です — 特別グリーンフィーと初回ラウンドイベントを実施します",
      "detail": "冬季休場なしで、12月の特別グリーンフィーと12月の初回ラウンドイベントを実施しています。過去に増設工事・結氷の危険でキャディなし（セルフ）の運営を一時中止したことがあるため、キャディなしの利用可否は予約時にご確認ください。"

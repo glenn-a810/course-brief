@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0046",
@@ -510,7 +511,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0467/",
    "none": false
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": "https://www.hwasuncc.co.kr/guide/fee.asp",
   "note": "비회원 그린피는 주중 150,000원, 주말·공휴일 190,000원이에요. 캐디피는 팀당 150,000원, 전동카는 5인승 팀당 100,000원이에요. 12월 그린피 안내가 11월 13일에 올라왔고, 2027년 1·2월 그린피와 동절기 예약 안내가 12월 1~2일에 게시됐어요.",
   "sources": [
@@ -523,18 +524,23 @@
     "source": "공식 이용요금안내",
     "url": "https://www.hwasuncc.co.kr/guide/fee.asp",
     "checked_at": "2026-12-02"
+   },
+   {
+    "source": "공식 홈페이지 공지사항",
+    "url": "https://www.hwasuncc.co.kr/",
+    "checked_at": "2026-12-04"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
-   "weekday_min": 106000,
-   "weekend_min": 151000,
+   "weekday_min": 91000,
+   "weekend_min": 136000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%88%9C",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   },
   "official_green_evidence": [
    "전체코스 Spring Course Autumn Course Summer Course 예약테이블 구분 예약시간 Course 할인그린피 정상그린피 예약신청 예약하실 일자를 선택해 주세요."
@@ -898,14 +904,14 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "호남 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -916,7 +922,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "호남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -940,6 +946,11 @@
   "notices": {
    "url": "https://www.hwasuncc.co.kr/",
    "items": [
+    {
+     "title": "2인 라운드 이벤트",
+     "date": "2026-12-03",
+     "url": "https://www.hwasuncc.co.kr/board/view.asp?type=1&idx=188"
+    },
     {
      "title": "2027년 2월 그린피 안내",
      "date": "2026-12-02",
@@ -982,7 +993,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T05:40:00+09:00",
+  "collected_at": "2026-12-04T05:40:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월과 2월 그린피 안내가 올라왔어요\n• 2027년 동절기 예약 안내도 게시돼 있어요",
   "course_notes": null,
   "alert": null,
@@ -1194,6 +1205,10 @@
     "recent_notice_text": "Recent notices include:\n• Green fee guidance for January and February 2027 has been posted\n• The 2027 winter booking guidance is posted as well",
     "notices": {
      "items": [
+      {
+       "title": "Two-player round event",
+       "date": "2026-12-03"
+      },
       {
        "title": "February 2027 green fee guidance",
        "date": "2026-12-02"
@@ -1413,6 +1428,10 @@
     "recent_notice_text": "最近のお知らせは次のとおりです。\n• 2027年1月・2月のグリーンフィー案内が掲載されました\n• 2027年冬季予約案内も掲載されています",
     "notices": {
      "items": [
+      {
+       "title": "2人ラウンドイベント",
+       "date": "2026-12-03"
+      },
       {
        "title": "2027年2月グリーンフィー案内",
        "date": "2026-12-02"

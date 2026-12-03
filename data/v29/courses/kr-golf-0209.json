@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0209",
@@ -392,30 +393,33 @@
   "tax_included": null,
   "cart": {
    "evidence": "(카트비, 캐디피 팀 기준 적용) 인터넷 예약은 1일 1팀 가능합니다.",
-   "url": "http://www.lassagc.com/reservation/guide",
-   "source": "공식"
+   "url": "http://www.lassagc.com/reservation/fee",
+   "source": "공식 요금표",
+   "value": 100000,
+   "note": "팀당(4인 1대)"
   },
   "caddie": {
-   "value": null,
+   "value": 160000,
    "none": false,
    "evidence": "(카트비, 캐디피 팀 기준 적용) 인터넷 예약은 1일 1팀 가능합니다.",
-   "source": "공식",
-   "url": "http://www.lassagc.com/reservation/guide"
+   "source": "공식 요금표",
+   "url": "http://www.lassagc.com/reservation/fee",
+   "note": "18홀 기준"
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": null,
-  "note": null,
+  "note": "주중·주말 모두 18홀 실시간 예약 그린피를 적용해요. 그린피에 시설이용료 1만 원이 포함돼 있어요.",
   "sources": [],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
-   "weekday_min": 71000,
+   "weekday_min": 70000,
    "weekend_min": 116000,
    "part1": "3.9만 ~ 27.9만",
    "part2": "4만 ~ 26.9만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%9D%BC%EC%8B%B8",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   },
   "official_green": {
    "value": 10000,
@@ -732,14 +736,14 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "동탄·시흥·이천·부산·제주 24시간 무인픽업 매장 5곳 + 다마스 퀵/택배 배송. 홈페이지에 '강남·동탄·판교·수지·광교·분당', '시흥·배곧·인천·안산·송도', '이천·여주' 권역 표기.",
+     "basis": "동탄·시흥·이천 24시간 무인픽업 매장과 다마스 퀵·택배 배송을 운영하며, 강남·동탄·판교·수지·광교·분당·시흥·배곧·인천·안산·송도·이천·여주 권역을 안내해요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -750,7 +754,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "O",
-     "basis": "서울 서초구 거점 매장 주소 공개, 자사 블로그 '전지역 배송 가능' 안내.",
+     "basis": "서울 서초구 거점 매장을 운영하며, 공식 블로그에서 전지역 배송이 가능하다고 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -761,7 +765,7 @@
      "id": "apioz",
      "name": "아피오즈 (Apioz)",
      "coverage": "조건부",
-     "basis": "서울 숙소 배송·공항 픽업 옵션 안내. 단 골프세트 Sold Out으로 현재 이용 불가.",
+     "basis": "서울 숙소 배송과 공항 픽업 옵션을 안내하지만, 골프채 세트 Sold Out으로 현재 예약할 수 없어요.",
      "phone": "02-6956-8115",
      "operating_status": "예약 중단(Sold Out) — 골프채 세트 한정",
      "delivery": "미확인",
@@ -798,7 +802,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T06:20:00+09:00",
+  "collected_at": "2026-12-04T05:55:00+09:00",
   "recent_notice_text": "3부(16~20시)는 노캐디로 운영해요 — 4인 필수이고 그린피+카트비를 선결제하며 리모컨으로 직접 운전해요\n• 홈페이지 회원가입이 필수예요(미가입 시 1인당 1만원 추가)\n• 당일 예약은 티오프 2시간 전까지 받아요",
   "course_notes": null,
   "alert": null,
@@ -831,7 +835,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.8,
-  "fee": 0.0,
+  "fee": 0.5,
   "ops": 0.5,
   "facility": 0.4,
   "briefing": 0.5,
@@ -930,7 +934,8 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "note": "Both weekdays and weekends use the live 18-hole booking rate, which includes a KRW 10,000 facility fee."
    },
    "briefing": {
     "recent_notice_text": "The 3rd tee time (16:00–20:00) runs no-caddy: four players required, green fee plus cart fee paid in advance, driving by remote control yourself\n• Website membership is required (10,000 won per player extra without it)\n• Same-day bookings are taken until two hours before tee-off"
@@ -1112,7 +1117,8 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "note": "平日・週末とも18ホールのリアルタイム予約グリーンフィを適用し、施設利用料1万ウォンが含まれます。"
    },
    "briefing": {
     "recent_notice_text": "3部（16〜20時）はセルフで運営します — 4名必須で、グリーンフィ＋カート代を事前決済し、リモコンで自身が運転します。\n• ホームページ会員登録が必須です（未登録は1名1万ウォン追加）\n• 当日予約はティーオフ2時間前まで受け付けます"

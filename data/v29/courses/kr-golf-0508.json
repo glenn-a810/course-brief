@@ -34,7 +34,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -48,7 +48,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0508",
@@ -115,7 +116,7 @@
   "facility_id": null,
   "facility_members": null,
   "status": "operating",
-  "status_note": "2026-04-25 18홀 우선 개장, 나머지 9홀은 공사 중으로 2026년 하반기 추가 개장 예정",
+  "status_note": "2026.04.25 18홀 우선 개장, 나머지 9홀은 공사 중으로 2026년 하반기 추가 개장 예정",
   "expected_open": null,
   "project_stage": null,
   "access": "public",
@@ -169,9 +170,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": "http://www.yemizicc.co.kr/",
-  "note": "공식 기본요금(1인·18홀) 기준. 2026-11-27 공개 예약채널 실거래 최저가는 평일 90,000원·주말 170,000원으로 공식 기본가보다 낮게 관측됨(시즌·잔여석 할인). 2026-04-25 18홀 개장, 2026-09 27홀 완공.",
+  "note": "공식 기본요금(1인·18홀) 기준이에요. 공개 예약채널 실거래 최저가는 평일 90,000원·주말 170,000원으로 공식 기본가보다 낮게 관측돼요(시즌·잔여석 할인). 2026.04.25에 18홀을 열었고 2026.09에 27홀을 완공했어요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -189,7 +190,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 140000,
@@ -198,13 +199,13 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%98%88%EB%AF%B8%EC%A7%80",
    "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
   "cancel_policy": "예약일 제외 주중·주말 모두 4일 전 17:00까지 취소·시간 변경 가능해요(전화 취소 09:00~17:00)",
   "open_cycle": "6주 전 월요일 오전 10시 접수(홈페이지·모바일·유선), 확정은 문자·카카오 알림톡",
-  "notes": "카카오골프·골프존 티스캐너·네이버 예약 등에서도 예약 가능해요",
+  "notes": "공식 홈페이지·네이버·전화로 예약할 수 있어요",
   "evidence": [],
   "weather_evidence": [],
   "parsed_cancel": {
@@ -413,14 +414,14 @@
   "nearby_delivery": {
    "region": "충청",
    "sido": "충청남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "충청 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -431,7 +432,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "충청 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -509,7 +510,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -537,7 +538,7 @@
     "name": "Yemiji CC",
     "type": "Public course",
     "address": "65-17 Jujeong-ri, Daechi-myeon, Cheongyang-gun, Chungcheongnam-do",
-    "status_note": "2026-04-25 18 holes will be opened first, the remaining 9 holes are under construction and scheduled to open in the second half of 2026",
+    "status_note": "2026.04.25 18 holes will be opened first, the remaining 9 holes are under construction and scheduled to open in the second half of 2026",
     "types": [
      "Public course"
     ],
@@ -565,7 +566,7 @@
     "weekday_text": "170,000 won (weekdays, 18 holes)",
     "weekend_text": "200,000 won (weekends/holidays, 18 holes)",
     "basis": "Official base rate for 1 person/18 holes. Cart and caddy separate, season and time zone change",
-    "note": "Based on the official base rate (1 person, 18 holes). 2026-11-27 The lowest actual price on the public reservation channel is 90,000 won on weekdays and 170,000 won on weekends, which is observed to be lower than the official base price (season/remaining seat discount). 18 holes opened on 2026-04-25, 27 holes completed on 2026-09.",
+    "note": "Based on the official base rate (per person, 18 holes). The lowest price observed on public booking channels is KRW 90,000 on weekdays and KRW 170,000 at weekends, below the official base rate (seasonal and last-seat discounts). 18 holes opened on 2026.04.25 and the remaining 27 holes were completed in 2026.09.",
     "cart": {
      "text": "Regular cart 100,000 won/team, limousine cart 200,000 won/team"
     },
@@ -580,7 +581,7 @@
    "cancel": {
     "cancel_policy": "Cancellation and time changes are possible up to 17:00 4 days in advance on both weekdays and weekends, excluding the reservation date (cancellation by phone 09:00~17:00)",
     "open_cycle": "Application accepted at 10:00 am on Monday 6 weeks ago (homepage, mobile phone, landline), confirmation via text message or Kakao notification message",
-    "notes": "Reservations can also be made through Kakao Golf, Golf Zone Tiscanner, Naver Reservation, etc."
+    "notes": "Book on the official website, Naver or by phone."
    },
    "ops": {
     "cart_type": {
@@ -672,7 +673,7 @@
     "name": "イェミジCC",
     "type": "大衆制（パブリック）",
     "address": "忠清南道青陽郡大泰面65-17",
-    "status_note": "2026-04-25 18ホール優先開場、残り9ホールは工事中で2026年下半期追加開場予定",
+    "status_note": "2026.04.25 18ホール優先開場、残り9ホールは工事中で2026年下半期追加開場予定",
     "types": [
      "大衆制（パブリック）"
     ],
@@ -700,7 +701,7 @@
     "weekday_text": "170,000ウォン（平日、18ホール）",
     "weekend_text": "200,000ウォン（週末・祝日、18ホール）",
     "basis": "1人・18ホール公式基本料金。カート・キャディ別、シーズン・時間帯変動",
-    "note": "公式基本料金（1人・18ホール）基準。 2026-11-27公開予約チャンネル実取引最低価格は平日90,000ウォン・週末170,000ウォンで公式基本価より低く観測される（シーズン・残余席割引）。 2026-04-25 18ホールオープン、2026-09 27ホール完成。",
+    "note": "公式基本料金（1人・18ホール）基準です。公開予約チャネルで観測された最安値は平日90,000ウォン・週末170,000ウォンで、公式基本料金より低く出ています（シーズン・残席割引）。2026.04.25に18ホールを開場し、2026.09に27ホールが完成しました。",
     "cart": {
      "text": "一般カート100,000ウォン/チーム、リムジンカート200,000ウォン/チーム"
     },
@@ -715,7 +716,7 @@
    "cancel": {
     "cancel_policy": "予約日を除く平日・週末とも4日前17:00までキャンセル・時間変更可能です（電話キャンセル09:00～17:00）",
     "open_cycle": "6週前月曜日午前10時受付（ホームページ・モバイル・電話）、確定は文字・カカオ通知トーク",
-    "notes": "カカオゴルフ・ゴルフゾーンティースキャナー・ネイバー予約などでも予約可能です"
+    "notes": "公式ホームページ・ネイバー・電話で予約できます"
    },
    "ops": {
     "cart_type": {

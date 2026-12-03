@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -19,7 +19,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0496",
@@ -164,7 +165,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%83%81%EB%96%BC%ED%9E%90%EC%9D%B5%EC%82%B0cc",
    "note": "공개 예약 채널에 11/29 관측치로 표시된 최저가예요. 오늘 새 관측은 아직 없어요.",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-04"
   },
   "official_green_evidence": [
    "② 9홀 추가 이용 시 18홀의 입장료(그린피&카트피 및 보조원 봉사료 포함)의 50%를 적용합니다."
@@ -356,14 +357,14 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전북특별자치도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기 및 화물택배만 해당.",
+     "basis": "호남 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -374,7 +375,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "호남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -565,8 +566,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-03T05:45:00+09:00",
-  "recent_notice_text": "12월 이용요금표가 게시됐어요.",
+  "collected_at": "2026-12-04T05:45:00+09:00",
+  "recent_notice_text": "12월 이용요금표가 게시됐지만 18홀 코스 요금만 실려 있어요. 6홀 퍼블릭 요금은 예약실(063-838-0630)로 확인해 주세요.",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -672,7 +673,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The December usage fee table has been posted.",
+    "recent_notice_text": "The December rate table is posted, but it covers only the 18-hole course. For the 6-hole public course, check the rate with the reservation desk (063-838-0630).",
     "unconfirmed": [
      "Check-in",
      "Round time",
@@ -758,7 +759,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月の利用料金表が公開されました（2026-11-27）",
+    "recent_notice_text": "12月の利用料金表は掲載されていますが、18ホールコースの料金のみです。6ホールのパブリック料金は予約室（063-838-0630）でご確認ください。",
     "unconfirmed": [
      "チェックイン",
      "プレー時間",

@@ -77,7 +77,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -91,7 +91,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0452",
@@ -204,9 +205,9 @@
    "text": "160,000원/팀(3~4인), 220,000원/팀(5인). 홀별 정산 9홀 이하 80,000원",
    "none": false
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_url": "https://www.serenitygangchon.com/mobile/guide/fee.asp",
-  "note": "공식 요금표(2026-11-26) 기준. 악천후(시간당 3mm 이상 1시간 지속 등) 홀별 정산, 시설이용료 10,000원 제외 후 정산.",
+  "note": "공식 요금표 기준이에요. 악천후(시간당 3mm 이상 1시간 지속 등)에는 홀별로 정산하고, 시설이용료 10,000원을 뺀 뒤 정산해요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -214,7 +215,7 @@
     "checked_at": "2026-10-06 수집(공식 요금표)"
    }
   ],
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 130000,
@@ -223,7 +224,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%84%B8%EB%A0%88%EB%8B%88%ED%8B%B0-%EA%B0%95%EC%B4%8C",
    "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -427,14 +428,14 @@
   "nearby_delivery": {
    "region": "강원",
    "sido": "강원특별자치도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "조건부",
-     "basis": "매장·퀵 안내 없음. '전국 당일 배송' 표기와 화물택배(월~금, 2일 이상 무료)만 적용 가능. 권역별 확정 안내는 없음.",
+     "basis": "강원 권역 매장·퀵 안내는 없고, 전국 당일 배송 표기와 화물택배(월~금, 2일 이상 무료)만 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -445,7 +446,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "'전지역 배송 가능합니다(요금은 별도상담)' 문구만 있음. 권역별 확정 안내 없음.",
+     "basis": "강원 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -519,7 +520,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -578,7 +579,7 @@
     "weekday_text": "190,000 won",
     "weekend_text": "250,000 won (Saturdays and public holidays)",
     "basis": "Regular price for 1 person/18 holes. When playing with 3 people, add 20,000 won per person (cart fee not included)",
-    "note": "Based on the official rate table (2026-11-26). Bad weather (more than 3mm per hour lasting 1 hour, etc.) will be settled per hole, excluding facility usage fee of 10,000 won.",
+    "note": "Based on the official rate table. Bad weather (more than 3mm per hour lasting 1 hour, etc.) is settled per hole, excluding the facility usage fee of KRW 10,000.",
     "cart": {
      "text": "120,000 won/team (2-row limousine), 220,000 won/team (3-row limousine/reservation inquiry)\n• Self-rounding 140,000 won/team (including cart maintenance fee of 5,000 won per person)"
     },
@@ -697,7 +698,7 @@
     "weekday_text": "190,000ウォン",
     "weekend_text": "250,000ウォン（土・祝日）",
     "basis": "1人・18ホール一般料金。 3人プレイ時、1人あたり20,000ウォン追加（カート料金別途）",
-    "note": "公式料金表（2026-11-26）基準。悪天候（1時間あたり3mm以上1時間持続など）ホール別精算、施設利用料10,000ウォン除外後精算。",
+    "note": "公式料金表基準です。悪天候（1時間あたり3mm以上が1時間持続など）はホール別に精算し、施設利用料10,000ウォンを除いて精算します。",
     "cart": {
      "text": "120,000ウォン/チーム(2列リムジン)、220,000ウォン/チーム(3列リムジン・予約問い合わせ)\n•セルフラウンディング140,000ウォン/チーム（カート維持費1人5,000ウォン含む）"
     },

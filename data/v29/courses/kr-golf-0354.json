@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-03T07:45:00+09:00",
+  "normalized_at": "2026-12-04T07:33:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳"
+  "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
  },
  "master": {
   "course_id": "kr-golf-0354",
@@ -150,11 +151,11 @@
   "length_m": 6310
  },
  "fee": {
-  "weekday": 130000,
-  "weekend": 170000,
-  "weekday_text": "130,000원 (비회원 18홀, 월~금)",
-  "weekend_text": "170,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원(2026-11-01 공식 요금표)",
+  "weekday": 170000,
+  "weekend": 220000,
+  "weekday_text": "170,000원 (12월 일반인 18홀, 주중)",
+  "weekend_text": "220,000원 (12월 일반인 18홀, 토·일·공휴일)",
+  "basis": "• 1인·18홀 일반인 기준이에요(공식 요금표)\n• 주중 170,000원 · 토·일·공휴일 220,000원\n• 공무원·연금수급자 회원은 주중 100,000원 · 주말 130,000원이에요\n• 만 75세 이상 실버는 주중 165,000원 · 주말 210,000원이에요",
   "tax_included": null,
   "cart": {
    "value": 80000,
@@ -165,9 +166,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0388/",
-  "note": null,
+  "note": "• 카트비 80,000원(팀), 캐디피 150,000원(팀)은 따로예요\n• 탄력요금은 월별 이벤트 안내를 따로 확인해 주세요",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
@@ -175,14 +176,14 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 170000,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k280",
    "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-03"
+   "checked_at": "2026-12-04"
   }
  },
  "cancel": {
@@ -374,14 +375,14 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "경상남도",
-   "verified_at": "2026-11-29",
-   "checked_at": "2026-11-29",
+   "verified_at": "2026-12-04",
+   "checked_at": "2026-12-04",
    "providers": [
     {
      "id": "theb",
      "name": "더비 (The B)",
      "coverage": "O",
-     "basis": "부산점 24시간 무인픽업·반납(부산진구 양정동), 홈페이지에 '부산·경주·김해 부근' 표기. 그 외 경남·경북은 택배/퀵.",
+     "basis": "부산진구 양정동 24시간 무인픽업·반납 지점(부산·경주·김해 부근)을 운영하며, 그 외 경남·경북은 택배나 퀵으로 이용할 수 있어요.",
      "phone": "010-2530-4575",
      "operating_status": "정상 영업",
      "delivery": "O",
@@ -392,7 +393,7 @@
      "id": "gangnamclub",
      "name": "강남골프클럽렌탈",
      "coverage": "조건부",
-     "basis": "동일(전지역 배송·별도 상담).",
+     "basis": "영남 권역 확정 안내는 없고, 전지역 배송 가능(요금 별도 상담)으로 안내하고 있어요.",
      "phone": "010-7407-0753",
      "operating_status": "정상 영업",
      "delivery": "미확인",
@@ -459,7 +460,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-03T05:45:00+09:00"
+  "collected_at": "2026-12-04T05:19:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -517,9 +518,9 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 130,000 (non-member 18 holes, Monday to Friday)",
-    "weekend_text": "KRW 170,000 (Sat, Sun and public holidays)",
-    "basis": "Per person, 18 holes, non-member (official fee table of 2026-11-01)",
+    "weekday_text": "KRW 170,000 (December weekdays, general guest, 18 holes)",
+    "weekend_text": "KRW 220,000 (December Sat, Sun and public holidays, general guest, 18 holes)",
+    "basis": "• Per person, 18 holes, general guest (official rate table)\n• Weekdays KRW 170,000 · Sat, Sun and public holidays KRW 220,000\n• Public-official or pension-holder members pay KRW 100,000 on weekdays and KRW 130,000 at weekends\n• Guests aged 75 or over pay KRW 165,000 on weekdays and KRW 210,000 at weekends",
     "cart": {
      "text": "KRW 80,000 per team (one cart for 4 players)"
     },
@@ -529,7 +530,8 @@
     "market": {
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included.",
      "source": "Inwon (Kakao Golf · TeeScanner tee times)"
-    }
+    },
+    "note": "• Cart fee KRW 80,000 per team and caddie fee KRW 150,000 per team are extra\n• See the monthly event notice for flexible pricing"
    },
    "cancel": {
     "cancel_policy": "• If guests hole out for personal reasons or at their request, the full 18-hole green fee, cart fee and caddie fee apply, and the caddie fee is paid in full after the first tee shot\n• Please confirm the detailed lottery cancellation penalties when booking",
@@ -648,9 +650,9 @@
     }
    },
    "fee": {
-    "weekday_text": "130,000ウォン（ビジター18ホール、月〜金）",
-    "weekend_text": "170,000ウォン（土・日・祝日）",
-    "basis": "1人・18ホールのビジター（2026-11-01公式料金表）",
+    "weekday_text": "170,000ウォン（12月平日・一般、18ホール）",
+    "weekend_text": "220,000ウォン（12月土日祝・一般、18ホール）",
+    "basis": "• 1人・18ホール、一般料金です（公式料金表）\n• 平日170,000ウォン・土日祝220,000ウォン\n• 公務員・年金受給者会員は平日100,000ウォン、週末130,000ウォンです\n• 75歳以上のシルバーは平日165,000ウォン、週末210,000ウォンです",
     "cart": {
      "text": "80,000ウォン／組（4名1台）"
     },
@@ -660,7 +662,8 @@
     "market": {
      "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。",
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）"
-    }
+    },
+    "note": "• カート代80,000ウォン（チーム）、キャディフィー150,000ウォン（チーム）は別です\n• 弾力料金は月別イベント案内をご確認ください"
    },
    "cancel": {
     "cancel_policy": "• 個人都合・お客様の要請でホールアウトした場合は18ホールのグリーンフィー・カート代・キャディフィーを全額適用し、1ホール目のティーショット以降はキャディフィーを全額支払います\n• 抽選キャンセル違約の詳細基準は予約時にご確認ください",
