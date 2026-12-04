@@ -33,6 +33,7 @@ import {
 import type { DayType } from "./rules.js";
 import { loadWeather, suitability, weatherFor, wxIconHTML, wxLabel } from "./weather.js";
 import type { DailyWeather } from "./weather.js";
+import { closeDatePicker, mountDateField } from "./datepicker.js";
 import { courseUrl } from "./text.js";
 import { t } from "./i18n.js";
 
@@ -119,7 +120,7 @@ function cancelCard(model: RoundPlanModel, round: Date, day: DayType): string {
       ${dl ? `<button type="button" class="btn btn-ghost btn-sm" data-plan-ics="cancel">${icon("calendar")}${esc(t("plan.addIcs"))}</button>` : ""}
       <span class="plan-status" role="status"></span>
     </div>
-    <div class="plan-foot">${confidenceBadge(pc.confidence)}<span class="plan-note">${esc(t("plan.confirmRecommended"))}</span></div>
+    <div class="plan-foot">${confidenceBadge(pc.confidence)}</div>
     ${model.cancelRaw ? `<details class="plan-raw"><summary>${esc(t("plan.rawCancelOpen"))}</summary><p>${esc(model.cancelRaw)}</p></details>` : ""}
   </section>`;
 }
@@ -191,7 +192,7 @@ function weatherCard(
     ? `<p class="wx-note">${icon("info")}<span>${esc(t("plan.wxOutOfRange", { date: wxDay ? fmtDayShort(wxDay) : "" }))}</span></p>`
     : "";
   const strip = week.length
-    ? `<div class="wx-strip" role="group" aria-label="${esc(t("plan.wxStripAria"))}">${week.map((d) => {
+    ? `<div class="wx-strip-wrap"><div class="wx-strip" role="group" aria-label="${esc(t("plan.wxStripAria"))}">${week.map((d) => {
         const dt = parseISO(d.date);
         const on = d.date === wxIso;
         const s = suitability(d);
@@ -204,7 +205,7 @@ function weatherCard(
           <span class="wx-pop">${d.pop != null ? `${d.pop}%` : "—"}</span>
           <span class="wx-dot ${s?.level ?? "good"}" aria-hidden="true"></span>
         </button>`;
-      }).join("")}</div>`
+      }).join("")}</div></div>`
     : "";
   const detail = w
     ? `<div class="plan-big wx-lead">
@@ -268,7 +269,26 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
     strip.scrollLeft += activeBox.left - stripBox.left - (stripBox.width - activeBox.width) / 2;
   };
 
+  /**
+   * 스트립이 카드 폭에 다 들어가지 않을 때만 양 끝 페이드(넘칠 때만 보이는 스크롤 힌트)를 켠다.
+   * 다 들어가면 아무 표시도 두지 않아 카드가 잘린 것처럼 보이지 않는다.
+   */
+  const syncStrip = (): void => {
+    const wrap = container.querySelector<HTMLElement>(".wx-strip-wrap");
+    const strip = wrap?.querySelector<HTMLElement>(".wx-strip");
+    if (!wrap || !strip) return;
+    const update = (): void => {
+      const more = strip.scrollWidth - strip.clientWidth > 1;
+      wrap.classList.toggle("is-scroll", more);
+      wrap.classList.toggle("at-start", strip.scrollLeft <= 1);
+      wrap.classList.toggle("at-end", strip.scrollLeft >= strip.scrollWidth - strip.clientWidth - 1);
+    };
+    update();
+    strip.addEventListener("scroll", update, { passive: true });
+  };
+
   const draw = (): void => {
+    closeDatePicker();
     const round = roundOf();
     const roundIso = isoOf(round);
     const day = dayOf(round);
@@ -281,15 +301,15 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
           <h3 class="plan-title" id="plan-title">${esc(t("plan.title"))}</h3>
           <p class="plan-desc">${esc(t("plan.desc"))}</p>
         </div>
-        <a class="btn btn-ghost btn-sm" href="#/prep/${esc(model.id)}?d=${esc(state.date)}">${icon("copy")}${esc(t("plan.prep"))}</a>
+        <a class="btn btn-ghost btn-sm" href="#/prep/${esc(model.id)}?d=${esc(state.date)}">${icon("checklist")}${esc(t("plan.prep"))}</a>
       </div>
       <div class="plan-date">
-        <label class="field field-inline"><span>${esc(t("plan.date"))}</span>
-          <input type="date" id="plan-date" value="${esc(state.date)}" min="${esc(isoOf(today()))}">
-        </label>
+        <div class="field field-inline plan-datefield"><span>${esc(t("plan.date"))}</span>
+          <span data-plan-datefield></span>
+        </div>
         <div class="seg seg-2" role="group" aria-label="${esc(t("plan.dayAria"))}">
-          <button type="button" data-plan-day="weekday" aria-pressed="${day === "weekday"}">${esc(t("common.weekday"))}</button>
-          <button type="button" data-plan-day="weekend" aria-pressed="${day === "weekend"}">${esc(t("common.weekend"))}</button>
+          <button type="button" class="seg-btn${day === "weekday" ? " is-on" : ""}" data-plan-day="weekday" aria-pressed="${day === "weekday"}"><span class="seg-main">${esc(t("common.weekday"))}</span></button>
+          <button type="button" class="seg-btn${day === "weekend" ? " is-on" : ""}" data-plan-day="weekend" aria-pressed="${day === "weekend"}"><span class="seg-main">${esc(t("common.weekend"))}</span></button>
         </div>
         <span class="plan-daytag">${auto ? esc(t("plan.dayTagAuto", { w: weekdayName(round), d: dayLabel })) : esc(t("plan.dayOverride", { d: dayLabel }))}</span>
         <div class="plan-quick">
@@ -305,14 +325,22 @@ export function mountRoundPlan(container: HTMLElement, model: RoundPlanModel, in
       <p class="plan-disclaimer">${esc(t("plan.disclaimer", { fee: model.asOf ? t("plan.feeChecked", { date: model.asOf }) : "" }))}</p>
     </div>`;
 
-    const input = container.querySelector<HTMLInputElement>("#plan-date");
-    input?.addEventListener("change", () => {
-      if (!input.value) return;
-      setRoundDate(input.value);
-      state.override = null;
-      draw();
-    });
+    const input = container.querySelector<HTMLElement>("[data-plan-datefield]");
+    if (input) {
+      mountDateField(input, {
+        value: state.date,
+        min: isoOf(today()),
+        label: t("plan.date"),
+        onChange: (iso) => {
+          if (!iso || iso === state.date) return;
+          setRoundDate(iso);
+          state.override = null;
+          draw();
+        },
+      });
+    }
     revealSelectedDay();
+    syncStrip();
   };
 
   container.addEventListener("click", (ev) => {

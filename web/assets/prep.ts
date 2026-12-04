@@ -25,11 +25,14 @@ import {
 import { loadWeather, suitability, weatherFor } from "./weather.js";
 import type { DailyWeather } from "./weather.js";
 import { copyText, courseUrl } from "./text.js";
+import { closeDatePicker, mountDateField } from "./datepicker.js";
 import { money, t } from "./i18n.js";
 
 export interface PrepFact {
   label: string;
   value: string;
+  /** 값 앞에 붙는 상태 배지 — 라벨과 값 사이의 읽는 축이 다른 항목(티샷 매트)만 쓴다 */
+  badge?: { label: string; tone: "ok" | "warn" | "danger" | "info" };
 }
 
 export interface PrepModel {
@@ -68,7 +71,9 @@ function nextSaturday(): string {
 
 function factsHTML(facts: PrepFact[]): string {
   if (!facts.length) return "";
-  return `<dl class="prep-facts">${facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join("")}</dl>`;
+  return `<dl class="prep-facts">${facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${
+    f.badge ? `<span class="prep-tag tone-${f.badge.tone}">${esc(f.badge.label)}</span>` : ""
+  }${esc(f.value)}</dd></div>`).join("")}</dl>`;
 }
 
 function costHTML(model: PrepModel, day: "weekday" | "weekend"): string {
@@ -100,6 +105,7 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
   let loading = true;
 
   const draw = (): void => {
+    closeDatePicker();
     const round = parseISO(state.date) ?? today();
     const day = dayTypeOf(round);
     const dl = model.cancel ? freeDeadline(model.cancel, day, round) : null;
@@ -122,12 +128,12 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
     root.innerHTML = `<div class="page prep-page" data-prep>
       <header class="prep-head">
         <div class="prep-head-main">
-          <span class="prep-eyebrow">${icon("flag")}${esc(t("plan.prep"))}</span>
+          <span class="prep-eyebrow">${icon("checklist")}${esc(t("plan.prep"))}</span>
           <h1 class="prep-title" tabindex="-1">${esc(model.name)}</h1>
           <p class="prep-sub">${esc([model.region, model.address].filter(Boolean).join(" · "))}</p>
         </div>
         <div class="prep-actions">
-          <button type="button" class="btn btn-sm" data-prep-act="print">${icon("copy")}${esc(t("prep.print"))}</button>
+          <button type="button" class="btn btn-sm" data-prep-act="print">${icon("printer")}${esc(t("prep.print"))}</button>
           <button type="button" class="btn btn-ghost btn-sm" data-prep-act="link">${icon("copy")}${esc(t("prep.copyLink"))}</button>
           <button type="button" class="btn btn-ghost btn-sm" data-prep-act="ics">${icon("calendar")}${esc(t("prep.calendar"))}</button>
           <a class="btn btn-ghost btn-sm" href="#/c/${esc(model.id)}">${icon("arrow-right")}${esc(t("common.detail"))}</a>
@@ -135,7 +141,7 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
       </header>
 
       <div class="prep-controls">
-        <label class="field field-inline"><span>${esc(t("prep.dateLabel"))}</span><input type="date" id="prep-date" value="${esc(state.date)}"></label>
+        <div class="field field-inline prep-datefield"><span>${esc(t("prep.dateLabel"))}</span><span data-prep-datefield></span></div>
         <label class="field field-inline"><span>${esc(t("prep.teeLabel"))}</span><input type="time" id="prep-tee" value="${esc(state.tee)}"></label>
         <span class="prep-daytag">${esc(t("prep.dayTag", { w: weekdayName(round), d: day === "weekend" ? t("common.weekend") : t("common.weekday") }))}</span>
       </div>
@@ -207,13 +213,18 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
       <p class="prep-footnote">CourseBrief · 코스브리프 · ${esc(courseUrl(model.id))}</p>
     </div>`;
 
-    root.querySelector<HTMLInputElement>("#prep-date")?.addEventListener("change", (ev) => {
-      const t = ev.target;
-      if (t instanceof HTMLInputElement && t.value) {
-        state.date = t.value;
-        draw();
-      }
-    });
+    const dateHost = root.querySelector<HTMLElement>("[data-prep-datefield]");
+    if (dateHost) {
+      mountDateField(dateHost, {
+        value: state.date,
+        label: t("prep.dateLabel"),
+        onChange: (iso) => {
+          if (!iso || iso === state.date) return;
+          state.date = iso;
+          draw();
+        },
+      });
+    }
     root.querySelector<HTMLInputElement>("#prep-tee")?.addEventListener("change", (ev) => {
       const t = ev.target;
       if (t instanceof HTMLInputElement) {

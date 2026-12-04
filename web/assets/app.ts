@@ -1296,6 +1296,12 @@ async function renderDetail(id: string): Promise<void> {
     asOf: fmtDate(detail.fee?.as_of ?? detail.fee?.checked_at),
   } : null;
 
+  /* 상단 KPI 칸 수 — 6개를 104px 자동 배치에 맡기면 폭에 따라 5+1 로 갈라져 둘째 줄에 하나만 남았다.
+     실제 칸 수를 넘겨 화면이 그 수에 맞춰 줄을 나누게 한다(6 → 3×2, 5 → 5×1, 4 → 4×1). */
+  const kpiCount = (course.holes ? 1 : 0) + (course.par ? 1 : 0) + (course.length ? 1 : 0)
+    + (typeLabel ? 1 : 0) + (course.rating !== undefined ? 1 : 0) + (course.slope?.value != null ? 1 : 0);
+  const kpiCols = kpiCount > 1 ? ` data-cols="${kpiCount}"` : "";
+
   const hero = `
     <div class="detail-crumbs">
       <a class="back" href="${esc(state.lastListHash)}" data-back>${icon("arrow-left")} ${esc(t("detail.back"))}</a>
@@ -1325,13 +1331,13 @@ async function renderDetail(id: string): Promise<void> {
           <strong>${icon(st.tone === "danger" ? "alert" : "info")}${esc(st.label)}</strong>${esc(course.status_note || t("detail.unavailableNote"))}
         </div>` : ""}
 
-        <dl class="hero-kpis">
-          ${course.holes ? `<div class="kpi"><dt>${icon("golf")}${esc(t("detail.kpiHoles"))}</dt><dd><b>${course.holes}</b></dd></div>` : ""}
-          ${course.par ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("detail.kpiPar"))}</dt><dd><b>${course.par}</b></dd></div>` : ""}
-          ${course.length ? `<div class="kpi"><dt>${icon("ruler")}${esc(t("detail.kpiLength"))}</dt><dd><b>${fmtNum(course.length)}</b><span class="kpi-unit">m</span></dd></div>` : ""}
+        <dl class="hero-kpis"${kpiCols}>
+          ${course.holes ? `<div class="kpi"><dt>${icon("golf")}${esc(t("detail.kpiHoles"))}</dt><dd class="kpi-num"><b>${course.holes}</b></dd></div>` : ""}
+          ${course.par ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("detail.kpiPar"))}</dt><dd class="kpi-num"><b>${course.par}</b></dd></div>` : ""}
+          ${course.length ? `<div class="kpi"><dt>${icon("ruler")}${esc(t("detail.kpiLength"))}</dt><dd class="kpi-num"><b>${fmtNum(course.length)}</b><span class="kpi-unit">m</span></dd></div>` : ""}
           ${typeLabel ? `<div class="kpi"><dt>${icon("building")}${esc(t("detail.kpiType"))}</dt><dd class="kpi-text">${esc(typeLabel)}</dd></div>` : ""}
           ${course.rating !== undefined ? `<div class="kpi kpi-rating"><dt>${icon("star")}${esc(t("detail.kpiRating"))}</dt><dd>${ratingBar(course.rating, course.reviews)}</dd></div>` : ""}
-          ${course.slope?.value != null ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("course.kgaSlope"))}</dt><dd title="${esc(t("detail.slopeBadgeTitle"))}"><b>${esc(String(course.slope.value))}</b></dd></div>` : ""}
+          ${course.slope?.value != null ? `<div class="kpi"><dt>${icon("gauge")}${esc(t("course.kgaSlope"))}</dt><dd class="kpi-num" title="${esc(t("detail.slopeBadgeTitle"))}"><b>${esc(String(course.slope.value))}</b></dd></div>` : ""}
         </dl>
 
         <div class="hero-actions">
@@ -1751,6 +1757,20 @@ function toneOf(value: string, invert = false): { tone: "ok" | "warn" | "danger"
   return { tone: "info", label: t("common.info") };
 }
 
+/**
+ * 티샷 매트 값은 "어려워요 — 매트가 없는 티박스예요" 처럼 **난이도 낱말**로 시작한다.
+ * 라벨(`티샷 매트`)은 "매트를 쓸 수 있는가"를 묻는데 값은 "어려운가"로 답해 읽는 축이 어긋났다
+ * (2026-12-05 제보). 난이도 낱말은 상태 배지(매트 없음·일부 홀·전 홀)로 옮기고 설명만 남긴다.
+ */
+function matFact(raw: string): { value: string; tone: "ok" | "warn" | "danger" | "info"; label: string } {
+  const body = raw.trim().replace(/^(?:어려워요|어렵|쉬워요|쉬움|보통|불가|가능)\s*[—–\-:]\s*/, "");
+  if (/불가|미운영|불허|없|미설치/.test(body)) return { value: body, tone: "danger", label: t("prep.matNone") };
+  if (/일부|파3|한정|조건/.test(body)) return { value: body, tone: "warn", label: t("prep.matSome") };
+  if (/전\s?홀|전홀|모든|전부|전\s?코스/.test(body)) return { value: body, tone: "ok", label: t("prep.matAll") };
+  if (/운영|있|가능|사용/.test(body)) return { value: body, tone: "ok", label: t("prep.matYes") };
+  return { value: body, tone: "info", label: t("common.info") };
+}
+
 function tile(iconName: IconName, label: string, value: string, opts: { tone?: "ok" | "warn" | "danger" | "info"; badgeText?: string } = {}): string {
   const tone = opts.tone ?? "info";
   // 값이 라벨을 그대로 되풀이하면(`연습장 → 연습장`) 타일 상태 표기로 접는다 — 데이터에서 이미 정리하지만 새 수집분도 같은 규칙으로 보이게
@@ -2154,7 +2174,11 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
     const t = valCell(v.value);
     if (t) {
       const tone = toneOf(t);
-      opsTiles.push(tile(OPS_ICON[k], OPS[k], t, { tone: tone.tone, badgeText: tone.label }));
+      const mat = k === "mat" ? matFact(t) : null;
+      opsTiles.push(tile(OPS_ICON[k], OPS[k], mat ? mat.value : t, {
+        tone: mat ? mat.tone : tone.tone,
+        badgeText: mat ? mat.label : tone.label,
+      }));
     } else opsUnknown.push(OPS[k]);
   }
   const s3 = (isAdmin() || opsTiles.length) ? `<section class="section" id="s3" aria-labelledby="s3-h">
@@ -2894,7 +2918,11 @@ async function renderPrepPage(id: string, dateParam: string | null): Promise<voi
   const opFacts: PrepFact[] = [];
   for (const k of Object.keys(OPS) as OpsKey[]) {
     const t = valCell(ops[k]?.value);
-    if (t) opFacts.push({ label: OPS[k], value: t });
+    if (!t) continue;
+    if (k === "mat") {
+      const m = matFact(t);
+      opFacts.push({ label: OPS[k], value: m.value, badge: { label: m.label, tone: m.tone } });
+    } else opFacts.push({ label: OPS[k], value: t });
   }
   const facFacts: PrepFact[] = [];
   for (const k of Object.keys(FAC) as FacilityKey[]) {

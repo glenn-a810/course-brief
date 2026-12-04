@@ -60,7 +60,9 @@ export type IconName =
   | "card"
   | "bag"
   | "chart"
-  | "golf";
+  | "golf"
+  | "checklist"
+  | "printer";
 
 /** 파스텔 서피스 + 아이콘 색 조합 */
 export type IconTone = "blue" | "green" | "orange" | "red" | "purple" | "teal" | "yellow" | "grey";
@@ -112,6 +114,10 @@ const PATHS: Record<IconName, string> = {
   bag: '<path d="M4.6 8.4h14.8l-1.1 10.2a2 2 0 0 1-2 1.8H7.7a2 2 0 0 1-2-1.8z"/><path d="M8.6 8.4V6.6a3.4 3.4 0 0 1 6.8 0v1.8M9.2 12.4h5.6"/>',
   golf: '<path d="M8 3.4v15.4"/><path d="M8 4.4l7.8 3.2L8 10.8z"/><path d="M4.4 20.6h9.4"/>',
   chart: '<path d="M4 20.2h16"/><rect x="5.6" y="11.4" width="3.2" height="6.4" rx="1"/><rect x="10.4" y="6.6" width="3.2" height="11.2" rx="1"/><rect x="15.2" y="9" width="3.2" height="8.8" rx="1"/>',
+  // 준비 카드(체크리스트) — 접힌 종이가 아니라 "확인할 항목 목록"으로 읽히게 체크 표시를 넣는다
+  checklist: '<rect x="4.8" y="4.6" width="14.4" height="15.8" rx="2.6"/><path d="M9.2 4.6V3.4h5.6v1.2"/><path d="M8.6 10.4l1.6 1.6 3-3.2"/><path d="M8.6 16.2h6.8"/>',
+  // 인쇄 — 위 종이·프린터 몸체·아래 배출구를 나눠 그려 작은 크기에서도 프린터로 읽힌다
+  printer: '<path d="M7 9.2V4.6h10v4.6"/><path d="M17 17.4h1.6a1.9 1.9 0 0 0 1.9-1.9v-4.3a1.9 1.9 0 0 0-1.9-1.9H5.4a1.9 1.9 0 0 0-1.9 1.9v4.3a1.9 1.9 0 0 0 1.9 1.9H7"/><rect x="7" y="14.2" width="10" height="5.6" rx="1.2"/>',
 };
 
 /**
@@ -142,6 +148,8 @@ const DUO_BACK: Partial<Record<IconName, string>> = {
   pin: '<circle cx="12" cy="10.2" r="6.2" fill="currentColor" stroke="none" opacity=".16"/>',
   phone: '<path d="M6.2 3.6h3l1.5 3.8-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.2 5.8a2 2 0 0 1 2-2.2z" fill="currentColor" stroke="none" opacity=".16"/>',
   globe: '<circle cx="12" cy="12" r="8.6" fill="currentColor" stroke="none" opacity=".12"/>',
+  checklist: '<rect x="4.8" y="4.6" width="14.4" height="15.8" rx="2.6" fill="currentColor" stroke="none" opacity=".14"/>',
+  printer: '<rect x="7" y="14.2" width="10" height="5.6" rx="1.2" fill="currentColor" stroke="none" opacity=".16"/>',
   gauge: '<path d="M4.2 17.8a8.8 8.8 0 1 1 15.6 0z" fill="currentColor" stroke="none" opacity=".14"/>',
   sparkle: '<path d="M12 3.4l1.9 5.3 5.3 1.9-5.3 1.9L12 17.8l-1.9-5.3L4.8 10.6l5.3-1.9z" fill="currentColor" stroke="none" opacity=".18"/>',
   search: '<circle cx="11" cy="11" r="6.6" fill="currentColor" stroke="none" opacity=".14"/>',

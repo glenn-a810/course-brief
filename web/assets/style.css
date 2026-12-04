@@ -654,7 +654,22 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
 .detail-meta .ic { width: 15px; height: 15px; color: var(--text-3); }
 .detail-meta .dot { color: var(--line-strong); }
 
+/* 칸 수를 넘겨 받은 KPI 줄 — 실제 칸 수로 나누고, 좁아지면 2열로 접는다.
+   104px 자동 배치에 맡기면 폭 경계에서 6개가 5+1 로 갈라져 둘째 줄에 카드 하나만 남았다(2026-12-05).
+   6개는 3×2 — 여섯 칸을 한 줄에 밀어 넣으면 라벨(일본어 "ゴルファー評価")이 낱말 중간에서 끊긴다. */
 .hero-kpis { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); margin: 2px 0 0; }
+.hero-kpis[data-cols="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hero-kpis[data-cols="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hero-kpis[data-cols="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.hero-kpis[data-cols="5"] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.hero-kpis[data-cols="6"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 640px) {
+  .hero-kpis[data-cols="3"], .hero-kpis[data-cols="4"],
+  .hero-kpis[data-cols="5"], .hero-kpis[data-cols="6"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* 홀수 칸은 마지막 칸을 한 줄 전체로 — 2열에 카드 하나만 남아 옆이 비어 보이지 않게 */
+  .hero-kpis[data-cols="3"] > .kpi:last-child,
+  .hero-kpis[data-cols="5"] > .kpi:last-child { grid-column: 1 / -1; }
+}
 .kpi {
   background: var(--surface-2); border-radius: var(--radius-sm); padding: 12px;
   display: grid; gap: 4px; align-content: start;
@@ -663,6 +678,9 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
   grid-template-columns: minmax(0, 1fr);
 }
 .kpi dt { font-size: 12px; color: var(--text-2); font-weight: 500; display: flex; align-items: center; gap: 5px; }
+/* 한·일 라벨은 낱말 안에서 끊지 않는다 — 폭이 모자랄 때만(overflow-wrap) 글자 단위로 끊는다.
+   (일본어 "利用形態" 가 "利用形/態" 로, "ホームページ" 가 "ホームペ/ージ" 로 갈라지던 문제) */
+.kpi dt, .kpi dd.kpi-text, .hero-actions .btn, .tile-label { word-break: keep-all; overflow-wrap: anywhere; }
 .kpi dt .ic { width: 14px; height: 14px; color: var(--text-3); }
 .kpi dd {
   margin: 0; display: flex; align-items: baseline; gap: 2px; flex-wrap: wrap;
@@ -674,6 +692,9 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-2px); text-deco
 /* 값과 단위는 절대 글자 중간에서 끊기지 않게 한다 — 칸이 좁으면 숫자가 쪼개지는 대신
    카드 안쪽 여백으로 살짝 넘칠 뿐이고, 페이지 가로 스크롤은 생기지 않는다. */
 .kpi dd b, .kpi dd .kpi-unit { white-space: nowrap; }
+/* 숫자값 칸은 값과 단위를 한 줄로 고정한다 — dd 가 flex-wrap: wrap 이라 6,425 와 m 이
+   두 줄로 갈라졌다(2026-12-05). 값이 칸보다 넓으면 카드 안쪽 여백으로만 살짝 넘칠 뿐 줄은 바꾸지 않는다. */
+.kpi dd.kpi-num { flex-wrap: nowrap; min-width: 0; }
 /* 값 자체는 dd 의 크기·굵기를 그대로 쓴다. <b> 는 브라우저 기본값이 `bolder` 라
    dd(700) 안에서 900 으로 올라가, 같은 줄의 단위(m)와 굵기가 갈렸다. */
 .kpi dd b { font-weight: inherit; }
@@ -1612,6 +1633,64 @@ tbody tr:last-child td { border-bottom: 0; }
   outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft);
 }
 .field-inline { display: inline-grid; }
+
+/* --- 날짜 필드 · 달력(datepicker.ts) --- */
+/* 예전 <input type="date"> 와 같은 높이·테두리·모서리 — 값은 요일까지 함께 적는다 */
+.datefield {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; min-width: 0; min-height: var(--tap); padding: 10px 14px; box-sizing: border-box;
+  border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface-2); color: var(--text);
+  font-family: inherit; font-size: var(--t6); font-weight: 500; text-align: left; cursor: pointer;
+}
+.datefield:hover { border-color: var(--text-3); }
+.datefield:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.datefield[aria-expanded="true"] { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+/* 날짜 값은 한 덩어리로 읽혀야 한다 — 좁은 칸에서는 말줄임으로 자른다 */
+.datefield-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.datefield-ic { width: 18px; height: 18px; flex: none; color: var(--text-3); }
+.field .datefield { font-weight: 500; }
+/* 날짜 필드를 품은 칸 — 라벨(.field > span)과 같은 규칙을 받지 않도록 따로 표시한다 */
+.field > span[data-plan-datefield], .field > span[data-prep-datefield] { display: block; min-width: 0; }
+.prep-controls .prep-datefield { min-width: 190px; }
+
+/* 달력 팝오버 — body 에 fixed 로 붙어 카드 overflow 에 잘리지 않는다 */
+.datepop {
+  position: fixed; z-index: 90; width: 300px; max-width: calc(100vw - 20px); box-sizing: border-box;
+  padding: 12px 12px 8px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 18px; box-shadow: var(--shadow-lg);
+}
+.datepop[hidden] { display: none; }
+.datepop-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 2px 4px; }
+.datepop-month { font-size: 14px; font-weight: 700; letter-spacing: -.02em; color: var(--text); }
+.datepop-nav {
+  display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 10px;
+  background: transparent; color: var(--text-2); cursor: pointer;
+}
+.datepop-nav:hover { background: var(--inset); color: var(--text); }
+.datepop-nav .ic { width: 18px; height: 18px; }
+/* 아래로 향한 셰브론을 돌려 이전(←)·다음(→)을 만든다 */
+.datepop-nav .ic.to-prev { transform: rotate(90deg); }
+.datepop-nav .ic.to-next { transform: rotate(-90deg); }
+.datepop-week, .datepop-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.datepop-week span { display: grid; place-items: center; height: 24px; font-size: 11px; font-weight: 700; color: var(--text-3); }
+.datepop-day {
+  display: grid; place-items: center; min-height: 38px; margin: 1px 0; border: 0; border-radius: 10px;
+  background: transparent; color: var(--text); font-family: inherit; font-size: 13.5px; font-weight: 500;
+  font-variant-numeric: tabular-nums; cursor: pointer;
+}
+.datepop-day:hover { background: var(--inset); }
+.datepop-day.is-out { color: var(--text-3); opacity: .5; }
+.datepop-day.is-today { box-shadow: inset 0 0 0 1.5px var(--accent-soft-2, var(--line-strong)); }
+.datepop-day.is-on, .datepop-day.is-on:hover { background: var(--accent); color: #fff; font-weight: 700; }
+.datepop-day.is-off { color: var(--line-strong); cursor: default; background: transparent; }
+.datepop-day:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--accent); }
+.datepop-foot { display: flex; justify-content: flex-end; margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--line); }
+.datepop-today {
+  border: 0; border-radius: 8px; background: transparent; color: var(--accent-ink);
+  font-family: inherit; font-size: 13px; font-weight: 700; padding: 6px 10px; cursor: pointer;
+}
+.datepop-today:hover { background: var(--accent-soft); }
+.datepop-today:disabled { color: var(--text-3); cursor: default; background: transparent; }
 .check { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-2); min-height: 32px; }
 .check input { width: 16px; height: 16px; accent-color: var(--accent); }
 
@@ -1653,12 +1732,13 @@ tbody tr:last-child td { border-bottom: 0; }
 .plan-title { margin-top: 3px; font-size: var(--t5); font-weight: 700; letter-spacing: -.03em; }
 .plan-desc { margin-top: 4px; max-width: 560px; font-size: 12.5px; line-height: 1.5; color: var(--text-3); }
 .plan-date { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; }
-.plan-date .field { min-width: 0; flex: 1 1 168px; }
+.plan-date .field { min-width: 0; flex: 1 1 172px; }
 .plan-date .field input[type="date"] { width: 100%; min-width: 0; max-width: 100%; }
-.plan-date .seg { flex: none; width: auto; min-width: 150px; }
+.plan-date .datefield { width: 100%; }
+.plan-date .seg { flex: none; width: auto; min-width: 132px; }
 .plan-date .seg-btn { min-height: 44px; padding: 6px 14px; white-space: nowrap; }
 .plan-daytag { font-size: 12.5px; font-weight: 600; color: var(--text-2); align-self: center; }
-.plan-quick { display: flex; gap: 6px; align-self: center; }
+.plan-quick { display: flex; gap: 6px; align-self: center; flex-wrap: wrap; }
 .plan-quick .chip { min-height: 32px; padding: 4px 10px; font-size: 12px; }
 .plan-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); align-items: start; }
 .plan-card {
@@ -1709,12 +1789,20 @@ tbody tr:last-child td { border-bottom: 0; }
 .plan-disclaimer { font-size: 11.5px; line-height: 1.55; color: var(--text-3); }
 
 /* --- 날씨 스트립 --- */
-.wx-strip { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+/* 7일이 카드 폭에 들어가면 한 줄로 나란히, 안 들어가면 가로 스크롤 + 양 끝 페이드(넘칠 때만) */
+.wx-strip-wrap { position: relative; min-width: 0; }
+.wx-strip-wrap.is-scroll:not(.at-start)::before,
+.wx-strip-wrap.is-scroll:not(.at-end)::after {
+  content: ""; position: absolute; top: 0; bottom: 2px; width: 20px; pointer-events: none; z-index: 1;
+}
+.wx-strip-wrap.is-scroll:not(.at-start)::before { left: 0; background: linear-gradient(to right, var(--surface), transparent); border-radius: 10px 0 0 10px; }
+.wx-strip-wrap.is-scroll:not(.at-end)::after { right: 0; background: linear-gradient(to left, var(--surface), transparent); border-radius: 0 10px 10px 0; }
+.wx-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; scroll-snap-type: x proximity; }
 .wx-strip::-webkit-scrollbar { display: none; }
 .wx-day {
-  flex: 1 0 44px; display: grid; justify-items: center; align-content: start; gap: 0; padding: 6px 2px;
+  flex: 1 1 0; min-width: 30px; display: grid; justify-items: center; align-content: start; gap: 0; padding: 6px 1px;
   border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text-2);
-  cursor: pointer;
+  cursor: pointer; scroll-snap-align: center;
 }
 .wx-day.is-on { background: var(--accent-soft); border-color: transparent; color: var(--accent-ink); }
 .wx-dow { font-size: 11px; font-weight: 700; }
@@ -1835,7 +1923,10 @@ tbody tr:last-child td { border-bottom: 0; }
 }
 .prep-controls .field { min-width: 160px; }
 .prep-daytag { font-size: 12.5px; font-weight: 600; color: var(--text-2); align-self: center; }
-.prep-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
+.prep-grid { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+/* 카드 4개(일정·장소·비용·날씨)를 2×2 로 고정해 둘째 줄에 카드 하나만 남는 일을 없앤다(2026-12-05).
+   종이(A4) 인쇄도 2열이라 화면과 종이의 배치가 같아진다. */
+@media (max-width: 700px) { .prep-grid { grid-template-columns: minmax(0, 1fr); } }
 .prep-block {
   display: grid; gap: 8px; align-content: start; background: var(--surface);
   border-radius: var(--radius-sm); padding: 16px;
@@ -1849,6 +1940,15 @@ tbody tr:last-child td { border-bottom: 0; }
 .prep-facts dt { flex: none; width: auto; min-width: 62px; max-width: 46%; font-size: 12px; color: var(--text-3); word-break: keep-all; }
 .prep-facts dd { font-size: 13.5px; color: var(--text); }
 .prep-facts dd.is-warn { color: var(--warn); font-weight: 600; }
+/* 값 앞 상태 배지 — 라벨이 묻는 것과 값이 답하는 것이 다른 항목(티샷 매트)에 붙는다 */
+.prep-tag {
+  display: inline-block; margin-right: 5px; padding: 1px 6px; border-radius: 6px;
+  font-size: 11px; font-weight: 700; vertical-align: 1px; white-space: nowrap;
+}
+.prep-tag.tone-danger { background: var(--danger-soft); color: var(--danger); }
+.prep-tag.tone-warn { background: var(--warn-soft); color: var(--warn); }
+.prep-tag.tone-ok { background: var(--ok-soft); color: var(--ok); }
+.prep-tag.tone-info { background: var(--inset); color: var(--text-2); }
 .prep-links { display: flex; gap: 6px; flex-wrap: wrap; }
 .prep-note { font-size: 12px; line-height: 1.55; color: var(--text-3); }
 .prep-empty { font-size: 12.5px; color: var(--text-3); }

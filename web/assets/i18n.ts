@@ -388,7 +388,7 @@ const DICT: Record<string, Tuple> = {
   "ops.cart_type": ["카트 종류", "Cart type", "カート種類"],
   "ops.cart_entry": ["카트 페어웨이 진입", "Cart on fairway", "カートのフェアウェイ進入"],
   "ops.bagdrop": ["셀프 백드롭", "Self bag drop", "セルフバッグドロップ"],
-  "ops.mat": ["매트 티샷", "Mat tee shot", "マットティーショット"],
+  "ops.mat": ["티샷 매트", "Tee mat", "ティーマット"],
   "ops.checkin": ["체크인", "Check-in", "チェックイン"],
   "ops.locker": ["락카", "Locker", "ロッカー"],
   "ops.sauna": ["사우나", "Sauna", "サウナ"],
@@ -679,6 +679,12 @@ const DICT: Record<string, Tuple> = {
   "plan.desc": ["취소 마감·예약 오픈·날씨를 한 번에 확인해요. 공휴일은 주말 기준으로 직접 바꿔 주세요.", "Cancellation deadline, booking opening and weather in one place. Switch public holidays to weekend rates yourself.", "キャンセル期限・予約開始・天気をまとめて確認します。祝日は週末扱いにご自身で切り替えてください。"],
   "plan.prep": ["라운드 준비 카드", "Round prep card", "ラウンド準備カード"],
   "plan.date": ["라운드 예정일", "Round date", "ラウンド予定日"],
+  /* 달력(날짜 선택기) — OS 기본 날짜 팝업 대신 서비스 스타일로 띄운다 */
+  "dp.title": ["날짜 선택", "Choose a date", "日付を選択"],
+  "dp.pick": ["날짜 선택", "Choose a date", "日付を選択"],
+  "dp.prev": ["지난달", "Previous month", "前の月"],
+  "dp.next": ["다음 달", "Next month", "次の月"],
+  "dp.today": ["오늘", "Today", "今日"],
   "plan.dayAria": ["요일 구분", "Weekday or weekend", "平日・週末の区分"],
   "plan.dayTagAuto": ["{w}요일 · {d} 기준", "{w} · {d} rates", "{w}曜日・{d}基準"],
   "plan.dayOverride": ["{d} 기준(직접 선택)", "{d} rates (manual)", "{d}基準（手動選択）"],
@@ -1149,6 +1155,11 @@ const DICT: Record<string, Tuple> = {
   ],
   "prep.storm": ["악천후 정산", "Bad-weather settlement", "悪天候精算"],
   "prep.onsite": ["현장", "On site", "現場"],
+  /* 티샷 매트 상태 배지 — 값의 난이도 낱말("어려워요·불가") 대신 매트 유무로 답한다 */
+  "prep.matNone": ["매트 없음", "No mats", "マットなし"],
+  "prep.matSome": ["일부 홀", "Some holes", "一部ホール"],
+  "prep.matAll": ["전 홀", "All holes", "全ホール"],
+  "prep.matYes": ["매트 있음", "Mats available", "マットあり"],
   "prep.opsEmpty": [
     "확인된 현장 정보가 없어요. 전화로 확인해 주세요.",
     "No verified on-site information. Please call the course.",
