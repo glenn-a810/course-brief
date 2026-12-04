@@ -83,6 +83,21 @@ JUNK_NOTICE_TITLES = {
 }
 
 
+def fix_en_none_closed_days(doc: dict) -> list:
+    """EN 휴장일이 'None'으로 번역된 곳 — '없어요'를 직역한 흔적."""
+    changed = []
+    for c in doc["courses"]:
+        node = ((c.get("i18n") or {}).get("en") or {}).get("facilities") or {}
+        cd = node.get("closed_days")
+        if not isinstance(cd, dict):
+            continue
+        v = cd.get("value")
+        if isinstance(v, str) and v.strip().startswith("None"):
+            cd["value"] = v.replace("None", "No regular closing days", 1)
+            changed.append((c["course_id"], "en", "facilities.closed_days.value"))
+    return changed
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
@@ -103,6 +118,8 @@ def main() -> int:
                 continue
             set_path(node, path, value)
             changes.append((cid, lang, path))
+
+    changes += fix_en_none_closed_days(doc)
 
     for cid, titles in JUNK_NOTICE_TITLES.items():
         course = by[cid]
