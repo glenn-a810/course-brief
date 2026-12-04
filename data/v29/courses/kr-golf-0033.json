@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0033",
@@ -504,11 +505,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 140000,
-  "weekend": 180000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 70000,
+  "weekend": 150000,
+  "weekday_text": "70,000~130,000원 (시간대별)",
+  "weekend_text": "150,000원 (12월 1~20일)",
+  "basis": "공식 동계 그린피 안내",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -521,9 +522,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0475/",
    "none": false
   },
-  "as_of": "2026-12-04",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-05",
+  "source_url": "https://www.acrogolf.co.kr/html/clubnews/clubnews_01_list.asp",
+  "note": "정상 그린피는 주중 140,000원, 주말·공휴일 180,000원이고, 12월에는 동계 요금을 적용해요. 12월 1일~20일 1부는 7시 30분 이전 70,000원, 8시 이전 80,000원, 8시 이후 90,000원이고 2부는 130,000원이에요. 토·일·공휴일은 150,000원이에요. 12월 21일~2027년 1월 31일은 09:29~12:03 단부제로 평일 90,000원, 토·일·공휴일 130,000원이고, 2월 1일~28일은 12월 1일~20일과 같은 요금이에요. 카트비는 팀당 100,000원, 캐디피는 150,000원을 따로 받아요.",
   "sources": [
    {
     "source": "그린피가이드(지역 요금표)",
@@ -533,18 +534,23 @@
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0475/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 동계 그린피 안내",
+    "url": "https://www.acrogolf.co.kr/html/clubnews/clubnews_01_list.asp",
+    "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 71000,
-   "weekend_min": 151000,
+   "weekday_min": 81000,
+   "weekend_min": 141000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%95%84%ED%81%AC%EB%A1%9Ccc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-05"
   },
   "region_table": {
    "weekday": 140000,
@@ -780,8 +786,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-04",
-   "checked_at": "2026-12-04",
+   "verified_at": "2026-12-05",
+   "checked_at": "2026-12-05",
    "providers": [
     {
      "id": "theb",
@@ -859,7 +865,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:40:00+09:00",
+  "collected_at": "2026-12-05T05:40:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 동계 그린피 안내, 2027년 연단체 모집하고 있어요\n• 3부는 노캐디 티타임으로 운영하고 있어요\n• 선결제 4인필수 상품은 3인 내장해도 4인 요금",
   "course_notes": null,
   "alert": null,
@@ -951,11 +957,14 @@
     }
    },
    "fee": {
-    "basis": "Official price list",
+    "basis": "Official winter green fee notice",
     "market": {
      "source": "Teepick booking · Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
-    }
+    },
+    "weekday_text": "KRW 70,000–130,000 (by time slot)",
+    "weekend_text": "KRW 150,000 (1–20 December)",
+    "note": "The standard green fee is KRW 140,000 on weekdays and KRW 180,000 at weekends and on public holidays, and the winter rates apply in December. From 1 to 20 December the first round is KRW 70,000 before 07:30, KRW 80,000 before 08:00 and KRW 90,000 after 08:00, and the second round is KRW 130,000. Saturdays, Sundays and public holidays are KRW 150,000. From 21 December to 31 January 2027 play runs as a single block from 09:29 to 12:03 at KRW 90,000 on weekdays and KRW 130,000 on Saturdays, Sundays and public holidays, and from 1 to 28 February the rates are the same as 1–20 December. The cart fee is KRW 100,000 per team and the caddie fee KRW 150,000, both separate."
    },
    "cancel": {
     "open_cycle": "Internet live booking, first come first served, from 30 days before the preferred date",
@@ -1099,11 +1108,14 @@
     }
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式冬季グリーンフィー案内",
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
-    }
+    },
+    "weekday_text": "70,000〜130,000ウォン（時間帯別）",
+    "weekend_text": "150,000ウォン（12月1〜20日）",
+    "note": "通常のグリーンフィーは平日140,000ウォン、週末・祝日180,000ウォンで、12月は冬季料金を適用します。12月1日〜20日の1部は7時30分以前70,000ウォン、8時以前80,000ウォン、8時以降90,000ウォン、2部は130,000ウォンです。土・日・祝日は150,000ウォンです。12月21日〜2027年1月31日は09:29〜12:03の1部制で平日90,000ウォン、土・日・祝日130,000ウォン、2月1日〜28日は12月1日〜20日と同じ料金です。カート代は1組100,000ウォン、キャディフィは150,000ウォンを別途で受けます。"
    },
    "cancel": {
     "open_cycle": "予約希望日の30日前からインターネットのリアルタイム先着順",

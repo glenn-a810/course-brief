@@ -47,7 +47,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -61,7 +61,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0470",
@@ -188,13 +189,13 @@
   "checked_at": "2026-12-01",
   "market": {
    "weekday_min": 80000,
-   "weekend_min": 110000,
+   "weekend_min": 75000,
    "part1": "3만 ~ 25만",
    "part2": "3만 ~ 27만",
    "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%81%B4%EB%9F%BD%EB%AA%A8%EC%9A%B0cc",
-   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-11-30"
+   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-12-05"
   }
  },
  "cancel": {
@@ -426,7 +427,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-04T05:45:00+09:00"
+  "collected_at": "2026-12-05T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -487,7 +488,7 @@
     },
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
+     "note": "It is not a list price but the lowest actual price posted on public booking channels, including resale and discounted tee times."
     }
    },
    "rental": {
@@ -592,7 +593,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、今日公開予約チャネルに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
+     "note": "定価ではなく、公開予約チャネルに掲載された実際の最低価格です。譲渡・割引ティーも含めた金額です。"
     }
    },
    "rental": {

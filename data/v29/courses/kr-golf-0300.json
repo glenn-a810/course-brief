@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -60,7 +60,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0300",
@@ -151,7 +152,7 @@
   "weekend": 75000,
   "weekday_text": "70,000~140,000원 (11월, 시간대별)",
   "weekend_text": "75,000~170,000원 (11월 토·일·공휴일)",
-  "basis": "• 1인·18홀 비회원, 11월 공식 요금표(이미지)\n• 주중: 조조1 85,000 · 조조2 100,000 · 1부 120,000 · 2부 140,000 · 3부 80,000/70,000원(금 90,000/80,000)\n• 토·공휴일: 조조1 140,000 · 조조2 155,000 · 1부 170,000 · 2부 170,000 · 3부 95,000/85,000\n• 일: 조조1 140,000 · 조조2 155,000 · 1부 170,000 · 2부 170,000 · 3부 85,000/75,000\n• 월~화 여성 10,000원 할인",
+  "basis": "• 1인·18홀 비회원, 12월 비수기 할인 요금표\n• 12월은 1~11일과 12~31일로 나눠 비수기 할인 요금을 적용해요\n• 12월 1~11일 예시: 조조1 월~목 50,000원 · 1부 80,000원 · 토·일 1부 140,000원\n• 1인·18홀 비회원 기준이에요",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -195,7 +196,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k233",
    "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-05"
   },
   "official_browser": {
    "green": {
@@ -593,7 +594,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:19:00+09:00",
+  "collected_at": "2026-12-05T05:40:00+09:00",
   "recent_notice_text": null,
   "course_notes": "리무진 카트를 운영해요. 예약은 3주 전 월요일 09:00에 1주 단위로 열어요. 취소는 3일 전까지 무료이고, 2일 전 10%·1일 전 20%·당일 30%예요(4인 그린피 기준, 카트비 제외). 클럽 대여는 18홀 40,000원이에요.",
   "alert": {
@@ -673,7 +674,7 @@
    "fee": {
     "weekday_text": "KRW 70,000–140,000 (November, by time slot)",
     "weekend_text": "KRW 75,000–170,000 (November Sat, Sun and public holidays)",
-    "basis": "• Per person, 18 holes, non-member, official November fee table (image)\n• Weekdays: early 1 KRW 85,000, early 2 KRW 100,000, round 1 KRW 120,000, round 2 KRW 140,000, round 3 KRW 80,000/70,000 (Fri KRW 90,000/80,000)\n• Sat and public holidays: early 1 KRW 140,000, early 2 KRW 155,000, round 1 KRW 170,000, round 2 KRW 170,000, round 3 KRW 95,000/85,000\n• Sun: early 1 KRW 140,000, early 2 KRW 155,000, round 1 KRW 170,000, round 2 KRW 170,000, round 3 KRW 85,000/75,000\n• Women KRW 10,000 off Monday and Tuesday",
+    "basis": "• Per person, 18 holes, non-member, December low-season table\n• December is split into 1–11 and 12–31 with low-season discounts\n• Example for 1–11 December: early round 1 Mon–Thu KRW 50,000 · first round KRW 80,000 · Sat/Sun first round KRW 140,000\n• Based on the non-member rate for 18 holes",
     "cart": {
      "text": "KRW 90,000 per team (18 holes) / KRW 45,000 (9 holes)"
     },
@@ -809,7 +810,7 @@
    "fee": {
     "weekday_text": "70,000〜140,000ウォン（11月、時間帯別）",
     "weekend_text": "75,000〜170,000ウォン（11月の土・日・祝日）",
-    "basis": "• 1人・18ホールのビジター、11月の公式料金表（画像）\n• 平日：早朝1 85,000・早朝2 100,000・1部120,000・2部140,000・3部80,000/70,000（金90,000/80,000）\n• 土・祝日：早朝1 140,000・早朝2 155,000・1部170,000・2部170,000・3部95,000/85,000\n• 日：早朝1 140,000・早朝2 155,000・1部170,000・2部170,000・3部85,000/75,000\n• 月〜火は女性10,000ウォン割引",
+    "basis": "• 1人・18ホールのビジター、12月の閑散期割引料金表\n• 12月は1〜11日と12〜31日に分けて閑散期割引を適用します\n• 12月1〜11日の例：早朝1 月〜木50,000ウォン・1部80,000ウォン・土日1部140,000ウォン\n• 1人・18ホールのビジター基準です",
     "cart": {
      "text": "90,000ウォン／組（18ホール）／45,000ウォン（9ホール）"
     },

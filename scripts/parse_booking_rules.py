@@ -572,6 +572,20 @@ def classify_notice(title: str) -> str | None:
     return None
 
 
+
+BARE_CLOSURE = re.compile(
+    r"^[\s\[\]()'\"“”‘’·ㆍ]*"
+    r"(?:(?:19|20)\d{2}년?|'?\d{2}년|동계|동절기|하계|하절기|겨울|여름|정기|임시)?\s*"
+    r"(?:동계|동절기|하계|하절기|겨울|여름)?\s*"
+    r"휴장(?:일)?\s*(?:안내|공지)?\s*(?:드려요|드립니다|입니다)?\s*[.。]?\s*$"
+)
+
+
+def is_bare_closure_title(title: str) -> bool:
+    """'동계휴장 안내'처럼 휴장 사실만 적은 제목 — 확정 알림이 있으면 달력에서 뺀다."""
+    t = (title or "").strip()
+    return bool(BARE_CLOSURE.match(t)) and len(t) <= 24
+
 def collect_alerts(courses: list[dict]) -> dict:
     items: list[dict] = []
     for c in courses:
@@ -634,9 +648,18 @@ def collect_alerts(courses: list[dict]) -> dict:
                 "from": frm, "to": to, "reopen": None, "confirmed": False, "level": "info",
                 "detail": "", "url": None, "updated": it.get("date") or "",
             })
+    # 확인된 알림(alert)이 있는 구장의 같은 공지 제목은 달력에 한 번만 올린다 —
+    # '동계휴장 안내' 공지 제목과 그 공지로 만든 alert 가 두 줄(하나는 '일정 미상')로 보이던 문제.
+    alert_days = {(it["id"], it["from"]) for it in items if it["source"] == "alert" and it["from"]}
+    closure_alert_ids = {it["id"] for it in items if it["source"] == "alert" and it["from"] and it["kind"] == "closure"}
     seen = set()
     uniq = []
     for it in items:
+        if it["source"] == "notice" and it["from"] and (it["id"], it["from"]) in alert_days:
+            continue
+        # 날짜를 읽지 못한 '동계휴장 안내' 같은 제목만 남은 공지는 확정 휴장 알림이 있으면 뺀다
+        if it["source"] == "notice" and not it["from"] and it["id"] in closure_alert_ids and is_bare_closure_title(it["title"]):
+            continue
         key = (it["id"], it["title"], it["from"], it["kind"])
         if key in seen:
             continue

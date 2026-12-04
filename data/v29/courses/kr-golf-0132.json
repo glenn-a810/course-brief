@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0132",
@@ -114,11 +115,11 @@
   "par": null
  },
  "fee": {
-  "weekday": 130000,
-  "weekend": 130000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 120000,
+  "weekend": 140000,
+  "weekday_text": "120,000~150,000원 (시간대별)",
+  "weekend_text": "토 150,000~170,000원 · 일 140,000~160,000원",
+  "basis": "공식 12월 이용요금 안내",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -132,9 +133,9 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.edenblue.co.kr/pagesite/use/charge.asp"
   },
-  "as_of": "2026-12-04",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-05",
+  "source_url": "https://www.edenblue.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=318&seq=0&depth=0&open_state=2",
+  "note": "12월 1일~13일 1부는 07:00~07:30 120,000원부터이고 2부는 140,000원까지예요. 토요일은 150,000~170,000원, 일요일은 140,000~160,000원이고 12월 25일은 일요일 요금을 적용해요. 12월 14일~31일은 09:30~11:59 단부제로 월~목 120,000원, 금 130,000원, 토 150,000원, 일 140,000원이에요. 캐디피 150,000원과 카트비 100,000원은 따로 받고, 요금에는 부가세가 포함돼 있어요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -146,9 +147,14 @@
     "url": "https://www.edenblue.co.kr/pagesite/use/charge.asp",
     "checked_at": "2026-11-27",
     "note": "캐디피 1·2부 150,000원 / 야간 3부 160,000원, 카트비 100,000원(1대)"
+   },
+   {
+    "source": "공식 12월 이용요금 안내",
+    "url": "https://www.edenblue.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=318&seq=0&depth=0&open_state=2",
+    "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "market": {
    "weekday_min": 59000,
    "weekend_min": 82000,
@@ -157,7 +163,7 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%97%90%EB%8D%B4%EB%B8%94%EB%A3%A8cc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-05"
   },
   "official_green": {
    "value": 30000,
@@ -496,8 +502,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-04",
-   "checked_at": "2026-12-04",
+   "verified_at": "2026-12-05",
+   "checked_at": "2026-12-05",
    "providers": [
     {
      "id": "theb",
@@ -653,7 +659,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:40:00+09:00",
+  "collected_at": "2026-12-05T05:40:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월 이용 요금 안내가 올라왔어요\n• 2026년 12월 이용 요금 안내도 게시돼 있어요",
   "course_notes": null,
   "alert": null,
@@ -757,7 +763,11 @@
     "market": {
      "source": "Teepick booking · Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
-    }
+    },
+    "basis": "Official December rate notice",
+    "weekday_text": "KRW 120,000–150,000 (by time slot)",
+    "weekend_text": "Sat KRW 150,000–170,000 · Sun KRW 140,000–160,000",
+    "note": "From 1 to 13 December the first round starts at KRW 120,000 for 07:00–07:30 and the second round goes up to KRW 140,000. Saturdays are KRW 150,000–170,000 and Sundays KRW 140,000–160,000, and 25 December uses the Sunday rate. From 14 to 31 December play runs as a single block from 09:30 to 11:59 at KRW 120,000 Monday–Thursday, KRW 130,000 on Friday, KRW 150,000 on Saturday and KRW 140,000 on Sunday. The caddie fee of KRW 150,000 and cart fee of KRW 100,000 are separate, and the rates include VAT."
    },
    "cancel": {
     "open_cycle": "Internet members book first come, first served from 09:00 on the opening day",
@@ -957,7 +967,11 @@
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
-    }
+    },
+    "basis": "公式12月利用料金案内",
+    "weekday_text": "120,000〜150,000ウォン（時間帯別）",
+    "weekend_text": "土150,000〜170,000ウォン・日140,000〜160,000ウォン",
+    "note": "12月1日〜13日の1部は07:00〜07:30が120,000ウォンから、2部は140,000ウォンまでです。土曜は150,000〜170,000ウォン、日曜は140,000〜160,000ウォンで、12月25日は日曜料金を適用します。12月14日〜31日は09:30〜11:59の1部制で月〜木120,000ウォン、金130,000ウォン、土150,000ウォン、日140,000ウォンです。キャディフィ150,000ウォンとカート代100,000ウォンは別途で、料金には付加価値税が含まれています。"
    },
    "cancel": {
     "open_cycle": "予約オープン日の午前9時からインターネット会員が先着順で予約",

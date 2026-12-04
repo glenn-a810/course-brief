@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0115",
@@ -236,11 +237,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 240000,
-  "weekend": 300000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 190000,
+  "weekend": 250000,
+  "weekday_text": "190,000원 (12월 1~18일)",
+  "weekend_text": "250,000원 (12월 12~20일)",
+  "basis": "공식 그린피 할인 안내",
   "tax_included": null,
   "cart": {
    "value": 80000,
@@ -255,18 +256,23 @@
    "source": "그린피가이드(골프장 공식 요금표 인용)",
    "url": "https://greenfeeguide.co.kr/course/gc-0048/"
   },
-  "as_of": "2026-12-04",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0048/",
-  "note": null,
+  "as_of": "2026-12-05",
+  "source_url": "https://www.yangjucc.co.kr/board/information_notice/view.asp?n_page=list.asp&page_num=1&page_size=12&mode=NULL&bbsno=278&seq=1&depth=1&search=&keyword=",
+  "note": "정상 그린피는 평일 240,000원, 주말·공휴일 300,000원이에요. 12월 1일~18일 평일은 전 시간 190,000원, 12월 12일~20일 주말·공휴일은 250,000원으로 할인해요. 할인 요금은 18홀을 다 돌았을 때만 적용되고, 할인 시간은 예약한 티오프 시간을 기준으로 해요.",
   "sources": [
    {
     "source": "그린피가이드 — 골프장 공식 요금표 인용",
     "url": "https://greenfeeguide.co.kr/course/gc-0048/",
     "checked_at": "2026-11-27",
     "note": "주중 240000원 / 주말 300000원 (비회원 18홀 기준, 2026-11-02 확인)"
+   },
+   {
+    "source": "공식 그린피 할인 안내",
+    "url": "https://www.yangjucc.co.kr/board/information_notice/view.asp?n_page=list.asp&page_num=1&page_size=12&mode=NULL&bbsno=278&seq=1&depth=1&search=&keyword=",
+    "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "official_green_evidence": [
    "양주 컨트리클럽 본문 바로가기 하단 바로가기 홈 로그인 회원가입 사이트맵 CLUB 클럽소개 인사말 연혁 시설안내 오시는길 COURSE 코스소개 서코스 동코스 코스갤러리 USE 이용안내 이용요금 예약안내 위약금안내 RESERVATION 실시간예약 대기예약 예약확인/취소 조인게시판 LOUNGE 내장현황 위약현황 스코어현황 고객의소리 회원정보 INFORMATION 공지사항 이벤트 자료실 포토갤러리 명예의전당 날씨정보 레스토랑메뉴 이전 다음 동계휴장안내 2026.11.19 그린피 할인 안내 2026.11.06 2027년 연단체 모집합니다.",
    "양주 컨트리클럽 본문 바로가기 하단 바로가기 홈 로그인 회원가입 사이트맵 CLUB 클럽소개 인사말 연혁 시설안내 오시는길 COURSE 코스소개 서코스 동코스 코스갤러리 USE 이용안내 이용요금 예약안내 위약금안내 RESERVATION 실시간예약 대기예약 예약확인/취소 조인게시판 LOUNGE 내장현황 위약현황 스코어현황 고객의소리 회원정보 INFORMATION 공지사항 이벤트 자료실 포토갤러리 명예의전당 날씨정보 레스토랑메뉴 공지사항 이벤트 자료실 포토갤러리 명예의전당 날씨정보 레스토랑메뉴 홈 - 정보마당 - 공지사항 게시글 읽기 그"
@@ -280,7 +286,14 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%96%91%EC%A3%BC",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-05"
+  },
+  "official_green": {
+   "value": 240000,
+   "raw": "240,000원",
+   "label": "평일 정상가",
+   "url": "https://www.yangjucc.co.kr/board/information_notice/view.asp?n_page=list.asp&page_num=1&page_size=12&mode=NULL&bbsno=278&seq=1&depth=1&search=&keyword=",
+   "source": "공식 그린피 할인 안내"
   }
  },
  "cancel": {
@@ -562,8 +575,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-04",
-   "checked_at": "2026-12-04",
+   "verified_at": "2026-12-05",
+   "checked_at": "2026-12-05",
    "providers": [
     {
      "id": "theb",
@@ -707,10 +720,25 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:40:00+09:00",
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 그린피 할인 안내가 새로 올라왔어요\n• 동계휴장안내와 레스토랑메뉴안내도 게시돼 있어요",
+  "collected_at": "2026-12-05T05:40:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 겨울 그린피 할인 일정을 알려줬어요\n• 2027년 연단체 모집 소식이 있어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장 12.21~2027.01.29, 01.30 재개장",
+   "detail": "2026년 12월 21일(월)부터 2027년 1월 29일(금)까지 동계휴장이에요. 휴장 기간에도 예약은 인터넷과 전화로 정상 접수하고, 2027년 1월 30일(토)부터 라운드를 재개해요.",
+   "period": {
+    "from": "2026-12-21",
+    "to": "2027-01-29",
+    "reopen": "2027-01-30"
+   },
+   "checked_at": "2026-12-05",
+   "source_url": "https://www.yangjucc.co.kr/board/information_notice/view.asp?n_page=list.asp&page_num=1&page_size=12&mode=NULL&bbsno=279&seq=1&depth=1&search=&keyword=",
+   "source_file": "공식 동계휴장안내",
+   "raw": "동계휴장기간 : 2026년 12월 21일(월) ~ 2027년 1월 29일(금) / 휴장기간중에도 예약은 인터넷 및 전화로 정상 접수합니다."
+  },
   "unconfirmed": [
    "카트비 미확인",
    "취소·위약 규정 미확인",
@@ -790,7 +818,7 @@
     }
    },
    "fee": {
-    "basis": "Official price list",
+    "basis": "Official green fee discount notice",
     "cart": {
      "text": "Per team (one cart for four players)"
     },
@@ -800,6 +828,12 @@
     "market": {
      "source": "Teepick booking · Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
+    },
+    "weekday_text": "KRW 190,000 (1–18 December)",
+    "weekend_text": "KRW 250,000 (12–20 December)",
+    "note": "The standard green fee is KRW 240,000 on weekdays and KRW 300,000 at weekends and on public holidays. Weekday play from 1 to 18 December is discounted to KRW 190,000 at all times, and weekend and public-holiday play from 12 to 20 December to KRW 250,000. The discount applies only when you complete 18 holes and is based on your booked tee-off time.",
+    "official_green": {
+     "label": "Weekday standard"
     }
    },
    "cancel": {
@@ -855,7 +889,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• New green fee discount guidance\n• Winter closure guidance and a restaurant menu notice",
+    "recent_notice_text": "Recent notices include:\n• The winter green fee discount schedule\n• 2027 annual group booking recruitment",
     "notices": {
      "items": [
       {
@@ -915,7 +949,11 @@
      "Cancellation and penalty rules not confirmed",
      "Booking opening cycle not confirmed",
      "Night (third-round) operation not confirmed"
-    ]
+    ],
+    "alert": {
+     "summary": "Winter closure 2026.12.21–2027.01.29; reopens 2027.01.30",
+     "detail": "The course is closed for the winter from Monday 21 December 2026 to Friday 29 January 2027. Bookings are still taken online and by phone during the closure, and play resumes on Saturday 30 January 2027."
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -983,7 +1021,7 @@
     }
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式グリーンフィー割引案内",
     "cart": {
      "text": "チーム当たり（4名1台）"
     },
@@ -993,6 +1031,12 @@
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+    },
+    "weekday_text": "190,000ウォン（12月1〜18日）",
+    "weekend_text": "250,000ウォン（12月12〜20日）",
+    "note": "通常のグリーンフィーは平日240,000ウォン、週末・祝日300,000ウォンです。12月1日〜18日の平日は全時間190,000ウォン、12月12日〜20日の週末・祝日は250,000ウォンに割引されます。割引料金は18ホールを回り切った場合のみ適用され、割引時間は予約したティーオフ時間が基準です。",
+    "official_green": {
+     "label": "平日通常"
     }
    },
    "cancel": {
@@ -1048,7 +1092,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• グリーンフィ割引の案内が新しく掲載されました\n• 冬季休場案内とレストランメニュー案内も掲載されています",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 冬季グリーンフィー割引の日程\n• 2027年 年団体募集のご案内",
     "notices": {
      "items": [
       {
@@ -1108,7 +1152,11 @@
      "キャンセル・違約規程未確認",
      "予約オープン周期未確認",
      "ナイター（3部）運営の有無未確認"
-    ]
+    ],
+    "alert": {
+     "summary": "冬季休場 2026.12.21〜2027.01.29、2027.01.30再開",
+     "detail": "2026年12月21日（月）から2027年1月29日（金）まで冬季休場です。休場期間中も予約はインターネットと電話で通常どおり受け付け、2027年1月30日（土）からラウンドを再開します。"
+    }
    },
    "rental": {
     "nearby_delivery": {

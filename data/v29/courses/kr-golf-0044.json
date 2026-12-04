@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0044",
@@ -228,11 +229,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 155000,
-  "weekend": 175000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 75000,
+  "weekend": 105000,
+  "weekday_text": "75,000원부터 (시간대·팀 수별 차등)",
+  "weekend_text": "105,000원부터 (토·일 차등)",
+  "basis": "공식 12월 그린피 안내",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -245,26 +246,31 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0466/",
    "none": false
   },
-  "as_of": "2026-12-04",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-05",
+  "source_url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=188&GotoPage=1&strSearchWord=&strSearchString=",
+  "note": "정상 그린피는 주중 155,000원, 주말·공휴일 175,000원이에요. 12월 1일~31일에는 18홀 1인 기준 1부 75,000원부터, 2부 85,000원부터 시작하고 시간대와 팀 수(1~2팀·3~5팀)에 따라 달라져요. 토요일은 105,000원부터, 일요일은 110,000원부터이고, 카트비는 팀당 100,000원을 따로 받아요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0466/",
     "checked_at": "2026-11-02"
+   },
+   {
+    "source": "공식 12월 그린피 안내",
+    "url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=188&GotoPage=1&strSearchWord=&strSearchString=",
+    "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 91000,
+   "weekday_min": 106000,
    "weekend_min": 136000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%88%9C%EC%97%98%EB%A6%AC%EC%B2%B4%28%EA%B5%AC.%EB%82%A8%EA%B4%91%EC%A3%BC%29",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-05"
   },
   "official_green": {
    "value": 50000,
@@ -536,8 +542,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-04",
-   "checked_at": "2026-12-04",
+   "verified_at": "2026-12-05",
+   "checked_at": "2026-12-05",
    "providers": [
     {
      "id": "theb",
@@ -577,7 +583,18 @@
  "briefing": {
   "notices": {
    "url": "https://www.elichecc.co.kr/hwasun/mobile/notice.asp",
-   "items": [],
+   "items": [
+    {
+     "title": "12월 그린피 안내",
+     "date": "2026-11-16",
+     "url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=188&GotoPage=1&strSearchWord=&strSearchString="
+    },
+    {
+     "title": "2027년 연단체 신규모집",
+     "date": "2026-10-13",
+     "url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=186&GotoPage=1&strSearchWord=&strSearchString="
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -589,8 +606,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:40:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-05T05:40:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요\n• 2027년 연단체 신규 모집 소식이 있어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -620,7 +637,7 @@
   "fee": 1.0,
   "ops": 0.21,
   "facility": 0.2,
-  "briefing": 0.25,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -647,7 +664,7 @@
     "membership_type": "Membership"
    },
    "fee": {
-    "basis": "Official price list",
+    "basis": "Official December green fee notice",
     "official_table": {
      "rows": [
       {
@@ -672,7 +689,10 @@
     "market": {
      "source": "Teepick booking · Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
-    }
+    },
+    "weekday_text": "From KRW 75,000 (varies by time and team size)",
+    "weekend_text": "From KRW 105,000 (varies by day)",
+    "note": "The standard green fee is KRW 155,000 on weekdays and KRW 175,000 at weekends and on public holidays. From 1 to 31 December, 18-hole green fees per player start at KRW 75,000 for the first round and KRW 85,000 for the second, varying by time slot and team size (1–2 teams or 3–5 teams). Saturdays start at KRW 105,000 and Sundays at KRW 110,000, and the cart fee is KRW 100,000 per team."
    },
    "cancel": {
     "open_cycle": "Non-members from 57 days ahead (members from 60 days)",
@@ -733,13 +753,23 @@
    },
    "briefing": {
     "notices": {
-     "items": []
+     "items": [
+      {
+       "title": "December green fee guidance",
+       "date": "2026-11-16"
+      },
+      {
+       "title": "2027 annual group booking recruitment",
+       "date": "2026-10-13"
+      }
+     ]
     },
     "unconfirmed": [
      "Dress code",
      "Pace of play",
      "Closure days"
-    ]
+    ],
+    "recent_notice_text": "Recent notices include:\n• December green fees were posted\n• 2027 annual group booking recruitment"
    }
   },
   "jp": {
@@ -765,7 +795,7 @@
     "membership_type": "会員制"
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式12月グリーンフィー案内",
     "official_table": {
      "rows": [
       {
@@ -790,7 +820,10 @@
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
-    }
+    },
+    "weekday_text": "75,000ウォンから（時間帯・組数別）",
+    "weekend_text": "105,000ウォンから（曜日別）",
+    "note": "通常のグリーンフィーは平日155,000ウォン、週末・祝日175,000ウォンです。12月1日〜31日は18ホール1名で1部75,000ウォンから、2部85,000ウォンから始まり、時間帯と組数（1〜2組・3〜5組）によって変わります。土曜は105,000ウォンから、日曜は110,000ウォンからで、カート代は1組100,000ウォンを別途で受けます。"
    },
    "cancel": {
     "open_cycle": "非会員は57日前から（会員は60日前）",
@@ -851,13 +884,23 @@
    },
    "briefing": {
     "notices": {
-     "items": []
+     "items": [
+      {
+       "title": "12月グリーンフィー案内",
+       "date": "2026-11-16"
+      },
+      {
+       "title": "2027年 年団体新規募集",
+       "date": "2026-10-13"
+      }
+     ]
     },
     "unconfirmed": [
      "服装",
      "進行時間",
      "休場日"
-    ]
+    ],
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月のグリーンフィー案内が掲載されました\n• 2027年 年団体の新規募集のお知らせ"
    }
   }
  }

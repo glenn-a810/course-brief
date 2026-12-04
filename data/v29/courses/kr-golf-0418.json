@@ -156,7 +156,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -171,7 +171,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0418",
@@ -269,7 +270,7 @@
   "weekend": 240000,
   "weekday_text": "190,000~197,000원 (월~금 1부 190,000원, 금 2부 197,000원)",
   "weekend_text": "210,000~240,000원 (토·일 1부 240,000원, 일 2부 210,000원)",
-  "basis": "1인·18홀 비회원, 부가세 포함(2024-05-01 시행 요금표). 오늘골프는 주중 180,000원·주말 230,000원으로 다르게 표기(출처 차이)",
+  "basis": "1인·18홀 비회원, 부가세 포함(2024.05.01 시행 요금표). 다른 공개 요금 정보는 주중 180,000원·주말 230,000원으로 다르게 표기(출처 차이)",
   "tax_included": "포함(VAT)",
   "cart": {
    "value": 100000,
@@ -298,14 +299,14 @@
   ],
   "checked_at": "2026-12-02",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 140000,
+   "weekday_min": 80000,
+   "weekend_min": 100000,
    "part1": "4만 ~ 39.8만",
    "part2": "5.9만 ~ 58.5만",
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%84%A4%EC%95%85%EC%8D%AC%EB%B0%B8%EB%A6%ACcc",
-   "note": "공시가가 아니라 오늘 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-04"
+   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
+   "checked_at": "2026-12-05"
   }
  },
  "cancel": {
@@ -594,7 +595,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-04T05:45:00+09:00"
+  "collected_at": "2026-12-05T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -652,7 +653,7 @@
    "fee": {
     "weekday_text": "190,000~197,000 won (190,000 won for 1st part from Monday to Friday, 197,000 won for 2nd part from Friday)",
     "weekend_text": "210,000~240,000 Won (Saturday/Sunday 1st part 240,000 Won, Sunday 2nd part 210,000 Won)",
-    "basis": "1 person, 18 holes, non-member, VAT included (fee table effective 2024-05-01). Today’s Golf is marked differently as 180,000 won on weekdays and 230,000 won on weekends (source difference).",
+    "basis": "1 person, 18 holes, non-member, VAT included (fee table effective 2024.05.01). Other public rate information is marked differently as 180,000 won on weekdays and 230,000 won on weekends (source difference).",
     "tax_included": "Including (VAT)",
     "cart": {
      "text": "100,000 won/team (per vehicle)"
@@ -662,7 +663,7 @@
     },
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "Not a list price but the lowest actual price posted on public booking channels today, including resale and discounted tee times."
+     "note": "Not a list price but the lowest actual price posted on public booking channels, including resale and discounted tee times."
     }
    },
    "cancel": {
@@ -798,7 +799,7 @@
    "fee": {
     "weekday_text": "190,000～197,000ウォン（月～金1部190,000ウォン、金2部197,000ウォン）",
     "weekend_text": "210,000～240,000ウォン（土・日1部240,000ウォン、日2部210,000ウォン）",
-    "basis": "1人・18ホール非会員、税込（2024-05-01施行料金表）。本日ゴルフは平日180,000ウォン・週末230,000ウォンと違って表記（出所差）",
+    "basis": "1人・18ホール非会員、税込（2024.05.01施行料金表）。他の公開料金情報は平日180,000ウォン・週末230,000ウォンと違って表記（出所差）",
     "tax_included": "含む（VAT）",
     "cart": {
      "text": "100,000ウォン/チーム(1台あたり)"
@@ -808,7 +809,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "定価ではなく、本日公開予約チャネルに掲載された実際の最安値です。譲渡・割引チケットも含みます。"
+     "note": "定価ではなく、公開予約チャネルに掲載された実際の最安値です。譲渡・割引チケットも含みます。"
     }
    },
    "cancel": {

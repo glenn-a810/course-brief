@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0041",
@@ -145,9 +146,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0472/",
    "none": false
   },
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "source_url": null,
-  "note": null,
+  "note": "12월 한 달은 오시아노 코스가 휴장이라 같은 단지의 파인·비치 18홀로 운영해요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -155,16 +156,16 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 241000,
+   "weekday_min": null,
    "weekend_min": null,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%B4%EB%82%A8%20%ED%8C%8C%EC%9D%B8%EB%B9%84%EC%B9%98cc",
-   "note": "공개 예약 채널을 모아 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.",
-   "checked_at": "2026-12-04"
+   "note": "오시아노는 9홀 코스이고 12월은 휴장이라 18홀 관측최저가를 따로 확인하지 못했어요. 예전 값은 같은 단지 파인비치 18홀 주중 시세였어요.",
+   "checked_at": "2026-12-05"
   }
  },
  "cancel": {
@@ -406,8 +407,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-04",
-   "checked_at": "2026-12-04",
+   "verified_at": "2026-12-05",
+   "checked_at": "2026-12-05",
    "providers": [
     {
      "id": "theb",
@@ -447,7 +448,13 @@
  "briefing": {
   "notices": {
    "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1",
-   "items": [],
+   "items": [
+    {
+     "title": "12월 그린피안내",
+     "date": "2026-11-30",
+     "url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -459,10 +466,25 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:40:00+09:00",
-  "recent_notice_text": "파인비치와 같은 법인·같은 부지의 9홀 대중제 코스로 전용 공지 게시판이 없어요. 최근 오시아노 관련 소식은 2025.11.18 '오시아노 18H 프로모션'이고 2026년 전용 공지는 없어요.",
+  "collected_at": "2026-12-05T05:40:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "12월 한 달은 오시아노 코스가 휴장이에요",
+   "detail": "12월 1일부터 31일까지 오시아노 코스는 운영하지 않아요. 같은 단지의 파인·비치 18홀은 정상 운영해요.",
+   "period": {
+    "from": "2026-12-01",
+    "to": "2026-12-31",
+    "reopen": null
+   },
+   "checked_at": "2026-12-05",
+   "source_url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662",
+   "source_file": "공식 12월 그린피 안내",
+   "raw": "12월 오시아노 코스 휴장입니다."
+  },
   "unconfirmed": [
    "복장",
    "진행 시간",
@@ -478,6 +500,11 @@
     "source": "공식 공지사항",
     "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1",
     "checked_at": "2026-11-29"
+   },
+   {
+    "source": "공식 공지사항(브라우저 확인)",
+    "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1",
+    "checked_at": "2026-12-05"
    }
   ]
  },
@@ -501,7 +528,7 @@
   "fee": 0.75,
   "ops": 0.5,
   "facility": 0.2,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -531,8 +558,10 @@
    "fee": {
     "basis": "Official price list",
     "market": {
-     "source": "Teepick Golf"
-    }
+     "source": "Teepick Golf",
+     "note": "Osiano is a nine-hole course and is closed in December, so an 18-hole observed low price could not be confirmed. The previous value was the weekday price for the 18-hole Pine Beach course at the same complex."
+    },
+    "note": "The Osiano course is closed for all of December, so only the 18-hole Pine–Beach course at the same complex operates."
    },
    "cancel": {
     "open_cycle": "Live booking opens automatically online 21 days before the date",
@@ -575,12 +604,24 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A 9-hole public course under the same company and on the same site as Pine Beach, with no dedicated notice board. The most recent Osiano news is the 'Osiano 18H promotion' of 2025.11.18, and there are no dedicated notices for 2026.",
+    "recent_notice_text": "Recent notices include:\n• December green fees were posted",
     "unconfirmed": [
      "Dress code",
      "Pace of play",
      "Restaurant"
-    ]
+    ],
+    "alert": {
+     "summary": "The Osiano course is closed through December",
+     "detail": "The Osiano course does not operate from 1 to 31 December. The 18-hole Pine–Beach course at the same complex operates as usual."
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "December green fee guidance",
+       "date": "2026-11-30"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -639,8 +680,10 @@
    "fee": {
     "basis": "公式料金表",
     "market": {
-     "source": "ティーピックゴルフ"
-    }
+     "source": "ティーピックゴルフ",
+     "note": "オシアノは9ホールコースで12月は休場のため、18ホールの観測最低価格は確認できませんでした。以前の値は同じ団地のパインビーチ18ホールの平日料金でした。"
+    },
+    "note": "12月はオシアノコースが休場のため、同じ団地のパイン・ビーチ18ホールで営業します。"
    },
    "cancel": {
     "open_cycle": "リアルタイム予約は該当日の21日前にインターネットで自動オープン",
@@ -683,12 +726,24 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "パインビーチと同じ法人・同じ敷地の9ホール大衆制コースで、専用のお知らせ掲示板はありません。最近のオシアノ関連の情報は2025.11.18の「オシアノ18Hプロモーション」で、2026年の専用のお知らせはありません。",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月のグリーンフィー案内が掲載されました",
     "unconfirmed": [
      "服装",
      "進行時間",
      "食堂"
-    ]
+    ],
+    "alert": {
+     "summary": "12月はオシアノコースが休場です",
+     "detail": "12月1日から31日までオシアノコースは営業しません。同じ団地のパイン・ビーチ18ホールは通常どおり営業します。"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "12月グリーンフィー案内",
+       "date": "2026-11-30"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

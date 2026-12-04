@@ -111,7 +111,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -127,7 +127,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0242",
@@ -248,7 +249,7 @@
   "weekend": 160000,
   "weekday_text": "120,000~200,000원 (주중, 18홀 인터넷회원)",
   "weekend_text": "160,000~240,000원 (토·공휴일, 18홀 인터넷회원)",
-  "basis": "원더골프가 각 구장 공식 요금표에서 수집한 공시정상가 범위(2026-10 수집). 요일·시간대·계절별 차등이라 최저~최고로 표기",
+  "basis": "공식 요금표에서 확인한 공시 정상가 범위예요. 요일·시간대·계절에 따라 달라서 최저~최고로 표기해요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -259,7 +260,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "source_url": "https://www.koscacc.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -274,7 +275,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "market": {
    "weekday_min": 60000,
    "weekend_min": 100000,
@@ -283,7 +284,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%BD%94%EC%8A%A4%EC%B9%B4",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-05"
   }
  },
  "cancel": {
@@ -615,7 +616,7 @@
     "to": "2027-01-31",
     "reopen": null
    },
-   "checked_at": "2026-12-03",
+   "checked_at": "2026-12-05",
    "source_url": "https://www.koscacc.kr/pagesite/notice/notice.asp",
    "source_file": "공식 공지(2026-11-26)",
    "raw": "동계휴장 및 클럽하우스 리모델링 공사 안내 — 휴장 기간: 2026년 12월 28일(월)~2027년 1월 31일(일), 리모델링 기간: 2026년 12월 28일(월)~2027년 2월 28일(일)"
@@ -661,7 +662,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-04T05:55:00+09:00"
+  "collected_at": "2026-12-05T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -716,7 +717,7 @@
     "weekday_text": "120,000–200,000 won (weekday, 18 holes, online member)",
     "weekend_text": "160,000–240,000 won (Saturday and holidays, 18 holes, online member)",
     "note": "The amount actually charged may differ by season, tee time and remaining availability.",
-    "basis": "Range of published regular prices collected by Wondergolf from each course's official rate sheet (collected Oct 2026). Because rates differ by weekday, tee time and season, the low-to-high range is shown.",
+    "basis": "The range of published regular rates from the official rate sheet. Rates vary by weekday, tee time and season, so the low-to-high range is shown.",
     "cart": {
      "text": "100,000 won per team"
     },
@@ -843,7 +844,7 @@
     "weekday_text": "120,000〜200,000ウォン（平日・18ホール・インターネット会員）",
     "weekend_text": "160,000〜240,000ウォン（土曜・祝日、18ホール・インターネット会員）",
     "note": "季節・時間帯・残予約により実際の支払額は異なる場合があります。",
-    "basis": "ワンダーゴルフが各ゴルフ場の公式料金表から収集した公示通常価格の範囲（2026-10収集）。曜日・時間帯・季節で差があるため最低〜最高で表記",
+    "basis": "公式料金表で確認した公示通常価格の範囲です。曜日・時間帯・季節によって変わるため、最低〜最高で表記しています。",
     "cart": {
      "text": "1チーム100,000ウォン"
     },

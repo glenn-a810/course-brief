@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-04T07:33:00+09:00",
+  "normalized_at": "2026-12-05T07:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
-  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성"
+  "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
  },
  "master": {
   "course_id": "kr-golf-0042",
@@ -561,35 +562,40 @@
   "par": 72
  },
  "fee": {
-  "weekday": 360000,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "1인·18홀 비회원(공개 요금 정보, 블로그·후기 인용)",
+  "weekday": 260000,
+  "weekend": 300000,
+  "weekday_text": "260,000원",
+  "weekend_text": "토·공휴일 300,000원 · 일요일 260,000~300,000원",
+  "basis": "공식 12월 그린피 안내(12/1~12/31 적용)",
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-04",
-  "source_url": "https://everysearch.store/golf/파인비치cc",
-  "note": "2026년 비회원 그린피는 36만원 안팎이에요(후기 집계)",
+  "as_of": "2026-12-05",
+  "source_url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662",
+  "note": "12월 1일~31일 파인-비치·비치-파인 18홀 그린피예요. 월~목은 260,000원, 금요일은 오전 9시 30분까지 260,000원·그 뒤는 300,000원이에요. 토요일과 공휴일은 300,000원이고, 일요일은 오전 9시 30분까지 300,000원·그 뒤는 260,000원이에요. 카트비와 캐디피는 따로 받고, 12월에는 오시아노 코스가 휴장이에요.",
   "sources": [
    {
     "source": "후기 집계 사이트",
     "url": "https://everysearch.store/golf/파인비치cc",
     "checked_at": "2026-11-27",
     "note": "후기에 적힌 비회원 그린피는 2026년에는 36만 원 안팎이었어요."
+   },
+   {
+    "source": "공식 홈페이지 12월 그린피 안내",
+    "url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662",
+    "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 241000,
-   "weekend_min": null,
+   "weekday_min": 260000,
+   "weekend_min": 300000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%9D%B8%EB%B9%84%EC%B9%98",
-   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-04"
+   "note": "공식 12월 그린피와 같아요. 공개 예약 채널에 올라온 더 낮은 값은 양도·조인 상품이라 관측최저가에서 뺐어요.",
+   "checked_at": "2026-12-05"
   }
  },
  "cancel": {
@@ -821,8 +827,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-04",
-   "checked_at": "2026-12-04",
+   "verified_at": "2026-12-05",
+   "checked_at": "2026-12-05",
    "providers": [
     {
      "id": "theb",
@@ -864,6 +870,16 @@
    "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1",
    "items": [
     {
+     "title": "2027 파인비치 LPGA Experience Package(2/1~2/28)",
+     "date": "2026-12-01",
+     "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1"
+    },
+    {
+     "title": "12월 그린피안내",
+     "date": "2026-11-30",
+     "url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662"
+    },
+    {
      "title": "11월 그린피안내",
      "date": "2026-10-30",
      "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1"
@@ -887,11 +903,6 @@
      "title": "10월 그린피안내",
      "date": "2026-09-29",
      "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1"
-    },
-    {
-     "title": "2026 파인비치 LPGA Experience Package(11/01~11/30)",
-     "date": "2026-08-28",
-     "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1"
     }
    ],
    "tags": {}
@@ -905,8 +916,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-04T05:40:00+09:00",
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 11월 그린피 안내, 2027 파인비치 LPGA Experience Package(1/1~1/31)\n• 2026 BMW 레이디스 챔피언십 개최 및 셔틀버스 안내가 있어요\n• 2026 LPGA Experience Package 12월분(12/1~12/31) 판매하고 있어요",
+  "collected_at": "2026-12-05T05:40:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요\n• 2027 파인비치 LPGA Experience Package 2월분을 판매하고 있어요(2월 1일~28일 이용)",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -936,6 +947,11 @@
     "source": "공식 공지사항",
     "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1",
     "checked_at": "2026-11-29"
+   },
+   {
+    "source": "공식 공지사항(브라우저 확인)",
+    "url": "https://www.pinebeachcc.co.kr/board/list.asp?type=1",
+    "checked_at": "2026-12-05"
    }
   ]
  },
@@ -956,7 +972,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.6,
-  "fee": 0.25,
+  "fee": 0.5,
   "ops": 0.29,
   "facility": 0.1,
   "briefing": 0.75,
@@ -997,12 +1013,14 @@
     }
    },
    "fee": {
-    "note": "The 2026 non-member green fee is around KRW 360,000 (review aggregate)",
-    "basis": "Per player, 18 holes, non-member (public price information cited from blogs and reviews)",
+    "note": "Green fees for the 18-hole Pine–Beach and Beach–Pine courses from 1 to 31 December. Monday to Thursday is KRW 260,000; on Friday it is KRW 260,000 until 09:30 and KRW 300,000 after that. Saturdays and public holidays are KRW 300,000, and on Sundays it is KRW 300,000 until 09:30 and KRW 260,000 after that. Cart and caddie fees are charged separately, and the Osiano course is closed in December.",
+    "basis": "Official December green fee notice (applies 1–31 December)",
     "market": {
      "source": "Teepick Golf",
-     "note": "This is the latest observed low price compiled across public booking channels."
-    }
+     "note": "The same as the official December green fee. Lower prices seen on public booking channels were transfer or join-up listings, so they are excluded from the observed low price."
+    },
+    "weekday_text": "KRW 260,000",
+    "weekend_text": "Sat and public holidays KRW 300,000 · Sundays KRW 260,000–300,000"
    },
    "cancel": {
     "open_cycle": "Opens online 21 days ahead",
@@ -1032,9 +1050,17 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• November green fees, and the 2027 Pine Beach LPGA Experience Package (1/1–1/31)\n• The 2026 BMW Ladies Championship and shuttle bus guidance\n• 2026 LPGA Experience Package sales for December (12/1–12/31)",
+    "recent_notice_text": "Recent notices include:\n• December green fees were posted\n• The 2027 Pine Beach LPGA Experience Package for February is on sale (for play from 1 to 28 February)",
     "notices": {
      "items": [
+      {
+       "title": "2027 Pine Beach LPGA Experience Package (2/1–2/28)",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "December green fee guidance",
+       "date": "2026-11-30"
+      },
       {
        "title": "November green fee guidance",
        "date": "2026-10-30"
@@ -1054,10 +1080,6 @@
       {
        "title": "October green fee guidance",
        "date": "2026-09-29"
-      },
-      {
-       "title": "2026 Pine Beach LPGA Experience Package (11/01–11/30)",
-       "date": "2026-08-28"
       }
      ]
     },
@@ -1139,12 +1161,14 @@
     }
    },
    "fee": {
-    "note": "2026年の非会員グリーンフィは36万ウォン前後です（口コミ集計）",
-    "basis": "1名・18ホール非会員（公開料金情報、ブログ・口コミ引用）",
+    "note": "12月1日〜31日のパイン・ビーチ／ビーチ・パイン18ホールのグリーンフィーです。月〜木は260,000ウォン、金曜は午前9時30分まで260,000ウォン・それ以降は300,000ウォンです。土曜と祝日は300,000ウォン、日曜は午前9時30分まで300,000ウォン・それ以降は260,000ウォンです。カート代とキャディフィは別途で、12月はオシアノコースが休場です。",
+    "basis": "公式12月グリーンフィー案内（12/1〜12/31適用）",
     "market": {
      "source": "ティーピックゴルフ",
-     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
-    }
+     "note": "公式の12月グリーンフィーと同じです。公開予約チャネルで見られたより安い価格は譲渡・ジョイン商品のため、観測最低価格から除外しました。"
+    },
+    "weekday_text": "260,000ウォン",
+    "weekend_text": "土・祝日300,000ウォン・日曜260,000〜300,000ウォン"
    },
    "cancel": {
     "open_cycle": "21日前にインターネットでオープン",
@@ -1174,15 +1198,23 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 11月グリーンフィ案内、2027パインビーチLPGA Experience Package（1/1〜1/31）\n• 2026 BMWレディースチャンピオンシップ開催およびシャトルバスの案内があります\n• 2026 LPGA Experience Packageの12月分（12/1〜12/31）を販売しています",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月のグリーンフィー案内が掲載されました\n• 2027 パインビーチ LPGA Experience Packageの2月分を販売しています（2月1日〜28日利用）",
     "notices": {
      "items": [
       {
-       "title": "11月グリーンフィ案内",
+       "title": "2027 パインビーチ LPGA Experience Package（2/1〜2/28）",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "12月グリーンフィー案内",
+       "date": "2026-11-30"
+      },
+      {
+       "title": "11月グリーンフィー案内",
        "date": "2026-10-30"
       },
       {
-       "title": "2027パインビーチLPGA Experience Package（1/1〜1/31）",
+       "title": "2027 パインビーチ LPGA Experience Package（1/1〜1/31）",
        "date": "2026-10-30"
       },
       {
@@ -1190,16 +1222,12 @@
        "date": "2026-10-06"
       },
       {
-       "title": "2026パインビーチLPGA Experience Package（12/01〜12/31）",
+       "title": "2026 パインビーチ LPGA Experience Package（12/01〜12/31）",
        "date": "2026-09-30"
       },
       {
-       "title": "10月グリーンフィ案内",
+       "title": "10月グリーンフィー案内",
        "date": "2026-09-29"
-      },
-      {
-       "title": "2026パインビーチLPGA Experience Package（11/01〜11/30）",
-       "date": "2026-08-28"
       }
      ]
     },
