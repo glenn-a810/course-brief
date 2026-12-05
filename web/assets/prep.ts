@@ -26,6 +26,7 @@ import { loadWeather, suitability, weatherFor } from "./weather.js";
 import type { DailyWeather } from "./weather.js";
 import { copyText, courseUrl } from "./text.js";
 import { closeDatePicker, mountDateField } from "./datepicker.js";
+import { closeTimePicker, mountTimeField } from "./timepicker.js";
 import { money, t } from "./i18n.js";
 
 export interface PrepFact {
@@ -106,6 +107,7 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
 
   const draw = (): void => {
     closeDatePicker();
+    closeTimePicker();
     const round = parseISO(state.date) ?? today();
     const day = dayTypeOf(round);
     const dl = model.cancel ? freeDeadline(model.cancel, day, round) : null;
@@ -142,7 +144,7 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
 
       <div class="prep-controls">
         <div class="field field-inline prep-datefield"><span>${esc(t("prep.dateLabel"))}</span><span data-prep-datefield></span></div>
-        <label class="field field-inline"><span>${esc(t("prep.teeLabel"))}</span><input type="time" id="prep-tee" value="${esc(state.tee)}"></label>
+        <div class="field field-inline prep-timefield"><span>${esc(t("prep.teeLabel"))}</span><span data-prep-timefield></span></div>
         <span class="prep-daytag">${esc(t("prep.dayTag", { w: weekdayName(round), d: day === "weekend" ? t("common.weekend") : t("common.weekday") }))}</span>
       </div>
 
@@ -225,13 +227,18 @@ export function renderPrep(root: HTMLElement, model: PrepModel, initialDate?: st
         },
       });
     }
-    root.querySelector<HTMLInputElement>("#prep-tee")?.addEventListener("change", (ev) => {
-      const t = ev.target;
-      if (t instanceof HTMLInputElement) {
-        state.tee = t.value;
-        draw();
-      }
-    });
+    const timeHost = root.querySelector<HTMLElement>("[data-prep-timefield]");
+    if (timeHost) {
+      mountTimeField(timeHost, {
+        value: state.tee,
+        label: t("prep.teeLabel"),
+        onChange: (hm) => {
+          if (hm === state.tee) return;
+          state.tee = hm;
+          draw();
+        },
+      });
+    }
   };
 
   root.addEventListener("click", (ev) => {
