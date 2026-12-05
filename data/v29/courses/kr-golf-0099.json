@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0099",
@@ -303,7 +304,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0001/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -317,7 +318,7 @@
     "checked_at": "2026-11-03"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "official_browser": {
    "green_guest_18": {
     "weekday": 230000,
@@ -357,7 +358,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%84%9C%EC%9A%B8%20%ED%95%9C%EC%96%91",
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -372,7 +373,75 @@
   "evidence": [
    "한양 | 주중 취소·변경 시한 05일 전 17:00 | 주말 05일 전 17:00 | 주중 위약 4일전 취소: 1개월 예약정지 3일전 취소: 2개월 예약정지 2~1일전 취소: 3개월예약정지 당일 노쇼: 위약금 30만원 예약자 미내장 : 3개월예약정지 | 주말 위약 4일전 취소: 1개월 예약정지 3일전 취소: 2개월 예약정지 2~1일전 취소: 3개월예약정지 당일 노쇼: 위약금 30만원 예약자 미내장 : 3개월예약정지"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+    },
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+    },
+    {
+     "day": "weekend",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "주말: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+    },
+    {
+     "day": "weekday",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+    },
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "주말: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일·주말 모두 5일 전 17:00까지 취소하면 위약이 없어요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "평일·주말 모두 5일 전 17:00까지 취소하면 위약이 없어요",
+    "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지",
+    "평일: 4일 전 1개월·3일 전 2개월·2~1일 전 3개월 예약정지"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -596,8 +665,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -698,7 +767,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 클럽하우스 재건축 준공·사용승인 완료\n• 12월 예약 안내, 2027년 신규 연단체 신청 접수하고 있어요\n• 동남아 4개국 친선대회·푸켓 골프투어 참가자 모집 마감",
   "course_notes": null,
   "alert": null,

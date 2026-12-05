@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0190",
@@ -128,7 +129,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0084/"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": "9홀 1회(또는 9홀×2) 기준 요금",
   "sources": [
@@ -189,7 +190,50 @@
    "“이용자가 주말이나 공휴일인 이용예정일로부터 3일전까지, 평일인 이용예정일로부터 3일전까지 예약을 취소한 경우에 는 예약금의 전액을 환불 하여야 한다.”",
    "골프장 공식 홈페이지 안내(비회원 예약 기준) · 2026.10.28 확인 ·"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일·주말 모두 3일 전까지 취소하면 위약금이 없어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "평일·주말 모두 3일 전까지 취소하면 위약금이 없어요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "화",
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "주중·주말 모두 3주 전 화요일 9시부터예요. 전화 예약은 안 되고, 개인은 홈페이지나 온라인으로 1일 1팀까지 예약해요. 3팀 이상 단체는 프런트에 문의해요."
+  }
  },
  "ops": {
   "nocaddie": {
@@ -456,6 +500,16 @@
    "url": "https://www.theban.co.kr/",
    "items": [
     {
+     "title": "12월 지역할인 이벤트",
+     "date": "2026-11-29",
+     "url": "https://www.theban.co.kr/"
+    },
+    {
+     "title": "12월 영하 할인 이벤트",
+     "date": "2026-11-29",
+     "url": "https://www.theban.co.kr/"
+    },
+    {
      "title": "2026년 12월 요금표",
      "date": "2026-11-13",
      "url": "https://www.theban.co.kr/blt/notice"
@@ -492,8 +546,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
-  "recent_notice_text": "12월·11월 요금표를 공지했어요\n• 2026년 8월부터는 온라인 예약으로만 접수해요",
+  "collected_at": "2026-12-06T05:15:00+09:00",
+  "recent_notice_text": "12월 요금표와 12월 지역할인·영하 할인 이벤트를 안내해요\n• 2026년 8월부터는 온라인 예약만 받아요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -566,9 +620,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The November and December rate tables are posted\n• From August 2026 only online bookings are accepted",
+    "recent_notice_text": "The December rate table, a December local discount and a sub-zero discount event are posted\n• From August 2026 only online bookings are accepted",
     "notices": {
      "items": [
+      {
+       "title": "December local discount event"
+      },
+      {
+       "title": "December sub-zero discount event"
+      },
       {
        "title": "December 2026 rate table"
       },
@@ -692,9 +752,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月・11月の料金表を案内しました。\n• 2026年8月からはオンライン予約のみ受け付けます",
+    "recent_notice_text": "12月料金表と12月の地域割引・氷点下割引イベントを案内しています\n• 2026年8月からはオンライン予約のみ受け付けています",
     "notices": {
      "items": [
+      {
+       "title": "12月地域割引イベント"
+      },
+      {
+       "title": "12月氷点下割引イベント"
+      },
       {
        "title": "2026年12月 料金表"
       },

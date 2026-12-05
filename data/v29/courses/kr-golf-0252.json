@@ -264,7 +264,50 @@
   "open_cycle": "인터넷은 4주 전 월요일 오전 9시에 오픈하고, 마감은 해당일 전날 23시예요.",
   "notes": "3인으로 내장하면 4인 기준 요금을 내요. 예약은 4인이 필수예요. 연중무휴로 운영해요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말 4일 전 17시까지 취소하면 위약금이 없어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말 4일 전 17시까지 취소하면 위약금이 없어요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "인터넷은 4주 전 월요일 오전 9시에 오픈하고, 마감은 해당일 전날 23시예요."
+  }
  },
  "ops": {
   "nocaddie": {

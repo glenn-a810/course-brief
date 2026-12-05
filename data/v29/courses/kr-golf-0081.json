@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -59,7 +59,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0081",
@@ -167,7 +168,7 @@
    "text": null
   },
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.goldgreen.co.kr/swp/charge",
   "note": "12월 18홀 그린피는 주중 1부·2부 80,000원, 3부 60,000원이고 주말은 1부 100,000원, 2부 110,000원, 3부 90,000원이에요. 06:00~07:00 주중 50,000원, 07:07~08:14 60,000원, 3부 50,000원짜리 할인 티도 있어요. 9홀은 주중 40,000원, 주말 50,000원이고, 카트비는 1인 20,000원(9홀 10,000원), 캐디피는 140,000원(9홀 70,000원)이에요. 3부는 5팀 이하이면 취소될 수 있고 샤워만 돼요.",
   "sources": [
@@ -187,7 +188,7 @@
     "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -196,7 +197,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%82%BC%EB%82%A8%EA%B3%A8%ED%94%84%EC%9E%A5",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green_evidence": [
    "11월 요금안내: 18홀 주중 1·2부 80,000·3부 60,000, 주말 1부 100,000·2부 110,000·3부 90,000"
@@ -216,7 +217,49 @@
   "evidence": [
    "주중 인터넷: 해당일 14일 전 09:00 전화: 해당일 14일 전 09:00 – 17:00 / 주말 및 공휴일 인터넷: 해당일 14일 전 (https://parkgolfinfo.com/%ea%b3%a8%eb%93%9c%ea%b7%b8%eb%a6%b0cc-%ea%b7%b8%eb%a6%b0%ed%94%bc/)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3,
+     "time": "18:00"
+    },
+    "weekend": {
+     "days_before": 3,
+     "time": "18:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "3일 전 18:00까지 위약 없이 취소할 수 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 14,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "14일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "이용일 14일 전 09:00에 열어요(인터넷·전화, 선착순)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -367,8 +410,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "울산광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -475,7 +518,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:40:00+09:00"
+  "collected_at": "2026-12-06T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",

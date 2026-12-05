@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0004",
@@ -261,10 +262,10 @@
  },
  "fee": {
   "weekday": 145000,
-  "weekend": 145000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekend": 185000,
+  "weekday_text": "145,000원",
+  "weekend_text": "185,000원",
+  "basis": "공식 요금표(정상 그린피)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -281,11 +282,17 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-12-05",
-  "source_url": null,
-  "note": null,
-  "sources": [],
-  "checked_at": "2026-12-05",
+  "as_of": "2026-12-06",
+  "source_url": "https://www.lehonnetecc.com/guide/fee.asp",
+  "note": "18홀 1인 정상 그린피예요. 주중은 145,000원, 주말·공휴일은 185,000원이고 카트비는 일반 100,000원·리무진 200,000원, 캐디피는 150,000원을 따로 받아요.",
+  "sources": [
+   {
+    "source": "공식 홈페이지 요금안내",
+    "url": "https://www.lehonnetecc.com/guide/fee.asp",
+    "checked_at": "2026-12-06"
+   }
+  ],
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 101000,
    "weekend_min": 161000,
@@ -294,7 +301,7 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%A5%B4%EC%98%A4%EB%84%A4%EB%9C%A8cc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green": {
    "value": 145000,
@@ -395,7 +402,82 @@
    "르오네뜨CC ℃ 로그인 회원가입 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 고객센터 공지사항 조인게시판 로그인 회원가입 top CLUB INFORMATION 클럽소개 클럽소개 코스공략 코스소개 코스공략 시설안내 즐길거리 오시는 길 OUT COURSE IN COURSE OUT 1 Hole Par 4 ·",
    "르오네뜨CC ℃ 로그인 회원가입 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 고객센터 공지사항 조인게시판 로그인 회원가입 top 시간이 머무는 듯한 고요함, 공간이 완성하는 품격."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 위약금은 이래요: 2일 전 10%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "이후에는 예약정지예요: 주중 4일 전 1개월~1년"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 주중 5일 전·주말 7일 전 17시까지",
+    "위약 없이 취소할 수 있어요: 주중 5일 전·주말 7일 전 17시까지"
+   ],
+   "penalty_text": [
+    "이후에는 예약정지예요: 주중 4일 전 1개월~1년",
+    "이후 위약금은 이래요: 2일 전 10%",
+    "1일 전 20%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "예약일 기준 4주 전 오전 09:00부터 매일 일자별로 열어요(선착순이고, 1인 1일 1팀까지예요)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -574,8 +656,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -627,7 +709,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -745,7 +827,11 @@
     },
     "official_green": {
      "label": "Weekday / weekend (incl. holidays) / green fee (per person)"
-    }
+    },
+    "weekday_text": "KRW 145,000",
+    "weekend_text": "KRW 185,000",
+    "basis": "Official price list (standard green fee)",
+    "note": "Standard 18-hole green fee per player: KRW 145,000 on weekdays and KRW 185,000 at weekends and on public holidays. The cart fee is KRW 100,000 for a standard cart or KRW 200,000 for a limousine cart, and the caddie fee is KRW 150,000, all charged separately."
    },
    "cancel": {
     "open_cycle": "Opens daily from 09:00 four weeks before the booking date, one date at a time (first come, first served; one team per person per day)",
@@ -901,7 +987,11 @@
     },
     "official_green": {
      "label": "平日 / 週末（祝日含む） / グリーンフィー（1名）"
-    }
+    },
+    "weekday_text": "145,000ウォン",
+    "weekend_text": "185,000ウォン",
+    "basis": "公式料金表（通常グリーンフィー）",
+    "note": "18ホール1名の通常グリーンフィーです。平日は145,000ウォン、週末・祝日は185,000ウォンで、カート代は一般100,000ウォン・リムジン200,000ウォン、キャディフィは150,000ウォンを別途で受けます。"
    },
    "cancel": {
     "open_cycle": "予約日基準4週前の午前09:00から毎日1日ずつオープン（先着順、1人1日1チームまで）",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0044",
@@ -246,7 +247,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0466/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=188&GotoPage=1&strSearchWord=&strSearchString=",
   "note": "정상 그린피는 주중 155,000원, 주말·공휴일 175,000원이에요. 12월 1일~31일에는 18홀 1인 기준 1부 75,000원부터, 2부 85,000원부터 시작하고 시간대와 팀 수(1~2팀·3~5팀)에 따라 달라져요. 토요일은 105,000원부터, 일요일은 110,000원부터이고, 카트비는 팀당 100,000원을 따로 받아요.",
   "sources": [
@@ -261,16 +262,16 @@
     "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 106000,
-   "weekend_min": 136000,
+   "weekend_min": 131000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%99%94%EC%88%9C%EC%97%98%EB%A6%AC%EC%B2%B4%28%EA%B5%AC.%EB%82%A8%EA%B4%91%EC%A3%BC%29",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green": {
    "value": 50000,
@@ -338,7 +339,29 @@
   "weather_evidence": [
    "입장요금안내 ※카트비 별도 구 분 정상요금 주중 1부 155,000 2부 155,000 주말/공휴일 175,000 ※1팀 4인기준 1인그린피 카트 대여료 ※ 카트대여료 : 대당 10만원(8/9~시행)(4인티업 기준) ※ 5인플레이는 예약실로 사전문의 9홀 추가 요금 ※ 카트비 별도 구 분 정상요금 주중 91,000 주말/공휴일 101,000 ※ 1팀 4인기준 1인그린피 ※ 카트비:팀당 50,000원(8/9~시행)(4인티업 기준) ※갤러리 입장불가 ※기상악화로 인한 구분정산시 정상그린피에서 적용됩니다.",
    "필드매니저 요금 구 분 1캐디 18홀 150,000 9홀 80,000 ※ 기상악화로 인한 플레이 중단시 구분정산합니다."
-  ]
+  ],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 57,
+     "weekday": null,
+     "time": null,
+     "member": "비회원",
+     "text": "57일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "non_member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "비회원은 57일 전부터예요(회원은 60일 전)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -520,8 +543,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -584,7 +607,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요\n• 2027년 연단체 신규 모집 소식이 있어요",
   "course_notes": null,
   "alert": null,

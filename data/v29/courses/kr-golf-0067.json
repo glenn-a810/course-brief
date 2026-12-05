@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0067",
@@ -137,7 +138,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.incheongrand.cc/pagesite/use/charge.asp"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": "표시 값은 공식 요금표의 시간대별 최저가예요(주중 3부 13만·주말 일요일 3부 12만). 1부 기준으로는 주중 13만·주말 22만부터 시작해요.",
   "sources": [
@@ -158,16 +159,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 159000,
+   "weekday_min": 109000,
+   "weekend_min": 139000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%9D%B8%EC%B2%9C%20%EA%B7%B8%EB%9E%9C%EB%93%9Ccc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green": {
    "value": 160000,
@@ -233,7 +234,48 @@
    "연누적 취소횟수 9회 초과시 1년 예약정지",
    "공식 예약가이드에 따르면 매일 오전 9시에 4주 후 날짜의 예약이 열립니다 … 인터넷 예약 마감: 해당 티타임 1시간 전 (https://www.hunnytip.kr/%ec%9d%b8%ec%b2%9c%ea%b7%b8%eb%9e%9c%eb%93%9ccc-%ec%98%88%ec%95%bd%ea%b3%bc-%ec%9d%b4%ec%9a%a9%ec%9a%94%ea%b8%88-%ec%b4%9d%ec%a0%95%eb%a6%ac/)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5
+    },
+    "weekend": {
+     "days_before": 10
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주중 5일 전·주말 10일 전까지 취소해야 위약이 없어요. 월 누적취소가 2회를 넘으면 3개월",
+    "주중 5일 전·주말 10일 전까지 취소해야 위약이 없어요. 월 누적취소가 2회를 넘으면 3개월"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "4주 후"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "매일 오전 9시에 4주 후 라운딩 날짜 예약이 열려요(공식 홈페이지 실시간 예약이고, 인터넷 예약 마감은 티타임 1시간 전이에요)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -478,8 +520,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -689,7 +731,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

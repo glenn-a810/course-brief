@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0120",
@@ -115,11 +116,11 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 120000,
    "weekend_min": 120000,
@@ -128,7 +129,7 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%95%84%EC%84%B8%EC%BD%94%28%EC%8B%9C%ED%9D%A5%29gc",
    "note": "공개 예약 채널을 모아 집계한 오늘 기준 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green_evidence": [],
   "official_rental": null,
@@ -146,7 +147,57 @@
   "evidence": [
    "아세코밸리(P9) | 주중 취소·변경 시한 04일 전 17:00 | 주말 04일 전 17:00 | 주중 위약 당일취소 및 미내장 : 영구정지 or 팀별이용 요금의 30% 1일전 취소 : 3개월 정지 or 팀별 이용 요금의 20% 2일전 취소 : 2개월 정지 or 팀별 이용 요금의 10% | 주말 위약 당일취소 및 미내장 : 영구정지 or 팀별이용 요금의 30% 1일전 취소 : 3개월 정지 or 팀별 이용 요금의 20% 2일전 취소 : 2개월 정지 or 팀별 이용 요금의 10%"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "1일 전 3개월 정지 또는 20%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "평일: 2일 전 2개월 정지 또는 팀별 이용요금 10%"
+    },
+    {
+     "day": "weekend",
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "주말: 2일 전 2개월 정지 또는 10%"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "P9 기준이에요 — 평일·주말 모두 4일 전 17:00까지 취소하면 위약이 없어요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "P9 기준이에요 — 평일·주말 모두 4일 전 17:00까지 취소하면 위약이 없어요",
+    "평일: 2일 전 2개월 정지 또는 팀별 이용요금 10%",
+    "1일 전 3개월 정지 또는 20%"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -287,8 +338,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -353,7 +404,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 전 티타임이 회원가입 기준 금액(미가입 시 현장 정상가)\n• 4인필수 상품은 3인 내장 시에도 4인 요금\n• 최종 결제금액에 카트비 미포함",
   "course_notes": null,
   "alert": null,

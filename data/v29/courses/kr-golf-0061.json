@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -115,7 +115,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0061",
@@ -221,7 +222,7 @@
    "url": "https://www.palgong-cc.co.kr/html/guide01.asp",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -230,7 +231,7 @@
     "url": "https://www.palgong-cc.co.kr/html/guide01.asp"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 91000,
    "weekend_min": 151000,
@@ -238,8 +239,8 @@
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8C%94%EA%B3%B5",
-   "note": "주말 최저가로 잡히는 395,000원은 공식 그린피(160,000원)보다 크게 높아 특가·단체 상품으로 보고 주말 값은 이전 값을 그대로 뒀어요.",
-   "checked_at": "2026-12-05"
+   "note": "주말 최저가로 잡히는 값은 공식 그린피(160,000원)보다 두 배 넘게 높아 특가·단체 상품으로 보고 주말 값은 이전 값을 그대로 뒀어요.",
+   "checked_at": "2026-12-06"
   },
   "official_browser": {
    "green": {
@@ -289,7 +290,58 @@
     "checked_at": "2026-11-27",
     "source_type": "official_site"
    }
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "22:00"
+    },
+    "weekend": {
+     "days_before": 5,
+     "time": "22:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소·시간변경할 수 있어요: 경기일 포함 5일 전 22시까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": "화",
+     "time": "14:00",
+     "member": "비회원",
+     "text": "2주 전 화요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "2주 후 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "non_member",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "비회원은 2주 전 화요일 14:00(회원 10:00)에 2주 후 월~일요일분을 한꺼번에 예약해요. 대기예약은 16:00부터예요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -438,8 +490,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "대구광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -523,7 +575,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 입장요금 안내(12/1~13, 12/14~31)\n• 12월 공휴일 예약안내가 있어요\n• 캐디피 조정 안내가 있어요",
   "course_notes": null,
   "alert": null,
@@ -599,7 +651,7 @@
    "fee": {
     "market": {
      "source": "Teepick Golf",
-     "note": "The KRW 395,000 weekend low is far above the official green fee (KRW 160,000), so it was left out as a special or group product and the previous weekend value was kept."
+     "note": "The weekend low shown is more than double the official green fee (KRW 160,000), so it was left out as a special or group product and the previous weekend value was kept."
     }
    },
    "cancel": {
@@ -707,7 +759,7 @@
    "fee": {
     "market": {
      "source": "ティーピックゴルフ",
-     "note": "週末の最低価格として表示される395,000ウォンは公式グリーンフィー（160,000ウォン）を大きく上回るため、特価・団体商品とみなして週末の値は以前の値をそのまま残しました。"
+     "note": "週末の最低価格として表示される値は公式グリーンフィー（160,000ウォン）の2倍を超えるため、特価・団体商品とみなして週末の値は以前の値をそのまま残しました。"
     }
    },
    "cancel": {

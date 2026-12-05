@@ -230,7 +230,58 @@
   "open_cycle": "주중은 5주 전 월요일 9시, 주말·공휴일은 5주 전 월요일 10시부터 인터넷·모바일·전화로 선착순 예약해요. 마감은 전날 15시예요.",
   "notes": "3인으로 플레이하면 1인당 주중 1만 원, 주말 2만 원을 더 내요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "17:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "주중·주말 모두 7일 전 17시까지는 정상 취소할 수 있어요."
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 5,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "5주 전 월요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 5,
+     "weekday": "월",
+     "time": "10:00",
+     "member": null,
+     "text": "5주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "주중은 5주 전 월요일 9시, 주말·공휴일은 5주 전 월요일 10시부터 인터넷·모바일·전화로 선착순 예약해요. 마감은 전날 15시예요."
+  }
  },
  "ops": {
   "nocaddie": {

@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0357",
@@ -180,7 +181,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k529",
    "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -195,7 +196,57 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/kr-kakao-19975143"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 14,
+     "to_days": 14,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "개인 예약: 14일 전부터 당일 취소·노쇼 시 1일 3만원을 차감해요"
+    },
+    {
+     "day": null,
+     "from_days": 21,
+     "to_days": 21,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "단체 : 21일 전부터 취소·노쇼 시 팀별로 위약을 적용해요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "개인 예약: 14일 전부터 당일 취소·노쇼 시 1일 3만원을 차감해요",
+    "단체 : 21일 전부터 취소·노쇼 시 팀별로 위약을 적용해요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": "09:00",
+     "scope": "both"
+    }
+   ],
+   "weekly": null,
+   "method": "online",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "• 매월 1일 09:00 다음 한 달 예약이 모바일로 오픈(예: 6월 1일 오픈 → 온라인 7월 1일~31일 접수)\n• 예약실 유선 예약은 해당 월(6월 1일~30일) 접수"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -430,7 +481,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:40:00+09:00"
+  "collected_at": "2026-12-06T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",

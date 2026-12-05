@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0373",
@@ -190,7 +191,80 @@
   "evidence": [
    "http://www.tongdocc.co.kr/info/info2.asp"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3,
+     "time": "14:00"
+    },
+    "weekend": {
+     "days_before": 2,
+     "time": "14:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "비회원: 내장 예정일 4일 전 14시 이후 취소 시 위약금 발생"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "3일 전 14시까지 평일 15만·주말 25만원 · 2일 전 20만·30만원 · 1일 전 25만·35만원 · 당일 미내장 30만·40만원",
+    "3일 전 14시까지 평일 15만·주말 25만원 · 2일 전 20만·30만원 · 1일 전 25만·35만원 · 당일 미내장 30만·40만원"
+   ],
+   "penalty_text": [
+    "비회원: 내장 예정일 4일 전 14시 이후 취소 시 위약금 발생"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "day",
+     "before": 13,
+     "weekday": null,
+     "time": "09:00",
+     "member": "비회원",
+     "text": "13일 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "day",
+     "before": 9,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "9일 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "day",
+     "before": 10,
+     "weekday": null,
+     "time": "09:30",
+     "member": null,
+     "text": "10일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "non_member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "• 비회원: 주중 13일 전 09:00 · 주말·공휴일 9일 전 09:00부터 인터넷 예약\n• 회원: 주중 14일 전 09:00 · 주말 10일 전 09:30"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -461,7 +535,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:40:00+09:00"
+  "collected_at": "2026-12-06T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",

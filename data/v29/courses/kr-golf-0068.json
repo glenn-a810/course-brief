@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0068",
@@ -301,7 +302,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://parkgolfinfo.co.kr/%ea%b3%a8%ed%94%84%ec%a1%b4%ec%b9%b4%ec%9a%b4%ed%8b%b0-%ec%86%a1%eb%8f%84-%ec%98%88%ec%95%bd-%ec%a0%84-%ea%bc%ad-%ed%99%95%ec%9d%b8-%ed%98%84%ec%9e%ac-%ec%9a%b4%ec%98%81%eb%aa%85%c2%b718%ed%99%80/",
   "note": "2026-05 월별 안내 기준 주중 1부 최저가예요. 1부 139,000~199,000원·3부 129,000~179,000원이에요",
   "sources": [
@@ -312,7 +313,7 @@
     "note": "2026년 5월 안내 스니펫 기준 주중 1부는 139,000원~199,000원, 2부는 199,000원~239,000원, 3부는 129,000원~179,000원"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 79000,
    "weekend_min": 109000,
@@ -321,7 +322,7 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B3%A8%ED%94%84%EC%A1%B4%20%EC%86%A1%EB%8F%84%28%EA%B5%AC%20%EC%98%A4%EB%A0%8C%EC%A7%80%EB%93%84%EC%8A%A4%29",
    "note": "공개 예약 채널을 모아 집계한 오늘 기준 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green": {
    "value": 20000,
@@ -464,6 +465,65 @@
   ],
   "weather_evidence": [
    "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같다."
+  ],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요"
+    },
+    {
+     "day": "weekend",
+     "from_days": 7,
+     "to_days": 7,
+     "pct": 30.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요",
+    "평일 5일 전 17:00·주말 7일 전 17:00까지 취소하면 위약이 없어요. 이후 위약금은 팀별 이용요금의 30%예요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "4주 뒤 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "월",
+    "time": "09:00"
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "매주 월요일 오전 9시에 오픈 주를 포함한 4주 뒤 월~일요일 티타임을 열어요"
+  },
+  "weather_summary": [
+   "경기중단 요금안내 라운드일 기준으로 취소 수수료는 아래와 같아요."
   ]
  },
  "ops": {
@@ -633,8 +693,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -711,7 +771,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

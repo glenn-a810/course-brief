@@ -106,7 +106,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -122,7 +122,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0456",
@@ -247,7 +248,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-06",
   "source_url": "https://www.alpensia.com/golf/gc700/use-info.do",
   "note": "700 G.C는 고정 요금표 없이 통합예약 실시간 그린피를 적용해요. 카트비는 공식 이용안내에 값이 없어 확인하지 못했어요. 캐디 배정이 필수이고 3인 플레이도 4인 요금이에요.",
   "sources": [
@@ -257,7 +258,7 @@
     "checked_at": "2026-11(공식 이용안내·요금 공지)"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -274,7 +275,47 @@
   "open_cycle": "예약일 기준 4주 전, 주 단위 월요일 09:00부터 홈페이지 실시간 선착순\n• 월 4회까지 취소 가능해요(5회 시 1개월 예약정지)",
   "notes": "티오프 1시간 전 도착, 15분 전 스타트·카트 대기",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 10
+    },
+    "weekend": {
+     "days_before": 10
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "예약일 기준 10일 전까지 취소 가능해요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "예약일 기준 4주 전, 주 단위 월요일 09:00부터 홈페이지 실시간 선착순\n• 월 4회까지 취소 가능해요(5회 시 1개월 예약정지)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -528,11 +569,11 @@
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "source_url": null,
    "source_file": "기존 수집값(원문 문장)",
    "raw": "2026 시즌 영업 종료 12/5, 이후 겨울 휴장.",
-   "currently_closed": false
+   "currently_closed": true
   },
   "unconfirmed": [
    "야간 라이트",
@@ -565,7 +606,7 @@
    "https://www.golftop.kr/notice",
    "https://greenfeeguide.co.kr/guides/winter-golf-guide/"
   ],
-  "collected_at": "2026-12-05T05:45:00+09:00"
+  "collected_at": "2026-12-06T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",

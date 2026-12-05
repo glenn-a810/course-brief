@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0106",
@@ -312,7 +313,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0073/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.newseoulgolf.co.kr/guide/fee.asp",
   "note": null,
   "sources": [
@@ -328,7 +329,7 @@
     "note": "비회원 그린피 평일 220,000원 / 주말·공휴일 300,000원, 전동카트 120,000원(18홀·1팀)"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 130000,
    "weekend_min": 210000,
@@ -337,7 +338,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%89%B4%EC%84%9C%EC%9A%B8",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green_evidence": [],
   "official_rental": {
@@ -641,7 +642,47 @@
    "※ 비회원 및 단체 위약시 위약금 적용 - 평일 73만원, 주말 97만5천원",
    "예약 오픈 주기: 1개월 전 오전 10시 예약 오픈 (https://www.newseoulgolf.co.kr/guide/reserInfo.asp)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 6
+    },
+    "weekend": {
+     "days_before": 6
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "해당일 6일 전까지 취소해야 위약이 없어요. 비회원·단체가 위약 대상이면 위약금은 평일 73만원·주말 97만5천원이에요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "month",
+     "before": 1,
+     "weekday": null,
+     "time": "10:00",
+     "member": null,
+     "text": "1개월 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "1개월 전 오전 10시에 예약을 열어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -923,8 +964,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -985,19 +1026,24 @@
    "url": "https://www.newseoulgolf.co.kr/board/list1.asp",
    "items": [
     {
+     "title": "26/27 동계 휴장안내",
+     "date": "2026-12-05",
+     "url": "https://www.newseoulgolf.co.kr/board/view1.asp?idx=6525"
+    },
+    {
      "title": "2027년 1월 비회원 입장료 안내",
      "date": "2026-11-30",
-     "url": "https://www.newseoulgolf.co.kr/board/view1.asp?idx=6523"
+     "url": "https://www.newseoulgolf.co.kr/board/list1.asp"
     },
     {
      "title": "2027년 1월 주말·공휴일 예약 일정(예약일 기준)",
      "date": "2026-11-30",
-     "url": "https://www.newseoulgolf.co.kr/board/view1.asp?idx=6522"
+     "url": "https://www.newseoulgolf.co.kr/board/list1.asp"
     },
     {
      "title": "전산 장비 교체 작업 안내(26.11.30 19:30~20:30)",
      "date": "2026-11-20",
-     "url": "https://www.newseoulgolf.co.kr/board/view1.asp?idx=6521"
+     "url": "https://www.newseoulgolf.co.kr/board/list1.asp"
     },
     {
      "title": "스타트 그늘집 미운영 안내",
@@ -1046,10 +1092,24 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월 비회원 입장료 안내와 1월 주말·공휴일 예약 일정이 게시됐어요\n• 스타트 그늘집 미운영 안내도 있어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장이 12월 28일~1월 1일, 1월 4일~6일 두 차례 있어요",
+   "detail": "12월 28일부터 2027년 1월 1일까지, 그리고 1월 4일부터 6일까지 평일은 동계휴장이에요. 1월 2일·3일과 1월 7일부터는 정상 운영하고, 휴장 기간에도 예약은 정상적으로 받아요.",
+   "period": {
+    "from": "2026-12-28",
+    "to": "2027-01-06",
+    "reopen": "2027-01-07"
+   },
+   "checked_at": "2026-12-06",
+   "source_url": "https://www.newseoulgolf.co.kr/board/view1.asp?idx=6525",
+   "source_file": "공식 공지사항(26/27 동계 휴장안내)"
+  },
   "unconfirmed": [
    "야간(3부) 운영 여부 미확인"
   ],
@@ -1073,6 +1133,11 @@
     "source": "티픽골프장 코스·스코어카드",
     "url": "https://teepickgolf.com/",
     "checked_at": "2026-11-29"
+   },
+   {
+    "source": "공식 공지사항(동계 휴장안내)",
+    "url": "https://www.newseoulgolf.co.kr/board/view1.asp?idx=6525",
+    "checked_at": "2026-12-06"
    }
   ]
  },
@@ -1366,6 +1431,10 @@
     "notices": {
      "items": [
       {
+       "title": "Winter closure guidance for the 2026–27 season",
+       "date": "2026-12-05"
+      },
+      {
        "title": "January 2027 non-member admission fee guidance",
        "date": "2026-11-30"
       },
@@ -1378,11 +1447,11 @@
        "date": "2026-11-20"
       },
       {
-       "title": "Guidance that the start snack bar will not operate",
+       "title": "Guidance on the start snack bar closure",
        "date": "2026-11-20"
       },
       {
-       "title": "December 2026 monthly group booking recruitment",
+       "title": "December 2026 monthly group recruitment guidance",
        "date": "2026-11-03"
       },
       {
@@ -1404,7 +1473,11 @@
     },
     "unconfirmed": [
      "Night (third-round) operation not confirmed"
-    ]
+    ],
+    "alert": {
+     "summary": "The club closes for winter twice: 28 December–1 January and 4–6 January",
+     "detail": "Weekdays are closed for the winter break from 28 December to 1 January 2027 and again from 4 to 6 January. The club operates as usual on 2 and 3 January and from 7 January, and bookings are still accepted during the closure."
+    }
    }
   },
   "jp": {
@@ -1675,6 +1748,10 @@
     "notices": {
      "items": [
       {
+       "title": "2026〜27年 冬季休場のご案内",
+       "date": "2026-12-05"
+      },
+      {
        "title": "2027年1月 非会員入場料のご案内",
        "date": "2026-11-30"
       },
@@ -1695,11 +1772,11 @@
        "date": "2026-11-03"
       },
       {
-       "title": "2026年12月 非会員入場料案内",
+       "title": "2026年12月 非会員入場料のご案内",
        "date": "2026-10-29"
       },
       {
-       "title": "2026年12月 週末・祝日予約日程（予約日基準）",
+       "title": "2026年12月 週末・祝日の予約日程（予約日基準）",
        "date": "2026-10-29"
       }
      ],
@@ -1713,7 +1790,11 @@
     },
     "unconfirmed": [
      "ナイター（3部）運営の有無未確認"
-    ]
+    ],
+    "alert": {
+     "summary": "冬季休場が12月28日〜1月1日と1月4日〜6日の2回あります",
+     "detail": "12月28日から2027年1月1日まで、そして1月4日から6日までの平日は冬季休場です。1月2日・3日と1月7日からは通常営業し、休場期間中も予約は通常どおり受け付けます。"
+    }
    }
   }
  }

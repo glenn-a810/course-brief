@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0133",
@@ -119,7 +120,7 @@
   "weekend": 140000,
   "weekday_text": "130,000원~150,000원",
   "weekend_text": "140,000원~190,000원",
-  "basis": "공식 홈페이지 공지 요금표",
+  "basis": "공식 12월 그린피 안내(12.07~휴장일까지)",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -137,8 +138,8 @@
    "raw": "90,000원",
    "label": "카트료 / 캐디피 / 캐디피(3부 야간)"
   },
-  "as_of": "2026-12-05",
-  "source_url": "https://www.winchestgc.co.kr/board/boardDetail",
+  "as_of": "2026-12-06",
+  "source_url": "https://www.winchestgc.co.kr/board/boardDetail?boardCode=EVENT&boardPostSeq=747",
   "note": "12/7부터 적용되는 18홀 1인 요금이고 토요일 1부 150,000원, 일요일 1부 140,000원이에요. 카트료 90,000원, 캐디피 150,000원은 따로예요.",
   "sources": [
    {
@@ -153,7 +154,7 @@
     "note": "카트료 90,000원, 캐디피 150,000원(3부 야간 160,000원)"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 140000,
@@ -162,7 +163,7 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%9C%88%EC%B2%B4%EC%8A%A4%ED%8A%B8",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green_evidence": [
    "12월 그린피: 주중(월~목) 130,000·금 150,000, 토 1부 150,000·2부 190,000, 일 1부 140,000·2부 180,000",
@@ -248,6 +249,53 @@
   "weather_evidence": [
    "※악천후 등으로 휴장결정 및 시간변경시 예약자분께 개별 연락 드립니다.",
    "휴장일 ※ 당 클럽의 사정과 기상 상황에 따라 휴장합니다."
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "18:00"
+    },
+    "weekend": {
+     "days_before": 8,
+     "time": "18:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "예약일을 제외한 주중 5일 전·주말 8일 전 18시까지 취소 및 시간 변경을 할 수 있어요",
+    "예약일을 제외한 주중 5일 전·주말 8일 전 18시까지 취소 및 시간 변경을 할 수 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "4주 전 1주차분을 한꺼번에, 월요일 오전 9시에 열어요"
+  },
+  "weather_summary": [
+   "악천후 등으로 휴장결정 및 시간변경시 예약자분께 개별 연락 드려요.",
+   "휴장일 당 클럽의 사정과 기상 상황에 따라 휴장해요."
   ]
  },
  "ops": {
@@ -473,8 +521,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -526,8 +574,14 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.winchestgc.co.kr/board/event",
+   "items": [
+    {
+     "title": "12월 그린피 안내(12월 07일~)",
+     "date": "2026-11-13",
+     "url": "https://www.winchestgc.co.kr/board/boardDetail?boardCode=EVENT&boardPostSeq=747"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -539,7 +593,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 그린 보호를 위해 착용 금지 골프화 안내가 있어요\n• 특가·이벤트는 18홀 종료 시 적용(악천후 시 정상가 정산)\n• 지역주민할인 중복 어려워요",
   "course_notes": null,
   "alert": null,
@@ -595,7 +649,7 @@
   "fee": 1.0,
   "ops": 0.43,
   "facility": 0.4,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -663,7 +717,7 @@
     },
     "weekday_text": "KRW 130,000–150,000",
     "weekend_text": "KRW 140,000–190,000",
-    "basis": "Official price list",
+    "basis": "Official December green fee notice (7 December until the winter closure)",
     "note": "18-hole rate per person from 7 December: Saturday first round 150,000, Sunday first round 140,000. Cart 90,000 and caddie 150,000 are separate."
    },
    "cancel": {
@@ -714,7 +768,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• Guidance on golf shoes that may not be worn to protect the greens\n• Special offers and events apply when 18 holes are completed (bad weather settles at standard rates)\n• Local resident discounts cannot be combined"
+    "recent_notice_text": "Recent notices include:\n• Guidance on golf shoes that may not be worn to protect the greens\n• Special offers and events apply when 18 holes are completed (bad weather settles at standard rates)\n• Local resident discounts cannot be combined",
+    "notices": {
+     "items": [
+      {
+       "title": "December green fee guidance (from 7 December)",
+       "date": "2026-11-13"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -818,7 +880,7 @@
     },
     "weekday_text": "130,000〜150,000ウォン",
     "weekend_text": "140,000〜190,000ウォン",
-    "basis": "公式料金表",
+    "basis": "公式12月グリーンフィー案内（12月7日〜冬季休場日まで）",
     "note": "12/7からの18ホール1人料金で、土曜1部150,000ウォン、日曜1部140,000ウォンです。カート代90,000ウォン、キャディ代150,000ウォンは別です。"
    },
    "cancel": {
@@ -869,7 +931,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• グリーン保護のため着用禁止のゴルフシューズの案内があります\n• 特価・イベントは18ホール終了時に適用（悪天候時は通常料金で精算）\n• 地域住民割引の併用は難しいです"
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• グリーン保護のため着用禁止のゴルフシューズの案内があります\n• 特価・イベントは18ホール終了時に適用（悪天候時は通常料金で精算）\n• 地域住民割引の併用は難しいです",
+    "notices": {
+     "items": [
+      {
+       "title": "12月グリーンフィー案内（12月7日〜）",
+       "date": "2026-11-13"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

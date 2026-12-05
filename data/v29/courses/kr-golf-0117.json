@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0117",
@@ -240,7 +241,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0145/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -250,7 +251,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -259,7 +260,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8B%B0%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9CCC",
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green_evidence": [
    "이용요금 그린피 [단위 : 원] 구분 10억 3억 정회원 주중 79,000 89,000 주말 89,000 99,000 지정회원 주중 - 120,000 주말 - 145,000 무기명 주중 129,000 - 주말 139,000 - * 입회시에 서면으로 체결한 계약서, 확약서 및 약정서는 본 이용요금보다 우선 적용합니다."
@@ -446,7 +447,48 @@
   ],
   "weather_evidence": [
    "구분 주중 주말 비고 비회원 240,000 290,000 * 폭우, 강설로 인한 경기중단 시 : 홀별정산 * 개인사유로 플레이 중단한 경우 : 전액 * 5월1일 근로자의날은 주말 요금이 적용됩니다."
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 2
+    },
+    "weekend": {
+     "days_before": 2
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "이용예정일 2일 전까지 취소하면 예약금의 50%를 환불하고",
+    "2일 전까지 취소하지 않거나 노쇼하면 예약금을 환불하지 않아요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "month",
+     "before": 1,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "1개월 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "이용예정일 기준 최대 1개월 전부터 예약할 수 있어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -690,8 +732,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -875,7 +917,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

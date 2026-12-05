@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0110",
@@ -275,7 +276,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -284,7 +285,7 @@
     "url": "https://www.benestgolf.com/reve/pc/ay-club-info/green-fee.do"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -293,7 +294,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%95%88%EC%96%91",
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_browser": {
    "green_member": {
@@ -326,7 +327,38 @@
    "평일 취소: 이용일 10일 전 17시까지 / 주말 취소: 전 주 수요일 17시까지 … 위약: 취소시한 경과·당일 취소·무단 미내장·예약자 미내장 등 위반 시 1차 서면 경고, 2차 1개월 예약 정지",
    "평일 4주 전 해당 요일 09:30~(해당주 미포함), 휴일 3주 전 월요일 10:00~(해당주 포함) (https://wondergolf.co.kr/courses/kr-kakao-1612561598)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:30",
+     "member": null,
+     "text": "4주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "평일은 4주 전 해당 요일 09:30부터(해당 주 미포함), 휴일은 3주 전 월요일 10:00부터(해당 주 포함) 접수해요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -462,8 +494,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -539,7 +571,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "골프연습장 특별 프로모션을 진행하고 있어요. 코스 이용요금·휴장 공지는 게시돼 있지 않아요.",
   "course_notes": null,
   "alert": null,

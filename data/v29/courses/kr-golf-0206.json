@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0206",
@@ -143,7 +144,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [],
@@ -237,6 +238,46 @@
   "weather_evidence": [
    "예약오픈 - 3주전 월요일 오전 10시 해당주차 일주일 일괄 오픈 악천후 취소 규정 종류 구분 적용량 적용량 폭 우 코스강우량 시간당 3mm 이상 코스관리 폭 설 그린적설량 2cm 이상 연습그린 폭 염 온도 영상 36도 이상 광장기온 한 파 온도 영하 10도 이하 광장기온 기 타 경기 진행이 어렵다고 판단하여 경기 중단을 선언하는 경우 ※ 티업 시간 2시간 전부터 취소 가능 우천 시 홀아웃 요금 규정 홀 그린피 카트비 캐디피 1~9홀 이용홀 수 X (당일 그린피 ÷ 18홀) 이용홀 수 X (카트료 ÷ 18홀) 80,000원 10~1",
    "※ 낙뢰, 폭우, 강설 등 불가항력적인 천재지변으로 인하여 경기를 계속 할 수 없다고 골프장에서 선언한 경우에 적용됩니다.(안개제외) ※ 우천시 홀아웃 후 비가 그칠시 재경기 불가합니다."
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전까지 취소하면 예약금을 전액 돌려받아요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "3주 전 월요일 10시에 해당 주차 일주일분을 한꺼번에 오픈해요."
+  },
+  "weather_summary": [
+   "낙뢰, 폭우, 강설 등 불가항력적인 천재지변으로 인하여 경기를 계속 할 수 없다고 골프장에서 선언한 경우에 적용돼요.(안개제외) 우천시 홀아웃 후 비가 그칠시 재경기 불가해요."
   ]
  },
  "ops": {
@@ -532,7 +573,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
+  "collected_at": "2026-12-06T05:15:00+09:00",
   "recent_notice_text": "3인 이상 라운드할 수 있어요(2인으로 내장하면 3인 요금)\n• 1~2부 캐디 진행 시 카트비 10만원·캐디피 15만원이고, 티오프 30분 전까지 내장해야 해요\n• 월요일에는 3부가 없고, 주중 1·2부는 노캐디 선택제예요(5회 이상 방문 고객·하루 10팀·카트비 11만원)",
   "course_notes": null,
   "alert": null,

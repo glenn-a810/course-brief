@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0071",
@@ -336,20 +337,20 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
-   "weekday_min": 160000,
+   "weekday_min": 140000,
    "weekend_min": 210000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%B2%A0%EB%A5%B4%ED%9E%90",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -365,7 +366,47 @@
    "공식 기준 예약 오픈은 4주 전 월요일 오전 9시, 예약자 필수 내장, 월 취소는 2회까지 가능, 3회 이상 취소 시 2개월 예약 정지입니다. 또 취소 가능 기간은 라운드 7일 전까지",
    "4주 전 예약으로 주 단위로 열리며, 월요일 9시에 예약이 오픈됩니다. 웹 회원가입 후 홈페이지·모바일 실시간 예약으로 할 수 있습니다 (https://roundingday.kr/cc/%EB%B2%A0%EB%A5%B4%ED%9E%90cc-%EC%98%81%EC%A2%85/)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 7
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소할 수 있어요: 라운드 7일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "4주 전 예약분을 주 단위로 열고, 월요일 09:00에 오픈해요. 웹 회원가입 후 홈페이지·모바일에서 실시간 예약하세요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -524,8 +565,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -611,7 +652,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 내장 1일 전까지 전원 인터넷 회원가입 필수(미가입 시 1만원 추가), 3인 내장 시 1인당 1만원 추가·2인 플레이 어려워요\n• 악천후 홀별 정산 시 기본 이용료 2만원 + 홀별 이용요금\n• 예약자 내장 필수(미내장 시 2개월 예약·입장 정지)\n• 연습장 30분 무료 이용: 예약자 포함 동반 4인까지, 당일 라운딩 전·후 1회, 양도 어려워요",
   "course_notes": null,
   "alert": null,

@@ -65,7 +65,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -78,7 +78,8 @@
   "daily_patch_2026_12_01": "12월 요금·동계휴장·관측최저가·캐디피 정정 반영",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0052",
@@ -186,7 +187,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.bayside.co.kr/swp/charge",
   "note": "비회원은 전 시간대 단일가예요. 우천 등 홀별 정산 시에는 정상 그린피 기준을 적용해요. 스타트하우스 프라이빗룸은 100,000원/팀이에요(9홀 종료 시, 사전예약).",
   "sources": [
@@ -204,16 +205,83 @@
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%B2%A0%EC%9D%B4%EC%82%AC%EC%9D%B4%EB%93%9Ccc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
-  "checked_at": "2026-12-05"
+  "checked_at": "2026-12-06"
  },
  "cancel": {
   "cancel_policy": "해당일 6일 전 정오 12:00까지 위약 없이 취소할 수 있어요. 주말·공휴일은 연일부킹이 제한되고, 골드타임제로 운영해요.",
   "open_cycle": "• 정회원: 해당일 2주 전 09:00\n• 가족·지명회원: 10일 전 09:00\n• 지정회원: 9일 전 09:00\n• 주말(토·일): 전주 수요일 10:00에 열어요",
   "notes": "주말·공휴일은 연일 부킹이 제한되고, 골드타임제로 운영해요. 예약 화면은 로그인이 필요해요",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 6
+    },
+    "weekend": {
+     "days_before": 6
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "해당일 6일 전 정오 12:00까지 위약 없이 취소할 수 있어요. 주말·공휴일은 연일부킹이 제한되고"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": "09:00",
+     "member": "정회원",
+     "text": "2주 전"
+    },
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 10,
+     "weekday": null,
+     "time": "09:00",
+     "member": "회원",
+     "text": "10일 전"
+    },
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 9,
+     "weekday": null,
+     "time": "09:00",
+     "member": "정회원",
+     "text": "9일 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 1,
+     "weekday": "수",
+     "time": "10:00",
+     "member": null,
+     "text": "전주 수요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 정회원: 해당일 2주 전 09:00\n• 가족·지명회원: 10일 전 09:00\n• 지정회원: 9일 전 09:00\n• 주말(토·일): 전주 수요일 10:00에 열어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -357,8 +425,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -452,7 +520,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:40:00+09:00"
+  "collected_at": "2026-12-06T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",

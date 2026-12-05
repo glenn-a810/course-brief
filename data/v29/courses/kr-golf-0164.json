@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0164",
@@ -147,7 +148,7 @@
    "url": "https://greenfeeguide.com/course/gc-0015/",
    "note": "야간 캐디피 12~18홀 주간 150,000원 · 야간 160,000원"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -185,6 +186,71 @@
    "다른 고객께서 이용 하실 수 있도록 3일전 오후 5시까지 취소하여 주십시오."
   ],
   "weather_evidence": [
+   "기상악화 기준(강우 시간당 3mm 3시간 이상 예보, 강설 3cm 이상, 폭염 35℃ 이상, 한파 -10℃ 이하 등) 충족 시 위약 미적용"
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 7
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "4일 전에 취소하면 1개월 예약정지나 위약금 550"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "예약일 기준 회원은 5일 전",
+    "비회원은 7일 전까지 위약금 없이 취소할 수 있어요"
+   ],
+   "penalty_text": [
+    "4일 전에 취소하면 1개월 예약정지나 위약금 550"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": null,
+     "member": "정회원",
+     "text": "4주 전"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": null,
+     "member": "회원",
+     "text": "3주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "평일은 주주회원 정회원이 4주 전, 평일회원이 3주 전부터 같은 요일에 예약을 오픈해요."
+  },
+  "weather_summary": [
    "기상악화 기준(강우 시간당 3mm 3시간 이상 예보, 강설 3cm 이상, 폭염 35℃ 이상, 한파 -10℃ 이하 등) 충족 시 위약 미적용"
   ]
  },
@@ -508,7 +574,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
+  "collected_at": "2026-12-06T05:15:00+09:00",
   "recent_notice_text": "11월 비회원 그린피를 게시했어요",
   "course_notes": null,
   "alert": null,

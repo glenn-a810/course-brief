@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0130",
@@ -145,7 +146,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0097/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -159,7 +160,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "official_browser": {
    "course": "챌린지(남↔동, 회원 9 + 비회원 9) / 동코스(비회원 9홀)",
    "challenge_guest_offseason": {
@@ -190,14 +191,14 @@
    "note": "대중형골프장 고시 계절별 코스 이용료 상한 기준 운영"
   },
   "market": {
-   "weekday_min": 85000,
+   "weekday_min": 70000,
    "weekend_min": 129000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%95%88%EC%84%B1%EB%B2%A0%EB%84%A4%EC%8A%A4%ED%8A%B8",
    "note": "공개 예약 채널을 모아 집계한 오늘 기준 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -213,7 +214,100 @@
    "▶ 예약취소 비고 5일전 17:00 까지(회원) / 7일전 17:00 까지(비회원) … 당일취소 / 노쇼 3개월 예약정지, 6개월 예약정지 … 3일전~1일전 취소 3개월 예약정지",
    "4주전 목요일 09:30~ 월~금 주단위(5일치) *회원 예약 후 잔여 타임 한 … 3주전 월요일 09:30~*해당주 포함 … 동코스 9홀만 이용하실 분은 인터넷모바일 예약시 동 표시 타임(동→남,18홀)을 선택하여 확정하신 후 이용 예정일 7일전 17시까지 후반 9홀(남코스) 취소 의사를 접수 (https://www.premiumgolf.co.kr/product/view.html?idx=219)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "3~1일 전 3개월"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "5~3일 전 2개월"
+    },
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "7~5일 전 취소: 패널티가 없어요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "비회원 기준이에요 — 이용예정일 7일 전 17:00까지 취소해요",
+    "클럽회원은 5일 전 17:00까지예요"
+   ],
+   "penalty_text": [
+    "7~5일 전 취소: 패널티가 없어요",
+    "5~3일 전 2개월",
+    "3~1일 전 3개월"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "목",
+     "time": "09:30",
+     "member": "비회원",
+     "text": "4주 전 목요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "09:30",
+     "member": null,
+     "text": "3주 전 월요일"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": "금",
+     "time": "14:00",
+     "member": null,
+     "text": "4주 전 금요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "non_member",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "• 비회원: 4주 전 목요일 09:30(월~금 5일치, 회원 예약 후 잔여 타임), 3주 전 월요일 09:30(해당 주 포함)\n• 클럽회원: 4주 전 월요일 09:30(평일), 4주 전 금요일 14:00(휴일)에…"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -367,8 +461,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -464,7 +558,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

@@ -23,7 +23,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0250",
@@ -148,7 +149,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "http://www.hiddenvalley.co.kr/",
   "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
   "sources": [
@@ -184,7 +185,50 @@
   "open_cycle": "3주 전 월요일 10시 30분부터 PC 홈페이지, 모바일, 전화(043-539-7900)로 예약할 수 있어요.",
   "notes": "하루 1팀까지 예약할 수 있고, 추가 예약은 예약실에 문의해요. 27홀은 4인 내장 조건으로 전화 예약만 돼요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말은 4일 전까지 취소하면 위약금이 없어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말은 4일 전까지 취소하면 위약금이 없어요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "10:30",
+     "member": null,
+     "text": "3주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "3주 전 월요일 10시 30분부터 PC 홈페이지, 모바일, 전화(043-539-7900)로 예약할 수 있어요."
+  }
  },
  "ops": {
   "nocaddie": {
@@ -192,8 +236,10 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "주중 2인 플레이가 가능해요.",
+   "evidence": [
+    "공식 홈페이지 팝업 '주중2인플레이'"
+   ]
   },
   "three_player": {
    "value": "주말·공휴일에 3인으로 플레이하면 1인당 2만 원을 더 내요.",
@@ -403,7 +449,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:20:00+09:00"
+  "collected_at": "2026-12-06T05:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -421,7 +467,7 @@
   "basic": 1.0,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.07,
+  "ops": 0.14,
   "facility": 0.0,
   "briefing": 0.5,
   "rental": 1.0
@@ -504,6 +550,9 @@
    "ops": {
     "three_player": {
      "value": "Playing as three at weekends and holidays costs 20,000 won extra per player."
+    },
+    "two_player": {
+     "value": "Two-player play is available on weekdays."
     }
    }
   },
@@ -584,6 +633,9 @@
    "ops": {
     "three_player": {
      "value": "週末・祝日に3名でプレーすると1名あたり2万ウォンを追加します。"
+    },
+    "two_player": {
+     "value": "平日は2名プレーが可能です。"
     }
    }
   }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0186",
@@ -137,7 +138,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0008/"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -173,7 +174,95 @@
    "“1일전 예약취소 예약정지 60일 2일전 예약취소 예약정지 50일 3일전 에약취소 예약정지 40일 4일전 예약취소 예약정지 30일 5일전 예약취소 예약정지 20일 6일전 예약취소 예약정지 10일 7일전 예약취소 없음”",
    "골프장 공식 홈페이지 안내(비회원 예약 기준) · 2026.11.25 확인 ·"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "7일 전까지 취소하면 위약금이 없어요. 기한이 지나면 위약금과 예약 제한이 적용돼요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "7일 전까지 취소하면 위약금이 없어요. 기한이 지나면 위약금과 예약 제한이 적용돼요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "화",
+     "time": "10:00",
+     "member": null,
+     "text": "4주 전 화요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "수",
+     "time": null,
+     "member": "우대회원",
+     "text": "4주 전 수요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "화",
+     "time": null,
+     "member": "회원",
+     "text": "3주 전 화요일"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": null,
+     "member": "회원",
+     "text": "4주 전 월요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "화",
+     "time": null,
+     "member": "회원",
+     "text": "4주 전 화요일"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": null,
+     "member": "회원",
+     "text": "3주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 주말·공휴일은 4주 전 화요일 10시에 특별·정·우대회원이, 4주 전 수요일에 준·가족회원이, 3주 전 화요일에 사이버회원이 예약해요\n• 주중은 4주 전 월요일에 월~금을 함께 오픈하고, 준·가족회원은 4주 전…"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -463,6 +552,16 @@
    "url": "https://hanwoncc.co.kr/board/board_list.asp?cfgid=notice",
    "items": [
     {
+     "title": "26년12월~27년2월 그린피 이벤트",
+     "date": "2026-12-02",
+     "url": "https://hanwoncc.co.kr/board/board_view.asp?cfgid=notice&sct=01&PageNum=1&PostIdx=6073"
+    },
+    {
+     "title": "동절기 1부제 운영 안내",
+     "date": "2026-12-02",
+     "url": "https://hanwoncc.co.kr/board/board_list.asp?cfgid=notice"
+    },
+    {
      "title": "12월 그린피 이벤트",
      "date": "2026-11-20",
      "url": "https://hanwoncc.co.kr/board/board_list.asp?cfgid=notice"
@@ -479,8 +578,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
-  "recent_notice_text": "12월 그린피 이벤트와 주중·주말 접수를 안내해요\n• 2027년 연단체 추가모집도 접수해요",
+  "collected_at": "2026-12-06T05:15:00+09:00",
+  "recent_notice_text": "12월부터 2027년 2월까지의 그린피 이벤트와 동절기 1부제 운영을 안내했어요\n• 2027년 연단체 추가모집은 계속 접수해요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -559,9 +658,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A December green fee event, with weekday and weekend bookings\n• Applications for additional 2027 annual groups are also open",
+    "recent_notice_text": "A December 2026–February 2027 green fee event and winter first-tee-time-only operation are posted\n• Additional 2027 annual group applications remain open",
     "notices": {
      "items": [
+      {
+       "title": "December 2026–February 2027 green fee event"
+      },
+      {
+       "title": "Winter first-tee-time-only operation notice"
+      },
       {
        "title": "December green fee event"
       }
@@ -698,9 +803,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィイベントと平日・週末の受付を案内します。\n• 2027年の年間団体の追加募集も受け付けています",
+    "recent_notice_text": "2026年12月〜2027年2月のグリーンフィイベントと冬期1部制運営を案内しました\n• 2027年 年間団体の追加募集は受け付け中です",
     "notices": {
      "items": [
+      {
+       "title": "26年12月〜27年2月 グリーンフィイベント"
+      },
+      {
+       "title": "冬期1部制運営案内"
+      },
       {
        "title": "12月グリーンフィイベント"
       }

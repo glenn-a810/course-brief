@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0162",
@@ -500,7 +501,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.jayurocc.com/Board/View?cfgid=notice&post=1841",
   "note": "12월 1주차 18홀 1인 요금이고 주차별로 달라져요. 3주차는 단부제로 주중 100,000원, 토 110,000원, 일 90,000원이에요.",
   "sources": [
@@ -540,6 +541,92 @@
    "4~6일 전 취소 : 1개월 예약정지 / 2~3일 전 취소(주말,공휴일) : 2개월 예약정지 혹은 팀별 이용요금의 10% / 당일 미내장·당일 취소 : 영구 예약정지 및 내장불가 혹은 팀별 이용요금의 30%"
   ],
   "weather_evidence": [
+   "우천 예보만으로는 취소 불가(현장 기준), 기상악화 취소 시 위약 미적용"
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 1,
+     "to_days": 2,
+     "pct": 20.0,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "평일 1~2일 전은 3개월 정지나 20%예요"
+    },
+    {
+     "day": "weekend",
+     "from_days": 2,
+     "to_days": 3,
+     "pct": 10.0,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "주말·공휴일 2~3일 전은 2개월 정지나 팀 이용요금 10%예요"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "4~6일 전 취소는 1개월 예약정지예요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "예약일을 빼고 7일 전 17시까지는 위약금 없이 취소할 수 있어요."
+   ],
+   "penalty_text": [
+    "4~6일 전 취소는 1개월 예약정지예요",
+    "주말·공휴일 2~3일 전은 2개월 정지나 팀 이용요금 10%예요",
+    "평일 1~2일 전은 3개월 정지나 20%예요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": "10:00",
+     "member": null,
+     "text": "2주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "• 인터넷은 3주 전 해당 요일 오전 10시에 오픈하고 하루 전 24시까지예요\n• 전화는 2주 전 해당 요일 오전 10시부터 접수하고 하루 전 오후 6시까지예요"
+  },
+  "weather_summary": [
    "우천 예보만으로는 취소 불가(현장 기준), 기상악화 취소 시 위약 미적용"
   ]
  },
@@ -868,7 +955,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
+  "collected_at": "2026-12-06T05:15:00+09:00",
   "recent_notice_text": "12월 골프패키지와 단체 카트비 면제 이벤트, 12월 이용요금을 안내해요",
   "course_notes": null,
   "alert": {

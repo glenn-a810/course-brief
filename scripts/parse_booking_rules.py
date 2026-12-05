@@ -586,6 +586,11 @@ def is_bare_closure_title(title: str) -> bool:
     t = (title or "").strip()
     return bool(BARE_CLOSURE.match(t)) and len(t) <= 24
 
+
+# 확정 휴장 알림과 같은 시즌 휴장을 알리는 공지 제목(예: '26/27 동계 휴장안내', '2026 운영 3/20~12/5, 이후 겨울 휴장')
+SEASON_CLOSURE_TITLE = re.compile(r"동계|동절기|겨울|하계|하절기|시즌|영업\s*종료|운영\s*종료")
+SEASON_HOLIDAY = re.compile(r"휴장|휴무|종료")
+
 def collect_alerts(courses: list[dict]) -> dict:
     items: list[dict] = []
     for c in courses:
@@ -652,6 +657,11 @@ def collect_alerts(courses: list[dict]) -> dict:
     # '동계휴장 안내' 공지 제목과 그 공지로 만든 alert 가 두 줄(하나는 '일정 미상')로 보이던 문제.
     alert_days = {(it["id"], it["from"]) for it in items if it["source"] == "alert" and it["from"]}
     closure_alert_ids = {it["id"] for it in items if it["source"] == "alert" and it["from"] and it["kind"] == "closure"}
+    closure_alert_span = {
+        it["id"]: (it["from"], it["to"])
+        for it in items if it["source"] == "alert" and it["from"] and it["kind"] == "closure"
+    }
+    season_dropped = 0
     seen = set()
     uniq = []
     for it in items:
@@ -660,11 +670,27 @@ def collect_alerts(courses: list[dict]) -> dict:
         # 날짜를 읽지 못한 '동계휴장 안내' 같은 제목만 남은 공지는 확정 휴장 알림이 있으면 뺀다
         if it["source"] == "notice" and not it["from"] and it["id"] in closure_alert_ids and is_bare_closure_title(it["title"]):
             continue
+        # 확정 휴장 알림이 있는 구장에서는 같은 시즌 휴장을 알리는 공지를 달력에 한 줄 더 올리지 않는다
+        # (제목에 날짜가 없거나, 날짜를 잘못 읽어 알림 기간과 겹치는 경우)
+        if it["source"] == "notice" and it["kind"] == "closure" and it["id"] in closure_alert_span:
+            a_from, a_to = closure_alert_span[it["id"]]
+            if SEASON_CLOSURE_TITLE.search(it["title"]) and SEASON_HOLIDAY.search(it["title"]):
+                n_from, n_to = it["from"], it["to"]
+                overlaps = (
+                    n_from is None
+                    or (a_from <= n_from <= (a_to or a_from))
+                    or (n_from <= a_from <= (n_to or n_from))
+                )
+                if overlaps:
+                    season_dropped += 1
+                    continue
         key = (it["id"], it["title"], it["from"], it["kind"])
         if key in seen:
             continue
         seen.add(key)
         uniq.append(it)
+    if season_dropped:
+        print(f"시즌 휴장 공지 중복 정리 {season_dropped}건(확정 휴장 알림과 같은 시즌)")
     uniq.sort(key=lambda x: (x["from"] or "9999", x["name"]))
     return {
         "dataset": {

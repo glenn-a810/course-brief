@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0036",
@@ -152,7 +153,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0470/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -162,7 +163,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 161000,
@@ -171,7 +172,7 @@
    "source": "티픽 예약",
    "url": "https://teepickgolf.com/course/JNJ",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -190,7 +191,50 @@
    "정남진 골프 리조트 주요 메뉴 바로가기 컨텐트 바로가기 정남진골프클럽 회사소개 골프장소개 CEO인사말 연혁 CI소개 오시는길 코스소개 코스제원 코스공략도 코스갤러리 이용안내 이용요금 이용안내 예약안내 에티켓 인터넷예약 실시간예약 예약확인/취소 위약규정 조인게시판 부대시설 클럽하우스 스타트하우스 레스토랑 그늘집 락커룸 프로샵 골프텔 골프텔이용안내 커뮤니티 명예의전당 주변관광지 클럽갤러리 이벤트 공지사항 고객의소리 멤버십안내 마이페이지 쿠폰/마일리지 로그인 회원가입 실시간 예약 COURSE 코스공략도 코스제원 코스공략도 코스갤러리 정(",
    "기존 cancel_policy 값이 인접 안내 항목과 뒤섞여 있어(오류) 그린피가이드 원문 인용으로 정정 — 평일 4일 전 · 주말 6일 전 14:00까지 (출처: https://greenfeeguide.co.kr/course/gc-0470/, 2026-11 확인)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4,
+     "time": "14:00"
+    },
+    "weekend": {
+     "days_before": 6,
+     "time": "14:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 평일 4일 전·주말 6일 전 14:00까지",
+    "위약 없이 취소할 수 있어요: 평일 4일 전·주말 6일 전 14:00까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "이용일 4주 전 09:00에 티타임을 열어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -402,8 +446,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -455,7 +499,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 3부 노캐디(셀프) 운영, 키오스크 체크인 필수예요\n• 매주 일요일 휴장(구장 상황에 따라 변경)\n• 1·2부 3인 라운드·3부 선결제 상품 이용 조건 있어요",
   "course_notes": null,
   "alert": null,

@@ -103,7 +103,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -120,7 +120,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0440",
@@ -279,7 +280,68 @@
    "※ 예약취소는 경기일 기준 주말(4일전),주중(3일전) 17시까지 취소해야 합니다.",
    "정기예약 접수일자-예약접수일(매주 화요일) (https://www.high1.com/golf/contents.do?key=760)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주말 이용 4일 전·주중 이용 3일 전 17:00까지 취소 가능해요 주말",
+    "주말 이용 4일 전·주중 이용 3일 전 17:00까지 취소 가능해요 주말"
+   ],
+   "penalty_text": [
+    "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%",
+    "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": "10:00",
+     "scope": "both"
+    }
+   ],
+   "weekly": {
+    "weekday": "화",
+    "time": null
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "매주 화요일 정기예약 접수(약 3개월 전 일정) — 같은 페이지에 '매월 1일 10:00 오픈' 안내도 병존"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -521,7 +583,7 @@
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "source_url": "https://www.high1.com/www/selectBbsNttView.do?key=611&bbsNo=85&nttNo=163348&searchCnd=all&pageIndex=1",
    "raw": "종료일: '26. 12. 7.(월) / 기상악화로 인해 조기 종료 될 수 있습니다.",
    "currently_closed": false
@@ -568,7 +630,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:45:00+09:00"
+  "collected_at": "2026-12-06T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",

@@ -157,7 +157,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -173,7 +173,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0465",
@@ -324,7 +325,38 @@
   "open_cycle": "주중(월~금)은 라운드 2달 전 해당 요일부터, 주말(토~일)은 2달 전 수요일부터. 개인 예약 월 5회, 단체(3팀 이상) 유선",
   "notes": "• 1팀 4인 1캐디, 티오프 간격 주중 9분·주말 8분\n• 노캐디(셀프) 라운드는 방문 3회 이상 고객 권장\n• 셀프 이용 시 면허 소지 지정 운전자, 잔디 진입 금지, 2볼·레슨 금지\n• 9홀 2시간 10분 진행 수칙 안내",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "month",
+     "before": 2,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "2달 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "month",
+     "before": 2,
+     "weekday": "수",
+     "time": null,
+     "member": null,
+     "text": "2달 전 수요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "주중(월~금)은 라운드 2달 전 해당 요일부터, 주말(토~일)은 2달 전 수요일부터. 개인 예약 월 5회, 단체(3팀 이상) 유선"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -612,7 +644,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:45:00+09:00"
+  "collected_at": "2026-12-06T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",

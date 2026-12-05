@@ -67,7 +67,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -83,7 +83,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0248",
@@ -197,7 +198,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://ananti.kr/ko/joongang/board/gcNotice/2099",
   "note": "12월 비회원 18홀 요금이에요.\n• 12월 1~4일은 2부제로 13만~15만 원, 12월 7~13일은 단부제로 주중 12만 원·주말 16만 원이에요\n• 12월 14~31일은 주중 10만 원, 주말 13만 원이고 12월 25일은 주말 요금을 받아요\n• 카트비는 1대당 10만 원이에요",
   "sources": [
@@ -230,7 +231,29 @@
   "open_cycle": "• 주중은 정회원·준회원이 매월 첫째 월요일 10시에 당월 17~31일분을, 셋째 월요일 10시에 다음 달 1~16일분을 인터넷 실시간으로 예약해요\n• 주말은 정회원이 2주 전 화요일 9~12시에 인터넷 추첨으로 신청하고, 13시 이후 실시간 추가 예약을 해요",
   "notes": "주말은 4인 플레이 기준이고, 3인으로 플레이하면 점수가 깎여요. 부득이한 2인 플레이는 1인 비회원가를 적용해 협의해요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "화",
+     "time": null,
+     "member": "정회원",
+     "text": "2주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "lottery",
+   "recurring": true,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "• 주중은 정회원·준회원이 매월 첫째 월요일 10시에 당월 17~31일분을, 셋째 월요일 10시에 다음 달 1~16일분을 인터넷 실시간으로 예약해요\n• 주말은 정회원이 2주 전 화요일 9~12시에 인터넷 추첨으로…"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -425,6 +448,11 @@
    "url": "https://ananti.kr/ko/joongang/board/gcNotice",
    "items": [
     {
+     "title": "동계 휴장 안내",
+     "date": "2026-12-02",
+     "url": "https://ananti.kr/ko/joongang/board/gcNotice/2112"
+    },
+    {
      "title": "아난티 중앙 12월 EVENT",
      "date": "2026-11-25",
      "url": "https://ananti.kr/ko/joongang/board/gcNotice"
@@ -492,7 +520,7 @@
    "https://greenfeeguide.co.kr/course/gc-0257/",
    "https://wondergolf.co.kr/courses/ananti-joongang-gc"
   ],
-  "collected_at": "2026-12-05T05:20:00+09:00"
+  "collected_at": "2026-12-06T05:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -558,6 +586,9 @@
     },
     "notices": {
      "items": [
+      {
+       "title": "Winter closure notice"
+      },
       {
        "title": "Ananti Joongang December event"
       },
@@ -689,6 +720,9 @@
     },
     "notices": {
      "items": [
+      {
+       "title": "冬期休場のお知らせ"
+      },
       {
        "title": "アナンティ中央 12月イベント"
       },

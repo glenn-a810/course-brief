@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -20,7 +20,8 @@
   "daily_patch_2026_11_29": "2026-11-29 일일 패치 481곳 + 추가 보완 540곳 병합 — 동계 휴장·12월 요금·운영/시설/취소/렌탈 보완",
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0486",
@@ -109,11 +110,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 100000,
-  "weekend": 140000,
-  "weekday_text": "80,000~100,000원 (11월 2~15일, 18홀, 전동카트비 포함)",
-  "weekend_text": "130,000~140,000원 (11월 2~15일, 주말·공휴일, 카트비 포함)",
-  "basis": "1인·18홀, 11월 요금표 공지(11/2~15 구간, 11/16 이후는 추후 공지). 야간 9홀 3부 평일 45,000원. 그린피에 전동카트비(팀당 80,000원) 포함, 9홀 추가 시 별도.",
+  "weekday": 80000,
+  "weekend": 130000,
+  "weekday_text": "80,000원 (12월 1~13일, 주중 08:00 이전, 18홀·4인, 카트비 포함)",
+  "weekend_text": "130,000원 (12월 1~13일, 주말 1부, 18홀·4인, 카트비 포함)",
+  "basis": "• 12월 1~13일 공식 요금표 기준이에요(18홀·4인, 카트비 포함)\n• 주중은 08:00까지 80,000원, 08:01부터 마감까지 90,000원, 2부는 100,000원이에요\n• 주말·공휴일은 1부 130,000원, 2부 140,000원이에요\n• 12월 요금표에는 2인 플레이 시 3인 요금을 적용한다고 안내돼 있어요",
   "tax_included": null,
   "cart": {
    "value": 80000,
@@ -128,7 +129,7 @@
    "text": "150,000원/팀(18홀 완주 기준) — 구간별 1~3홀 50,000·4~9홀 80,000·10~12홀 120,000·13~18홀 150,000원. 노캐디 선택 시 없음(3부 일부 노캐디 운영)",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-06",
   "source_url": "https://papahun.com/agnesvillcc-greenfee/",
   "note": "예약은 주중 3주 전 해당 요일 10:00, 주말·공휴일 3주 전 화요일 10:00\n• 취소는 평일 3일 전·주말 4일 전 18:00까지\n• 3인 플레이 시 18홀 +20,000원·9홀 +10,000원",
   "sources": [
@@ -148,7 +149,7 @@
    "url": "https://www.anesville.co.kr/html/guide04.asp",
    "checked_at": "2026-11-26"
   },
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -305,6 +306,56 @@
   "cancel": {
    "value": "주중 3주 전·주말 공휴일 3주 전 화요일 예약",
    "evidence": []
+  },
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지",
+    "평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 3,
+     "weekday": "화",
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "주중은 해당 요일 3주 전 10:00, 주말·공휴일은 3주 전 화요일 10:00"
   }
  },
  "ops": {
@@ -320,8 +371,13 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "evidence": [],
-   "value": "18홀 2인 가능(3인 요금 적용), 3인 가능해요(카트비 20,000원 추가)\n• 9홀 2인 가능(3인 요금), 9홀 3인 카트비 10,000원 추가"
+   "evidence": [
+    "12월 요금표(2026-11-26) — 2인 플레이 시 3인 요금 적용"
+   ],
+   "value": "18홀 2인 가능(3인 요금 적용), 3인 가능해요(카트비 20,000원 추가)\n• 9홀 2인 가능(3인 요금), 9홀 3인 카트비 10,000원 추가",
+   "source_url": "https://www.anesville.co.kr/html/board/notice_view.asp?b_idx=74&GotoPage=1&strSearchWord=&strSearchString=",
+   "source_type": "official_site",
+   "checked_at": "2026-12-06"
   },
   "three_player": {
    "value": null,
@@ -488,8 +544,13 @@
  },
  "briefing": {
   "notices": {
-   "url": "browser:kr-golf-0486_notice-2026-11-26-102042.pdf",
+   "url": "https://www.anesville.co.kr/html/board/notice.asp",
    "items": [
+    {
+     "title": "2026년도 12월 01일~13일 요금표",
+     "date": "2026-11-26",
+     "url": "https://www.anesville.co.kr/html/board/notice_view.asp?b_idx=74&GotoPage=1&strSearchWord=&strSearchString="
+    },
     {
      "title": "2026년도 11월 16일~30일 요금표",
      "date": "2026-11-03",
@@ -533,11 +594,6 @@
     {
      "title": "2026년도 07월 20일 ~08월 09일 요금표",
      "date": "2026-07-06",
-     "url": "browser:kr-golf-0486_notice-2026-11-26-102042.pdf"
-    },
-    {
-     "title": "2026년도 07월 01일~19일 요금표",
-     "date": "2026-06-22",
      "url": "browser:kr-golf-0486_notice-2026-11-26-102042.pdf"
     }
    ],
@@ -616,9 +672,9 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:45:00+09:00",
+  "collected_at": "2026-12-06T05:45:00+09:00",
   "browser_verified_at": "2026-11-26",
-  "recent_notice_text": "11/16 이후 요금은 추후 공지 예정",
+  "recent_notice_text": "12월 1~13일 요금표를 공지했어요\n• 주중 1부는 80,000원부터, 주말 1부는 130,000원이고 카트비가 포함돼요\n• 2인 플레이 시 3인 요금이 적용돼요",
   "course_notes": "예약은 주중 3주 전 해당 요일 10:00, 주말·공휴일 3주 전 화요일 10:00. 취소 평일 3일 전·주말 4일 전 18:00까지. 3인 플레이 시 18홀 +20,000원·9홀 +10,000원.",
   "alert": {
    "type": "winter_unverified",
@@ -697,9 +753,9 @@
     "membership_type": "Public course"
    },
    "fee": {
-    "weekday_text": "80,000~100,000 won (November 2~15, 18 holes, electric cart fee included)",
-    "weekend_text": "130,000~140,000 won (November 2~15, weekends/holidays, cart fee included)",
-    "basis": "1 person, 18 holes, November fee schedule announced (11/2~15 section, notice after 11/16 will be announced later). 9 holes at night, part 3, weekdays 45,000 won. Green fee includes electric cart fee (KRW 80,000 per team), separate for additional 9 holes.",
+    "weekday_text": "KRW 80,000 (1–13 December, weekdays before 8 a.m., 18 holes, four players, cart fee included)",
+    "weekend_text": "KRW 130,000 (1–13 December, weekend part 1, 18 holes, four players, cart fee included)",
+    "basis": "• Based on the official 1–13 December rate table (18 holes, four players, cart fee included)\n• On weekdays it is KRW 80,000 until 8 a.m., KRW 90,000 from 8:01 until the last tee, and KRW 100,000 in part 2\n• Weekends and holidays: part 1 KRW 130,000 and part 2 KRW 140,000\n• The December rate table says a two-player round is charged as three players",
     "note": "Reservations are made at 10:00 on weekdays 3 weeks in advance and on Tuesdays 3 weeks in advance on weekends and public holidays.\n• Cancellation until 18:00 3 days before weekdays or 4 days before weekends.\n• When playing with 3 people, 18 holes +20,000 won, 9 holes +10,000 won",
     "cart": {
      "text": "KRW 80,000/team (18 holes) — Included in green fee (no separate charge)"
@@ -759,7 +815,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Rates after 11/16 will be announced later",
+    "recent_notice_text": "The 1–13 December rate table was posted\n• Weekday part 1 starts at KRW 80,000 and weekend part 1 is KRW 130,000, with the cart fee included\n• A two-player round is charged as three players",
     "course_notes": "Reservations are made at 10:00 on weekdays 3 weeks in advance on the relevant day, and on weekends and public holidays at 10:00 on Tuesdays 3 weeks in advance. Cancellation 3 days in advance on weekdays and 4 days in advance in weekends until 18:00. When playing with 3 people, 18 holes +20,000 won, 9 holes +10,000 won.",
     "unconfirmed": [
      "Official website address",
@@ -791,9 +847,9 @@
     "membership_type": "大衆制（パブリック）"
    },
    "fee": {
-    "weekday_text": "80,000～100,000ウォン（11月2～15日、18ホール、電動カート料金含む）",
-    "weekend_text": "130,000～140,000ウォン（11月2～15日、週末・祝日、カート料金含む）",
-    "basis": "1人・18ホール、11月料金表のお知らせ（11/2～15区間、11/16以降は今後お知らせ）。夜間9ホール3部平日45,000ウォン。グリーンフィーに電動カート料金（チーム当たり80,000ウォン）含む、9ホール追加時別途。",
+    "weekday_text": "80,000ウォン（12月1〜13日、平日8時以前、18ホール・4人、カート料金込）",
+    "weekend_text": "130,000ウォン（12月1〜13日、週末1部、18ホール・4人、カート料金込）",
+    "basis": "• 12月1〜13日の公式料金表に基づきます（18ホール・4人、カート料金込）\n• 平日は8時まで80,000ウォン、8時1分から最終組まで90,000ウォン、2部は100,000ウォンです\n• 週末・祝日は1部130,000ウォン、2部140,000ウォンです\n• 12月の料金表では、2人プレイは3人分の料金が適用されると案内しています",
     "note": "予約は平日の3週間前の該当曜日10:00、週末・祝日の3週間前の火曜日10:00\n・キャンセルは平日3日前・週末4日前18:00まで\n•3人プレイ時18ホール+20,000ウォン・9ホール+10,000ウォン",
     "cart": {
      "text": "80,000ウォン/チーム(18ホール) — グリーンフィーに含まれる(別途賦課なし)"
@@ -853,7 +909,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "11/16以降の料金は今後お知らせ予定",
+    "recent_notice_text": "12月1〜13日の料金表を掲載しました\n• 平日1部は80,000ウォンから、週末1部は130,000ウォンで、カート料金が含まれます\n• 2人プレイの場合は3人分の料金が適用されます",
     "course_notes": "予約は平日の3週間前の該当曜日10:00、週末・祝日の3週間前の火曜日10:00。キャンセル平日3日前・週末4日前18:00まで。 3人プレイ時18ホール+20,000ウォン・9ホール+10,000ウォン。",
     "unconfirmed": [
      "公式ホームページURL",

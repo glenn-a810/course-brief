@@ -70,7 +70,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -86,7 +86,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0437",
@@ -214,14 +215,14 @@
   ],
   "checked_at": "2026-12-01",
   "market": {
-   "weekday_min": 28000,
+   "weekday_min": 25000,
    "weekend_min": 35000,
    "part1": null,
    "part2": null,
    "source": "인원·카카오골프·티스캐너(티타임 관측)",
    "url": "https://inwon.kr/c/k475",
    "note": "공개 예약 채널에 올라온 이번 주 티타임 가운데 가장 싼 1인 그린피예요. 시간대·홀 수·인원 조건에 따라 달라져요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "holes": 9
  },
@@ -235,7 +236,38 @@
   "open_cycle": null,
   "notes": "2·3인 가능(추가금 발생), 당일 예약 가능해요\n• 티업 30분 전 도착·프런트 방명록 작성·선불 계산 후 입장\n• 운영 일출~19:30(야간 포함), 코스 내 흡연 제한",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "1일 전 3개월 정지+20%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 3,
+     "pct": 10.0,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "2~3일 전 취소 2개월 예약·내장정지+위약금 10%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "2~3일 전 취소 2개월 예약·내장정지+위약금 10%",
+    "1일 전 3개월 정지+20%"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -462,7 +494,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:45:00+09:00"
+  "collected_at": "2026-12-06T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",

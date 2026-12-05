@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0087",
@@ -447,7 +448,7 @@
    "url": "https://www.benestgolf.com/reve/pc/gp-club-info/green-fee.do",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": null,
   "sources": [
@@ -456,7 +457,7 @@
     "url": "https://www.benestgolf.com/reve/pc/gp-club-info/green-fee.do"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 170000,
@@ -465,7 +466,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B0%80%ED%8F%89%EB%B2%A0%EB%84%A4%EC%8A%A4%ED%8A%B8",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_browser": {
    "green_member": {
@@ -511,7 +512,115 @@
    "가평베네스트 | 주중 취소·변경 시한 07일 전 17:00 | 주말 07일 전 17:00 | 주중 위약 7일전~3일전 취소 ; 2개월 예약정지 2일전 취소 : 위약금부과 83,000원 1일전 취소 : 위약금부과 166,000원 당일취소/노쇼 : 위약금부과 249,000원 | 주말 위약 7일전~4일전 취소 ; 2개월 예약정지 3일전 취소 : 위약금부과 105,000원 2일전 취소 : 위약금부과 105,000원 1일전 취소 : 위약금부과 210,000원 당일취소/노쇼 : 위약금부과 315,000원",
    "사전 주중 예약: 2개월 전 같은 날 9:30부터 / 사전 주말 예약: 6주 전 수요일~4주 전 수요일까지 / 실시간 주중 예약: 4주 전 해당 요일 9:30부터 / 실시간 주말 예약: 4주 전 목요일 16:00부터 / 비회원 예약: 실시간 예약일 기준 +3일 후 9:30부터 가능 (https://m.blog.naver.com/kkal28/223916617592)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 7,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "평일: 7~3일 전 2개월 예약정지"
+    },
+    {
+     "day": "weekend",
+     "from_days": 7,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "주말: 7~4일 전 2개월 예약정지"
+    },
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "회원 예약 기준이에요 — 평일·주말 모두 7일 전 17:00까지 취소하면 위약이 없어요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "member",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "회원 예약 기준이에요 — 평일·주말 모두 7일 전 17:00까지 취소하면 위약이 없어요",
+    "평일: 7~3일 전 2개월 예약정지",
+    "주말: 7~4일 전 2개월 예약정지"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "month",
+     "before": 2,
+     "weekday": null,
+     "time": "09:30",
+     "member": null,
+     "text": "2개월 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 6,
+     "weekday": "수",
+     "time": null,
+     "member": null,
+     "text": "6주 전 수요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "수",
+     "time": null,
+     "member": null,
+     "text": "4주 전 수요일"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:30",
+     "member": null,
+     "text": "4주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "목",
+     "time": "16:00",
+     "member": null,
+     "text": "4주 전 목요일"
+    },
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 3,
+     "weekday": null,
+     "time": "09:30",
+     "member": "회원",
+     "text": "3일 후"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "• 사전 주중 예약: 2개월 전 같은 날 09:30\n• 사전 주말 예약: 6주 전 수요일~4주 전 수요일\n• 실시간 주중 예약: 4주 전 해당 요일 09:30\n• 실시간 주말 예약: 4주 전 목요일 16:00\n•…"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -666,8 +775,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -743,7 +852,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "2027년 연단체 모집 안내와 GOURMET+ 프로모션을 게시했어요",
   "course_notes": null,
   "alert": null,

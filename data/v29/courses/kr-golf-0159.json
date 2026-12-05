@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0159",
@@ -135,7 +136,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0138/"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -461,6 +462,61 @@
   ],
   "weather_evidence": [
    "캐디피 및 카트사용료 구 분 캐디피 카트사용료 18 홀 150,000원 100,000원 9 홀 75,000원 50,000원 악천후 정산안내 ※ 9홀 추가시 9홀 요금 적용 상황별요금 구분 1홀 티샷 1홀 종료 2~9홀 10~18홀 그린피 무료 홀별정산 카트비 무료 홀별정산 캐디피 40,000원 50,000원 75,000원 150,000원 ※ 상황별 요금은 강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 적용됩니다.",
+   "강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 홀별 정산 적용"
+  ],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 3,
+     "to_days": 3,
+     "pct": 30.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일 3일 전까지 취소하면 예약금을 전액 돌려받아요. 당일 취소나 무단 미내장은 팀 이용요금 30%를 내요."
+    }
+   ],
+   "basis": "team",
+   "scope": "non_member",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "평일 3일 전까지 취소하면 예약금을 전액 돌려받아요. 당일 취소나 무단 미내장은 팀 이용요금 30%를 내요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": null,
+     "member": "회원",
+     "text": "3주 전 월요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 3,
+     "weekday": "금",
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전 금요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "인터넷 회원은 주중 3주 전 월요일, 주말 3주 전 금요일 9시부터 선착순으로 예약해요."
+  },
+  "weather_summary": [
    "강설, 폭우, 기타 천재지변 등으로 경기를 마치지 못했을 경우에만 홀별 정산 적용"
   ]
  },
@@ -865,7 +921,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
+  "collected_at": "2026-12-06T05:15:00+09:00",
   "recent_notice_text": "동절기 휴장 일정을 공지했어요",
   "course_notes": null,
   "alert": {

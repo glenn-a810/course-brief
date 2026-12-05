@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -84,7 +84,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0326",
@@ -203,7 +204,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k260",
    "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "official_browser": {
    "green": {
@@ -253,7 +254,93 @@
     "checked_at": "2026-11-27",
     "source_type": "official_summary(greenfeeguide)"
    }
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 5,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 4,
+     "suspend_days": null,
+     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": null,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
+    },
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "정상 취소: 경기 예정일 5일 전 17:00까지 온라인으로 해요"
+   ],
+   "penalty_text": [
+    "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요",
+    "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요",
+    "위약 : 4일 전 1개월· 3일 전 2개월· 2일 전 3개월· 1일 전 4개월· 당일·미내장 5개월이에요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": "월",
+     "time": null,
+     "member": null,
+     "text": "2주 후 월"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "월",
+    "time": "10:00"
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "매주 월요일 오전 10시에 2주 후 월~일요일(일주일분)을 예약할 수 있어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -487,7 +574,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:45:00+09:00",
   "recent_notice_text": "12월 하반기 입장 요금 안내\n• 프리미엄 리무진카트 이벤트",
   "course_notes": "경북 안동시에 있는 대중제 18홀 골프장이에요. 최근접 IC는 남안동IC이고 거리는 약 16.9km예요.",
   "alert": null,

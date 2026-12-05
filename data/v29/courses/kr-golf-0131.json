@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0131",
@@ -217,7 +218,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1765&cfgid=notice&page=1",
   "note": "12월 1일~6일 주중 1부 100,000원·2부 120,000원, 주말 170,000원이고, 12월 7일~31일은 공휴일 포함 주중 100,000원·주말 140,000원이에요. 12월 7일부터 09:42~12:10 단부제로 운영해요. 정상 그린피는 주중 220,000원, 주말 280,000원이고 카트비 100,000원, 캐디피 150,000원은 따로 받아요.",
   "sources": [
@@ -238,7 +239,7 @@
     "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "official_green": {
    "value": 100000,
    "raw": "100,000원",
@@ -430,14 +431,14 @@
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 59000,
+   "weekend_min": 99000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
-   "url": null,
-   "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요. 골프존카운티 안성W와는 다른 구장이에요.",
-   "checked_at": "2026-12-05"
+   "url": "https://teepickgolf.com/course/%EC%95%88%EC%84%B1%EC%BB%A8%ED%8A%B8%EB%A6%AC%ED%81%B4%EB%9F%BD",
+   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -455,7 +456,50 @@
    "① 주중/주말 및 공휴일 정회원4일전까지, 비회원(사이버회원,배우자포함)7일전까지 취소 및 이동 또는 변경시 위약처리 없음",
    "예약 오픈 주기: 4주 전 월요일 오전 9시~16시 선착순 접수 (https://www.ansungcc.co.kr/Reservation/Guide.aspx)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "비회원 은 7일 전까지 취소·이동·변경하면 위약이 없어요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "비회원 은 7일 전까지 취소·이동·변경하면 위약이 없어요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "4주 전 월요일 오전 9시~16시에 선착순으로 접수해요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -715,8 +759,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -951,7 +995,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -1116,7 +1160,7 @@
     },
     "market": {
      "source": "Teepick Golf",
-     "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price. It is a different course from Golfzon County Anseong W."
+     "note": "This is the latest observed low price compiled across public booking channels."
     },
     "note": "From 1 to 6 December the weekday rate is KRW 100,000 for the first round and KRW 120,000 for the second, and weekends are KRW 170,000. From 7 to 31 December, public holidays included, it is KRW 100,000 on weekdays and KRW 140,000 at weekends, with a single-tee schedule from 09:42 to 12:10. The standard green fee is KRW 220,000 on weekdays and KRW 280,000 at weekends, and the cart fee (KRW 100,000) and caddie fee (KRW 150,000) are charged separately.",
     "weekday_text": "KRW 100,000–120,000",
@@ -1467,7 +1511,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ",
-     "note": "今回確認した公開予約チャネルにはティーがなく、相場を確認できませんでした。ゴルフゾンカウンティ安城Wとは別のゴルフ場です。"
+     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
     },
     "note": "12月1日〜6日の平日は1部100,000ウォン・2部120,000ウォン、週末は170,000ウォンです。12月7日〜31日は祝日を含め平日100,000ウォン、週末140,000ウォンで、09:42〜12:10の単部制で運営します。通常のグリーンフィーは平日220,000ウォン、週末280,000ウォンで、カート代100,000ウォン、キャディフィ150,000ウォンは別です。",
     "weekday_text": "100,000〜120,000ウォン",

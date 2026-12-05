@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0504",
@@ -418,7 +419,26 @@
    "태인 컨트리클럽 ID/PW찾기 회원가입 로그인 날씨 2026년 11월 26일 목요일 10℃ 구름 많음 클럽소개이용안내실시간예약코스소개시설안내9홀코스소개커뮤니티마이페이지 클럽소개 CEO인사말 오시는 길 이용안내 요금안내 예약안내 위약규정 18홀코스 예약 9홀코스 예약 확인 및 취소 단체팀신청 코스안내 Lake Mountain 클럽하우스 내부시설 포토갤러리 9홀코스소개 요금및안내 오시는 길 공지사항 명예의 전당 조인공간 나의스코어 정보변경 회원탈퇴 9홀코스소개 요금및안내 오시는 길 ABOUT 9HOLE 9홀 소개 1996년 2월에 오픈",
    "기존 cancel_policy 값이 인접 안내 항목과 뒤섞여 있어(오류) 그린피가이드 원문 인용으로 정정 — 평일 3일 전 · 주말 4일 전까지 (출처: https://greenfeeguide.co.kr/course/gc-0422/, 2026-11 확인)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지 위약 없이 취소",
+    "평일 3일 전·주말 4일 전까지 위약 없이 취소"
+   ],
+   "penalty_text": []
+  }
  },
  "ops": {
   "nocaddie": {
@@ -710,7 +730,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:45:00+09:00",
+  "collected_at": "2026-12-06T05:45:00+09:00",
   "recent_notice_text": "12월 이벤트 요금 안내가 올라와 있어요.\n• 12월 이벤트 요금 안내\n• 11월 이벤트 요금 안내\n• 예약자 내장 시 월별 이벤트 요금이 적용되고, 미내장 시 정상요금이 적용돼요",
   "course_notes": null,
   "alert": null,

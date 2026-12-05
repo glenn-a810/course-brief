@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0041",
@@ -135,9 +136,9 @@
  "fee": {
   "weekday": 188000,
   "weekend": 247000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday_text": "188,000원(18홀)",
+  "weekend_text": "247,000원(18홀)",
+  "basis": "공식 요금표(18홀·9홀 2회 기준)",
   "tax_included": null,
   "cart": null,
   "caddie": {
@@ -146,17 +147,22 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0472/",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
-  "note": "12월 한 달은 오시아노 코스가 휴장이라 같은 단지의 파인·비치 18홀로 운영해요.",
+  "note": "오시아노는 9홀 코스라서 그린피는 9홀을 두 번 도는 18홀 1인 기준이에요. 주중 188,000원, 주말·공휴일 247,000원이고 카트비는 팀당 150,000원을 따로 받아요. 12월 한 달은 오시아노 코스가 휴장이라 같은 단지의 파인·비치 18홀로 운영해요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0472/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "그린피가이드(공식 요금표 확인)",
+    "url": "https://greenfeeguide.co.kr/course/gc-0472/",
+    "checked_at": "2026-12-06"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -165,7 +171,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%B4%EB%82%A8%20%ED%8C%8C%EC%9D%B8%EB%B9%84%EC%B9%98cc",
    "note": "오시아노는 9홀 코스이고 12월은 휴장이라 18홀 관측최저가를 따로 확인하지 못했어요. 예전 값은 같은 단지 파인비치 18홀 주중 시세였어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -179,7 +185,48 @@
   "evidence": [
    "기존 cancel_policy 값이 인접 안내 항목과 뒤섞여 있어(오류) 그린피가이드 원문 인용으로 정정 — 평일 3일 전 · 주말 4일 전까지 (이용약관 기준 — 예약 안내에 더 이른 기한이 따로 있을 수 있으니 함께 확인하세요) (출처: https://greenfeeguide.co.kr/course/gc-0472/, 2026-11 확인)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지",
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 21,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "21일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "실시간예약은 해당일로부터 21일 전에 인터넷으로 자동 오픈해요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -366,8 +413,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -425,7 +472,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요",
   "course_notes": null,
   "alert": {
@@ -515,12 +562,14 @@
     "holes_note": "Registered (ministry) 9 holes, collected 18 holes — a difference in labelling between the register and the collection sources (Teepick, surveys). The registered 9 holes are treated as authoritative and master.holes is used for counts. Whether a complex site is combined is undecided."
    },
    "fee": {
-    "basis": "Official price list",
+    "basis": "Official price list (18 holes, nine holes played twice)",
     "market": {
      "source": "Teepick Golf",
      "note": "Osiano is a nine-hole course and is closed in December, so an 18-hole observed low price could not be confirmed. The previous value was the weekday price for the 18-hole Pine Beach course at the same complex."
     },
-    "note": "The Osiano course is closed for all of December, so only the 18-hole Pine–Beach course at the same complex operates."
+    "note": "Osiano is a nine-hole course, so the green fee is for 18 holes played as two loops of nine: KRW 188,000 on weekdays and KRW 247,000 at weekends and on public holidays. The cart fee is KRW 150,000 per team, charged separately. In December the Osiano course is closed and only the 18-hole Pine–Beach course at the same complex operates.",
+    "weekday_text": "KRW 188,000 (18 holes)",
+    "weekend_text": "KRW 247,000 (18 holes)"
    },
    "cancel": {
     "open_cycle": "Live booking opens automatically online 21 days before the date",
@@ -637,12 +686,14 @@
     "holes_note": "登録（文化体育観光部）9ホール・収集18ホール — 登録基準と収集先（ティーピック・調査）の表記の違いです。登録9ホールを正本とし、集計にはmaster.holesを使用。複合団地の合算可否は未確定。"
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式料金表（18ホール・9ホール2回基準）",
     "market": {
      "source": "ティーピックゴルフ",
      "note": "オシアノは9ホールコースで12月は休場のため、18ホールの観測最低価格は確認できませんでした。以前の値は同じ団地のパインビーチ18ホールの平日料金でした。"
     },
-    "note": "12月はオシアノコースが休場のため、同じ団地のパイン・ビーチ18ホールで営業します。"
+    "note": "オシアノは9ホールコースのため、グリーンフィーは9ホールを2回回る18ホール1名基準です。平日188,000ウォン、週末・祝日247,000ウォンで、カート代は1組150,000ウォンを別途で受けます。12月はオシアノコースが休場のため、同じ団地のパイン・ビーチ18ホールで営業します。",
+    "weekday_text": "188,000ウォン（18ホール）",
+    "weekend_text": "247,000ウォン（18ホール）"
    },
    "cancel": {
     "open_cycle": "リアルタイム予約は該当日の21日前にインターネットで自動オープン",

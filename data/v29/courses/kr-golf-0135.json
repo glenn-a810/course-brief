@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0135",
@@ -120,7 +121,7 @@
    "text": "100,000원/팀"
   },
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.pinecreek.co.kr/html_creek/board/notice_view.asp?b_idx=92",
   "note": "12월은 기간마다 요금이 달라요. 주중은 12월 1~4일 1부 180,000원·2부 190,000원, 12월 7~11일 190,000원, 12월 14~31일 170,000원이에요. 주말·공휴일은 12월 5~13일 1부 230,000원·2부 210,000원, 12월 19~31일 220,000원이에요. 카트비는 팀당 100,000원이고, 12월 7일은 하루 휴장해요.",
   "sources": [
@@ -130,7 +131,7 @@
     "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 210000,
@@ -138,8 +139,8 @@
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%9D%B8%ED%81%AC%EB%A6%AC%ED%81%ACcc",
-   "note": "주말 최저가로 잡히는 140,000원은 12월 공식 그린피(220,000~230,000원)보다 크게 낮은 특가 티여서 주말 값은 이전 값을 그대로 뒀어요.",
-   "checked_at": "2026-12-05"
+   "note": "주말 최저가로 잡히는 값은 12월 공식 그린피(210,000원)보다 크게 낮은 특가 티여서 주말 값은 이전 값을 그대로 뒀어요.",
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -154,7 +155,28 @@
   "evidence": [
    "파인크리크 | 주중 취소·변경 시한 03일 전 17:00 | 주말 04일 전 17:00 | 주중 위약 팀별 이용요금의 30% | 주말 위약 팀별 이용요금의 30%"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": "weekend",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "주말 4일 전 17:00까지 취소하면 위약이 없어요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "주말 4일 전 17:00까지 취소하면 위약이 없어요"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -289,8 +311,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -381,7 +403,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 이용요금 안내가 게시됐어요. 주중 1부 180,000원·2부 190,000원이고 12월 14일부터는 단부제 170,000원이에요",
   "course_notes": null,
   "alert": {
@@ -486,7 +508,7 @@
    "fee": {
     "market": {
      "source": "Teepick booking · Teepick Golf",
-     "note": "The KRW 140,000 weekend low is a special tee far below the official December green fee (KRW 220,000–230,000), so the previous weekend value was kept."
+     "note": "The weekend low shown is a special tee far below the official December green fee (KRW 210,000), so the previous weekend value was kept."
     },
     "weekday_text": "Dec 1–4 1st round 180,000 / 2nd 190,000; Dec 7–11 190,000; Dec 14–31 170,000",
     "weekend_text": "Dec 5–13 1st round 230,000 / 2nd 210,000; Dec 19–31 220,000",
@@ -613,7 +635,7 @@
    "fee": {
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
-     "note": "週末の最低価格として表示される140,000ウォンは12月の公式グリーンフィー（220,000〜230,000ウォン）を大きく下回る特価チケットのため、週末の値は以前の値をそのまま残しました。"
+     "note": "週末の最低価格として表示される値は12月の公式グリーンフィー（210,000ウォン）を大きく下回る特価チケットのため、週末の値は以前の値をそのまま残しました。"
     },
     "weekday_text": "12/1〜4 1部180,000ウォン・2部190,000ウォン、12/7〜11 190,000ウォン、12/14〜31 170,000ウォン",
     "weekend_text": "12/5〜13 1部230,000ウォン・2部210,000ウォン、12/19〜31 220,000ウォン",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0042",
@@ -565,12 +566,12 @@
   "weekday": 260000,
   "weekend": 300000,
   "weekday_text": "260,000원",
-  "weekend_text": "토·공휴일 300,000원 · 일요일 260,000~300,000원",
+  "weekend_text": "토·공휴일 300,000원 · 일요일 오전 9시 30분까지 300,000원, 그 뒤 260,000원",
   "basis": "공식 12월 그린피 안내(12/1~12/31 적용)",
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662",
   "note": "12월 1일~31일 파인-비치·비치-파인 18홀 그린피예요. 월~목은 260,000원, 금요일은 오전 9시 30분까지 260,000원·그 뒤는 300,000원이에요. 토요일과 공휴일은 300,000원이고, 일요일은 오전 9시 30분까지 300,000원·그 뒤는 260,000원이에요. 카트비와 캐디피는 따로 받고, 12월에는 오시아노 코스가 휴장이에요.",
   "sources": [
@@ -586,7 +587,7 @@
     "checked_at": "2026-12-05"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 260000,
    "weekend_min": 300000,
@@ -595,7 +596,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%9D%B8%EB%B9%84%EC%B9%98",
    "note": "공식 12월 그린피와 같아요. 공개 예약 채널에 올라온 더 낮은 값은 양도·조인 상품이라 관측최저가에서 뺐어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -611,7 +612,61 @@
    "공식 이용안내 기준 예약 오픈은 해당일로부터 21일 전 인터넷 오픈입니다. (https://parkgolfinfo.co.kr/가기-전에-꼭-확인하세요-파인비치cc-골프강습-및-예약/)",
    "6일전~1일전 취소 : 1개월 예약 / 내장 불가 or 팀당 20만원(위약금) 당일취소 및 NO SHOW : 3개월 예약 / 내장 불가 or 팀당 20만원(위약금)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7,
+     "time": "18:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "18:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "이후 6일~1일 전: 1개월 예약·내장 불가 또는 팀당 20만원"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 주중·주말 7일 전 18:00까지"
+   ],
+   "penalty_text": [
+    "이후 6일~1일 전: 1개월 예약·내장 불가 또는 팀당 20만원"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 21,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "21일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "21일 전에 인터넷으로 열어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -773,8 +828,8 @@
   "nearby_delivery": {
    "region": "호남",
    "sido": "전남광주통합특별시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -862,7 +917,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요\n• 2027 파인비치 LPGA Experience Package 2월분을 판매하고 있어요(2월 1일~28일 이용)",
   "course_notes": null,
   "alert": null,
@@ -966,7 +1021,7 @@
      "note": "The same as the official December green fee. Lower prices seen on public booking channels were transfer or join-up listings, so they are excluded from the observed low price."
     },
     "weekday_text": "KRW 260,000",
-    "weekend_text": "Sat and public holidays KRW 300,000 · Sundays KRW 260,000–300,000"
+    "weekend_text": "Sat and public holidays KRW 300,000 · Sundays KRW 300,000 until 09:30, KRW 260,000 after"
    },
    "cancel": {
     "open_cycle": "Opens online 21 days ahead",
@@ -1114,7 +1169,7 @@
      "note": "公式の12月グリーンフィーと同じです。公開予約チャネルで見られたより安い価格は譲渡・ジョイン商品のため、観測最低価格から除外しました。"
     },
     "weekday_text": "260,000ウォン",
-    "weekend_text": "土・祝日300,000ウォン・日曜260,000〜300,000ウォン"
+    "weekend_text": "土・祝日300,000ウォン・日曜は午前9時30分まで300,000ウォン、それ以降260,000ウォン"
    },
    "cancel": {
     "open_cycle": "21日前にインターネットでオープン",

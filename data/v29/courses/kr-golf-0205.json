@@ -274,7 +274,29 @@
   "open_cycle": "해당일 3주 전 10시에 예약을 오픈해요. 전화 예약은 10시부터 18시까지 받아요.",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "phone",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "해당일 3주 전 10시에 예약을 오픈해요. 전화 예약은 10시부터 18시까지 받아요."
+  }
  },
  "ops": {
   "nocaddie": {

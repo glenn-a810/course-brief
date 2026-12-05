@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0069",
@@ -137,7 +138,7 @@
    "source": "그린피가이드(골프장 공식 요금표 인용)",
    "url": "https://greenfeeguide.co.kr/course/gc-0171/"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "http://songdogolf.co.kr/bbs/board.php?bo_table=notice&wr_id=321",
   "note": "8홀과 16홀 중에 골라서 예약해요. 12월 1일부터 31일까지 동계할인 요금이 적용되고, 8홀은 주중 30,000원·주말 40,000원, 16홀은 주중 60,000원·주말 80,000원이에요. 25일은 공휴일 요금이에요. 카트비 8,000원과 캐디피 13,000원은 8홀 1인 기준으로 따로 붙고, 2·3인 플레이는 전화로만 예약받으며 2인은 1인당 10,000원, 3인은 1인당 5,000원이 더 붙어요.",
   "sources": [
@@ -152,7 +153,7 @@
     "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "official_green_evidence": [],
   "official_rental": null,
   "market": {
@@ -163,7 +164,7 @@
    "source": "티픽골프장",
    "url": null,
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요. 골프존카운티 송도와는 다른 구장이에요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   },
   "holes": 8
  },
@@ -180,7 +181,26 @@
    "요금안내 | 송도골프클럽 Home Login Join Sitemap 클럽소개 인사말 갤러리 오시는길 코스안내 코스소개 코스공략법 코스에티켓 KGA규정 로칼룰 시설안내 부대시설 클럽하우스 레스토랑 티하우스 이용안내 이용안내 요금안내 공지사항 이벤트 홀인원 예약 및 취소 예약하기 예약확인 및 취소 예약취소내역 날씨정보 골프연습장 이용안내 요금안내 강사 프로필 편안함과 넉넉함, 품격과 여유를 즐길 수 있는 송도골프클럽입니다.",
    "연습장 요금안내 | 송도골프클럽 Home Login Join Sitemap 클럽소개 인사말 갤러리 오시는길 코스안내 코스소개 코스공략법 코스에티켓 KGA규정 로칼룰 시설안내 부대시설 클럽하우스 레스토랑 티하우스 이용안내 이용안내 요금안내 공지사항 이벤트 홀인원 예약 및 취소 예약하기 예약확인 및 취소 예약취소내역 날씨정보 골프연습장 이용안내 요금안내 강사 프로필 편안함과 넉넉함, 품격과 여유를 즐길 수 있는 송도골프클럽입니다."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지",
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  }
  },
  "ops": {
   "nocaddie": {
@@ -467,8 +487,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -618,7 +638,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2026년 12월 그린피 공지가 올라왔어요. 12월 한 달은 동계할인 요금으로 8홀 주중 30,000원, 16홀 주중 60,000원이에요\n• 2026~2027 동계 라운드 쿠폰을 11월 20일부터 판매해요",
   "course_notes": null,
   "alert": null,

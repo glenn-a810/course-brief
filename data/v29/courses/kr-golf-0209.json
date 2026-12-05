@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0209",
@@ -407,7 +408,7 @@
    "url": "http://www.lassagc.com/reservation/fee",
    "note": "18홀 기준"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": null,
   "note": "주중·주말 모두 18홀 실시간 예약 그린피를 적용해요. 그린피에 시설이용료 1만 원이 포함돼 있어요.",
   "sources": [],
@@ -468,6 +469,25 @@
   "weather_evidence": [
    "악천후에 의한 취소(눈,비,낙뢰 등) 위약기간 내 악천후 예보에 의한 취소 및 예약변경은 패널티가 적용됩니다.",
    "악천후, 천재지변 등으로 인해 경기를 정상적으로 마치지 못하는 경우 기상악화 홀별정산 요금이 적용됩니다."
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    }
+   },
+   "penalty": [],
+   "basis": "team",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전까지 취소하면 예약금을 전액 돌려받아요."
+   ],
+   "penalty_text": []
+  },
+  "weather_summary": [
+   "악천후에 의한 취소(눈,비,낙뢰 등) 위약기간 내 악천후 예보에 의한 취소 및 예약변경은 패널티가 적용돼요.",
+   "악천후, 천재지변 등으로 인해 경기를 정상적으로 마치지 못하는 경우 기상악화 홀별정산 요금이 적용돼요."
   ]
  },
  "ops": {
@@ -784,7 +804,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
+  "collected_at": "2026-12-06T05:15:00+09:00",
   "recent_notice_text": "3부(16~20시)는 노캐디로 운영해요 — 4인 필수이고 그린피+카트비를 선결제하며 리모컨으로 직접 운전해요\n• 홈페이지 회원가입이 필수예요(미가입 시 1인당 1만원 추가)\n• 당일 예약은 티오프 2시간 전까지 받아요",
   "course_notes": null,
   "alert": null,

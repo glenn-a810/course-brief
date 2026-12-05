@@ -177,7 +177,59 @@
   "evidence": [
    "취소는 예약일을 제외한 4일 전 15:00까지가 기본이며 세부 위약 규정을 확인해야 합니다."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "예약일을 빼고 4일 전 15시까지 취소할 수 있어요. 그 뒤에는 위약 규정이 적용돼요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "예약일을 빼고 4일 전 15시까지 취소할 수 있어요. 그 뒤에는 위약 규정이 적용돼요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "수",
+     "time": "09:00",
+     "member": "회원",
+     "text": "2주 전 수요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "화",
+     "time": null,
+     "member": "회원",
+     "text": "2주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 주중은 한 달 전 같은 날짜 오전 9시에 회원·사이버회원이 인터넷 실시간으로 예약해요\n• 주말 사이버회원은 토요일 기준 2주 전 수요일 오전 9시에 오픈해요\n• 주말 회원은 2주 전 화요일 9~15시에 인터넷으…"
+  }
  },
  "ops": {
   "nocaddie": {

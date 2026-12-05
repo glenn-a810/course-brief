@@ -52,7 +52,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -68,7 +68,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0053",
@@ -193,7 +194,7 @@
    "text": "• 150,000원/팀(1·2·3부 동일)\n• 9홀 80,000원, 외국어캐디 200,000원, 5인 200,000원",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.stonegatecc.co.kr/Guide/Fees.aspx",
   "note": "• 공식 요금표는 월별 할인 그린피(회원 기준)로만 게시돼 있어요\n• 정상그린피 210,000/250,000원은 공식 페이지에 게시되어 있지 않아요\n• 실제 결제가는 월별 공지·예약 화면 기준이에요\n• 2026년 12월 회원 그린피는 주중 130,000~180,000원 · 주말 160,000~200,000원이에요",
   "sources": [
@@ -203,16 +204,16 @@
     "checked_at": "2026-11-26"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "market": {
    "weekday_min": 191000,
-   "weekend_min": 171000,
+   "weekend_min": 201000,
    "part1": null,
    "part2": null,
    "source": "티픽 예약·티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%8A%A4%ED%86%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8cc",
    "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-06"
   }
  },
  "cancel": {
@@ -220,7 +221,48 @@
   "open_cycle": "2주 전 월요일 9시에 열어요(월~일요일분). 인터넷·모바일로 예약하고, 예약실은 09:00~18:00이에요",
   "notes": "• 정기 휴장일은 없어요\n• 레이디스데이(월)·시니어데이를 운영해요\n• KPGA/KLPGA 프로 요금은 별도인데 확인하지 못했어요\n• 3부 라이트 긴급 복구 시 예약취소·휴장될 수 있다고 안내하고 있어요",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요 . 위약규정안내는 별도로 게시돼 있어요",
+    "평일 3일 전·주말 4일 전까지 위약 없이 취소할 수 있어요 . 위약규정안내는 별도로 게시돼 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "2주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "2주 전 월요일 9시에 열어요(월~일요일분). 인터넷·모바일로 예약하고, 예약실은 09:00~18:00이에요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -404,8 +446,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-12-05",
-   "checked_at": "2026-12-05",
+   "verified_at": "2026-12-06",
+   "checked_at": "2026-12-06",
    "providers": [
     {
      "id": "theb",
@@ -491,7 +533,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-05T05:40:00+09:00"
+  "collected_at": "2026-12-06T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -81,7 +81,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0343",
@@ -206,7 +207,7 @@
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k264",
-   "note": "이번 조회 기간에 주말 티타임이 없어 주말 최저가는 비웠어요. 주중은 12월 7일 4인·18홀 티타임 1건이 확인돼 150,000원을 담았어요.",
+   "note": "이번 조회 기간에 주말 티타임이 없어 주말 최저가는 비웠어요. 주중 최저가는 마지막으로 확인한 150,000원을 그대로 두었어요.",
    "checked_at": "2026-12-05"
   },
   "official_browser": {
@@ -249,6 +250,25 @@
   "browser_official": {
    "cancel": "기상 임의취소: 경기 전 정상요금 50% 환불, 1~9홀 (이용요금-시설이용료-제세공과금)×25% 환불, 10~18홀 환불 없음. 캐디피 경기 전 미징수·1~9홀 70,000·10~18홀 140,000",
    "refund_unit": "팀 단위로만 취소·환불 가능, 팀원 일부 취소 불가"
+  },
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소: 평일 3일 전·주말 4일 전까지",
+    "취소: 평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
   }
  },
  "ops": {
@@ -523,7 +543,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:40:00+09:00",
+  "collected_at": "2026-12-06T05:45:00+09:00",
   "recent_notice_text": "남코스 그늘집 화장실 환경개선 공사를 해요\n• 남코스 스타트하우스 운영을 중단해요\n• 캐디피가 인상됐어요\n• 2027년 1부 신규 단체팀을 모집해요",
   "course_notes": "경북 칠곡군에 있는 회원제 36홀 골프장이에요. 최근접 IC는 왜관IC이고 거리는 약 3.1km예요.",
   "alert": null,
@@ -586,7 +606,7 @@
     "note": "Cart and caddie fees total KRW 220,000 per team in the fee table",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included."
+     "note": "No weekend tee times were listed in this period, so the weekend low is left empty. The weekday low keeps the last confirmed KRW 150,000."
     }
    },
    "cancel": {
@@ -704,7 +724,7 @@
     "note": "料金表上の組あたりカート代・キャディフィー合計220,000ウォン",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。"
+     "note": "今回の照会期間に週末のティータイムがないため、週末の最安値は空けています。平日の最安値は最後に確認した150,000ウォンのままです。"
     }
    },
    "cancel": {

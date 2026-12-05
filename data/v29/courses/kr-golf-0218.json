@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-06T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
  },
  "master": {
   "course_id": "kr-golf-0218",
@@ -140,7 +141,7 @@
    "source": "공식 요금표"
   },
   "caddie": null,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source_url": "https://www.adoniscc.co.kr/public/notice/11819",
   "note": "9홀 1인 요금이고 18홀은 전·후반 요금을 따로 더해요. 12/1~12/11 주중 45,000~60,000원, 12/14부터는 40,000~55,000원이에요.",
   "sources": [
@@ -233,7 +234,59 @@
   "weather_evidence": [
    "카트요금 - 아도니스 컨트리클럽 회원제 퍼블릭 호텔 퍼블릭 전화 031) 530-9140 로그인 회원가입 SITEMAP ADONIS RESORT FAMILY SITE  아도니스 호텔 A-ONE CC 드비치 GC 아도니스 퍼블릭 퍼블릭 소개 찾아오시는 길 코스소개 코스공략도 스코어카드 퍼블릭 예약 퍼블릭 예약 카트요금 예약안내 예약확인/취소 무인내장 안내 1:1문의 이용요금/이벤트 이용요금/이벤트 조인게시판 분실물안내 기상정보 실시간 영상(기상정보) 마이페이지 카트요금 진행상 1인 1카트가 의무 사용입니다.",
    "예약안내 - 아도니스 컨트리클럽 회원제 퍼블릭 호텔 퍼블릭 전화 031) 530-9140 로그인 회원가입 SITEMAP ADONIS RESORT FAMILY SITE  아도니스 호텔 A-ONE CC 드비치 GC 아도니스 퍼블릭 퍼블릭 소개 찾아오시는 길 코스소개 코스공략도 스코어카드 퍼블릭 예약 퍼블릭 예약 카트요금 예약안내 예약확인/취소 무인내장 안내 1:1문의 이용요금/이벤트 이용요금/이벤트 조인게시판 분실물안내 기상정보 실시간 영상(기상정보) 마이페이지 예약안내 예약방법 취소 및 위약처리 규정 퍼블릭 준수사항 퇴장규정 환불규"
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3,
+     "time": "24:00"
+    },
+    "weekend": {
+     "days_before": 3,
+     "time": "24:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소는 3일 전까지 할 수 있어요.",
+    "인원 변경은 1일 전까지 가능해요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "00:00",
+     "member": null,
+     "text": "3주 전"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": "00:00",
+     "member": null,
+     "text": "2주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "라운드일 3주 전 같은 요일 0시부터 예약할 수 있어요. 2인·9홀 예약은 2주 전 같은 요일 0시부터예요."
+  }
  },
  "ops": {
   "nocaddie": {
@@ -372,14 +425,14 @@
   },
   "closed_days": {
    "evidence": [
-    "겨울 휴장: 혹한기 동계휴장(일정은 홈페이지 공지)"
+    "2026년 12월 24일 ~ 2027년 01월 12일 동계 휴장 안내(공식 공지)"
    ],
    "third_party": null,
-   "value": "혹한기 동계휴장이 있어요. 일정은 홈페이지 공지로 안내해요.",
-   "source_url": "https://www.adoniscc.co.kr/standard-terms",
-   "confidence": "medium",
-   "checked_at": "2026-11-23",
-   "source_type": "greenfee_guide",
+   "value": "혹한기 동계휴장이 있어요. 2026.12.24~2027.01.12 쉬고 2027.01.13부터 운영해요.",
+   "source_url": "https://www.adoniscc.co.kr/public/notice/11825",
+   "confidence": "high",
+   "checked_at": "2026-12-06",
+   "source_type": "official_site",
    "reference": "https://greenfeeguide.co.kr/guides/winter-golf-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
   },
@@ -476,6 +529,11 @@
      "url": "https://www.adoniscc.co.kr/public/notice/11826"
     },
     {
+     "title": "26년 12월 24일 ~ 27년 01월 12일 동계 휴장 안내",
+     "date": "2026-11-30",
+     "url": "https://www.adoniscc.co.kr/public/notice/11825"
+    },
+    {
      "title": "26년 12월 이벤트 안내",
      "date": "2026-11-28",
      "url": "https://www.adoniscc.co.kr/public/notice"
@@ -546,8 +604,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
-  "recent_notice_text": "12월 스팟 이벤트(1+1·9홀 특가)와 2027년 연단체 모집을 안내해요",
+  "collected_at": "2026-12-06T05:15:00+09:00",
+  "recent_notice_text": "12월 스팟 이벤트와 동계 휴장 공지를 함께 올렸어요\n• 2027년 연단체 모집도 접수해요",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
@@ -653,11 +711,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December spot events (1+1 and 9-hole deals) and 2027 annual group recruitment are posted",
+    "recent_notice_text": "December spot events and the winter closure notice are posted together\n• 2027 annual group recruitment is also open",
     "notices": {
      "items": [
       {
        "title": "December 2026 spot event notice"
+      },
+      {
+       "title": "Winter closure notice, 24 December 2026 – 12 January 2027"
       },
       {
        "title": "December 2026 event notice"
@@ -738,7 +799,7 @@
      "value": "You can stay at Adonis Hotel."
     },
     "closed_days": {
-     "value": "There is a winter closure in the coldest period; the dates are announced on the website."
+     "value": "There is a winter closure in the coldest period: closed 2026.12.24–2027.01.12, reopening 2027.01.13."
     },
     "locker_sauna": {
      "value": "Locker rooms available"
@@ -797,11 +858,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のスポットイベント（1+1・9ホール特価）と2027年の年間団体募集を案内しています",
+    "recent_notice_text": "12月スポットイベントと冬期休場のお知らせを掲載しました\n• 2027年 年間団体募集も受け付けています",
     "notices": {
      "items": [
       {
        "title": "26年12月 スポットイベント案内"
+      },
+      {
+       "title": "26年12月24日〜27年1月12日 冬期休場案内"
       },
       {
        "title": "26年12月 イベント案内"
@@ -882,7 +946,7 @@
      "value": "アドニスホテルに宿泊できます。"
     },
     "closed_days": {
-     "value": "厳寒期の冬季クローズがあります。日程はホームページのお知らせで案内します。"
+     "value": "厳寒期に冬期休場があります。2026.12.24〜2027.01.12は休場し、2027.01.13から営業します。"
     },
     "locker_sauna": {
      "value": "ロッカールームを運営しています"
