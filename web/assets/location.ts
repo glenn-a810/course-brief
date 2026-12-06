@@ -88,7 +88,8 @@ function copyBtn(text: string, label: string, smallLabel = ""): string {
   return `<button type="button" class="copy-inline" data-copy="${esc(text)}" data-copy-label="${esc(label)}">${icon("copy")}${esc(text0)}</button>`;
 }
 
-const UNKNOWN = `<span class="loc-unknown">${t("common.unknown")}</span>`;
+// 언어를 바꿔도 다시 번역되도록 상수 대신 함수로 둡니다(2026-12-07).
+const unknownHtml = () => `<span class="loc-unknown">${t("common.unknown")}</span>`;
 
 export function locationSection(m: LocationModel): string {
   const links = mapLinks(m);
@@ -144,7 +145,7 @@ export function locationSection(m: LocationModel): string {
 
   const icValue = m.ic
     ? `${esc(m.ic.name)}${m.ic.km != null ? ` <b>${esc(String(m.ic.km))}km</b>` : ""}`
-    : UNKNOWN;
+    : unknownHtml();
 
   const rows: string[] = [
     `<div class="mini-fact"><span>${esc(t("loc.ic"))}</span><b>${icValue}</b></div>`,
@@ -154,13 +155,13 @@ export function locationSection(m: LocationModel): string {
     const lng = m.lng as number;
     rows.push(`<div class="mini-fact"><span>${esc(t("loc.coord"))}</span><b>${esc(lat.toFixed(4))}, ${esc(lng.toFixed(4))} ${copyBtn(coordText(lat, lng), t("loc.coord"))}</b></div>`);
   } else {
-    rows.push(`<div class="mini-fact"><span>${esc(t("loc.coord"))}</span><b>${UNKNOWN}</b></div>`);
+    rows.push(`<div class="mini-fact"><span>${esc(t("loc.coord"))}</span><b>${unknownHtml()}</b></div>`);
   }
   rows.push(
-    `<div class="mini-fact"><span>${esc(t("loc.parking"))}</span><b>${m.parking ? esc(m.parking) : UNKNOWN}</b></div>`,
+    `<div class="mini-fact"><span>${esc(t("loc.parking"))}</span><b>${m.parking ? esc(m.parking) : unknownHtml()}</b></div>`,
   );
   rows.push(
-    `<div class="mini-fact"><span>${esc(t("loc.transit"))}</span><b>${m.transit ? esc(m.transit) : UNKNOWN}</b></div>`,
+    `<div class="mini-fact"><span>${esc(t("loc.transit"))}</span><b>${m.transit ? esc(m.transit) : unknownHtml()}</b></div>`,
   );
 
   const missing = [!m.parking, !m.transit].filter(Boolean).length;

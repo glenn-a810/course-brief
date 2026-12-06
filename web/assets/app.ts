@@ -1738,11 +1738,15 @@ function periodText(period: AlertPeriod | string | null | undefined): string {
   if (!period) return "";
   if (typeof period === "string") return period;
   const { from, to, reopen } = period;
-  if (from && to) return `${from} ~ ${to}`;
-  if (from && reopen) return t("period.reopen", { from, date: reopen });
-  if (from) return `${from} ~`;
-  if (to) return `~ ${to}`;
-  if (reopen) return t("period.reopenOnly", { date: reopen });
+  // 화면에는 ISO(`YYYY-MM-DD`)를 그대로 찍지 않는다 — 요금·공지 날짜와 같은 `YYYY.MM.DD`로 맞춘다(2026-12-07).
+  const f = fmtDate(from);
+  const tt = fmtDate(to);
+  const r = fmtDate(reopen);
+  if (f && tt) return f === tt ? f : `${f} ~ ${tt}`;
+  if (f && r) return t("period.reopen", { from: f, date: r });
+  if (f) return `${f} ~`;
+  if (tt) return `~ ${tt}`;
+  if (r) return t("period.reopenOnly", { date: r });
   return "";
 }
 
