@@ -92,6 +92,13 @@ MANUAL: dict[str, dict[tuple[str, str], object]] = {
         ("fee.cart.raw", "ko"): "24,000원 / 인(18홀)",
         ("fee.cart.text", "ko"): "18홀 4인 1팀 기준(1인 24,000원)",
         ("fee.cart.label", "ko"): "카트비(18홀)",
+        ("fee.note", "en"): "• 25 December uses holiday rates\n• Front and back nine may cost differently when you book 18 holes\n• A KRW 10,000 voucher is offered for 10 or more rounds, until 31 January 2027",
+        ("fee.note", "jp"): "• 12月25日は祝日料金です\n• 18ホールを予約すると前半・後半で料金が異なる場合があります\n• 10回以上ラウンドすると1万ウォンの割引券を進呈するイベントを2027年1月31日まで行っています",
+    },
+    # 더크로스비 — 오늘 새로 적은 12월 요금 메모의 EN/JP 번역
+    "kr-golf-0191": {
+        ("fee.note", "en"): "December green fees (VAT included).\n• From 1 to 20 December, two rounds a day: KRW 117,000–187,000 on weekdays and 207,000–257,000 at weekends\n• From 21 to 31 December, a single round: KRW 97,000–127,000 on weekdays and 137,000–187,000 at weekends\n• Those not signed up on the website pay KRW 10,000 more, and 25 December uses weekend rates",
+        ("fee.note", "jp"): "12月のグリーンフィーです（VAT込み）。\n• 12月1〜20日は2部制で平日11万7千〜18万7千ウォン、週末20万7千〜25万7千ウォンです\n• 12月21〜31日は単部制で平日9万7千〜12万7千ウォン、週末13万7千〜18万7千ウォンです\n• ホームページ未登録の場合はグリーンフィーが1万ウォン高くなり、12月25日は週末料金が適用されます",
     },
 }
 
