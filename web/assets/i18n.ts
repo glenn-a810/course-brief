@@ -856,6 +856,11 @@ const DICT: Record<string, Tuple> = {
     "Lowest prices actually observed on booking channels — they can differ from published rates.",
     "予約チャネルで観測された実取引の最安値です。公表された正規料金と異なる場合があります。",
   ],
+  "fee.marketNineHoleNote": [
+    "9홀 코스라서 홀 수·시간대에 따라 기준이 달라요. 공식 요금표와 단순 비교하지 않았어요.",
+    "This is a nine-hole course, so prices can cover different hole counts and times. We don't compare it directly with the official rate card.",
+    "9ホールのコースのため、料金の基準ホール数が異なる場合があります。公式料金表との単純比較はしていません。",
+  ],
   "fee.marketChannel": ["부킹 채널", "Booking channel", "予約チャネル"],
   "fee.marketSourceLabel": ["출처 {source}", "Source: {source}", "出典 {source}"],
   "fee.marketChecked": ["확인 {date}", "checked {date}", "確認 {date}"],

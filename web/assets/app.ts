@@ -1938,6 +1938,9 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
 
   const member = fee.member;
   const market = fee.market;
+  // 9홀 코스는 공식 요금표와 예약 채널 관측가의 홀 기준이 다를 수 있어(9홀 단품·18홀 2회)
+  // 금액 차이를 단정하지 않는다 — 두 값을 보여 주고 기준이 다를 수 있다는 한 줄만 붙인다(2026-12-07).
+  const nineHoleCourse = c.holes === 9;
 
   /**
    * 관측 최저가(fee.market) — 공식 요금표와 **나란히** 비교할 수 있는 카드.
@@ -1980,7 +1983,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
           <b class="market-v">${esc(t("fee.marketNoObserved"))}</b>
         </div>`;
       }
-      const diff = official.value != null && official.source === "official" ? official.value - value : null;
+      const diff = !nineHoleCourse && official.value != null && official.source === "official" ? official.value - value : null;
       const delta = diff == null ? ""
         : diff > 0 ? t("fee.marketLower", { diff: won(diff) })
           : diff < 0 ? t("fee.marketHigher", { diff: won(-diff) })
@@ -2001,6 +2004,7 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
         ${cell(t("common.weekendHoliday"), we, fees.weekend)}
       </div>
       <p class="market-desc">${esc(t("fee.marketDesc"))}</p>
+      ${nineHoleCourse ? `<p class="market-desc">${esc(t("fee.marketNineHoleNote"))}</p>` : ""}
       ${meta ? `<p class="market-meta">${esc(meta)}</p>` : ""}
       ${url}
     </div>`;
