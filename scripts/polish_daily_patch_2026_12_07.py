@@ -85,6 +85,14 @@ MANUAL: dict[str, dict[tuple[str, str], object]] = {
         ("briefing.recent_notice_text", "en"): "A weekday all-in-one round package runs from 7 to 11 December",
         ("briefing.recent_notice_text", "jp"): "12月7〜11日の平日オールインワンラウンドパッケージを掲載しました",
     },
+    # 우리G.C — 카트비가 9홀 그린피 범위(35,000~50,000/인)로 들어가 있었다. 공식 이용요금표
+    # (18홀 24,000원/인, 9홀 12,000원/인)로 바로잡고, 계산기가 쓰는 팀 합계(4인 96,000원)로 넣는다.
+    "kr-golf-0310": {
+        ("fee.cart.value", "ko"): 96000,
+        ("fee.cart.raw", "ko"): "24,000원 / 인(18홀)",
+        ("fee.cart.text", "ko"): "18홀 4인 1팀 기준(1인 24,000원)",
+        ("fee.cart.label", "ko"): "카트비(18홀)",
+    },
 }
 
 
