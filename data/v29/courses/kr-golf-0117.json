@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -21,7 +21,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0117",
@@ -241,7 +242,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0145/",
    "none": false
   },
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source_url": null,
   "note": null,
   "sources": [
@@ -251,7 +252,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -732,8 +733,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "경기도",
-   "verified_at": "2026-12-06",
-   "checked_at": "2026-12-06",
+   "verified_at": "2026-12-07",
+   "checked_at": "2026-12-07",
    "providers": [
     {
      "id": "theb",
@@ -793,6 +794,11 @@
   "notices": {
    "url": "https://www.teecloud.co.kr/new/club/notice.asp?NEW_TYPE=0",
    "items": [
+    {
+     "title": "동계 휴장 안내",
+     "date": "2026-12-05",
+     "url": "https://www.teecloud.co.kr/new/club/notice_view.asp?idx=422546"
+    },
     {
      "title": "월요일 휴장 안내",
      "date": "2026-11-09",
@@ -877,6 +883,11 @@
    "tags": {
     "휴장": [
      {
+      "title": "동계 휴장 안내",
+      "date": "2026-12-05",
+      "url": "https://www.teecloud.co.kr/new/club/notice_view.asp?idx=422546"
+     },
+     {
       "title": "월요일 휴장 안내",
       "date": "2026-11-09",
       "url": "https://www.teecloud.co.kr/new/club/notice.asp?NEW_TYPE=0"
@@ -917,10 +928,24 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:30:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-07T06:10:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 월요일 휴장 안내가 올라와 있어요\n• 2026 여성 골퍼가 뽑은 최고의 골프장 TOP10에 선정됐다는 소식이 있어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장이 12월 18일~2027년 2월 25일이고, 2월 26일 다시 열어요",
+   "detail": "12월 18일(금)부터 2027년 2월 25일(목)까지 동계휴장이에요. 2027년 2월 26일(금)에 다시 열고, 주중 첫 라운드는 2월 26일, 주말은 2월 27일·28일이에요. 주중 예약은 1월 27일, 주말 예약 신청은 1월 27일~2월 3일 사이에 받아요. 기상 상황에 따라 개장일이 바뀔 수 있어요.",
+   "period": {
+    "from": "2026-12-18",
+    "to": "2027-02-25",
+    "reopen": "2027-02-26"
+   },
+   "checked_at": "2026-12-07",
+   "source_url": "https://www.teecloud.co.kr/new/club/notice_view.asp?idx=422546",
+   "source_file": "공식 공지사항(동계 휴장 안내)"
+  },
   "unconfirmed": [
    "야간(3부) 운영 여부 미확인",
    "수집 한계(2026-11-27): 공식 홈페이지가 스크립트·프레임 기반으로 렌더링되어 HTTP 수집으로 요금·규정 본문 확보 불가"
@@ -966,7 +991,7 @@
   "fee": 1.0,
   "ops": 0.5,
   "facility": 0.3,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -1166,6 +1191,10 @@
     "notices": {
      "items": [
       {
+       "title": "Winter closure guidance",
+       "date": "2026-12-05"
+      },
+      {
        "title": "Monday closure guidance",
        "date": "2026-11-09"
       },
@@ -1234,7 +1263,12 @@
     "unconfirmed": [
      "Night (third-round) operation not confirmed",
      "Collection limit (2026-11-27): the official website renders via scripts and frames, so the fee and rule text could not be retrieved over HTTP"
-    ]
+    ],
+    "alert": {
+     "summary": "The club closes for winter from 18 December to 25 February 2027 and reopens on 26 February",
+     "detail": "The winter closure runs from Friday 18 December to Thursday 25 February 2027. The club reopens on Friday 26 February 2027; the first weekday round is on 26 February and the weekend rounds on 27 and 28 February. Weekday bookings open on 27 January and weekend booking requests are taken from 27 January to 3 February. The opening date may change with the weather."
+    },
+    "recent_notice_text": "Recent notices include:\n• Monday closure guidance was posted\n• The course was named among the 2026 top 10 courses chosen by female golfers"
    }
   },
   "jp": {
@@ -1433,6 +1467,10 @@
     "notices": {
      "items": [
       {
+       "title": "冬季休場のご案内",
+       "date": "2026-12-05"
+      },
+      {
        "title": "月曜休場案内",
        "date": "2026-11-09"
       },
@@ -1501,7 +1539,12 @@
     "unconfirmed": [
      "ナイター（3部）運営の有無未確認",
      "収集限界（2026-11-27）：公式サイトがスクリプト・フレームベースでレンダリングされるため、HTTP収集で料金・規定本文を取得できません"
-    ]
+    ],
+    "alert": {
+     "summary": "冬季休場は12月18日〜2027年2月25日で、2月26日に再開します",
+     "detail": "12月18日（金）から2027年2月25日（木）まで冬季休場です。2027年2月26日（金）に再開し、平日の最初のラウンドは2月26日、週末は2月27日・28日です。平日予約は1月27日、週末予約の申し込みは1月27日〜2月3日に受け付けます。天候により開場日が変わる場合があります。"
+    },
+    "recent_notice_text": "最近のお知らせは次のとおりです。\n• 月曜休場のご案内が掲載されました\n• 2026年 女性ゴルファーが選ぶ最高のゴルフ場TOP10に選ばれたというお知らせがあります"
    }
   }
  }

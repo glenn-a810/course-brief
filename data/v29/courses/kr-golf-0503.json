@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0503",
@@ -255,14 +256,14 @@
   ],
   "checked_at": "2026-12-02",
   "market": {
-   "weekday_min": 119000,
-   "weekend_min": 140000,
-   "part1": "7만 ~ 19만",
-   "part2": "5.9만 ~ 47.5만",
-   "source": "티픽골프장·공개 예약 채널(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EB%82%B4%EC%9E%A5%EC%82%B0",
-   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요.",
-   "checked_at": "2026-12-05"
+   "weekday_min": 71000,
+   "weekend_min": 120000,
+   "part1": null,
+   "part2": null,
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k401",
+   "note": "공개 예약처에 올라온 앞으로 한 달 치 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 새벽·야간 시간대가 섞여 있어요.",
+   "checked_at": "2026-12-07"
   },
   "official_green_evidence": [
    "•모든 위약금은 해당일자/월별 ‘팀당 정상요금(4인그린피+카트비)’을 기준으로 산정되며, 이벤트 및 임시 할인 혜택은 적용되지 않습니다."
@@ -863,7 +864,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:45:00+09:00",
+  "collected_at": "2026-12-07T05:45:00+09:00",
   "recent_notice_text": "12월 이용 요금 공지 게시\n• 2027년 연단체 회원 모집(일반·패키지)",
   "course_notes": null,
   "alert": null,
@@ -944,8 +945,8 @@
    "fee": {
     "basis": "Official rate sheet",
     "market": {
-     "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "It is not a list price but the lowest actual price posted on public booking channels."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels over the next month. Early-morning and night slots are included."
     }
    },
    "cancel": {
@@ -1067,8 +1068,8 @@
    "fee": {
     "basis": "公式料金表",
     "market": {
-     "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "定価ではなく、公開予約チャネルに掲載された実際の最低価格です。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている今後1か月の4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。早朝・夜間の時間帯も含みます。"
     }
    },
    "cancel": {

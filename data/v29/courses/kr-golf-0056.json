@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -39,7 +39,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0056",
@@ -149,7 +150,7 @@
    "none": false,
    "text": "공식 요금표에 없어요(공개 정보 사이트 기준 140,000원)"
   },
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source_url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4924&cfgid=notice",
   "note": "12월 평일 그린피는 첫 티업~06:59 150,000원, 07:00~07:59 160,000원, 08:00~막틴 170,000원, 2부 190,000원이고 주말·공휴일은 1부·2부 모두 230,000원이에요. 카트비는 따로 받아요.",
   "sources": [
@@ -164,7 +165,7 @@
     "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "market": {
    "weekday_min": 115000,
    "weekend_min": 127000,
@@ -430,8 +431,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-12-06",
-   "checked_at": "2026-12-06",
+   "verified_at": "2026-12-07",
+   "checked_at": "2026-12-07",
    "providers": [
     {
      "id": "theb",
@@ -473,6 +474,11 @@
    "url": "https://haeundaecc.co.kr/Board/BoardList.aspx?cfgid=notice",
    "items": [
     {
+     "title": "2027년 연간단체 등록 신청안내",
+     "date": "2026-12-05",
+     "url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4927&cfgid=notice"
+    },
+    {
      "title": "매주 월요일 샷건 운영 안내",
      "date": "2026-11-25",
      "url": "https://haeundaecc.co.kr/"
@@ -493,9 +499,17 @@
      "url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4923&cfgid=notice"
     }
    ],
-   "tags": {}
+   "tags": {
+    "모집": [
+     {
+      "title": "2027년 연간단체 등록 신청안내",
+      "date": "2026-12-05",
+      "url": "https://haeundaecc.co.kr/Board/BoardView.aspx?post=4927&cfgid=notice"
+     }
+    ]
+   }
   },
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피와 12월 골프장 운영 안내를 공지했어요\n• 12월 5일(토)과 12일(토)은 행사로 2부 예약이 어려워요\n• 매주 월요일은 샷건 방식으로 운영해요",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피와 12월 골프장 운영 안내를 공지했어요\n• 12월 5일(토)과 12일(토)은 행사로 2부 예약이 어려워요\n• 매주 월요일은 샷건 방식으로 운영하고, 2027년 연간단체 등록 신청도 받고 있어요",
   "course_notes": "2005년 9월에 개장했어요. 세 코스 모두 자연 암반과 지형을 살렸고, 로얄은 원지형 페어웨이·벙커, 실크·골드는 호수와 벙커를 배치했어요",
   "review": {
    "score_5": 3.9,
@@ -542,7 +556,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-06T05:30:00+09:00"
+  "collected_at": "2026-12-07T06:10:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -696,10 +710,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• December green fees and December course operation were announced\n• Second-round bookings are difficult on Saturday 5 and Saturday 12 December because of events\n• The course runs a shotgun start every Monday",
+    "recent_notice_text": "Recent notices include:\n• December green fees and December course operation were announced\n• Second-round bookings are difficult on Saturday 5 and Saturday 12 December because of events\n• The course runs a shotgun start every Monday and is taking 2027 annual group registrations",
     "course_notes": "Opened in September 2005. All three courses use the natural rock and terrain: Royal has original fairways and bunkers, while Silk and Gold place lakes and bunkers.",
     "notices": {
      "items": [
+      {
+       "title": "2027 annual group registration guidance",
+       "date": "2026-12-05"
+      },
       {
        "title": "Shotgun start every Monday",
        "date": "2026-11-25"
@@ -868,10 +886,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせです。\n• 12月のグリーンフィーと12月のゴルフ場運営案内が掲載されました\n• 12月5日（土）と12日（土）はイベントのため2部の予約が難しいです\n• 毎週月曜日はショットガン方式で運営しています",
+    "recent_notice_text": "最近のお知らせです。\n• 12月のグリーンフィーと12月のゴルフ場運営案内が掲載されました\n• 12月5日（土）と12日（土）はイベントのため2部の予約が難しいです\n• 毎週月曜日はショットガン方式で運営し、2027年の年間団体登録も受け付けています",
     "course_notes": "2005年9月に開場しました。3コースとも自然の岩盤と地形を活かし、ロイヤルは原地形のフェアウェイ・バンカー、シルク・ゴールドは湖とバンカーを配置しています",
     "notices": {
      "items": [
+      {
+       "title": "2027年 年間団体登録申請のご案内",
+       "date": "2026-12-05"
+      },
       {
        "title": "毎週月曜日はショットガン方式で運営",
        "date": "2026-11-25"

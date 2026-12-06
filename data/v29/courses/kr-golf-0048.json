@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0048",
@@ -134,8 +135,8 @@
   "weekday": 40000,
   "weekend": 60000,
   "weekday_text": "40,000원~55,000원 (18홀 1인, 시간대별)",
-  "weekend_text": "토·공휴일 60,000원~75,000원, 일요일 45,000원~50,000원",
-  "basis": "공식 홈페이지 12월 요금안내(12.01~12.31)",
+  "weekend_text": "토·일·공휴일 60,000원~75,000원",
+  "basis": "공식 12월 요금안내(12월 1일~31일)",
   "tax_included": null,
   "cart": {
    "value": 80000,
@@ -146,9 +147,9 @@
    "none": true,
    "text": "없음(전면 노캐디)"
   },
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source_url": "https://www.haeracc.co.kr/use-guide/rates",
-  "note": "12월 1일부터 6일까지는 3부까지 운영하고 7일부터는 2부만 운영해요. 주중은 시간대에 따라 40,000~55,000원, 토요일·공휴일은 60,000~75,000원, 일요일은 45,000~50,000원이고 25일은 공휴일 요금이 적용돼요. 카트비는 18홀 팀당 80,000원으로 인원수와 상관없이 같고, 2인 플레이는 1인당 10,000원이 더 붙어요.",
+  "note": "12월 1일부터 6일까지는 3부까지 운영하고 7일부터는 2부만 운영해요. 주중은 시간대에 따라 40,000~55,000원, 토·일·공휴일은 60,000~75,000원이고 25일은 공휴일 요금이 적용돼요. 카트비는 18홀 팀당 80,000원으로 인원수와 상관없이 같고, 2인 플레이는 1인당 10,000원이 더 붙어요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
@@ -161,7 +162,7 @@
     "checked_at": "2026-12-01"
    }
   ],
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -365,8 +366,8 @@
   "nearby_delivery": {
    "region": "영남",
    "sido": "부산광역시",
-   "verified_at": "2026-12-06",
-   "checked_at": "2026-12-06",
+   "verified_at": "2026-12-07",
+   "checked_at": "2026-12-07",
    "providers": [
     {
      "id": "theb",
@@ -531,7 +532,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-06T05:30:00+09:00"
+  "collected_at": "2026-12-07T06:10:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -581,8 +582,8 @@
    },
    "fee": {
     "weekday_text": "KRW 40,000–55,000 (18 holes per person, by time slot)",
-    "weekend_text": "Saturdays and holidays KRW 60,000–75,000; Sundays KRW 45,000–50,000",
-    "basis": "Official December rate notice (12.01–12.31)",
+    "weekend_text": "Saturdays, Sundays and holidays KRW 60,000–75,000",
+    "basis": "Official December rate notice (1–31 December)",
     "cart": {
      "text": "KRW 80,000 per team (any group size, 18 holes)"
     },
@@ -593,7 +594,7 @@
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
     },
-    "note": "A third round runs from December 1 to 6; from December 7 only two rounds operate. Weekdays are KRW 40,000–55,000 by time slot, Saturdays and holidays 60,000–75,000 and Sundays 45,000–50,000; December 25 is charged at holiday rates. The cart fee is 80,000 per 18-hole team regardless of group size, and two-player rounds add 10,000 per player."
+    "note": "A third round runs from 1 to 6 December; from 7 December only two rounds operate. Weekdays are KRW 40,000–55,000 by time slot and Saturdays, Sundays and holidays KRW 60,000–75,000; 25 December is charged at the public holiday rate. The cart fee is KRW 80,000 per team for 18 holes regardless of group size, and two-player play adds KRW 10,000 per player."
    },
    "cancel": {
     "open_cycle": "Register online to book; online booking opens at 09:00 two weeks ahead. Phone bookings on 051-973-7400.",
@@ -775,8 +776,8 @@
    },
    "fee": {
     "weekday_text": "40,000〜55,000ウォン（18ホール1名、時間帯別）",
-    "weekend_text": "土曜・祝日60,000〜75,000ウォン、日曜45,000〜50,000ウォン",
-    "basis": "公式サイト12月料金案内（12.01〜12.31）",
+    "weekend_text": "土・日・祝日60,000〜75,000ウォン",
+    "basis": "公式12月料金案内（12月1日〜31日）",
     "cart": {
      "text": "1チーム80,000ウォン（人数に関わらず、18ホール基準）"
     },
@@ -787,7 +788,7 @@
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
     },
-    "note": "12月1日から6日までは3部まで、7日からは2部のみの運営です。平日は時間帯により40,000〜55,000ウォン、土曜・祝日は60,000〜75,000ウォン、日曜は45,000〜50,000ウォンで、25日は祝日料金が適用されます。カート代は18ホール1チーム80,000ウォンで人数に関わらず同額、2名プレーは1名につき10,000ウォン追加です。"
+    "note": "12月1日から6日までは3部まで、7日からは2部のみの運営です。平日は時間帯により40,000〜55,000ウォン、土・日・祝日は60,000〜75,000ウォンで、25日は祝日料金が適用されます。カート代は18ホール1チーム80,000ウォンで人数に関わらず同額、2名プレーは1名につき10,000ウォン追加です。"
    },
    "cancel": {
     "open_cycle": "インターネット会員登録後に予約でき、インターネット予約は2週前の午前9時から。電話予約は051-973-7400へ",

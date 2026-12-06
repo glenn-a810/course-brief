@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0162",
@@ -501,7 +502,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source_url": "https://www.jayurocc.com/Board/View?cfgid=notice&post=1841",
   "note": "12월 1주차 18홀 1인 요금이고 주차별로 달라져요. 3주차는 단부제로 주중 100,000원, 토 110,000원, 일 90,000원이에요.",
   "sources": [
@@ -870,6 +871,11 @@
    "url": "https://www.jayurocc.com/Board/Menu",
    "items": [
     {
+     "title": "26년 10~12월 장기보관 분실물 폐기안내",
+     "date": "2026-12-02",
+     "url": "https://www.jayurocc.com/Board/View?cfgid=notice&page=1&post=1846"
+    },
+    {
      "title": "27년 동계휴장 안내",
      "date": "2026-12-01",
      "url": "https://www.jayurocc.com/Board/View?cfgid=notice&post=1844"
@@ -955,8 +961,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:15:00+09:00",
-  "recent_notice_text": "12월 골프패키지와 단체 카트비 면제 이벤트, 12월 이용요금을 안내해요",
+  "collected_at": "2026-12-07T05:20:00+09:00",
+  "recent_notice_text": "12월 이용요금과 단체 카트비 면제 이벤트, 장기보관 분실물 폐기 안내를 올렸어요",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
@@ -1110,6 +1116,9 @@
     "notices": {
      "items": [
       {
+       "title": "Disposal of long-stored lost items, October–December 2026"
+      },
+      {
        "title": "2027 winter closure notice"
       },
       {
@@ -1129,7 +1138,7 @@
       }
      ]
     },
-    "recent_notice_text": "December golf packages, a group cart-fee waiver event and December rates are posted.",
+    "recent_notice_text": "December fees, the group cart-fee waiver event and a notice on disposing of long-stored lost items are posted",
     "alert": {
      "summary": "Winter closure confirmed (1 Jan – 10 Feb 2027).",
      "detail": "The club closes for the winter and reopens on Thursday 11 February 2027. February bookings all open at 10:00 on Wednesday 20 January."
@@ -1322,6 +1331,9 @@
     "notices": {
      "items": [
       {
+       "title": "26年10〜12月 長期保管の落とし物廃棄案内"
+      },
+      {
        "title": "2027年 冬季休業の案内"
       },
       {
@@ -1341,7 +1353,7 @@
       }
      ]
     },
-    "recent_notice_text": "12月のゴルフパッケージ、団体カート費免除イベント、12月料金をご案内します。",
+    "recent_notice_text": "12月の利用料金、団体カート費免除イベント、長期保管の落とし物廃棄案内を掲載しました",
     "alert": {
      "summary": "冬季休業が確定しました（2027年1月1日～2月10日）。",
      "detail": "冬季の間は休業し、2027年2月11日（木）に再開します。2月分の予約は1月20日（水）午前10時に一斉にオープンします。"

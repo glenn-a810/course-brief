@@ -34,7 +34,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -50,7 +50,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0462",
@@ -400,7 +401,8 @@
    "checked_at": "2026-11-26",
    "source_url": "https://www.phoenixhnr.co.kr/",
    "source_file": "휘닉스 CC 공지 기준(같은 리조트)",
-   "raw": "휘닉스 컨트리클럽과 함께 겨울 휴장(12/7~) 운영. 2026-27 상세 일정 미확인"
+   "raw": "휘닉스 컨트리클럽과 함께 겨울 휴장(12/7~) 운영. 2026-27 상세 일정 미확인",
+   "currently_closed": true
   },
   "unconfirmed": [
    "야간 라이트",
@@ -575,7 +577,11 @@
      "Left-handed clubs",
      "Golf shoe rental",
      "Taxes"
-    ]
+    ],
+    "alert": {
+     "summary": "Winter closure from December 7 — reopening date not announced",
+     "detail": "This public course is in the same Phoenix Pyeongchang resort and follows the country club's notice (the 2026 season ended December 6), so it is closed for the winter from December 7. Its reopening date has not been announced."
+    }
    }
   },
   "jp": {
@@ -697,7 +703,11 @@
      "左利き用クラブ",
      "ゴルフシューズレンタル",
      "税・公課"
-    ]
+    ],
+    "alert": {
+     "summary": "12月7日から冬季クローズ — 再開日は未案内",
+     "detail": "フェニックス平昌リゾート内の大衆コースで、カントリークラブの案内（2026シーズンは12月6日に終了）に合わせて12月7日から冬季クローズに入ります。大衆コースの再開日はまだ案内されていません。"
+    }
    }
   }
  }

@@ -155,7 +155,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -172,7 +172,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0467",
@@ -297,7 +298,7 @@
   },
   "as_of": "2026-12-01",
   "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=673",
-  "note": "12월 1일~6일은 단부제(09:50~12:30)로 월~금 170,000원, 토·일 230,000원이에요. 카트비는 일반 100,000원이고 리무진은 운영하지 않아요. 12월 7일부터 동계휴장에 들어가고 2027년 개장일은 따로 알려 준다고 해요.",
+  "note": "12월 1일~13일은 단부제(09:50~12:30)로 월~금 170,000원, 토·일 230,000원이에요. 카트비는 일반 100,000원이고 리무진은 운영하지 않아요. 12월 14일부터 동계휴장에 들어가고 2027년 개장일은 따로 알려 준다고 해요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -305,7 +306,7 @@
     "checked_at": "2026-11-26(11월 그린피 공지)"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-07",
   "market": {
    "weekday_min": 110500,
    "weekend_min": 149500,
@@ -612,17 +613,17 @@
   "alert": {
    "type": "winter_closure",
    "level": "closure",
-   "summary": "12월 7일부터 동계휴장, 개장일은 추후 공지",
-   "detail": "웨스트 코스는 12월 6일까지 운영하고 12월 7일부터 동계휴장에 들어가요. 2027년 개장일은 추후 공지예요.",
+   "summary": "12월 14일부터 동계휴장, 개장일은 추후 공지",
+   "detail": "웨스트 코스는 12월 13일까지 운영하고 12월 14일부터 동계휴장에 들어가요. 2027년 개장일은 추후 공지예요.",
    "period": {
-    "from": "2026-12-07",
+    "from": "2026-12-14",
     "to": null,
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "source_url": "https://www.sonofelicecc.com/m.newnotice.noticeView.dp/dmparse.dm?idx=673",
-   "raw": "비발디파크 WEST / 기간 11/30(월)~12/06(일) / 동계휴장 26년 12월 07일(월)~ / 27년 개장일 추후 공지",
+   "raw": "비발디파크 WEST / 기간 11/30(월)~12/13(일) / 동계휴장 26년 12월 14일(월)~ / 27년 개장일 추후 공지",
    "currently_closed": false
   },
   "unconfirmed": [
@@ -660,7 +661,7 @@
    "https://greenfeeguide.co.kr/course/gc-0225/",
    "https://1n2d-golf.co.kr/sonofelice/course/"
   ],
-  "collected_at": "2026-12-06T05:45:00+09:00"
+  "collected_at": "2026-12-07T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -726,7 +727,7 @@
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among this week's tee times listed on public booking channels. It varies by time slot, hole count and number of players."
     },
-    "note": "From December 1 to 6 the course runs one round a day (09:50–12:30) at KRW 170,000 on weekdays and 230,000 on Saturdays and Sundays. The cart fee is 100,000 for a standard cart; no limousine cart is offered. The course closes for the winter from December 7 and the 2027 opening date will be announced separately."
+    "note": "From December 1 to 13 the course runs one round a day (09:50–12:30) at KRW 170,000 on weekdays and 230,000 on Saturdays and Sundays. The cart fee is 100,000 for a standard cart; no limousine cart is offered. The course closes for the winter from December 14 and the 2027 opening date will be announced separately."
    },
    "cancel": {
     "cancel_policy": "3 days before weekdays and 4 days before weekends (based on terms of use)",
@@ -827,8 +828,8 @@
      "Booking notes"
     ],
     "alert": {
-     "summary": "Winter closure from December 7; opening date to be announced",
-     "detail": "The West course runs until December 6 and closes for the winter from December 7. The 2027 opening date will be announced later."
+     "summary": "Winter closure from December 14; opening date to be announced",
+     "detail": "The West course runs until December 13 and closes for the winter from December 14. The 2027 opening date will be announced later."
     }
    }
   },
@@ -875,7 +876,7 @@
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約チャネルに掲載された今週のティータイムのうち、最も安い1人グリーンフィーです。時間帯・ホール数・人数によって変わります。"
     },
-    "note": "12月1日〜6日は単部制（09:50〜12:30）で平日170,000ウォン、土日230,000ウォンです。カート代は一般100,000ウォンで、リムジンは運営していません。12月7日から冬季クローズに入り、2027年の開場日は別途案内するとのことです。"
+    "note": "12月1日〜13日は単部制（09:50〜12:30）で平日170,000ウォン、土日230,000ウォンです。カート代は一般100,000ウォンで、リムジンは運営していません。12月14日から冬季クローズに入り、2027年の開場日は別途案内するとのことです。"
    },
    "cancel": {
     "cancel_policy": "平日3日前・週末4日前まで（利用規約基準）",
@@ -976,8 +977,8 @@
      "予約備考"
     ],
     "alert": {
-     "summary": "12月7日から冬季クローズ、開場日は追って案内",
-     "detail": "ウェストコースは12月6日まで運営し、12月7日から冬季クローズに入ります。2027年の開場日は追って案内します。"
+     "summary": "12月14日から冬季クローズ、開場日は追って案内",
+     "detail": "ウエストコースは12月13日まで運営し、12月14日から冬季クローズに入ります。2027年の開場日は追って案内します。"
     }
    }
   }

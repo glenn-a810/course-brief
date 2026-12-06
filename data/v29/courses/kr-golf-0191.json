@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0191",
@@ -437,11 +438,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 197000,
-  "weekend": 258000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 97000,
+  "weekend": 137000,
+  "weekday_text": "12월 1~20일 117,000원 ~ 187,000원 / 12월 21~31일 97,000원 ~ 127,000원",
+  "weekend_text": "12월 1~20일 207,000원 ~ 257,000원 / 12월 21~31일 137,000원 ~ 187,000원",
+  "basis": "공식 공지 12월 그린피",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -455,9 +456,9 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0091/"
   },
-  "as_of": "2026-12-06",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-07",
+  "source_url": "http://www.thecrosbygc.co.kr/Board/View.aspx?cfgid=notice&page=1&post=445",
+  "note": "12월 그린피예요(부가세 포함).\n• 12월 1~20일은 2부제로 주중 11만7천~18만7천 원, 주말 20만7천~25만7천 원이에요\n• 12월 21~31일은 단부제로 주중 9만7천~12만7천 원, 주말 13만7천~18만7천 원이에요\n• 홈페이지에 가입하지 않으면 그린피 1만 원을 더 내고, 12월 25일은 주말 요금을 받아요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -494,18 +495,20 @@
     {
      "section": "정확한 그린피를 확인하시길 바라요.",
      "label": "간대별, 예약 시점, 기간, 성수기&비수기에 따라 / 최적의 요금으로 운영되오니 실시간 예약 페이지에서 / 정확한 그린피를 확인하시길 바라요.",
-     "value": "주중 : 197,000원(평균)",
+     "value": "주중 : 97,000원~187,000원",
      "amounts": [
-      197000
+      97000,
+      187000
      ],
-     "url": "http://www.thecrosbygc.co.kr/Guide/Greenfee.aspx"
+     "url": "http://www.thecrosbygc.co.kr/Board/View.aspx?cfgid=notice&page=1&post=445"
     },
     {
      "section": "정확한 그린피를 확인하시길 바라요.",
      "label": "",
-     "value": "주말 및 공휴일 : 258,000원(평균)",
+     "value": "주말 및 공휴일 : 137,000원~257,000원",
      "amounts": [
-      258000
+      137000,
+      257000
      ],
      "url": "http://www.thecrosbygc.co.kr/Guide/Greenfee.aspx"
     }
@@ -867,6 +870,16 @@
    "url": "http://www.thecrosbygc.co.kr/Board/List.aspx?cfgid=data",
    "items": [
     {
+     "title": "26년 12월 그린피 안내",
+     "date": "2026-12-06",
+     "url": "http://www.thecrosbygc.co.kr/Board/View.aspx?cfgid=notice&page=1&post=445"
+    },
+    {
+     "title": "단부제 안내",
+     "date": "2026-12-06",
+     "url": "http://www.thecrosbygc.co.kr/Board/View.aspx?cfgid=notice&page=1&post=444"
+    },
+    {
      "title": "26년 11월 그린피",
      "date": "2026-11-02",
      "url": "http://www.thecrosbygc.co.kr/Board/List.aspx?cfgid=notice"
@@ -950,8 +963,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:15:00+09:00",
-  "recent_notice_text": "11월 그린피와 스마트 셀프 키오스크 운영 안내를 게시했어요",
+  "collected_at": "2026-12-07T05:20:00+09:00",
+  "recent_notice_text": "12월 그린피와 단부제 운영 안내를 올렸어요\n• 12월 21일부터는 단부제로 주중 9만7천~12만7천 원, 주말 13만7천~18만7천 원이에요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -1105,6 +1118,12 @@
     "notices": {
      "items": [
       {
+       "title": "December 2026 green fees"
+      },
+      {
+       "title": "Single-flight operation notice"
+      },
+      {
        "title": "November 2026 green fees"
       },
       {
@@ -1133,7 +1152,7 @@
       }
      ]
     },
-    "recent_notice_text": "November green fees and smart self-kiosk check-in are posted."
+    "recent_notice_text": "December green fees and the single-flight schedule are posted\n• From 21 December a weekday round is 97,000–127,000 won and a weekend round 137,000–187,000 won"
    },
    "rental": {
     "nearby_delivery": {
@@ -1309,7 +1328,7 @@
     }
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "12月グリーンフィ（公式案内）",
     "cart": {
      "note": "1チーム（4名1台）"
     },
@@ -1318,22 +1337,31 @@
       {
        "section": "正確なグリーンフィをご確認ください。",
        "label": "時間帯・予約時点・期間・繁忙期／閑散期により最適な料金で運営しています。正確なグリーンフィはリアルタイム予約ページでご確認ください。",
-       "value": "平日：197,000ウォン（平均）"
+       "value": "平日：97,000〜187,000ウォン"
       },
       {
        "section": "正確なグリーンフィをご確認ください。",
-       "value": "週末および祝日：258,000ウォン（平均）"
+       "value": "週末および祝日：137,000〜257,000ウォン"
       }
      ]
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "weekday_text": "12月1〜20日 117,000〜187,000ウォン／12月21〜31日 97,000〜127,000ウォン",
+    "weekend_text": "12月1〜20日 207,000〜257,000ウォン／12月21〜31日 137,000〜187,000ウォン",
+    "note": "12月のグリーンフィです（付加価値税込み）。\n• 12月1〜20日は2部制で平日117,000〜187,000ウォン、週末207,000〜257,000ウォンです\n• 12月21〜31日は1部制で平日97,000〜127,000ウォン、週末137,000〜187,000ウォンです\n• ホームページ未登録の方はグリーンフィが10,000ウォン高くなり、12月25日は週末料金が適用されます"
    },
    "briefing": {
     "notices": {
      "items": [
+      {
+       "title": "26年12月グリーンフィ案内"
+      },
+      {
+       "title": "1部制運営の案内"
+      },
       {
        "title": "26年11月 グリーンフィ"
       },
@@ -1363,7 +1391,7 @@
       }
      ]
     },
-    "recent_notice_text": "11月のグリーンフィーとスマートセルフキオスクの運営案内を掲載しました。"
+    "recent_notice_text": "12月のグリーンフィと1部制運営の案内を掲載しました\n• 12月21日からは1部制で平日97,000〜127,000ウォン、週末137,000〜187,000ウォンです"
    },
    "rental": {
     "nearby_delivery": {
@@ -1448,6 +1476,25 @@
     "night": {
      "value": "ナイトプレーを運営しています"
     }
+   }
+  },
+  "fee": {
+   "weekday_text": "1–20 December 117,000–187,000 won / 21–31 December 97,000–127,000 won",
+   "weekend_text": "1–20 December 207,000–257,000 won / 21–31 December 137,000–187,000 won",
+   "basis": "December green fees (official notice)",
+   "note": "December green fees, VAT included.\n• From 1 to 20 December the course runs two flights: weekday 117,000–187,000 won, weekend 207,000–257,000 won\n• From 21 to 31 December it runs a single flight: weekday 97,000–127,000 won, weekend 137,000–187,000 won\n• Players who are not registered on the website pay 10,000 won more, and 25 December is charged at the weekend rate",
+   "official_table": {
+    "rows": [
+     {
+      "section": "Please check the exact green fee.",
+      "label": "Rates vary by tee-time band, booking timing, period and peak/off-peak season, and we always run the best available rate, so please check the exact green fee on the real-time booking page.",
+      "value": "Weekday: 97,000–187,000 won"
+     },
+     {
+      "section": "Please check the exact green fee.",
+      "value": "Weekends and holidays: 137,000–257,000 won"
+     }
+    ]
    }
   }
  }

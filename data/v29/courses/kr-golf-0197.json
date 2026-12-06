@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0197",
@@ -142,7 +143,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0079/"
   },
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source_url": null,
   "note": null,
   "sources": [
@@ -453,6 +454,11 @@
    "url": "https://www.h1club.co.kr/html/board/notice.asp",
    "items": [
     {
+     "title": "동절기 기간 메뉴 축소운영 안내",
+     "date": "2026-12-01",
+     "url": "https://www.h1club.co.kr/html/board/notice_view.asp?BOARDPID=497"
+    },
+    {
      "title": "KLPGA 대회 일정 관련 예약안내",
      "date": "2026-09-07",
      "url": "https://www.h1club.co.kr/html/board/notice.asp"
@@ -479,8 +485,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:15:00+09:00",
-  "recent_notice_text": "10~11월에는 새 공지가 없고, 최신은 KLPGA 대회 일정 관련 예약안내와 단부제 운영 안내예요\n• 코스 안에서는 금연이에요",
+  "collected_at": "2026-12-07T05:20:00+09:00",
+  "recent_notice_text": "동절기에는 내장객이 줄어 레스토랑 메뉴를 줄여 운영해요\n• 코스 내 금연 안내와 대회 일정에 따른 예약 안내도 함께 볼 수 있어요",
   "course_notes": null,
   "alert": {
    "type": "winter_unverified",
@@ -571,9 +577,12 @@
      "summary": "There is no winter closure notice for this season yet — check before booking for December–February",
      "detail": "Last season it closed from December 22 to February 5. No notice for this season was found, so please check with the course before booking."
     },
-    "recent_notice_text": "No new notices in October–November; the latest are booking information for the KLPGA tournament schedule and a notice on single-flight operation.\n• Smoking is prohibited on the course",
+    "recent_notice_text": "The restaurant runs a reduced menu in winter while fewer players visit\n• The no-smoking notice on the course and booking guidance for the tournament schedule are also posted",
     "notices": {
      "items": [
+      {
+       "title": "Winter menu reduction notice"
+      },
       {
        "title": "Booking notice for the KLPGA tournament schedule"
       },
@@ -677,9 +686,12 @@
      "summary": "今シーズンの冬季クローズ案内はまだありません — 12〜2月は予約前にご確認ください",
      "detail": "昨シーズンは12月22日〜2月5日に休場しました。今シーズンの案内は確認できていないため、予約前にゴルフ場へご確認ください。"
     },
-    "recent_notice_text": "10〜11月は新しいお知らせがなく、最新はKLPGA大会日程に関する予約案内と単部制運営の案内です。\n• コース内は禁煙です",
+    "recent_notice_text": "冬季は来場者が減るためレストランのメニューを縮小して運営します\n• コース内禁煙の案内や大会日程による予約案内もご覧いただけます",
     "notices": {
      "items": [
+      {
+       "title": "冬季期間のメニュー縮小運営のお知らせ"
+      },
       {
        "title": "KLPGA大会日程に関する予約案内"
       },

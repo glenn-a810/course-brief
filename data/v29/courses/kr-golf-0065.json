@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_11_30": "일일 패치(11-30): 동계 휴장·12월 요금·2·3인·주차 보완, 관측최저가·EN/JP 갱신",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0065",
@@ -544,11 +545,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 220000,
-  "weekend": 280000,
-  "weekday_text": "220,000원",
-  "weekend_text": "280,000원",
-  "basis": "공식 홈페이지 공지 요금표",
+  "weekday": 140000,
+  "weekend": 220000,
+  "weekday_text": "140,000원~170,000원",
+  "weekend_text": "220,000원",
+  "basis": "공식 홈페이지 공지 요금표(12월 7일~)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -1031,9 +1032,9 @@
      "source": "Teepick Golf",
      "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
     },
-    "weekday_text": "KRW 220,000",
-    "weekend_text": "KRW 280,000",
-    "basis": "Official price list",
+    "weekday_text": "KRW 140,000–170,000",
+    "weekend_text": "KRW 220,000",
+    "basis": "Official posted rate table (from 7 December)",
     "note": "First-round 18-hole rate for 1–6 December, including 20,000 in individual excise tax. From 7 December weekends run 220,000 single-round and weekdays 140,000–170,000."
    },
    "cancel": {
@@ -1173,9 +1174,9 @@
      "source": "ティーピックゴルフ",
      "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
     },
-    "weekday_text": "220,000ウォン",
-    "weekend_text": "280,000ウォン",
-    "basis": "公式料金表",
+    "weekday_text": "140,000〜170,000ウォン",
+    "weekend_text": "220,000ウォン",
+    "basis": "公式サイト掲載料金表（12月7日〜）",
     "note": "12月1〜6日の1部18ホール料金で、個別消費税20,000ウォンが含まれます。12/7からは週末1部制220,000ウォン、平日140,000〜170,000ウォンです。"
    },
    "cancel": {

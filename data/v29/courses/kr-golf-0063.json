@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-07T06:00:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "merged_note": "v2.8: kr-golf-0510(유니아일랜드 골프&스파 리조트) 행을 이 레코드로 병합(중복 계상 방지).",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
  },
  "master": {
   "course_id": "kr-golf-0063",
@@ -142,10 +143,10 @@
  },
  "fee": {
   "weekday": 110000,
-  "weekend": 120000,
+  "weekend": 140000,
   "weekday_text": "110,000원~140,000원",
-  "weekend_text": "120,000원~170,000원",
-  "basis": "공식 홈페이지 공지 요금표",
+  "weekend_text": "140,000원~170,000원",
+  "basis": "공식 홈페이지 공지 요금표(12월 7일~13일)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -162,7 +163,7 @@
    "url": "https://www.uniisland.com/reservation/fee",
    "none": false
   },
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source_url": "https://www.uniisland.com/board/view/notice/75",
   "note": "12월 인터넷 회원가 기준이고 시간대에 따라 달라져요. 12/7~12/13은 주중 110,000~140,000원, 토요일 160,000~170,000원, 일요일 140,000~150,000원이에요.",
   "sources": [
@@ -172,7 +173,7 @@
     "checked_at": "2026-11-30"
    }
   ],
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 90000,
@@ -509,8 +510,8 @@
   "nearby_delivery": {
    "region": "수도권",
    "sido": "인천광역시",
-   "verified_at": "2026-12-06",
-   "checked_at": "2026-12-06",
+   "verified_at": "2026-12-07",
+   "checked_at": "2026-12-07",
    "providers": [
     {
      "id": "theb",
@@ -575,7 +576,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:30:00+09:00",
+  "collected_at": "2026-12-07T06:10:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 얼리버드 특가: 매주 월요일 신규 오픈, 마지막 1주일 지정(예약자명·타임 변경 불가)\n• 4인 필수·5인 어려워요\n• 인터넷 회원가입 필수(미가입 시 1인 1만원 추가)\n• 예약자 미내장 시 팀 전원 비회원가+1만원, 신분증 확인\n• 노캐디팀 카트 세팅비 2만원",
   "course_notes": null,
   "alert": null,
@@ -669,8 +670,8 @@
      "note": "This is the latest observed low price compiled across public booking channels."
     },
     "weekday_text": "KRW 110,000–140,000",
-    "weekend_text": "KRW 120,000–170,000",
-    "basis": "Official price list",
+    "weekend_text": "KRW 140,000–170,000",
+    "basis": "Official posted rate table (7–13 December)",
     "note": "December internet-member rates, varying by tee time. From 7 to 13 December weekdays run 110,000–140,000, Saturdays 160,000–170,000 and Sundays 140,000–150,000."
    },
    "cancel": {
@@ -825,8 +826,8 @@
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
     },
     "weekday_text": "110,000〜140,000ウォン",
-    "weekend_text": "120,000〜170,000ウォン",
-    "basis": "公式料金表",
+    "weekend_text": "140,000〜170,000ウォン",
+    "basis": "公式サイト掲載料金表（12月7日〜13日）",
     "note": "12月のインターネット会員料金で、時間帯により変わります。12/7〜12/13は平日110,000〜140,000ウォン、土曜160,000〜170,000ウォン、日曜140,000〜150,000ウォンです。"
    },
    "cancel": {
