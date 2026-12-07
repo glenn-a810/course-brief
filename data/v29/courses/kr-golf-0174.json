@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0174",
@@ -142,9 +143,9 @@
  "fee": {
   "weekday": 70000,
   "weekend": 90000,
-  "weekday_text": "70,000원 ~ 80,000원",
-  "weekend_text": "토·공휴일 100,000원 ~ 140,000원 / 일요일 90,000원 ~ 130,000원",
-  "basis": "공식 요금표(용인·석천 동일 적용)",
+  "weekday_text": "70,000원",
+  "weekend_text": "토요일·공휴일 100,000원 / 일요일 90,000원",
+  "basis": "공식 공지 그린피 안내(용인·석천 동일 적용)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -158,17 +159,21 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0033/"
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source_url": "https://yongincc.com/Guide/Fees.aspx",
-  "note": "용인과 석천 두 코스에 같은 요금을 적용해요.\n• 12월 7~31일은 주중 7만 원, 토요일·공휴일 10만 원, 일요일 9만 원이에요\n• 4인 내장하면 팀 4만 원을 할인하고, 12월은 전 시간 2인 이상 노캐디 예약도 받아요",
+  "note": "용인과 석천 두 코스에 같은 요금을 적용해요.\n• 12월 7~31일은 전 시간 주중 7만 원, 토요일·공휴일 10만 원, 일요일 9만 원이에요\n• 1월 1~31일은 주중 6만 원, 토요일·공휴일 9만 원, 일요일 8만 원으로 내려가요\n• 12월과 1월에는 4인 내장하면 팀 4만 원을 할인하고, 2인 이상 노캐디 예약도 받아요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.com/course/gc-0033/",
     "checked_at": "2026-11-03"
+   },
+   {
+    "source": "공식 공지사항(그린피 안내)",
+    "url": "https://www.yongincc.com/Board/BoardView.aspx?post=961&cfgid=notice"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-08",
   "market": {
    "weekday_min": 64400,
    "weekend_min": 112800,
@@ -509,8 +514,12 @@
    "value_from": "capital_supplement(official_site)"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집을 운영해요",
+   "evidence": [
+    "시설안내 클럽하우스 그늘집"
+   ],
+   "source_url": "https://www.yongincc.com/Facilities/ClubHouse.aspx",
+   "checked_at": "2026-12-08"
   },
   "locker_sauna": {
    "value": "사우나가 있어요",
@@ -639,34 +648,24 @@
    "url": "https://www.yongincc.com/Board/BoardList.aspx?cfgid=notice",
    "items": [
     {
-     "title": "12월 4인 내장시 팀 4만원 할인",
+     "title": "1/1 ~ 1/31 그린피 안내",
+     "date": "2026-12-07",
+     "url": "https://www.yongincc.com/Board/BoardView.aspx?post=961&cfgid=notice"
+    },
+    {
+     "title": "12월,1월 4인 내장시 팀 4만원 할인",
      "date": "2026-11-30",
      "url": "https://www.yongincc.com/Board/BoardView.aspx?post=960&cfgid=notice"
+    },
+    {
+     "title": "2027년 연단체 모집 안내",
+     "date": "2026-11-09",
+     "url": "https://www.yongincc.com/Board/BoardView.aspx?post=959&cfgid=notice"
     },
     {
      "title": "12/7 ~ 12/31 그린피 안내",
      "date": "2026-11-09",
      "url": "https://www.yongincc.com/Board/BoardView.aspx?post=958&cfgid=notice"
-    },
-    {
-     "title": "2027년 연단체 모집 안내",
-     "date": "2026-11-09",
-     "url": "https://www.yongincc.com/Board/BoardView.aspx?post=958&cfgid=notice"
-    },
-    {
-     "title": "11월,12월 노캐디 운영 안내",
-     "date": "2026-11-09",
-     "url": "https://www.yongincc.com/Board/BoardView.aspx?post=958&cfgid=notice"
-    },
-    {
-     "title": "11/23 ~ 11/29 그린피안내",
-     "date": "2026-11-09",
-     "url": "https://www.yongincc.com/Board/BoardView.aspx?post=956&cfgid=notice"
-    },
-    {
-     "title": "11월,12월 노캐디 운영 안내",
-     "date": "2026-10-29",
-     "url": "https://www.yongincc.com/Board/BoardView.aspx?post=956&cfgid=notice"
     }
    ],
    "tags": {
@@ -729,8 +728,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T05:20:00+09:00",
-  "recent_notice_text": "12월 그린피와 4인 내장 할인, 2027년 연단체 모집을 안내해요\n• 12월 7~31일 그린피는 주중 7만 원, 토요일·공휴일 10만 원, 일요일 9만 원이에요",
+  "collected_at": "2026-12-08T05:40:00+09:00",
+  "recent_notice_text": "12월 그린피와 4인 내장 할인, 2027년 연단체 모집을 안내해요\n• 1월 1일부터는 주중 6만 원, 토요일·공휴일 9만 원, 일요일 8만 원이에요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -759,7 +758,7 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.36,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25
  },
@@ -785,10 +784,10 @@
     "night_light": "Available"
    },
    "fee": {
-    "weekday_text": "85,000–150,000 won",
-    "weekend_text": "120,000–210,000 won",
-    "note": "Weekday and weekend green fees are a low-to-high range by tee time and season (the lowest value is shown as the headline); rate for one 9-hole round (or 9 holes × 2)",
-    "basis": "Official rate sheet",
+    "weekday_text": "70,000 won",
+    "weekend_text": "Saturday and holidays 100,000 won / Sunday 90,000 won",
+    "note": "The same rates apply to both the Yongin and Seokcheon courses.\n• From 7 to 31 December a weekday round is 70,000 won, Saturday and holidays 100,000 won and Sunday 90,000 won\n• From 1 to 31 January a weekday round is 60,000 won, Saturday and holidays 90,000 won and Sunday 80,000 won\n• In December and January registering four players takes 40,000 won off per team, and two or more players can also book a no-caddy round",
+    "basis": "Official notice of green fees (same rates for Yongin and Seokcheon)",
     "cart": {
      "note": "Per team (one cart for four players)"
     },
@@ -868,26 +867,20 @@
     "notices": {
      "items": [
       {
-       "title": "December KRW 40,000 per-team discount for four players"
+       "title": "Green fees for 1/1–1/31"
       },
       {
-       "title": "Green fees for 12/7–12/31"
+       "title": "KRW 40,000 per-team discount for four players in December and January"
       },
       {
        "title": "2027 annual group recruitment notice"
       },
       {
-       "title": "November–December no-caddy notice"
-      },
-      {
-       "title": "Green fees for 11/23–11/29"
-      },
-      {
-       "title": "November–December no-caddy notice"
+       "title": "Green fees for 12/7–12/31"
       }
      ]
     },
-    "recent_notice_text": "December green fees, the four-player discount and 2027 annual group recruitment are posted\n• From 7 to 31 December a weekday round is 70,000 won, Saturday and holidays 100,000 won and Sunday 90,000 won"
+    "recent_notice_text": "December green fees, the four-player discount and 2027 annual group recruitment are posted\n• From 1 January a weekday round is 60,000 won, Saturday and holidays 90,000 won and Sunday 80,000 won"
    },
    "rental": {
     "nearby_delivery": {
@@ -961,6 +954,9 @@
     },
     "night": {
      "value": "Every hole is floodlit, so night rounds are possible."
+    },
+    "snack_bar": {
+     "value": "There is a snack house on the course."
     }
    }
   },
@@ -985,10 +981,10 @@
     "night_light": "営業中"
    },
    "fee": {
-    "weekday_text": "70,000〜80,000ウォン",
-    "weekend_text": "土曜・祝日 100,000〜140,000ウォン／日曜 90,000〜130,000ウォン",
-    "note": "龍仁（ヨンイン）と石川（ソクチョン）の両コースに同じ料金を適用します。\n• 12月7〜31日は平日70,000ウォン、土曜・祝日100,000ウォン、日曜90,000ウォンです\n• 4人で内蔵登録すると1チーム40,000ウォン割引になり、12月は終日2人以上でもノーキャディで予約できます",
-    "basis": "公式料金表（龍仁・石川共通）",
+    "weekday_text": "70,000ウォン",
+    "weekend_text": "土曜・祝日 100,000ウォン／日曜 90,000ウォン",
+    "note": "龍仁（ヨンイン）と石川（ソクチョン）の両コースに同じ料金を適用します。\n• 12月7〜31日は平日70,000ウォン、土曜・祝日100,000ウォン、日曜90,000ウォンです\n• 1月1〜31日は平日60,000ウォン、土曜・祝日90,000ウォン、日曜80,000ウォンに下がります\n• 12月と1月は4人で内蔵登録すると1チーム40,000ウォン割引になり、2人以上でもノーキャディで予約できます",
+    "basis": "公式のお知らせ（龍仁・石川共通）",
     "cart": {
      "note": "1チーム（4名1台）"
     },
@@ -1068,26 +1064,20 @@
     "notices": {
      "items": [
       {
-       "title": "12月 4名登録で1チーム4万ウォン割引"
+       "title": "1/1〜1/31 グリーンフィ案内"
       },
       {
-       "title": "12/7〜12/31 グリーンフィ案内"
+       "title": "12月・1月 4名登録で1チーム4万ウォン割引"
       },
       {
        "title": "2027年 年間団体募集案内"
       },
       {
-       "title": "11月・12月 セルフ運営案内"
-      },
-      {
-       "title": "11/23〜11/29 グリーンフィ案内"
-      },
-      {
-       "title": "11月・12月 セルフ運営案内"
+       "title": "12/7〜12/31 グリーンフィ案内"
       }
      ]
     },
-    "recent_notice_text": "12月のグリーンフィ、4人内蔵割引、2027年 年間団体募集を案内しています\n• 12月7〜31日のグリーンフィは平日70,000ウォン、土曜・祝日100,000ウォン、日曜90,000ウォンです"
+    "recent_notice_text": "12月のグリーンフィ、4人内蔵割引、2027年 年間団体募集を案内しています\n• 1月1日からは平日60,000ウォン、土曜・祝日90,000ウォン、日曜80,000ウォンです"
    },
    "rental": {
     "nearby_delivery": {
@@ -1161,14 +1151,17 @@
     },
     "night": {
      "value": "全ホールにナイター照明を設置し、ナイターラウンドができます。"
+    },
+    "snack_bar": {
+     "value": "コース内に売店（軽食小屋）を運営しています。"
     }
    }
   },
   "fee": {
-   "weekday_text": "70,000–80,000 won",
-   "weekend_text": "Saturday and holidays 100,000–140,000 won / Sunday 90,000–130,000 won",
-   "basis": "Official rate sheet (same rates for Yongin and Seokcheon)",
-   "note": "The same rates apply to both the Yongin and Seokcheon courses.\n• From 7 to 31 December a weekday round is 70,000 won, Saturday and holidays 100,000 won and Sunday 90,000 won\n• Registering four players takes 40,000 won off per team, and through December two or more players can also book a no-caddy round",
+   "weekday_text": "70,000 won",
+   "weekend_text": "Saturday and holidays 100,000 won / Sunday 90,000 won",
+   "basis": "Official notice of green fees (same rates for Yongin and Seokcheon)",
+   "note": "The same rates apply to both the Yongin and Seokcheon courses.\n• From 7 to 31 December a weekday round is 70,000 won, Saturday and holidays 100,000 won and Sunday 90,000 won\n• From 1 to 31 January a weekday round is 60,000 won, Saturday and holidays 90,000 won and Sunday 80,000 won\n• In December and January registering four players takes 40,000 won off per team, and two or more players can also book a no-caddy round",
    "official_table": {
     "rows": [
      {

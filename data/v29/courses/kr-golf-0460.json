@@ -193,7 +193,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -212,7 +212,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0460",
@@ -375,11 +376,11 @@
   "market": {
    "weekday_min": 60000,
    "weekend_min": 110000,
-   "part1": "6만 ~ 26.8만",
-   "part2": "8.5만 ~ 56.8만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장·공개 예약 채널(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%B2%84%EC%B9%98%ED%9E%90",
-   "note": "공개 예약 채널에 표시된 최근 관측 최저가예요. 이번 조회에서는 새 티타임이 없었어요. 동계휴장 중이라 실제 예약은 어려워요.",
+   "note": "공개 예약처에 4인 18홀 티타임이 없어 시세를 확인하지 못했어요.",
    "checked_at": "2026-11-30"
   }
  },
@@ -720,7 +721,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-07T05:45:00+09:00"
+  "collected_at": "2026-12-08T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -801,7 +802,7 @@
     },
     "market": {
      "source": "Teepick Golf and public booking channels (observed transactions)",
-     "note": "This is the latest observed low price shown on public booking channels. No new tee times came up in this check. The course is closed for the winter, so booking is not possible."
+     "note": "No 4-player, 18-hole tee times are listed on public booking channels, so no market price is available."
     }
    },
    "cancel": {
@@ -970,7 +971,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ・公開予約チャネル（実取引の観測）",
-     "note": "公開予約チャネルに表示された直近の観測最安値です。今回の確認では新しいティータイムがありませんでした。冬季休場中のため、実際の予約はできません。"
+     "note": "公開予約サイトに4人・18ホールのティータイムがないため、市場価格を確認できませんでした。"
     }
    },
    "cancel": {

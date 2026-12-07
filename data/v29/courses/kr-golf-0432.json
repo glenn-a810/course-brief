@@ -101,7 +101,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -120,7 +120,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0432",
@@ -270,14 +271,14 @@
   ],
   "checked_at": "2026-12-03",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 55000,
+   "weekend_min": 60000,
    "part1": null,
    "part2": null,
-   "source": "확인된 부킹 시세 없음",
-   "url": null,
-   "note": "공개 예약처 가격이 양도·할인 티 위주로 올라와 정상 4인 18홀 라운드 기준으로 확인하지 못했어요. 공식 요금표를 봐 주세요.",
-   "checked_at": "2026-12-07"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k151",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-08"
   }
  },
  "cancel": {
@@ -458,8 +459,15 @@
    "evidence": []
   },
   "night": {
-   "value": null,
-   "evidence": []
+   "value": "야간 라운드를 운영해요",
+   "evidence": [
+    "야간 라운드 가능"
+   ],
+   "source_url": "https://inwon.kr/c/k151",
+   "source_type": "third_party",
+   "confidence": "medium",
+   "value_from": "daily_2026-12-08",
+   "checked_at": "2026-12-08"
   },
   "closed_days": {
    "value": "없어요",
@@ -627,7 +635,7 @@
    "https://greenfeeguide.co.kr/course/gc-0212/",
    "https://todaygolfgo.com/regions/gangwon/"
   ],
-  "collected_at": "2026-12-07T05:45:00+09:00"
+  "collected_at": "2026-12-08T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -645,7 +653,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.57,
-  "facility": 0.6,
+  "facility": 0.7,
   "briefing": 1.0,
   "rental": 1.0
  },
@@ -692,8 +700,8 @@
      "text": "160,000 won/team"
     },
     "market": {
-     "source": "No booking price found",
-     "note": "Public booking listings for this course are mostly resale and discounted tickets, so a normal 4-player, 18-hole round price could not be confirmed. Please see the official rate card."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "cancel": {
@@ -749,6 +757,9 @@
     },
     "locker_sauna": {
      "value": "Sauna available"
+    },
+    "night": {
+     "value": "Night rounds available"
     }
    },
    "rental": {
@@ -852,8 +863,8 @@
      "text": "160,000ウォン/チーム"
     },
     "market": {
-     "source": "予約相場なし",
-     "note": "公開予約サイトの価格は譲渡・割引チケットが中心で、通常の4人・18ホールのラウンド料金としては確認できませんでした。公式料金表をご確認ください。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "cancel": {
@@ -909,6 +920,9 @@
     },
     "locker_sauna": {
      "value": "サウナを運営しています"
+    },
+    "night": {
+     "value": "ナイトプレー可"
     }
    },
    "rental": {

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0157",
@@ -242,8 +243,19 @@
   "weekend_text": null,
   "basis": "공식 요금표(공개 요금 정보)",
   "tax_included": null,
-  "cart": null,
-  "caddie": null,
+  "cart": {
+   "value": 100000,
+   "source": "카카오골프(공식 안내)",
+   "url": "https://www.kakao.golf/golf/132",
+   "note": "팀당(4인 1대)",
+   "detail": "노캐디(셀프라운드)는 12만 원이에요"
+  },
+  "caddie": {
+   "value": 150000,
+   "source": "카카오골프(공식 안내)",
+   "url": "https://www.kakao.golf/golf/132",
+   "none": false
+  },
   "as_of": "2026-12-07",
   "source_url": null,
   "note": null,
@@ -258,8 +270,8 @@
   "market": {
    "weekday_min": 100000,
    "weekend_min": 165000,
-   "part1": "6.9만 ~ 29만",
-   "part2": "6.9만 ~ 29만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%9D%B4%ED%8F%ACcc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
@@ -533,7 +545,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T05:20:00+09:00",
+  "collected_at": "2026-12-08T05:40:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": {
@@ -586,7 +598,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.8,
-  "fee": 0.5,
+  "fee": 1.0,
   "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.5,

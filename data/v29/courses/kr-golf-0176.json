@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0176",
@@ -312,8 +313,8 @@
   "market": {
    "weekday_min": 85000,
    "weekend_min": 185000,
-   "part1": "5.6만 ~ 28.5만",
-   "part2": "5만 ~ 27만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%8D%A8%EB%8B%9D%ED%8F%AC%EC%9D%B8%ED%8A%B8cc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
@@ -588,8 +589,12 @@
    "value_from": "capital_supplement(official_site)"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집을 운영해요",
+   "evidence": [
+    "편의 시설 안내 그늘집 메뉴"
+   ],
+   "source_url": "https://sunningpoint.com/club/facility.asp",
+   "checked_at": "2026-12-08"
   },
   "locker_sauna": {
    "value": "사우나가 있어요",
@@ -808,7 +813,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T05:20:00+09:00",
+  "collected_at": "2026-12-08T05:40:00+09:00",
   "recent_notice_text": "동계 기간에는 예약이 라운드일 2주 전에 열린다고 안내했어요",
   "course_notes": null,
   "alert": null,
@@ -843,7 +848,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.43,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.75,
   "rental": 1.0
  },
@@ -1035,6 +1040,9 @@
     },
     "lodging": {
      "value": "On-site lodging available"
+    },
+    "snack_bar": {
+     "value": "There is a snack house on the course."
     }
    }
   },
@@ -1225,6 +1233,9 @@
     },
     "lodging": {
      "value": "宿泊施設を運営しています"
+    },
+    "snack_bar": {
+     "value": "コース内に売店（軽食小屋）を運営しています。"
     }
    }
   }

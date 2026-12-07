@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0073",
@@ -446,7 +447,7 @@
     "note": "캐디피 13~18홀 진행 기준 일반 160,000원/팀(신입 140,000원, 지정 180,000원, 외국어 190,000원)"
    }
   ],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 100000,
@@ -817,9 +818,23 @@
  },
  "briefing": {
   "notices": {
-   "url": "http://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=5006",
-   "items": [],
-   "tags": {}
+   "url": "https://www.onetheclub.com/board/notice",
+   "items": [
+    {
+     "title": "2027년 동계휴장 및 새해 운영 안내",
+     "date": "2026-12-07",
+     "url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6262"
+    }
+   ],
+   "tags": {
+    "휴장": [
+     {
+      "title": "2027년 동계휴장 및 새해 운영 안내",
+      "date": "2026-12-07",
+      "url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6262"
+     }
+    ]
+   }
   },
   "review": {
    "score_5": 3.6,
@@ -830,10 +845,24 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T06:10:00+09:00",
+  "collected_at": "2026-12-08T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "레이크·클래식·오션 코스가 2027년 1월 4일~2월 4일 동계휴장이에요",
+   "detail": "레이크·클래식·오션 코스는 2027년 1월 4일(월)부터 2월 4일(목)까지 동계휴장하고 2월 5일(금)에 다시 열어요. 하늘코스는 1월 25일(월)~2월 18일(목) 휴장하고, 3부 파3인 듄스는 2026년 12월 1일부터 2027년 2월 28일까지 쉬어요. 2027년 1월 1일은 듄스를 뺀 전 업장이 정상 영업해요. 기상 상황에 따라 휴장 기간이 바뀔 수 있어요.",
+   "period": {
+    "from": "2027-01-04",
+    "to": "2027-02-04",
+    "reopen": "2027-02-05"
+   },
+   "checked_at": "2026-12-08",
+   "source_url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6262",
+   "source_file": "공식 공지사항(2027년 동계휴장 및 새해 운영 안내)"
+  },
   "unconfirmed": [
    "카트비 미확인",
    "야간(3부) 운영 여부 미확인"
@@ -879,7 +908,7 @@
   "fee": 0.25,
   "ops": 0.57,
   "facility": 0.3,
-  "briefing": 0.25,
+  "briefing": 0.5,
   "rental": 0.25
  },
  "i18n": {
@@ -979,7 +1008,19 @@
     "unconfirmed": [
      "Cart fee not confirmed",
      "Night (third-round) operation not confirmed"
-    ]
+    ],
+    "alert": {
+     "summary": "The Lake, Classic and Ocean courses close for winter from 4 January to 4 February 2027 and reopen on 5 February",
+     "detail": "The Lake, Classic and Ocean courses close for winter from Monday 4 January to Thursday 4 February 2027 and reopen on Friday 5 February. The Sky course closes from Monday 25 January to Thursday 18 February, and the Dunes par-3 course is closed from 1 December 2026 to 28 February 2027. On 1 January 2027 every facility except the Dunes operates as usual. The closure dates may change with the weather."
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "2027 winter closure and New Year operating guidance",
+       "date": "2026-12-07"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -1115,7 +1156,19 @@
     "unconfirmed": [
      "カート代未確認",
      "ナイター（3部）運営の有無未確認"
-    ]
+    ],
+    "alert": {
+     "summary": "レイク・クラシック・オーシャンコースは2027年1月4日〜2月4日が冬季休場です",
+     "detail": "レイク・クラシック・オーシャンコースは2027年1月4日（月）から2月4日（木）まで冬季休場し、2月5日（金）に再開します。ハヌルコースは1月25日（月）〜2月18日（木）休場、3部パー3のデューンズは2026年12月1日から2027年2月28日まで休場です。2027年1月1日はデューンズを除く全施設が通常営業します。天候により休場期間が変わる場合があります。"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "2027年 冬季休場および新年の営業案内",
+       "date": "2026-12-07"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

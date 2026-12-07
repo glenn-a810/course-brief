@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -53,7 +53,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0308",
@@ -147,11 +148,11 @@
   "par": null
  },
  "fee": {
-  "weekday": 55000,
+  "weekday": 50000,
   "weekend": 65000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday_text": "50,000원 (월~금, 18홀 1부 07:30 이전)",
+  "weekend_text": "65,000원 (토·공휴일·일요일, 18홀 1부 07:30 이전)",
+  "basis": "• 기준: 1인·18홀, 1부(07:30 이전)\n• 2부(09:00 이후) 80,000원 · 3부(14:00 이후) 60,000원 · 15:00 이후 50,000원 · 4부(18:00 이후) 45,000원\n• 토·공휴일은 1부 65,000원, 2부 95,000원, 3부 75,000원·65,000원, 4부 55,000원\n• 9홀은 전 시간대 40,000원(평일)·50,000원(토·공휴일)\n• 카트료 18홀 80,000원·9홀 40,000원, 하우스 캐디 18홀 140,000원·9홀 70,000원(팀당)\n• 요금은 부가세 포함이에요",
   "tax_included": null,
   "cart": {
    "value": 80000,
@@ -164,8 +165,8 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0334/",
    "none": false
   },
-  "as_of": "2026-12-04",
-  "source_url": null,
+  "as_of": "2026-12-08",
+  "source_url": "https://www.sunrichgc.com/guide-info/use-guide",
   "note": null,
   "sources": [
    {
@@ -174,7 +175,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-08",
   "official_green": {
    "value": 10000,
    "raw": "1. 3팀(12명) 이상 내장을 충족하는 팀의 경우전체 내장객 정상그린피 10,000원 할인(프로 및 협약 라이센스 사용불가)",
@@ -253,6 +254,16 @@
     }
    ],
    "url": "https://www.sunrichgc.com/guide-info/use-guide"
+  },
+  "market": {
+   "weekday_min": null,
+   "weekend_min": null,
+   "part1": null,
+   "part2": null,
+   "source": "공개 예약처 없음",
+   "url": "https://inwon.kr/c/k535",
+   "note": "공개 예약처에 일반 예약 티타임이 없고 양도 상품만 있어 시세를 비웠어요.",
+   "checked_at": "2026-12-08"
   }
  },
  "cancel": {
@@ -589,46 +600,6 @@
      "title": "그린피안내(26.09.01~종료시까지)",
      "date": "2026-05-09",
      "url": "https://www.sunrichgc.com/customer/notice/63067"
-    },
-    {
-     "title": "연단체팀을 모셔요.(2027년~)",
-     "date": "2023-10-13",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "드라이빙 캐디제 운영 안내",
-     "date": "2023-03-06",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "9홀 예약안내",
-     "date": "2022-11-15",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "착용금지 골프화 안내",
-     "date": "2021-09-02",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "1부 무인내장기 이용 알림",
-     "date": "2019-09-01",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "주중1부- 카트료 1인당적용 (~종료시)",
-     "date": "2016-06-01",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "상시이벤트 OPEN",
-     "date": "2015-09-11",
-     "url": "https://www.sunrichgc.com/customer/notice"
-    },
-    {
-     "title": "조인예약이 새롭게 변경됐어요.",
-     "date": "2014-11-03",
-     "url": "https://www.sunrichgc.com/customer/notice"
     }
    ],
    "tags": {
@@ -691,7 +662,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T05:40:00+09:00",
+  "collected_at": "2026-12-08T05:20:00+09:00",
   "recent_notice_text": "12월 요금표가 12/1부터 적용되고, 마지막 야간은 12/4까지 운영해요",
   "course_notes": "경북 경주시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 북경주IC이고 거리는 약 3.5km예요.",
   "alert": null,
@@ -785,6 +756,12 @@
        "value": "KRW 140,000"
       }
      ]
+    },
+    "weekday_text": "KRW 50,000 (Mon–Fri, 18 holes, 1st period before 07:30)",
+    "weekend_text": "KRW 65,000 (Sat, holidays and Sun, 18 holes, 1st period before 07:30)",
+    "basis": "- Basis: 1 person, 18 holes, 1st period (before 07:30)\n- 2nd period (from 09:00) KRW 80,000 / 3rd period (from 14:00) KRW 60,000 / after 15:00 KRW 50,000 / 4th period (from 18:00) KRW 45,000\n- Sat/holidays: 1st KRW 65,000, 2nd KRW 95,000, 3rd KRW 75,000 or 65,000, 4th KRW 55,000\n- 9 holes: KRW 40,000 weekday, KRW 50,000 Sat/holidays\n- Cart KRW 80,000 (18 holes) or 40,000 (9 holes); house caddie KRW 140,000 or 70,000 per team\n- Rates include VAT",
+    "market": {
+     "source": "No public booking channel"
     }
    },
    "cancel": {
@@ -877,30 +854,6 @@
       },
       {
        "title": "Green fee notice (26.09.01–until further notice)"
-      },
-      {
-       "title": "Inviting consecutive-group teams (from 2027)"
-      },
-      {
-       "title": "Driving caddie system notice"
-      },
-      {
-       "title": "Nine-hole booking notice"
-      },
-      {
-       "title": "Notice on golf shoes that may not be worn"
-      },
-      {
-       "title": "Round 1 unmanned check-in machine notice"
-      },
-      {
-       "title": "Weekday round 1 — cart fee applied per person (until further notice)"
-      },
-      {
-       "title": "Standing event OPEN"
-      },
-      {
-       "title": "Joined bookings have changed."
       }
      ]
     },
@@ -966,6 +919,12 @@
        "value": "140,000ウォン"
       }
      ]
+    },
+    "weekday_text": "50,000ウォン（月〜金、18ホール、1部07:30以前）",
+    "weekend_text": "65,000ウォン（土・祝日・日曜、18ホール、1部07:30以前）",
+    "basis": "- 基準：1人・18ホール、1部（07:30以前）\n- 2部（09:00以降）80,000ウォン／3部（14:00以降）60,000ウォン／15:00以降50,000ウォン／4部（18:00以降）45,000ウォン\n- 土・祝日：1部65,000ウォン、2部95,000ウォン、3部75,000・65,000ウォン、4部55,000ウォン\n- 9ホール：平日40,000ウォン、土・祝日50,000ウォン\n- カート80,000ウォン（18ホール）・40,000ウォン（9ホール）、ハウスキャディ140,000・70,000ウォン（組）\n- 料金はVAT込み",
+    "market": {
+     "source": "公開予約チャネルなし"
     }
    },
    "cancel": {
@@ -1058,30 +1017,6 @@
       },
       {
        "title": "グリーンフィー案内（26.09.01〜終了時まで）"
-      },
-      {
-       "title": "連続団体チームを募集します（2027年〜）"
-      },
-      {
-       "title": "ドライビングキャディ制運営のご案内"
-      },
-      {
-       "title": "9ホール予約案内"
-      },
-      {
-       "title": "着用禁止ゴルフシューズのご案内"
-      },
-      {
-       "title": "1部無人チェックイン機利用のお知らせ"
-      },
-      {
-       "title": "平日1部 — カート代を1人あたりで適用（〜終了時）"
-      },
-      {
-       "title": "常時イベントOPEN"
-      },
-      {
-       "title": "ジョイン予約が新しく変わりました。"
       }
      ]
     },

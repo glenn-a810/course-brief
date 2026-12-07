@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0107",
@@ -428,11 +429,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 170000,
-  "weekend": 180000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 130000,
+  "weekend": 210000,
+  "weekday_text": "130,000원(1부)~160,000원",
+  "weekend_text": "토요일 210,000~230,000원 · 일요일 180,000~230,000원",
+  "basis": "공식 12월 이용요금(12월 1일~13일)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -445,9 +446,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0070/",
    "none": false
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source_url": null,
-  "note": null,
+  "note": "12월 1일~13일은 시간대별로 주중 130,000~160,000원, 토요일 210,000~230,000원, 일요일 180,000~230,000원이에요. 12월 14일부터는 단부제로 바뀌어 주중 110,000원, 토요일 150,000원, 일요일 140,000원이고 09:30~11:59에만 티오프해요. 인터넷 회원가 기준이라 미가입은 1만원이 더 붙고, 카트피는 팀당 100,000원, 캐디피는 팀당 150,000원이에요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -455,7 +456,7 @@
     "checked_at": "2026-10-06"
    }
   ],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 110000,
@@ -1176,11 +1177,6 @@
      "title": "예약 오픈 시간 변경 안내(2월 1일 -)",
      "date": "2025-01-24",
      "url": "http://www.logebiengc.com/html/community/community_02_list.asp"
-    },
-    {
-     "title": "예약 오픈 시간 변경 안내",
-     "date": "2024-12-16",
-     "url": "http://www.logebiengc.com/html/community/community_02_list.asp"
     }
    ],
    "tags": {
@@ -1198,11 +1194,6 @@
      {
       "title": "예약 오픈 시간 변경 안내(2월 1일 -)",
       "date": "2025-01-24",
-      "url": "http://www.logebiengc.com/html/community/community_02_list.asp"
-     },
-     {
-      "title": "예약 오픈 시간 변경 안내",
-      "date": "2024-12-16",
       "url": "http://www.logebiengc.com/html/community/community_02_list.asp"
      }
     ],
@@ -1250,7 +1241,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T06:10:00+09:00",
+  "collected_at": "2026-12-08T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -1457,7 +1448,11 @@
     "market": {
      "source": "Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
-    }
+    },
+    "weekday_text": "KRW 130,000 (first tee time) to KRW 160,000",
+    "weekend_text": "Saturday KRW 210,000–230,000 · Sunday KRW 180,000–230,000",
+    "basis": "Official December rates (December 1–13)",
+    "note": "From December 1 to 13 the green fee varies by tee time: KRW 130,000–160,000 on weekdays, KRW 210,000–230,000 on Saturdays and KRW 180,000–230,000 on Sundays. From December 14 the course runs a single tee-time block, with KRW 110,000 on weekdays, KRW 150,000 on Saturdays and KRW 140,000 on Sundays, and tee times only between 09:30 and 11:59. Rates above are the internet-member price; non-members pay KRW 10,000 more. Cart fee is KRW 100,000 per team and caddie fee KRW 150,000 per team."
    },
    "cancel": {
     "open_cycle": "Opens at exactly 09:00 four weeks ahead, with applications accepted Mon–Wed of the first week of each month (first come, first served)",
@@ -1543,10 +1538,6 @@
       {
        "title": "Booking opening time change guidance (from 1 February)",
        "date": "2025-01-24"
-      },
-      {
-       "title": "Booking opening time change guidance",
-       "date": "2024-12-16"
       }
      ],
      "tags": {
@@ -1758,7 +1749,11 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
-    }
+    },
+    "weekday_text": "130,000ウォン（1部）〜160,000ウォン",
+    "weekend_text": "土曜 210,000〜230,000ウォン・日曜 180,000〜230,000ウォン",
+    "basis": "公式12月利用料金（12月1日〜13日）",
+    "note": "12月1日〜13日は時間帯別に平日130,000〜160,000ウォン、土曜210,000〜230,000ウォン、日曜180,000〜230,000ウォンです。12月14日からは単部制に変わり、平日110,000ウォン、土曜150,000ウォン、日曜140,000ウォンで、09:30〜11:59のみティーオフします。インターネット会員価格で、未入会は1万ウォン追加です。カート費は1チーム100,000ウォン、キャディ費は1チーム150,000ウォンです。"
    },
    "cancel": {
     "open_cycle": "4週前の午前9時ちょうどにオープン、毎月第1週の月〜水曜に受付（先着順）",
@@ -1844,10 +1839,6 @@
       {
        "title": "予約オープン時間変更案内（2月1日〜）",
        "date": "2025-01-24"
-      },
-      {
-       "title": "予約オープン時間変更案内",
-       "date": "2024-12-16"
       }
      ],
      "tags": {

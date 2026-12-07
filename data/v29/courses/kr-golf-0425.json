@@ -190,7 +190,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -208,7 +208,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0425",
@@ -369,11 +370,11 @@
   "market": {
    "weekday_min": null,
    "weekend_min": null,
-   "part1": "16.9만 ~ 26.9만",
-   "part2": "10만 ~ 57.4만",
+   "part1": null,
+   "part2": null,
    "source": "확인된 부킹 시세 없음",
    "url": "https://teepickgolf.com/course/%EC%84%A4%ED%95%B4%EC%9B%90",
-   "note": "이번 조회 기간에 공개 부킹 목록에 티가 없어 시세를 확인하지 못했어요.",
+   "note": "공개 예약처에 4인 18홀 티타임이 없어 시세를 확인하지 못했어요.",
    "checked_at": "2026-12-05"
   }
  },
@@ -712,7 +713,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-07T05:45:00+09:00"
+  "collected_at": "2026-12-08T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -797,7 +798,7 @@
     },
     "market": {
      "source": "No booking price found",
-     "note": "No tee times were listed in this check's public booking lists, so we could not confirm a market price."
+     "note": "No 4-player, 18-hole tee times are listed on public booking channels, so no market price is available."
     }
    },
    "cancel": {
@@ -971,7 +972,7 @@
     },
     "market": {
      "source": "予約相場なし",
-     "note": "今回の確認では公開予約リストにティーがなく、相場を確認できませんでした。"
+     "note": "公開予約サイトに4人・18ホールのティータイムがないため、市場価格を確認できませんでした。"
     }
    },
    "cancel": {

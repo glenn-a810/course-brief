@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0208",
@@ -135,8 +136,10 @@
   "tax_included": null,
   "cart": {
    "evidence": "클럽72 [클럽72] 2027년 연단체 모집안내 클럽72 [클럽72] 하늘코스 X 연습장 패키지 이용안내 신라CC [신라CC] 크리스마스 이벤트 신라CC [신라CC] 아침 점심 잘 챙겨먹는 모범 팀 이벤트 클럽72 [클럽72 오션] 프리미엄 오션 따뜻한 신형카트 클럽72 [클럽72] 하늘코스 동절기 예약 오픈일자 변경 안내 파주CC [파주CC] 2027년 파주 연단체 모집 안내 신라CC [신라CC] 27년 연단체 모집 안내 클럽72 [클럽72바다] 원더 홈커밍 패스 클럽72 [클럽72] 레이크/클래식/오션코스 생애 첫내장 웰컴 패스",
-   "url": "https://www.onetheclub.com/",
-   "source": "공식"
+   "url": "https://www.kakao.golf/golf/26",
+   "source": "카카오골프(공식 안내)",
+   "value": 100000,
+   "note": "팀당(4인 1대)"
   },
   "caddie": {
    "value": 150000,
@@ -154,8 +157,8 @@
   "market": {
    "weekday_min": 80000,
    "weekend_min": 130000,
-   "part1": "3.5만 ~ 33만",
-   "part2": "3.9만 ~ 32만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%8C%8C%EC%A3%BCcc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
@@ -424,7 +427,7 @@
   "closed_days": {
    "evidence": [],
    "third_party": null,
-   "value": null
+   "value": "동계휴장으로 2027.01.04~2027.01.28 쉬고, 2027.01.29부터 운영해요."
   },
   "shuttle": {
    "evidence": [
@@ -522,9 +525,14 @@
    "url": "https://www.onetheclub.com/board/notice",
    "items": [
     {
+     "title": "2027년 동계휴장 및 새해 운영 안내",
+     "date": "2026-12-07",
+     "url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6262"
+    },
+    {
      "title": "[클럽72] 골프연습장 동계 운영시간 안내",
      "date": "2026-11-28",
-     "url": "https://www.onetheclub.com/board/notice"
+     "url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6239"
     }
    ],
    "tags": {}
@@ -538,10 +546,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T05:20:00+09:00",
-  "recent_notice_text": "골프연습장 동계 운영시간을 안내했어요",
+  "collected_at": "2026-12-08T05:40:00+09:00",
+  "recent_notice_text": "2027년 새해 운영 안내를 올렸어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장이에요 (2027.01.04~2027.01.28)",
+   "detail": "겨울철 운영 계획에 따라 쉬어요.\n• 2027년 1월 29일(금)부터 다시 운영해요",
+   "period": {
+    "from": "2027-01-04",
+    "to": "2027-01-28",
+    "reopen": "2027-01-29"
+   },
+   "checked_at": "2026-12-08",
+   "source_url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6262"
+  },
   "unconfirmed": [],
   "sources": [
    {
@@ -571,9 +592,9 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.2,
-  "fee": 0.25,
+  "fee": 0.5,
   "ops": 0.5,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25
  },
@@ -691,11 +712,18 @@
     "notices": {
      "items": [
       {
+       "title": "2027 winter closure and New Year operation notice"
+      },
+      {
        "title": "[Club72] Winter opening hours for the golf practice range"
       }
      ]
     },
-    "recent_notice_text": "The practice range's winter opening hours are posted"
+    "recent_notice_text": "New Year operating guidance for 2027 is posted",
+    "alert": {
+     "summary": "Winter closure from 4 to 28 January 2027",
+     "detail": "The course closes for the winter schedule.\n• It reopens on Friday 29 January 2027"
+    }
    }
   },
   "jp": {
@@ -811,11 +839,18 @@
     "notices": {
      "items": [
       {
+       "title": "2027年 冬季休業および新年の運営案内"
+      },
+      {
        "title": "[クラブ72] ゴルフ練習場の冬季営業時間案内"
       }
      ]
     },
-    "recent_notice_text": "ゴルフ練習場の冬季営業時間を案内しました"
+    "recent_notice_text": "2027年の新年の運営案内を掲載しました",
+    "alert": {
+     "summary": "冬季休業のお知らせ（2027.01.04〜2027.01.28）",
+     "detail": "冬季の運営計画により休場します。\n• 2027年1月29日（金）から再開します"
+    }
    }
   }
  }

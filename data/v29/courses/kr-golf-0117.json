@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0117",
@@ -229,7 +230,7 @@
   "weekend": 290000,
   "weekday_text": null,
   "weekend_text": null,
-  "basis": null,
+  "basis": "공식 이용요금(비회원 18홀)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -242,9 +243,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0145/",
    "none": false
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source_url": null,
-  "note": null,
+  "note": "비회원 그린피는 주중 240,000원, 주말 290,000원이에요. 5월 1일 근로자의날은 주말 요금이 적용돼요. 카트비는 18홀 기준 5인승 100,000원·6인승 200,000원이고, 캐디피는 18홀 150,000원, 클럽 세트 대여료는 70,000원이에요. 폭우나 강설로 경기가 중단되면 홀별로 정산해요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -252,7 +253,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -928,7 +929,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T06:10:00+09:00",
+  "collected_at": "2026-12-08T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 월요일 휴장 안내가 올라와 있어요\n• 2026 여성 골퍼가 뽑은 최고의 골프장 TOP10에 선정됐다는 소식이 있어요",
   "course_notes": null,
   "alert": {
@@ -1103,7 +1104,9 @@
     "market": {
      "source": "Teepick Golf",
      "note": "This is a members-only course, so no tee times are listed on public booking channels and we could not confirm a market price."
-    }
+    },
+    "basis": "Official rate (non-member, 18 holes)",
+    "note": "The non-member green fee is KRW 240,000 on weekdays and KRW 290,000 at weekends. 1 May (Labour Day) uses the weekend rate. The cart costs KRW 100,000 for a five-seat cart or KRW 200,000 for a six-seat cart for 18 holes, the caddie fee is KRW 150,000 for 18 holes and a club set rental is KRW 70,000. If play stops because of heavy rain or snow, the fee is settled hole by hole."
    },
    "cancel": {
     "open_cycle": "Bookable up to one month before the intended date",
@@ -1379,7 +1382,9 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "会員制ゴルフ場のため公開予約チャネルにティーが出ておらず、相場を確認できませんでした。"
-    }
+    },
+    "basis": "公式利用料金（非会員・18ホール）",
+    "note": "非会員のグリーンフィーは平日240,000ウォン、週末290,000ウォンです。5月1日（労働者の日）は週末料金が適用されます。カートは18ホールで5人乗り100,000ウォン・6人乗り200,000ウォン、キャディフィーは18ホール150,000ウォン、クラブセットレンタルは70,000ウォンです。暴雨や降雪でプレーが中断した場合はホールごとに精算します。"
    },
    "cancel": {
     "open_cycle": "利用予定日基準最大1か月前から予約可能",

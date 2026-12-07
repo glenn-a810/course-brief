@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -75,7 +75,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0266",
@@ -207,8 +208,8 @@
   "market": {
    "weekday_min": 35000,
    "weekend_min": 60000,
-   "part1": "3만 ~ 20.5만",
-   "part2": "3만 ~ 57만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%9D%BC%EB%A0%88%EB%B8%90cc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
@@ -419,8 +420,12 @@
    "checked_at": "2026-11-29"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집을 운영해요",
+   "evidence": [
+    "시설안내 레스토랑/단체룸 프로샵 그늘집"
+   ],
+   "source_url": "https://elevencc.co.kr/swp/facilities",
+   "checked_at": "2026-12-08"
   },
   "locker_sauna": {
    "value": "사우나가 있어요",
@@ -515,10 +520,21 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "12월 플레이 혜택 총정리",
+     "date": "2026-11-24",
+     "url": "https://elevencc.co.kr/"
+    },
+    {
+     "title": "2027년 연단체 모집안내",
+     "date": "2026-10-07",
+     "url": "https://elevencc.co.kr/"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "12월 플레이 혜택과 2027년 연단체 모집을 안내해요",
   "course_notes": "충주 앙성면에 있는 18홀 대중제예요. 오픈 시점이 2~4주 전이라 임박 예약에 유리해요.",
   "review": {
    "score_5": 3.8,
@@ -567,7 +583,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-07T05:20:00+09:00"
+  "collected_at": "2026-12-08T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -586,8 +602,8 @@
   "course": 0.4,
   "fee": 1.0,
   "ops": 0.57,
-  "facility": 0.4,
-  "briefing": 0.5,
+  "facility": 0.5,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -626,7 +642,18 @@
     }
    },
    "briefing": {
-    "course_notes": "An 18-hole public course in Angseong-myeon, Chungju. Bookings open two to four weeks ahead, which suits late bookings."
+    "course_notes": "An 18-hole public course in Angseong-myeon, Chungju. Bookings open two to four weeks ahead, which suits late bookings.",
+    "notices": {
+     "items": [
+      {
+       "title": "December play benefits at a glance"
+      },
+      {
+       "title": "2027 annual group recruitment"
+      }
+     ]
+    },
+    "recent_notice_text": "December play benefits and 2027 annual group recruitment are posted"
    },
    "rental": {
     "nearby_delivery": {
@@ -704,6 +731,9 @@
     },
     "proshop": {
      "value": "There is a pro shop."
+    },
+    "snack_bar": {
+     "value": "There is a snack house on the course."
     }
    }
   },
@@ -742,7 +772,18 @@
     }
    },
    "briefing": {
-    "course_notes": "忠州の仰城面にある18ホールの大衆制です。オープン時期が2〜4週間前のため直前予約に有利です。"
+    "course_notes": "忠州の仰城面にある18ホールの大衆制です。オープン時期が2〜4週間前のため直前予約に有利です。",
+    "notices": {
+     "items": [
+      {
+       "title": "12月プレー特典まとめ"
+      },
+      {
+       "title": "2027年 年間団体募集案内"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のプレー特典と2027年の年間団体募集を案内しています"
    },
    "rental": {
     "nearby_delivery": {
@@ -820,6 +861,9 @@
     },
     "proshop": {
      "value": "プロショップがあります。"
+    },
+    "snack_bar": {
+     "value": "コース内に売店（軽食小屋）を運営しています。"
     }
    }
   }

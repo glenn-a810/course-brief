@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0156",
@@ -147,8 +148,8 @@
   "market": {
    "weekday_min": 70000,
    "weekend_min": 80000,
-   "part1": "5.5만 ~ 18만",
-   "part2": "5만 ~ 16만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장(최근 실측 시간대)",
    "url": "https://teepickgolf.com/course/%EC%97%AC%EC%A3%BC%EC%8D%AC%EB%B0%B8%EB%A6%AC",
    "note": "다가오는 날짜에 실제로 올라온 티오프 가격을 요일별로 모은 값이에요. 공시된 요금이 아니에요.",
@@ -362,8 +363,12 @@
    "checked_at": "2026-11-29"
   },
   "snack_bar": {
-   "value": null,
-   "evidence": []
+   "value": "그늘집을 운영해요",
+   "evidence": [
+    "부대업장 그늘집"
+   ],
+   "source_url": "https://www.sunvalley.co.kr/yeoju/golf/club_rest",
+   "checked_at": "2026-12-08"
   },
   "locker_sauna": {
    "value": "사우나가 있어요",
@@ -418,8 +423,12 @@
   },
   "gf_facilities": [],
   "proshop": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "부대업장 프로샵"
+   ],
+   "value": "프로샵을 운영해요",
+   "source_url": "https://www.sunvalley.co.kr/yeoju/golf/club_rest",
+   "checked_at": "2026-12-08"
   }
  },
  "rental": {
@@ -515,7 +524,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T05:20:00+09:00",
+  "collected_at": "2026-12-08T05:40:00+09:00",
   "recent_notice_text": "설악썬밸리 2027년 연단체 모집과 동원썬밸리 12월 그린피를 안내해요",
   "course_notes": null,
   "alert": null,
@@ -555,7 +564,7 @@
   "course": 0.6,
   "fee": 1.0,
   "ops": 0.36,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.75,
   "rental": 0.25
  },
@@ -678,6 +687,12 @@
     },
     "night": {
      "value": "Night rounds available"
+    },
+    "snack_bar": {
+     "value": "There is a snack house on the course."
+    },
+    "proshop": {
+     "value": "There is a pro shop."
     }
    }
   },
@@ -799,6 +814,12 @@
     },
     "night": {
      "value": "ナイトプレーを運営しています"
+    },
+    "snack_bar": {
+     "value": "コース内に売店（軽食小屋）を運営しています。"
+    },
+    "proshop": {
+     "value": "プロショップを運営しています。"
     }
    }
   }

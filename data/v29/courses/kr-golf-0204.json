@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-05T07:38:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_02": "일일 패치 반영(12월 요금·동계휴장·시세 정정)",
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
-  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리"
+  "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0204",
@@ -513,8 +514,18 @@
   "weekend_text": null,
   "basis": "1인·18홀 비회원(공개 요금 정보, 블로그·후기 인용)",
   "tax_included": null,
-  "cart": null,
-  "caddie": null,
+  "cart": {
+   "value": 100000,
+   "source": "카카오골프(공식 안내)",
+   "url": "https://www.kakao.golf/golf/30",
+   "note": "팀당(4인 1대)"
+  },
+  "caddie": {
+   "value": 150000,
+   "source": "카카오골프(공식 안내)",
+   "url": "https://www.kakao.golf/golf/30",
+   "none": false
+  },
   "as_of": "2026-12-05",
   "source_url": "https://blog.naver.com/y870505/224342725029",
   "note": "평일 125,000~150,000원, 주말·공휴일 150,000~220,000원",
@@ -530,8 +541,8 @@
   "market": {
    "weekday_min": 120000,
    "weekend_min": 160000,
-   "part1": "7.9만 ~ 32만",
-   "part2": "8만 ~ 27만",
+   "part1": null,
+   "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%84%9C%EC%9B%90%ED%9E%90%EC%8A%A4",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
@@ -793,7 +804,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-05T05:20:00+09:00",
+  "collected_at": "2026-12-08T05:40:00+09:00",
   "recent_notice_text": "티오프에 20분 이상 늦으면 라운드가 취소되고 1개월 예약정지예요\n• 골프장 안에서 유튜브 등 촬영은 제한해요\n• 선결제 예약의 카드 변경은 취소 후 재예약으로 하고, 악천후로 중단되면 전액 환불해요",
   "course_notes": null,
   "alert": null,
@@ -828,7 +839,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 1.0,
-  "fee": 0.25,
+  "fee": 0.75,
   "ops": 0.14,
   "facility": 0.3,
   "briefing": 0.5,

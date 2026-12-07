@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-07T06:00:00+09:00",
+  "normalized_at": "2026-12-08T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
-  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일"
+  "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
  },
  "master": {
   "course_id": "kr-golf-0017",
@@ -508,11 +509,11 @@
   "holes_note": "등록(문체부) 54홀 · 수집 27홀 — 등록 기준과 수집처(티픽·조사) 표기 차이다. 등록 54홀을 정본으로 두고 집계에는 master.holes를 쓴다. 복합단지 합산 여부는 미확정."
  },
  "fee": {
-  "weekday": 90000,
-  "weekend": 140000,
-  "weekday_text": "90,000원 ~ 105,000원",
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 80000,
+  "weekend": 130000,
+  "weekday_text": "80,000원(1부) · 95,000원(2부)",
+  "weekend_text": "130,000원(주말·공휴일)",
+  "basis": "공식 이용요금(2026년 12월 1일~13일)",
   "tax_included": null,
   "cart": {
    "value": 80000,
@@ -525,9 +526,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0477/",
    "none": false
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source_url": null,
-  "note": null,
+  "note": "12월 1일~13일 기준이에요. 주중 1부 80,000원·2부 95,000원, 주말·공휴일 130,000원이고 9홀 추가는 주중 50,000원·주말·공휴일 65,000원이에요. 12월 14일~31일에는 주중 70,000원, 주말·공휴일 110,000원으로 내려가요. 카트대여료는 팀당 80,000원이고 3인 플레이면 81,000원, 셀프팀은 1인당 5,000원을 더 내요.",
   "sources": [
    {
     "source": "그린피가이드(지역 요금표)",
@@ -539,7 +540,7 @@
     "checked_at": "2026-11-02"
    }
   ],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "market": {
    "weekday_min": 101000,
    "weekend_min": 145000,
@@ -927,7 +928,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-07T06:10:00+09:00",
+  "collected_at": "2026-12-08T05:30:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -1021,8 +1022,8 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 90,000–105,000",
-    "basis": "Official price list",
+    "weekday_text": "KRW 80,000 (first tee time) · KRW 95,000 (second tee time)",
+    "basis": "Official rate (December 1–13, 2026)",
     "official_table": {
      "rows": [
       {
@@ -1057,7 +1058,9 @@
     "market": {
      "source": "Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
-    }
+    },
+    "weekend_text": "KRW 130,000 (weekends and holidays)",
+    "note": "These rates apply December 1–13. Weekdays are KRW 80,000 for the first tee time and KRW 95,000 for the second, weekends and holidays are KRW 130,000, and each extra nine holes is KRW 50,000 on weekdays and KRW 65,000 at weekends and holidays. From December 14 to 31 the weekday rate falls to KRW 70,000 and weekends and holidays to KRW 110,000. Cart rental is KRW 80,000 per team (KRW 81,000 for three players), and self-play teams pay KRW 5,000 per person extra."
    },
    "cancel": {
     "open_cycle": "Weekday bookings open from the 1st of each month to the last day of the following month",
@@ -1187,8 +1190,8 @@
     }
    },
    "fee": {
-    "weekday_text": "90,000〜105,000ウォン",
-    "basis": "公式料金表",
+    "weekday_text": "80,000ウォン（1部）・95,000ウォン（2部）",
+    "basis": "公式利用料金（2026年12月1日〜13日）",
     "official_table": {
      "rows": [
       {
@@ -1223,7 +1226,9 @@
     "market": {
      "source": "ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
-    }
+    },
+    "weekend_text": "130,000ウォン（週末・祝日）",
+    "note": "12月1日〜13日が基準です。平日は1部80,000ウォン・2部95,000ウォン、週末・祝日は130,000ウォンで、9ホール追加は平日50,000ウォン・週末・祝日65,000ウォンです。12月14日〜31日は平日70,000ウォン、週末・祝日110,000ウォンに下がります。カートレンタルは1チーム80,000ウォン（3名プレーは81,000ウォン）で、セルフチームは1人あたり5,000ウォンを追加で支払います。"
    },
    "cancel": {
     "open_cycle": "平日は毎月1日から翌月末日まで予約可能",
