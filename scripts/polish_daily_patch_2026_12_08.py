@@ -115,6 +115,45 @@ NOTICE_DROP: dict[str, list[str]] = {
 NOTICE_DEDUPE = ["kr-golf-0181", "kr-golf-0131"]
 
 
+# 관측 최저가 사유 문구 — KO 표준 문장 + EN/JP 번역이 빠져 있던 구장을 맞춘다.
+# (EN/JP 화면에 한국어 사유가 그대로 나오거나, 관측일·상대시간 메타가 남아 있던 문장)
+STD_18 = ("공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+          "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day.",
+          "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。")
+STD_9H = ("9홀 규모예요. 공개 예약처에 올라온 티타임 가운데 가장 싼 1인 그린피이며, 18홀 기준과는 달라요.",
+          "This is a 9-hole course. The figure is the lowest per-person green fee among tee times listed on public booking channels, on a 9-hole basis, so it is not comparable with 18-hole rates.",
+          "9ホール規模です。公開予約サイトに掲載されているティータイムのうち最も安い1人グリーンフィーで、18ホール基準とは異なります。")
+
+NOTE_MAP: dict[str, tuple[str, str]] = {
+    "9홀 규모예요. 공개 예약처에 올라온 티타임 가운데 가장 싼 1인 그린피이며, 18홀 기준과는 달라요.": (STD_9H[0], STD_9H[1], STD_9H[2]),
+    "공개 예약 채널에 올라온 값 가운데 가장 낮은 가격이에요.": STD_18,
+    "공개 예약처에 일반 예약 티타임을 올리지 않아 시세를 비웠어요.": (
+        "공개 예약처에 일반 예약 티타임을 올리지 않아 시세를 비웠어요.",
+        "This course does not list ordinary tee times on public booking channels, so the market price is left blank.",
+        "公開予約サイトに通常のティータイムを掲載していないため、市場価格は空けています。",
+    ),
+    "공개 예약 채널을 모아 집계한 최근 관측 최저가예요. 11월 29일 관측 기준이에요.": STD_18,
+    "공개 예약 채널에 최근 올라온 주중 최저가가 4만 원이에요. 주말 값은 확인되지 않았어요.": (
+        "공개 예약처에 올라온 주중 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 주말 값은 확인되지 않았어요.",
+        "The lowest weekday per-person green fee among 4-player, 18-hole tee times listed on public booking channels. No weekend price was found.",
+        "公開予約サイトに掲載されている平日4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。週末の価格は確認できていません。",
+    ),
+    "다가오는 날짜에 실제로 올라온 티오프 가격을 요일별로 모은 값이에요. 공시된 요금이 아니에요.": STD_18,
+    "공개 예약처에 일반 예약 티타임이 없고 양도 상품만 있어 시세를 비웠어요.": (
+        "공개 예약처에 일반 예약 티타임이 없고 양도 상품만 있어 시세를 비웠어요.",
+        "There are no ordinary tee times on public booking channels, only resale offers, so the market price is left blank.",
+        "公開予約サイトに通常のティータイムがなく、譲渡商品のみのため市場価格は空けています。",
+    ),
+    "공개 예약 채널을 모아 집계한 오늘 기준 최저가예요.": STD_18,
+    "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.": STD_18,
+}
+
+# 주말 티타임이 없어 주말 값을 비운 구장 — EN/JP 문장도 주말 사정을 담는다
+WEEKDAY_ONLY_EN = "The lowest per-person green fee among weekday 4-player, 18-hole tee times listed on public booking channels. No weekend tee times are listed, so the weekend price is blank."
+WEEKDAY_ONLY_JP = "公開予約サイトに掲載されている平日4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。週末のティータイムがないため、週末の価格は空けています。"
+WEEKDAY_ONLY = ["kr-golf-0368", "kr-golf-0372", "kr-golf-0394", "kr-golf-0401", "kr-golf-0402"]
+
+
 def get_node(course: dict, lang: str) -> dict:
     return course if lang == "ko" else course.setdefault("i18n", {}).setdefault(lang, {})
 
@@ -212,6 +251,37 @@ def main() -> int:
             node = course["i18n"][lang]["briefing"]["notices"]
             node["items"] = [arr[i] for i in keep]
             changes.append((cid, lang, f"notices.items {len(arr)}→{len(keep)}"))
+
+    # 관측 최저가 사유 문구의 EN/JP 번역·표준화
+    for cid, course in by.items():
+        m = course["fee"].get("market") or {}
+        ko = m.get("note")
+        if ko in NOTE_MAP:
+            new_ko, en, jp = NOTE_MAP[ko]
+            if m.get("note") != new_ko:
+                m["note"] = new_ko
+                changes.append((cid, "ko", "fee.market.note"))
+            for lang, text in (("en", en), ("jp", jp)):
+                node = get_node(course, lang).setdefault("fee", {}).setdefault("market", {})
+                if node.get("note") != text:
+                    node["note"] = text
+                    changes.append((cid, lang, "fee.market.note"))
+    for cid in WEEKDAY_ONLY:
+        course = by[cid]
+        for lang, text in (("en", WEEKDAY_ONLY_EN), ("jp", WEEKDAY_ONLY_JP)):
+            node = get_node(course, lang).setdefault("fee", {}).setdefault("market", {})
+            if node.get("note") != text:
+                node["note"] = text
+                changes.append((cid, lang, "fee.market.note"))
+    # 벨라45 오너스 — 회원 전용으로 값을 비운 사유의 EN/JP
+    for lang, text in (
+        ("en", "This is a members-only course, so no 4-player, 18-hole price from public booking channels is available. The Masters course (public) in the same complex has its own price."),
+        ("jp", "会員専用コースのため、公開予約サイトの4人・18ホール価格はありません。同じ敷地内のマスタース（大衆制）の相場は別にご覧ください。"),
+    ):
+        node = get_node(by["kr-golf-0473"], lang).setdefault("fee", {}).setdefault("market", {})
+        if node.get("note") != text:
+            node["note"] = text
+            changes.append(("kr-golf-0473", lang, "fee.market.note"))
 
     # 순창CC 안내 문구
     c = by["kr-golf-0493"]
