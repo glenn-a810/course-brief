@@ -196,6 +196,7 @@ def fix_benest(doc: dict) -> int:
     c = by["kr-golf-0130"]
     fee = c["fee"]
     fee.update({
+        "holes": 9,
         "weekday": 105000,
         "weekend": 135000,
         "weekday_text": "105,000원 (동코스 9홀, 12월)",
