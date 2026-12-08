@@ -127,6 +127,40 @@ def set_path(node: dict, path: str, value: object) -> bool:
     return True
 
 
+def fix_lavie_urls(doc: dict) -> int:
+    """라비에벨 공식 도메인 오타 정정 — lavieestbellegol**f**resort.com → …golf**n**resort.com.
+
+    공지 목록·근거 링크가 깨진 도메인을 가리키고 있었다(2026-12-09 확인, 공식 사이트는 golfnresort).
+    """
+    bad = "lavieestbellegolfresort.com"
+    good = "lavieestbellegolfnresort.com"
+    n = 0
+
+    def walk(node):
+        nonlocal n
+        if isinstance(node, dict):
+            for k, v in node.items():
+                if isinstance(v, str) and bad in v:
+                    node[k] = v.replace(bad, good)
+                    n += 1
+                else:
+                    walk(v)
+        elif isinstance(node, list):
+            for i, v in enumerate(node):
+                if isinstance(v, str) and bad in v:
+                    node[i] = v.replace(bad, good)
+                    n += 1
+                else:
+                    walk(v)
+
+    for c in doc["courses"]:
+        if c["course_id"] == "kr-golf-0445":
+            walk(c)
+    if n:
+        print(f"라비에벨 도메인 정정 {n}건")
+    return n
+
+
 def fix_benest(doc: dict) -> int:
     """안성베네스트 두 시설의 요금 교차 오기 정정(공식 요금표 대조).
 
@@ -255,6 +289,7 @@ def main() -> None:
                 print(f"{cid} {locale} 공지 제목 없음(이미 정리됨)")
 
     if args.apply:
+        n += fix_lavie_urls(doc)
         n += fix_benest(doc)
     print(f"변경 {n}건", "(미리보기)" if not args.apply else "(반영)")
     if args.apply:
