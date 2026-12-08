@@ -127,6 +127,81 @@ def set_path(node: dict, path: str, value: object) -> bool:
     return True
 
 
+def fix_benest(doc: dict) -> int:
+    """안성베네스트 두 시설의 요금 교차 오기 정정(공식 요금표 대조).
+
+    공식 이용요금(베네스트골프 공지 1189·공식 요금표):
+      - 안성베네스트G.C(0129) = 클래식(북↔서) 회원제 18홀. 비회원 게스트 주중 230,000·주말 290,000.
+      - 일반대중홀(0130) = 챌린지 동코스(비회원 9홀). 그날 챌린지 요금의 1/2, 캐디 80,000·카트 50,000.
+        12월(비수기) 챌린지 비회원 18홀 주중 210,000·주말 270,000 → 동코스 9홀 105,000·135,000.
+    0129 의 관측 최저가 70,000/129,000 은 9홀(동코스·챌린지) 시세라 회원제 27홀 코스에 붙어 있었다 → 비움.
+    0130 은 클래식 18홀 요금(230,000/290,000)이 그대로 들어와 있었다 → 동코스 9홀 요금으로 정정.
+    """
+    n = 0
+    by = {c["course_id"]: c for c in doc["courses"]}
+
+    c = by["kr-golf-0129"]
+    m = c["fee"]["market"]
+    for k in ("weekday_min", "weekend_min", "part1", "part2"):
+        if m.get(k) is not None:
+            m[k] = None
+            n += 1
+    m["source"] = None
+    m["url"] = None
+    m["checked_at"] = "2026-12-09"
+    for loc, note in (
+        ("ko", "회원제 코스라 공개 예약처에 4인 18홀 티타임이 없어 시세를 확인하지 못했어요."),
+        ("en", "This is a members-only course with no four-player, 18-hole tee times on public booking channels, so no market price is available."),
+        ("jp", "メンバーシップコースのため公開予約サイトに4人18ホールのティータイムがなく、相場を確認できていません。"),
+    ):
+        node = c if loc == "ko" else c["i18n"][loc]
+        node["fee"]["market"]["note"] = note
+        node["fee"]["market"]["source"] = None
+    n += 1
+
+    c = by["kr-golf-0130"]
+    fee = c["fee"]
+    fee.update({
+        "weekday": 105000,
+        "weekend": 135000,
+        "weekday_text": "105,000원 (동코스 9홀, 12월)",
+        "weekend_text": "135,000원 (동코스 9홀, 12월)",
+        "basis": "동코스 9홀은 그날 챌린지코스 요금의 1/2이에요. 12월 챌린지 비회원 요금(주중 210,000원·주말 270,000원)의 절반이라 주중 105,000원·주말 135,000원이고, 카트 50,000원·캐디 80,000원은 따로예요.",
+        "as_of": "2026-12-09",
+        "checked_at": "2026-12-09",
+    })
+    fee["cart"] = {"value": 50000, "text": "50,000원/팀 (동코스 9홀)"}
+    fee["caddie"] = {"value": 80000, "text": "80,000원/팀 (동코스 9홀)", "none": False}
+    for loc, note in (
+        ("ko", "공개 예약처에 올라온 9홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요."),
+        ("en", "The lowest per-person green fee among 9-hole tee times listed on public booking channels. Prices can vary by time of day."),
+        ("jp", "公開予約サイトに掲載されている9ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"),
+    ):
+        node = c if loc == "ko" else c["i18n"][loc]
+        node["fee"]["market"]["note"] = note
+    for loc, vals in (
+        ("en", {
+            "weekday_text": "KRW 105,000 (East course, 9 holes, December)",
+            "weekend_text": "KRW 135,000 (East course, 9 holes, December)",
+            "basis": "The 9-hole East course costs half the Challenge course rate for the day. At the December non-member Challenge rate (KRW 210,000 weekday, KRW 270,000 weekend) that is KRW 105,000 on weekdays and KRW 135,000 at weekends; the KRW 50,000 cart fee and KRW 80,000 caddie fee are separate.",
+            "cart": {"text": "KRW 50,000 per team (East course, 9 holes)"},
+            "caddie": {"text": "KRW 80,000 per team (East course, 9 holes)"},
+        }),
+        ("jp", {
+            "weekday_text": "105,000ウォン（東コース9ホール・12月）",
+            "weekend_text": "135,000ウォン（東コース9ホール・12月）",
+            "basis": "東コース9ホールはその日のチャレンジコース料金の1/2です。12月のチャレンジビジター料金（平日210,000ウォン・週末270,000ウォン）の半額で、平日105,000ウォン・週末135,000ウォンです。カート50,000ウォン・キャディ80,000ウォンは別です。",
+            "cart": {"text": "1チーム50,000ウォン（東コース9ホール）"},
+            "caddie": {"text": "1チーム80,000ウォン（東コース9ホール）"},
+        }),
+    ):
+        f = c["i18n"][loc]["fee"]
+        f.update(vals)
+    n += 1
+    print("0129 관측 최저가 비움 · 0130 동코스 9홀 요금으로 정정")
+    return n
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
@@ -179,6 +254,8 @@ def main() -> None:
             if not hit:
                 print(f"{cid} {locale} 공지 제목 없음(이미 정리됨)")
 
+    if args.apply:
+        n += fix_benest(doc)
     print(f"변경 {n}건", "(미리보기)" if not args.apply else "(반영)")
     if args.apply:
         with open(SOURCE, "w", encoding="utf-8") as fp:
