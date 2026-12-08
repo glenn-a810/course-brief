@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -63,7 +63,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0371",
@@ -184,7 +185,7 @@
   "weekend": 154000,
   "weekday_text": "124,000~161,000원 (18홀 1·2부 일반캐디, 2026년 10월)",
   "weekend_text": "154,000~174,000원 (토·공휴일)",
-  "basis": "1인·18홀 비회원, 공식 요금표에서 원더골프가 수집한 2026년 10월 적용가(최저~최고 범위의 하한을 값으로 기재)",
+  "basis": "1인·18홀 비회원, 공식 요금표의 2026년 10월 적용가(최저~최고 범위의 하한을 값으로 기재)",
   "tax_included": null,
   "cart": {
    "value": 96000,
@@ -195,9 +196,9 @@
    "text": "140,000원/팀(1·2·3부), 3부 인턴캐디 80,000원, 설당일 160,000원",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-09",
   "source_url": "https://wondergolf.co.kr/courses/kr-kakao-12490693",
-  "note": "전환 후 가격은 예약 플랫폼(인원) 공개가 기준. 표시 숫자를 대표가로 쓰지 않아요(마스터/앱에서는 실시간 예약가로 안내).",
+  "note": "전환 후 요금은 공개 예약처에 표시된 실시간 가격을 기준으로 안내해요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
@@ -212,14 +213,14 @@
   ],
   "checked_at": "2026-12-01",
   "market": {
-   "weekday_min": 71000,
+   "weekday_min": 61000,
    "weekend_min": 111000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k302",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   }
  },
  "cancel": {
@@ -521,7 +522,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-08T05:20:00+09:00"
+  "collected_at": "2026-12-09T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -580,14 +581,14 @@
    "fee": {
     "weekday_text": "KRW 124,000–161,000 (18 holes rounds 1 and 2 with a regular caddie, October 2026)",
     "weekend_text": "KRW 154,000–174,000 (Sat and public holidays)",
-    "basis": "Per person, 18 holes, non-member, the rate applied in October 2026 collected by Wondergolf from the official fee table (the lower end of the range is entered as the value)",
+    "basis": "Per person, 18 holes, non-member, the rate applied in October 2026 from the official fee table (the lower end of the range is entered as the value)",
     "cart": {
      "text": "KRW 96,000 per team (public booking information)"
     },
     "caddie": {
      "text": "KRW 140,000 per team (rounds 1–3), round 3 intern caddie KRW 80,000, Lunar New Year's Day KRW 160,000"
     },
-    "note": "Prices after the changeover follow public rates on booking platforms (Inwon); the figures shown are not used as a representative rate (the master/app guide by live booking price).",
+    "note": "After the changeover, fees follow the live prices shown on public booking channels.",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
@@ -717,14 +718,14 @@
    "fee": {
     "weekday_text": "124,000〜161,000ウォン（18ホール1・2部の一般キャディ、2026年10月）",
     "weekend_text": "154,000〜174,000ウォン（土・祝日）",
-    "basis": "1人・18ホールのビジター、公式料金表からワンダーゴルフが収集した2026年10月適用価格（範囲の下限を値として記載）",
+    "basis": "1人・18ホールのビジター、公式料金表の2026年10月適用価格（範囲の下限を値として記載）",
     "cart": {
      "text": "96,000ウォン／組（公開予約情報）"
     },
     "caddie": {
      "text": "140,000ウォン／組（1・2・3部）、3部インターンキャディ80,000ウォン、旧正月当日160,000ウォン"
     },
-    "note": "転換後の価格は予約プラットフォーム（インワン）の公開価格基準。表示数字を代表価格として使用していません（マスター・アプリではリアルタイム予約価格で案内）。",
+    "note": "転換後の料金は、公開予約サイトに表示されるリアルタイム価格を基準に案内します。",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"

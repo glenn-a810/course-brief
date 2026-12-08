@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0162",
@@ -648,14 +649,15 @@
    "value": null
   },
   "three_player": {
-   "value": "3인 플레이도 할 수 있어요. 3.5인 그린피를 적용해요.",
+   "value": "3인으로 내장하면 4인 그린피를 내요.",
    "evidence": [
-    "주중/주말 3인 내장시 \"3.5인 그린피 적용\""
+    "내장인원 : 4인필수(3인 내장 시 4인 요금적용)"
    ],
-   "source_url": "https://www.jayurocc.com/View?ID=guide05",
+   "source_url": "https://www.kakao.golf/golf/31",
    "confidence": "medium",
-   "checked_at": "2026-11-27",
-   "value_from": "batch2_supplement"
+   "checked_at": "2026-12-09",
+   "value_from": "batch2_supplement",
+   "source_type": "kakao_golf"
   },
   "five_player": {
    "value": null,
@@ -962,7 +964,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:14:00+09:00",
   "recent_notice_text": "12월 이용요금과 단체 카트비 면제 이벤트, 장기보관 분실물 폐기 안내를 올렸어요",
   "course_notes": null,
   "alert": {
@@ -1193,7 +1195,7 @@
      "value": "No-caddy rounds run as set out in the terms."
     },
     "three_player": {
-     "value": "Three-player play is possible; the 3.5-player green fee applies."
+     "value": "Three players are charged the four-player green fee."
     },
     "cart_type": {
      "value": "Carts are allocated one per team."
@@ -1408,7 +1410,7 @@
      "value": "約款に定めるとおりセルフラウンドを運営します。"
     },
     "three_player": {
-     "value": "3名プレーも可能です。3.5名分のグリーンフィを適用します。"
+     "value": "3名で入場すると4名分のグリーンフィになります。"
     },
     "cart_type": {
      "value": "カートは1チーム基準で運営します。"

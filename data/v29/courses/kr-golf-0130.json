@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0130",
@@ -138,7 +139,8 @@
   "cart": {
    "value": 100000,
    "source": "그린피가이드",
-   "url": "https://greenfeeguide.co.kr/course/gc-0097/"
+   "url": "https://greenfeeguide.co.kr/course/gc-0097/",
+   "text": "100,000원/팀 (2027년 1월부터 110,000원)"
   },
   "caddie": {
    "value": 150000,
@@ -517,6 +519,16 @@
    "url": "https://www.benestgolf.com/reve/pc/board/notice.do",
    "items": [
     {
+     "title": "골프장별 동계 운영 및 예약 오픈 일정 안내",
+     "date": "2026-12-01",
+     "url": "https://www.benestgolf.com/reve/pc/board/notice-detail/1195.do?companyCd=G00"
+    },
+    {
+     "title": "2027년 카트 대여료 조정 안내",
+     "date": "2026-12-01",
+     "url": "https://www.benestgolf.com/reve/pc/board/notice-detail/1194.do?companyCd=G00"
+    },
+    {
      "title": "안성베네스트 (챌린지코스) 2026년 11월 이용요금 안내",
      "date": "2026-10-02",
      "url": "https://www.benestgolf.com/reve/pc/board/notice.do"
@@ -558,10 +570,24 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:30:00+09:00",
+  "collected_at": "2026-12-09T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "12월 21일부터 12월 31일까지 동계휴장하고 2027년 1월 1일 다시 열어요",
+   "detail": "2026년 12월 21일(월)부터 12월 31일(목)까지 동계휴장하고 2027년 1월 1일(금)에 다시 열어요. 재개장 예약은 2026년 12월 11일(금) 14시에 열려요. 기상 여건에 따라 일정이 바뀔 수 있어요.",
+   "period": {
+    "from": "2026-12-21",
+    "to": "2026-12-31",
+    "reopen": "2027-01-01"
+   },
+   "checked_at": "2026-12-09",
+   "source_url": "https://www.benestgolf.com/reve/pc/board/notice-detail/1195.do?companyCd=G00",
+   "source_file": "공식 공지사항(골프장별 동계 운영 및 예약 오픈 일정 안내)"
+  },
   "unconfirmed": [
    "취소·위약 규정 미확인",
    "예약 오픈 주기 미확인",
@@ -687,6 +713,14 @@
     "notices": {
      "items": [
       {
+       "title": "Winter operation and booking opening dates by course",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "2027 cart rental fee adjustment",
+       "date": "2026-12-01"
+      },
+      {
        "title": "Anseong Benest (Challenge course) November 2026 rate guidance",
        "date": "2026-10-02"
       },
@@ -718,12 +752,19 @@
      "Night (third-round) operation not confirmed",
      "Grass type not confirmed",
      "Collection limit (2026-11-27): the official website body could not be retrieved over HTTP (connection error)"
-    ]
+    ],
+    "alert": {
+     "summary": "The course closes for winter from 21 to 31 December and reopens on 1 January 2027",
+     "detail": "The course closes for winter from Monday 21 December to Thursday 31 December 2026 and reopens on Friday 1 January 2027. Booking for the reopening opens at 14:00 on Friday 11 December 2026. The schedule may change with the weather."
+    }
    },
    "fee": {
     "market": {
      "source": "Teepick Golf",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
+    },
+    "cart": {
+     "text": "KRW 100,000 per team (KRW 110,000 from January 2027)"
     }
    },
    "rental": {
@@ -817,6 +858,14 @@
     "notices": {
      "items": [
       {
+       "title": "ゴルフ場別の冬季運営・予約オープン日程のご案内",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "2027年カートレンタル料金改定",
+       "date": "2026-12-01"
+      },
+      {
        "title": "安城ベネスト（チャレンジコース）2026年11月利用料金案内",
        "date": "2026-10-02"
       },
@@ -848,12 +897,19 @@
      "ナイター（3部）運営の有無未確認",
      "芝の種類未確認",
      "収集限界（2026-11-27）：公式サイト本文をHTTP収集で取得できませんでした（接続エラー）"
-    ]
+    ],
+    "alert": {
+     "summary": "12月21日から12月31日まで冬季休場し、2027年1月1日に再開します",
+     "detail": "2026年12月21日（月）から12月31日（木）まで冬季休場し、2027年1月1日（金）に再開します。再開分の予約は2026年12月11日（金）14時に始まります。天候により日程が変わる場合があります。"
+    }
    },
    "fee": {
     "market": {
      "source": "ティーピックゴルフ",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
+    },
+    "cart": {
+     "text": "1チーム100,000ウォン（2027年1月から110,000ウォン）"
     }
    },
    "rental": {

@@ -121,7 +121,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -141,7 +141,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0254",
@@ -246,7 +247,8 @@
   "tax_included": null,
   "cart": {
    "value": 40000,
-   "text": "40,000원/팀(9홀), 18홀 80,000원"
+   "text": "40,000원/팀(9홀), 18홀 80,000원",
+   "note": "팀당 · 2027년 1월 1일부터 18홀 카트비가 10만 원으로 올라요"
   },
   "caddie": {
    "value": 80000,
@@ -255,7 +257,7 @@
   },
   "as_of": "2026-12-07",
   "source_url": "https://www.gold-9.co.kr/",
-  "note": "• 9홀: 40,000(주중) · 60,000(주말·공휴일)원\n• 18홀: 9홀 2회(80,000·120,000)\n• 카트: 40,000(9홀)·80,000원\n• 캐디: 80,000원(9홀)",
+  "note": "• 9홀: 40,000(주중) · 60,000(주말·공휴일)원\n• 18홀: 9홀 2회(80,000·120,000)\n• 카트: 9홀 40,000·18홀 80,000원이고, 2027년 1월 1일부터 18홀 카트비가 팀당 10만 원으로 올라요\n• 캐디: 80,000원(9홀)",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -625,7 +627,7 @@
     ]
    }
   },
-  "recent_notice_text": "카트비 인상 안내와 12월 그린피를 게시했어요",
+  "recent_notice_text": "카트비 인상 안내와 12월 그린피를 게시했어요\n• 2027년 1월 1일부터 18홀 카트비가 팀당 8만 원에서 10만 원으로 올라요",
   "course_notes": "청주 낭성계곡 입구에 있는 9홀 대중제예요(파36, 3,181m). 일본 그린베레 다카하시 신스케 회장이 설계·조형했어요. 18홀 8만원(주중)으로 충북권에서 가장 저렴한 편이고 연중무휴예요.",
   "review": {
    "score_5": 4.5,
@@ -672,7 +674,7 @@
    "https://golf.wp-kumo.com/gold-nine-cc/",
    "https://greenfeeguide.co.kr/course/gc-0270/"
   ],
-  "collected_at": "2026-12-08T05:40:00+09:00"
+  "collected_at": "2026-12-09T05:14:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -715,10 +717,11 @@
    "fee": {
     "weekday_text": "40,000 won (9 holes, weekday) / 18 holes 80,000 won",
     "weekend_text": "60,000 won (9 holes, weekend and holidays) / 18 holes 120,000 won",
-    "note": "• 9 holes: 40,000 (weekday) · 60,000 (weekend and holidays) won\n• 18 holes: two 9-hole rounds (80,000 · 120,000)\n• Cart: 40,000 (9 holes) · 80,000 won\n• Caddy: 80,000 won (9 holes)",
+    "note": "• 9 holes: 40,000 (weekday) · 60,000 (weekend and holidays) won\n• 18 holes: two 9-hole rounds (80,000 · 120,000)\n• Cart: 40,000 for 9 holes and 80,000 won for 18 holes; from 1 January 2027 the 18-hole cart fee rises to 100,000 won per team\n• Caddy: 80,000 won (9 holes)",
     "basis": "Per player for 9 holes (18 holes = two 9-hole rounds)",
     "cart": {
-     "text": "40,000 won per team (9 holes), 18 holes 80,000 won"
+     "text": "40,000 won per team (9 holes), 80,000 won for 18 holes",
+     "note": "Per team · The 18-hole cart fee rises to 100,000 won from 1 January 2027"
     },
     "caddie": {
      "text": "80,000 won per team (9 holes)"
@@ -729,7 +732,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A cart fee increase notice and December green fees are posted",
+    "recent_notice_text": "A cart fee increase notice and December green fees are posted\n• From 1 January 2027 the 18-hole cart fee rises from 80,000 to 100,000 won per team",
     "course_notes": "A nine-hole public course at the entrance to Nangseong valley in Cheongju (par 36, 3,181 m), designed and shaped by Shin-suke Takahashi, chairman of Japan's Green Bere. At 80,000 won for 18 holes on weekdays it is among the cheapest in Chungcheongbuk-do, and it is open all year.",
     "notices": {
      "items": [
@@ -835,10 +838,11 @@
    "fee": {
     "weekday_text": "40,000ウォン（9ホール平日）／18ホール80,000ウォン",
     "weekend_text": "60,000ウォン（9ホール週末・祝日）／18ホール120,000ウォン",
-    "note": "• 9ホール：40,000（平日）・60,000（週末・祝日）ウォン\n• 18ホール：9ホール2回（80,000・120,000）\n• カート：40,000（9ホール）・80,000ウォン\n• キャディ：80,000ウォン（9ホール）",
+    "note": "• 9ホール：40,000（平日）・60,000（週末・祝日）ウォン\n• 18ホール：9ホール2回（80,000・120,000）\n• カート：9ホール40,000・18ホール80,000ウォン、2027年1月1日から18ホールは1チーム10万ウォンに上がります\n• キャディ：80,000ウォン（9ホール）",
     "basis": "9ホール基準の1名料金（18ホールは9ホール2回）",
     "cart": {
-     "text": "40,000ウォン／チーム（9ホール）、18ホール80,000ウォン"
+     "text": "1チーム40,000ウォン（9ホール）、18ホール80,000ウォン",
+     "note": "1チームあたり · 2027年1月1日から18ホールは10万ウォンに上がります"
     },
     "caddie": {
      "text": "80,000ウォン／チーム（9ホール）"
@@ -849,7 +853,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "カート料金値上げの案内と12月グリーンフィを掲載しました",
+    "recent_notice_text": "カート料金値上げの案内と12月グリーンフィを掲載しました\n• 2027年1月1日から18ホールのカート料金が1チーム8万ウォンから10万ウォンに上がります",
     "course_notes": "清州の狼城渓谷入口にある9ホールの大衆制です（パー36、3,181m）。日本のグリーンベレ・タカハシ・シンスケ会長が設計・造形しました。18ホール8万ウォン（平日）で忠清北道でもっとも安い部類で、年中無休です。",
     "notices": {
      "items": [

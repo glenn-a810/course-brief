@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -27,7 +27,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0186",
@@ -447,14 +448,14 @@
   },
   "closed_days": {
    "evidence": [
-    "연중무휴"
+    "동계휴장 2027.01.04(월)~2027.01.08(금), 01.11(월)~01.13(수)"
    ],
    "third_party": null,
-   "value": "연중무휴로 운영해요.",
-   "source_url": "https://www.hanwoncc.co.kr/Privacy/agree_in.html",
+   "value": "2027년 1월 4~8일과 1월 11~13일은 동계휴장이고, 그 밖에는 연중무휴로 운영해요.",
+   "source_url": "https://www.hanwoncc.co.kr/board/board_view.asp?cfgid=notice&sct=01&PageNum=1&PostIdx=6077",
    "confidence": "high",
-   "checked_at": "2026-10-11",
-   "source_type": "greenfee_guide",
+   "checked_at": "2026-12-09",
+   "source_type": "official_site",
    "reference": "https://greenfeeguide.co.kr/guides/golf-course-closing-day-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
   },
@@ -554,6 +555,11 @@
    "url": "https://hanwoncc.co.kr/board/board_list.asp?cfgid=notice",
    "items": [
     {
+     "title": "동계 휴장 및 예약 접수 안내",
+     "date": "2026-12-08",
+     "url": "https://www.hanwoncc.co.kr/board/board_view.asp?cfgid=notice&sct=01&PageNum=1&PostIdx=6077"
+    },
+    {
      "title": "26년12월~27년2월 그린피 이벤트",
      "date": "2026-12-02",
      "url": "https://hanwoncc.co.kr/board/board_view.asp?cfgid=notice&sct=01&PageNum=1&PostIdx=6073"
@@ -580,10 +586,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
-  "recent_notice_text": "12월부터 2027년 2월까지의 그린피 이벤트와 동절기 1부제 운영을 안내했어요\n• 2027년 연단체 추가모집은 계속 접수해요",
+  "collected_at": "2026-12-09T05:14:00+09:00",
+  "recent_notice_text": "동계 휴장 기간 예약 접수 방법을 안내했어요\n• 휴장 중에는 인터넷·모바일 예약만 받고 전화 접수는 하지 않아요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장이에요 (2027.01.04~01.08, 01.11~01.13)",
+   "detail": "겨울철 운영을 잠시 쉬어요.\n• 1월 4일(월)~8일(금)과 1월 11일(월)~13일(수)에 쉬어요\n• 휴장 기간에도 인터넷·모바일 예약은 접수해요",
+   "period": {
+    "from": "2027-01-04",
+    "to": "2027-01-13",
+    "reopen": "2027-01-14"
+   },
+   "checked_at": "2026-12-09",
+   "source_url": "https://www.hanwoncc.co.kr/board/board_view.asp?cfgid=notice&sct=01&PageNum=1&PostIdx=6077"
+  },
   "unconfirmed": [],
   "sources": [
    {
@@ -660,9 +679,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A December 2026–February 2027 green fee event and winter first-tee-time-only operation are posted\n• Additional 2027 annual group applications remain open",
+    "recent_notice_text": "The booking process during the winter closure is posted\n• Only online and mobile bookings are taken during the closure; phone booking is unavailable",
     "notices": {
      "items": [
+      {
+       "title": "Winter closure and booking schedule"
+      },
       {
        "title": "December 2026–February 2027 green fee event"
       },
@@ -673,6 +695,10 @@
        "title": "December green fee event"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure (4–8 Jan and 11–13 Jan 2027)",
+     "detail": "The course closes briefly for winter.\n• Closed Monday 4 to Friday 8 January and Monday 11 to Wednesday 13 January\n• Online and mobile bookings are still taken during the closure"
     }
    },
    "rental": {
@@ -760,7 +786,7 @@
      "value": "A 3rd tee time night round is offered."
     },
     "closed_days": {
-     "value": "Open all year round."
+     "value": "Closed for winter from 4 to 8 January and 11 to 13 January 2027; open all year otherwise."
     },
     "proshop": {
      "value": "A pro shop is operated."
@@ -805,9 +831,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2026年12月〜2027年2月のグリーンフィイベントと冬期1部制運営を案内しました\n• 2027年 年間団体の追加募集は受け付け中です",
+    "recent_notice_text": "冬季休業期間の予約受付方法を案内しました\n• 休場中はインターネット・モバイル予約のみ受け付け、電話受付は行いません",
     "notices": {
      "items": [
+      {
+       "title": "冬季休業および予約受付のご案内"
+      },
       {
        "title": "26年12月〜27年2月 グリーンフィイベント"
       },
@@ -818,6 +847,10 @@
        "title": "12月グリーンフィイベント"
       }
      ]
+    },
+    "alert": {
+     "summary": "冬季休業のお知らせ（2027.01.04〜01.08、01.11〜01.13）",
+     "detail": "冬季の運営を一時休止します。\n• 1月4日（月）〜8日（金）、1月11日（月）〜13日（水）は休場です\n• 休場期間もインターネット・モバイル予約は受け付けます"
     }
    },
    "rental": {
@@ -905,7 +938,7 @@
      "value": "3部ナイターラウンドを運営しています。"
     },
     "closed_days": {
-     "value": "年中無休で運営しています。"
+     "value": "2027年1月4日〜8日と1月11日〜13日は冬季休業、それ以外は年中無休です。"
     },
     "proshop": {
      "value": "プロショップを運営しています。"

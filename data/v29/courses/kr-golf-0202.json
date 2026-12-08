@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0202",
@@ -555,15 +556,15 @@
    }
   },
   "three_player": {
-   "value": "4인 플레이가 원칙이지만 3인도 할 수 있어요. 예약은 이용일 하루에 한 팀만 받아요.",
+   "value": "3인으로 내장하면 할인 없이 정상가를 내요.",
    "evidence": [
-    "팀 구성: 주중/주말 4인 플레이 원칙(3인 플레이 가능). 예약 이용일 1일 1팀"
+    "3인내장시 정상가적용(할인적용불가)"
    ],
-   "source_url": "https://wondergolf.co.kr/courses/kr-kakao-8366517",
-   "source_type": "aggregator_wondergolf",
+   "source_url": "https://www.kakao.golf/golf/32",
+   "source_type": "kakao_golf",
    "confidence": "medium",
    "value_from": "batch2_2026_11_27(외부 검수본 재확인)",
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-09"
   },
   "five_player": {
    "value": null,
@@ -956,7 +957,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:14:00+09:00",
   "recent_notice_text": "동절기 기간 메뉴 축소 운영을 안내해요",
   "course_notes": null,
   "alert": {
@@ -1228,7 +1229,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "Four players is the rule but three may play. Only one team a day is accepted for each date."
+     "value": "Three players pay the regular rate without discounts."
     },
     "cart_type": {
      "value": "Five-seat and six-seat carts are available."
@@ -1492,7 +1493,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "4名プレーが原則ですが3名でも可能です。予約は利用日1日1チームのみ受け付けます。"
+     "value": "3名で入場すると割引なしの正規料金になります。"
     },
     "cart_type": {
      "value": "5人乗りと6人乗りカートを運営しています。"

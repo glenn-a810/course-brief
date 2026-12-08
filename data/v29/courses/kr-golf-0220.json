@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0220",
@@ -597,12 +598,14 @@
    "value": null
   },
   "three_player": {
-   "value": "3인으로 라운드하면 4인 그린피를 내야 해요",
+   "value": "선결제 4인 필수 상품을 3인으로 내장하면 4인 요금을 내요.",
    "evidence": [
     "선결제 4인필수 상품으로 예약 시, 3인내장 하셔도 4인요금을 지불하여야 합니다."
    ],
    "source_url": "https://www.kakao.golf/golf/40",
-   "checked_at": "2026-11-29"
+   "checked_at": "2026-12-09",
+   "confidence": "medium",
+   "source_type": "kakao_golf"
   },
   "five_player": {
    "value": null,
@@ -898,7 +901,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:14:00+09:00",
   "recent_notice_text": "12월 인터넷·모바일 예약자 할인과 행운의 스크래치 이벤트를 11/23부터 12/31까지 진행해요\n• 12월 그린피와 2027년 연단체 모집 안내도 게시됐어요",
   "course_notes": null,
   "alert": null,
@@ -1092,7 +1095,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "Playing as three is charged the four-player green fee."
+     "value": "On prepaid four-player products, three players still pay the four-player price."
     },
     "cart_type": {
      "value": "Limousine carts are available."
@@ -1281,7 +1284,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "3名でラウンドすると4名分のグリーンフィを支払います。"
+     "value": "前払い4名限定商品を3名で入場すると4名分の料金を支払います。"
     },
     "cart_type": {
      "value": "リムジンカートを運営しています。"

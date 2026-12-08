@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -27,7 +27,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0151",
@@ -237,14 +238,14 @@
    "value": null
   },
   "three_player": {
-   "value": "3인 플레이 시 회원 유형에 따라 추가 요금이 붙어요.",
+   "value": "3인으로 플레이하면 4인 요금을 내요.",
    "evidence": [
-    "3인 플레이: 회원 유형별 추가요금"
+    "3인 플레이 시 4인 요금 적용"
    ],
-   "source_url": "https://sophiagreen.co.kr/swp/charge",
-   "confidence": "high",
-   "checked_at": "2026-10-15",
-   "source_type": "greenfee_guide",
+   "source_url": "https://www.kakao.golf/golf/117",
+   "confidence": "medium",
+   "checked_at": "2026-12-09",
+   "source_type": "kakao_golf",
    "reference": "https://greenfeeguide.co.kr/guides/two-player-golf-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
   },
@@ -485,7 +486,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:14:00+09:00",
   "recent_notice_text": "12월 상반기 그린피를 안내해요\n• 2027년 연단체 추가모집과 선발단체 등록 절차를 안내해요\n• 클럽하우스 대식당 ‘하나 더 드림’ 이벤트도 진행해요",
   "course_notes": null,
   "alert": null,
@@ -628,7 +629,7 @@
      "value": "No-caddy self-rounds are not available."
     },
     "three_player": {
-     "value": "Playing as three adds a surcharge that depends on the membership type."
+     "value": "Playing as three is charged at the four-player rate."
     },
     "five_player": {
      "value": "Five-player play is possible in some seasons; it needs two caddies and two carts, with extra caddy and cart fees."
@@ -749,7 +750,7 @@
      "value": "セルフプレーはできません。"
     },
     "three_player": {
-     "value": "3名プレーの場合、会員種別により追加料金が付きます。"
+     "value": "3名でプレーすると4名分の料金になります。"
     },
     "five_player": {
      "value": "シーズンにより5名プレーが可能です。キャディ2名とカート2台が必要で、キャディ代とカート代が追加されます。"

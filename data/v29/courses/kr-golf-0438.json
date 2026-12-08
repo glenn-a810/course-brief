@@ -59,7 +59,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -79,7 +79,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0438",
@@ -437,7 +438,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피와 2027년 연단체 추가모집 공지가 올라와 있어요.\n• 12월 그린피 안내\n• 2027년 연단체 추가모집 안내\n• 3인 내장 추가요금은 3~11월 인당 2만원, 12~2월 인당 1만원이에요",
+  "recent_notice_text": "12월 그린피와 2027년 연단체 추가모집 공지가 올라와 있어요\n• 12월 그린피 안내\n• 2027년 연단체 추가모집 안내\n• 3인 내장 추가요금은 3~11월 인당 2만원, 12~2월 인당 1만원이에요",
   "course_notes": "원그린·벤트그라스 그린.",
   "review": {
    "score_5": 4.2,
@@ -448,7 +449,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "summary": "2027년 1월 4일부터 13일까지 휴장이에요",
+   "detail": "예약 캘린더에 2027년 1월 4일부터 13일까지 휴장으로 표시돼 있어요. 이후 날짜는 아직 예약이 열리지 않았어요.",
+   "period": {
+    "from": "2027-01-04",
+    "to": "2027-01-13",
+    "reopen": null
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-09",
+   "source_url": "https://www.parkvalley.co.kr/",
+   "raw": "예약 캘린더 2027.01.04~01.13 휴장 표시",
+   "currently_closed": false
+  },
   "unconfirmed": [
    "야간 라이트",
    "예약 오픈 주기",
@@ -489,7 +505,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-08T05:40:00+09:00"
+  "collected_at": "2026-12-09T05:45:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -628,7 +644,11 @@
      "Golf shoe rental",
      "Course layout",
      "Taxes"
-    ]
+    ],
+    "alert": {
+     "summary": "Closed from January 4 to January 13, 2027",
+     "detail": "The booking calendar marks January 4 to 13, 2027 as closed. Later dates are not open for booking yet."
+    }
    }
   },
   "jp": {
@@ -721,7 +741,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィーと2027年の団体追加募集のお知らせが上がっています。\n•12月グリーンフィーのご案内\n• 2027 年団体追加募集案内\n•3人入場追加料金は3～11月に2万ウォン、12～2月には1万ウォンです。",
+    "recent_notice_text": "12月のグリーンフィーと2027年団体追加募集のお知らせが掲載されています。\n• 12月グリーンフィー案内\n• 2027年団体追加募集案内\n• 3人内蔵の追加料金は3～11月が1人2万ウォン、12～2月が1人1万ウォンです",
     "course_notes": "ワングリーン・ベントグラスグリーン",
     "unconfirmed": [
      "ナイトライト",
@@ -746,7 +766,11 @@
      "ゴルフシューズレンタル",
      "コース構成",
      "税・公課"
-    ]
+    ],
+    "alert": {
+     "summary": "2027年1月4日から13日まで休業です",
+     "detail": "予約カレンダーに2027年1月4日から13日まで休業と表示されています。それ以降の日付はまだ予約できません。"
+    }
    }
   }
  }

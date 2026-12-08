@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -121,7 +121,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0310",
@@ -335,7 +336,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0330/",
    "none": false
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-09",
   "source_url": null,
   "note": "• 12월 25일은 공휴일 요금을 적용해요\n• 18홀을 예약하면 전·후반 요금이 다를 수 있어요\n• 10회 이상 내장하면 1만원 할인권을 주는 이벤트를 2027년 1월 31일까지 해요",
   "sources": [
@@ -528,7 +529,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k553",
    "note": "9홀 규모예요. 공개 예약처에 올라온 티타임 가운데 가장 싼 1인 그린피이며, 18홀 기준과는 달라요.",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   "holes": 18
  },
@@ -855,11 +856,6 @@
    "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice",
    "items": [
     {
-     "title": "12월 7일(월) 부분 휴장 안내",
-     "date": "2026-12-04",
-     "url": "http://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3756"
-    },
-    {
      "title": "12월 그린피 & 이벤트 안내",
      "date": "2026-11-26",
      "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3755"
@@ -940,22 +936,10 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:20:00+09:00",
+  "collected_at": "2026-12-09T05:20:00+09:00",
   "recent_notice_text": "12월 그린피와 이벤트 소식을 알렸어요\n• 9홀은 30,000~60,000원이고 18홀은 75,000원부터예요. 카트비·캐디피는 따로예요",
   "course_notes": "경북 경주시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 왕신IC이고 거리는 약 30.8km예요.",
-  "alert": {
-   "type": "partial_closure",
-   "level": "caution",
-   "summary": "12월 7일 12시 30분 이후는 종사원 골프대회로 코스를 운영하지 않아요",
-   "detail": "12월 7일(월) 12시 30분 이후에 라운드를 할 수 없어요. 예약과 방문 일정에 참고해 주세요.",
-   "period": {
-    "from": "2026-12-07",
-    "to": "2026-12-07"
-   },
-   "confirmed": true,
-   "checked_at": "2026-12-05",
-   "source_url": "http://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3756"
-  },
+  "alert": null,
   "unconfirmed": [],
   "sources": [
    "https://greenfeeguide.co.kr/course/gc-0330/"
@@ -1190,9 +1174,6 @@
     "notices": {
      "items": [
       {
-       "title": "Partial closure on Monday 7 December"
-      },
-      {
        "title": "December green fees and event notice"
       },
       {
@@ -1241,11 +1222,7 @@
      }
     },
     "recent_notice_text": "December green fees and events were posted\n• Nine holes are KRW 30,000–60,000 and 18 holes start at KRW 75,000, with cart and caddie fees separate",
-    "course_notes": "A 9-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 30.8 km away.",
-    "alert": {
-     "summary": "No play after 12:30 on 7 December because of a staff golf tournament",
-     "detail": "Rounds cannot start after 12:30 on Monday 7 December. Please note this when booking or visiting."
-    }
+    "course_notes": "A 9-hole public course in Gyeongju, Gyeongbuk. The nearest IC is Wangsin IC, about 30.8 km away."
    }
   },
   "jp": {
@@ -1455,9 +1432,6 @@
     "notices": {
      "items": [
       {
-       "title": "12月7日（月）一部休場のお知らせ"
-      },
-      {
        "title": "12月グリーンフィー＆イベント案内"
       },
       {
@@ -1506,11 +1480,7 @@
      }
     },
     "recent_notice_text": "12月のグリーンフィーとイベントのお知らせを掲載しました\n• 9ホールは30,000〜60,000ウォン、18ホールは75,000ウォンからで、カート代・キャディ代は別です",
-    "course_notes": "慶北慶州市にあるパブリック9ホールのゴルフ場です。最寄りICは王信ICで距離は約30.8kmです。",
-    "alert": {
-     "summary": "12月7日12時30分以降は従業員ゴルフ大会のためコースを運営しません",
-     "detail": "12月7日（月）12時30分以降はラウンドできません。予約やご来場の予定にご注意ください。"
-    }
+    "course_notes": "慶北慶州市にあるパブリック9ホールのゴルフ場です。最寄りICは王信ICで距離は約30.8kmです。"
    }
   }
  }

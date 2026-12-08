@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0488",
@@ -375,11 +376,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 116000,
-  "weekend": 151000,
-  "weekday_text": "116,000~141,000원",
-  "weekend_text": "151,000~161,000원",
-  "basis": "공식 요금표",
+  "weekday": 91000,
+  "weekend": 121000,
+  "weekday_text": "91,000~116,000원 (12월 주중, 시간대별)",
+  "weekend_text": "121,000~141,000원 (12월 토·일·공휴일)",
+  "basis": "공식 12월 그린피 안내 기준이에요. 12월 14~31일은 단부제로 주중 111,000~116,000원·주말 131,000원이고, 2027년 1월은 주중 91,000원·주말 121,000원이에요. 카트비 100,000원·캐디피 150,000원은 18홀 기준으로 따로예요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -392,8 +393,8 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0426/",
    "none": false
   },
-  "as_of": "2026-12-02",
-  "source_url": null,
+  "as_of": "2026-12-09",
+  "source_url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubInfoTableSeq=790&golfclubSeq=55",
   "note": null,
   "sources": [
    {
@@ -406,7 +407,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-09",
   "market": {
    "weekday_min": 56000,
    "weekend_min": 101000,
@@ -669,7 +670,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:45:00+09:00",
   "recent_notice_text": "12월 그린피·패키지 안내 게시\n• 2027년 연단체 모집\n• 매달 그린피와 패키지를 함께 공지",
   "course_notes": null,
   "alert": null,
@@ -747,9 +748,9 @@
     }
    },
    "fee": {
-    "weekday_text": "116,000~141,000 won",
-    "weekend_text": "151,000~161,000 won",
-    "basis": "Official rate sheet",
+    "weekday_text": "91,000-116,000 won (December weekdays, by tee time)",
+    "weekend_text": "121,000-141,000 won (December Saturdays, Sundays and holidays)",
+    "basis": "Based on the official December green fee notice. From December 14 to 31 the course runs a single tee-time schedule at 111,000-116,000 won on weekdays and 131,000 won on weekends. January 2027 is 91,000 won on weekdays and 121,000 won on weekends. The cart fee of 100,000 won and caddie fee of 150,000 won are separate for 18 holes.",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
@@ -852,9 +853,9 @@
     }
    },
    "fee": {
-    "weekday_text": "116,000～141,000ウォン",
-    "weekend_text": "151,000～161,000ウォン",
-    "basis": "公式料金表",
+    "weekday_text": "91,000～116,000ウォン（12月平日、時間帯別）",
+    "weekend_text": "121,000～141,000ウォン（12月土日祝）",
+    "basis": "公式の12月グリーンフィー案内に基づきます。12月14～31日は単一部制で平日111,000～116,000ウォン・週末131,000ウォンです。2027年1月は平日91,000ウォン・週末121,000ウォンです。カートフィ100,000ウォンとキャディフィ150,000ウォンは18ホール基準で別途です。",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"

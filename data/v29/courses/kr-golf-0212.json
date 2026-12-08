@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0212",
@@ -366,14 +367,14 @@
    }
   },
   "three_player": {
-   "value": "3인으로 플레이하면 1인당 주중 1만 원, 주말 2만 원을 더 내요.",
+   "value": "3인으로 플레이하면 카트비와 캐디피는 4인 요금으로 내요.",
    "evidence": [
-    "3인 플레이: 1인 주중 1만·주말 2만 원 추가"
+    "3인 플레이시, 카트,캐디피는 4인 요금으로 적용됩니다."
    ],
-   "source_url": "https://www.shambhalacc.co.kr/guide/charge.asp",
-   "confidence": "high",
-   "checked_at": "2026-10-15",
-   "source_type": "greenfee_guide",
+   "source_url": "https://www.kakao.golf/golf/396",
+   "confidence": "medium",
+   "checked_at": "2026-12-09",
+   "source_type": "kakao_golf",
    "reference": "https://greenfeeguide.co.kr/guides/two-player-golf-guide/",
    "value_from": "capital_supplement(greenfee_guide)"
   },
@@ -730,7 +731,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "Playing as three adds 10,000 won per player on weekdays and 20,000 won at weekends."
+     "value": "For three players the cart and caddy fees are charged at the four-player rate."
     },
     "mat": {
      "value": "Grass tee boxes are used, without mats."
@@ -849,7 +850,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "3名でプレーする場合、1名あたり平日1万ウォン・週末2万ウォンを追加します。"
+     "value": "3名プレーではカート・キャディ料金は4名分になります。"
     },
     "mat": {
      "value": "マットなしで芝のティーボックスを使います。"

@@ -90,7 +90,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -110,7 +110,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0402",
@@ -208,7 +209,7 @@
    "text": "150,000원(9홀 80,000원, 2022-12-01부터)",
    "none": false
   },
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-09",
   "source_url": "https://greenfieldcc.co.kr/swp/charge",
   "note": null,
   "sources": [
@@ -228,13 +229,13 @@
   "checked_at": "2026-12-04",
   "market": {
    "weekday_min": 107000,
-   "weekend_min": null,
+   "weekend_min": 117000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k384",
-   "note": "공개 예약처에 올라온 4인 18홀 평일 티타임 가운데 가장 싼 1인 그린피예요. 주말 티타임은 없어 비웠어요.",
-   "checked_at": "2026-12-08"
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-09"
   }
  },
  "cancel": {
@@ -560,7 +561,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-08T05:20:00+09:00"
+  "collected_at": "2026-12-09T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -618,7 +619,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among weekday 4-player, 18-hole tee times listed on public booking channels. No weekend tee times are listed, so the weekend price is blank."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "cancel": {
@@ -760,7 +761,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "公開予約サイトに掲載されている平日4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。週末のティータイムがないため、週末の価格は空けています。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "cancel": {

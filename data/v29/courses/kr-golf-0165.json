@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0165",
@@ -295,9 +296,9 @@
  "fee": {
   "weekday": 210000,
   "weekend": 260000,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday_text": "주중 210,000원",
+  "weekend_text": "주말·공휴일 260,000원",
+  "basis": "공식 공지 1월 비회원 그린피",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -311,9 +312,9 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0016/"
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-09",
   "source_url": null,
-  "note": null,
+  "note": "1월 비회원 그린피예요.\n• 주중은 21만 원, 토요일·공휴일·일요일은 26만 원이에요\n• 1월 경기 시간은 9:40~12:00이고, 1월 19~29일은 동계휴장이에요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -321,7 +322,7 @@
     "checked_at": "2026-11-01"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-09",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -671,9 +672,16 @@
    "value": null
   },
   "closed_days": {
-   "evidence": [],
+   "evidence": [
+    "※ 휴장 : 1(신년), 4(월), 11(월), 18(월)",
+    "※ 동계휴장 : 1월 19일(화) ~ 1월 29일(금)"
+   ],
    "third_party": null,
-   "value": null
+   "value": "1월 1일·4일·11일·18일과 1월 19일~29일은 쉬어요.",
+   "source_url": "https://www.88countryclub.co.kr/Board/BoardView.aspx?post=38688&cfgid=notice&page=1",
+   "confidence": "high",
+   "checked_at": "2026-12-09",
+   "source_type": "official_site"
   },
   "shuttle": {
    "evidence": [],
@@ -801,6 +809,11 @@
    "url": "https://88countryclub.co.kr/",
    "items": [
     {
+     "title": "1월 비회원 그린피 및 경기 시간 안내",
+     "date": "2026-12-08",
+     "url": "https://www.88countryclub.co.kr/Board/BoardView.aspx?post=38688&cfgid=notice&page=1"
+    },
+    {
      "title": "혹한기 예약안내",
      "date": "2026-11-30",
      "url": "https://www.88countryclub.co.kr/Board/BoardView.aspx?post=38675&cfgid=notice&page=1"
@@ -840,10 +853,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
-  "recent_notice_text": "혹한기 예약 안내가 새로 올라왔어요\n• 12월 비회원 그린피와 경기 시간 안내, 여성 락카·화장실 이용 제한 안내도 함께 확인해 주세요",
+  "collected_at": "2026-12-09T05:14:00+09:00",
+  "recent_notice_text": "1월 비회원 그린피와 경기 시간 안내를 올렸어요\n• 주중은 21만 원, 주말·공휴일은 26만 원이에요\n• 1월 경기 시간은 9:40~12:00이에요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "confirmed": true,
+   "summary": "동계휴장이에요 (2027.01.19~2027.01.29)",
+   "detail": "겨울철 코스 관리를 위해 쉬어요.\n• 2027년 1월 30일부터 다시 운영해요",
+   "period": {
+    "from": "2027-01-19",
+    "to": "2027-01-29",
+    "reopen": "2027-01-30"
+   },
+   "checked_at": "2026-12-09",
+   "source_url": "https://www.88countryclub.co.kr/Board/BoardView.aspx?post=38688&cfgid=notice&page=1"
+  },
   "unconfirmed": [],
   "sources": [
    {
@@ -875,7 +901,7 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.43,
-  "facility": 0.4,
+  "facility": 0.5,
   "briefing": 0.75,
   "rental": 1.0
  },
@@ -940,7 +966,7 @@
     }
    },
    "fee": {
-    "basis": "Official rate sheet",
+    "basis": "Official notice (January non-member green fees)",
     "cart": {
      "note": "Per team (one cart for four players)"
     },
@@ -1003,12 +1029,21 @@
     "market": {
      "source": "No public booking price (members only)",
      "note": "This members-only course has no public booking price, so please refer to the official rate card."
-    }
+    },
+    "weekday_text": "210,000 won on weekdays",
+    "weekend_text": "260,000 won on weekends and holidays",
+    "note": "January non-member green fees.\n• 210,000 won on weekdays and 260,000 won on Saturdays, Sundays and holidays\n• January tee times run 09:40–12:00, and the course is closed from 19 to 29 January"
    },
    "briefing": {
-    "recent_notice_text": "A notice on cold-weather reservations is newly posted\n• Please also check the December non-member green fee and tee-time notice and the women's locker room and restroom restriction",
+    "recent_notice_text": "January non-member green fees and play times are posted\n• 210,000 won on weekdays and 260,000 won on weekends and holidays\n• January tee times run 09:40–12:00",
     "notices": {
      "items": [
+      {
+       "title": "January non-member green fees and play times"
+      },
+      {
+       "title": "Cold-weather reservation notice"
+      },
       {
        "title": "88 Country Club member exchange partnership (Sky Lake GC, Hanoi, Vietnam)"
       },
@@ -1017,11 +1052,12 @@
       },
       {
        "title": "December non-member green fees and play times"
-      },
-      {
-       "title": "(Closed) 2027 annual group recruitment for 06:00–08:00 tee times"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure from 19 to 29 January 2027",
+     "detail": "The course closes for winter maintenance.\n• It reopens on Saturday 30 January 2027"
     }
    },
    "rental": {
@@ -1112,6 +1148,9 @@
     },
     "snack_bar": {
      "value": "There is a snack house on the course."
+    },
+    "closed_days": {
+     "value": "Closed on 1, 4, 11 and 18 January and from 19 to 29 January."
     }
    }
   },
@@ -1175,7 +1214,7 @@
     }
    },
    "fee": {
-    "basis": "公式料金表",
+    "basis": "公式案内（1月の非会員グリーンフィ）",
     "cart": {
      "note": "1チーム（4名1台）"
     },
@@ -1238,12 +1277,21 @@
     "market": {
      "source": "公開予約の相場なし（会員制）",
      "note": "会員制ゴルフ場のため公開予約の相場はありません。公式料金表をご参照ください。"
-    }
+    },
+    "weekday_text": "平日210,000ウォン",
+    "weekend_text": "週末・祝日260,000ウォン",
+    "note": "1月の非会員グリーンフィです。\n• 平日21万ウォン、土曜・祝日・日曜は26万ウォンです\n• 1月の競技時間は9:40〜12:00で、1月19日〜29日は冬季休業です"
    },
    "briefing": {
-    "recent_notice_text": "寒冷期の予約案内が新しく掲載されました\n• 12月のビジターグリーンフィーと競技時間、女性ロッカー・トイレの利用制限もご確認ください",
+    "recent_notice_text": "1月の非会員グリーンフィと競技時間案内を掲載しました\n• 平日21万ウォン、週末・祝日26万ウォンです\n• 1月の競技時間は9:40〜12:00です",
     "notices": {
      "items": [
+      {
+       "title": "1月の非会員グリーンフィと競技時間案内"
+      },
+      {
+       "title": "寒冷期の予約案内"
+      },
       {
        "title": "88カントリークラブ 会員交流業務提携のお知らせ（ベトナム・ハノイ スカイレイクGC）"
       },
@@ -1252,11 +1300,12 @@
       },
       {
        "title": "12月の非会員グリーンフィと競技時間"
-      },
-      {
-       "title": "（受付終了）2027年 年間団体 6〜8時台の新規募集案内"
       }
      ]
+    },
+    "alert": {
+     "summary": "冬季休業のお知らせ（2027.01.19〜2027.01.29）",
+     "detail": "冬季のコース管理のため休場します。\n• 2027年1月30日から再開します"
     }
    },
    "rental": {
@@ -1347,6 +1396,9 @@
     },
     "snack_bar": {
      "value": "コース内に売店（軽食小屋）を運営しています。"
+    },
+    "closed_days": {
+     "value": "1月1日・4日・11日・18日と1月19日〜29日は休場です。"
     }
    }
   }

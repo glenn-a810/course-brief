@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0030",
@@ -221,31 +222,40 @@
   "par": 72
  },
  "fee": {
-  "weekday": 145000,
-  "weekend": 195000,
-  "weekday_text": "145,000원 ~ 175,000원",
-  "weekend_text": null,
-  "basis": "공식 요금표",
+  "weekday": 105000,
+  "weekend": 145000,
+  "weekday_text": "105,000원(3~4인, 월~금)",
+  "weekend_text": "145,000원(3~4인, 토·일·공휴일)",
+  "basis": "공식 동계 이용요금(2026년 12월 14일~2027년 2월 28일)",
   "tax_included": null,
   "cart": {
    "value": 80000,
    "raw": "80,000원",
-   "text": "팀당(공식 홈페이지 안내)",
+   "text": "80,000원/팀 (2027년 1월부터 100,000원)",
    "source": "공식 홈페이지",
    "url": "https://www.westoceancc.co.kr/html/guide/guide02.asp"
   },
-  "caddie": null,
-  "as_of": "2026-12-08",
+  "caddie": {
+   "value": 150000,
+   "text": "150,000원/팀",
+   "none": false
+  },
+  "as_of": "2026-12-09",
   "source_url": null,
-  "note": null,
+  "note": "2026년 12월 14일~2027년 2월 28일 동계 요금이에요. 18홀 4인 기준 1인 그린피이고 카트비는 따로예요. 3~4인은 월~금 105,000원, 토·일·공휴일 145,000원이고 2인은 평일 155,000원, 토·일·공휴일 215,000원이에요. 일반 카트는 팀당 80,000원인데 2027년 1월 1일부터 100,000원으로 올라가고, 리무진 카트는 200,000원, 캐디피는 팀당 150,000원이에요. 36홀 1박2일 패키지는 1인 225,000원(월~금)부터, 54홀 2박3일 패키지는 365,000원(월~금)부터예요. 3팀 이상 단체는 식사·부대시설 할인을 따로 상담해요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.co.kr/course/gc-0481/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 공지사항(동계 이용요금)",
+    "url": "https://www.westoceancc.co.kr/html/guide/guide01_view.asp?intIdx=549&PageNum=1",
+    "checked_at": "2026-12-09"
    }
   ],
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-09",
   "market": {
    "weekday_min": 76000,
    "weekend_min": 106000,
@@ -519,9 +529,14 @@
    "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp",
    "items": [
     {
-     "title": "크리스마스 특선 디너",
-     "date": "2026-11-20",
-     "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
+     "title": "카트비 인상 안내 (2027년 1월부터)",
+     "date": "2026-12-01",
+     "url": "https://www.westoceancc.co.kr/html/guide/guide01_view.asp?intIdx=559&PageNum=1"
+    },
+    {
+     "title": "공식 앰버서더 모집",
+     "date": "2026-12-01",
+     "url": "https://www.westoceancc.co.kr/html/guide/guide01_view.asp?intIdx=558&PageNum=1"
     },
     {
      "title": "크리스마스 소원 트리",
@@ -529,22 +544,17 @@
      "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
     },
     {
-     "title": "2인 골프 당일이벤트 (11월/12월)",
+     "title": "12월 2인 골프 당일이벤트",
      "date": "2026-11-17",
-     "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
+     "url": "https://www.westoceancc.co.kr/html/guide/guide01_view.asp?intIdx=555&PageNum=1"
     },
     {
-     "title": "26년 송년 레이디스 골프대회 (12/02)",
-     "date": "2026-11-09",
-     "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
-    },
-    {
-     "title": "27년 연부킹·연단체 모집 안내",
+     "title": "2027년 연부킹·연단체 모집 안내",
      "date": "2026-10-26",
      "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
     },
     {
-     "title": "27년 정미년 해맞이 패키지",
+     "title": "2027년 해맞이 패키지",
      "date": "2026-10-26",
      "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
     },
@@ -554,8 +564,18 @@
      "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
     },
     {
-     "title": "26년 12월 이용요금",
+     "title": "동계 이용요금 안내",
      "date": "2026-10-23",
+     "url": "https://www.westoceancc.co.kr/html/guide/guide01_view.asp?intIdx=549&PageNum=1"
+    },
+    {
+     "title": "동절기 27홀 이벤트",
+     "date": "2026-08-31",
+     "url": "https://www.westoceancc.co.kr/html/guide/guide01_view.asp?intIdx=560&PageNum=1"
+    },
+    {
+     "title": "영수증 리뷰 이벤트",
+     "date": "2026-03-10",
      "url": "https://www.westoceancc.co.kr/html/guide/guide01.asp"
     }
    ],
@@ -570,8 +590,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:30:00+09:00",
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 이용요금 적용(12/13까지), 2027년 연부킹·연단체 모집하고 있어요\n• 2인 골프 당일이벤트(11·12월), 12/2 송년 레이디스 골프대회\n• 크리스마스 특선 디너·석식 패키지, 해맞이 패키지",
+  "collected_at": "2026-12-09T05:20:00+09:00",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 14일부터 동계 요금이 적용되고, 2027년 1월부터 카트비가 팀당 100,000원으로 올라가요\n• 12월 2인 골프 당일이벤트와 동절기 27홀 이벤트를 진행해요\n• 크리스마스 소원 트리·석식 패키지와 2027년 연부킹 모집도 함께 올라와 있어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -620,7 +640,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.2,
-  "fee": 0.75,
+  "fee": 1.0,
   "ops": 0.36,
   "facility": 0.3,
   "briefing": 0.75,
@@ -647,14 +667,19 @@
     "membership_type": "Public course"
    },
    "fee": {
-    "weekday_text": "KRW 145,000–175,000",
-    "basis": "Official price list",
+    "weekday_text": "KRW 105,000 (3–4 players, Monday–Friday)",
+    "basis": "Official winter rates (14 December 2026 – 28 February 2027)",
     "cart": {
-     "text": "Per team (per the official website)"
+     "text": "KRW 80,000 per team (KRW 100,000 from January 2027)"
     },
     "market": {
      "source": "Teepick booking · Teepick Golf",
      "note": "This is the latest observed low price compiled across public booking channels."
+    },
+    "weekend_text": "KRW 145,000 (3–4 players, Saturdays, Sundays and holidays)",
+    "note": "These are the winter rates for 14 December 2026 to 28 February 2027, per player for four players over 18 holes, with the cart fee separate. Three or four players pay KRW 105,000 Monday–Friday and KRW 145,000 on Saturdays, Sundays and holidays; two players pay KRW 155,000 on weekdays and KRW 215,000 at weekends and on holidays. A standard cart is KRW 80,000 per team, rising to KRW 100,000 from 1 January 2027, a limousine cart is KRW 200,000 and the caddie fee is KRW 150,000 per team. The 36-hole two-day package starts at KRW 225,000 per player (Monday–Friday) and the 54-hole three-day package at KRW 365,000 (Monday–Friday). Groups of three teams or more can ask about meal and facility discounts.",
+    "caddie": {
+     "text": "KRW 150,000 per team"
     }
    },
    "cancel": {
@@ -694,31 +719,31 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• December rates apply (until 12/13), and 2027 annual bookings and group bookings are being recruited\n• A 2-player same-day event (November–December) and a year-end ladies' golf tournament on 12/2\n• Christmas special dinner and evening-dining packages, and a sunrise package",
+    "recent_notice_text": "Recent notices include:\n• Winter rates apply from 14 December, and the cart fee rises to KRW 100,000 per team from January 2027\n• A two-player same-day event in December and a 27-hole winter event are running\n• Christmas wishing-tree and dinner packages and 2027 annual group recruitment are also posted",
     "notices": {
      "items": [
       {
-       "title": "Christmas special dinner",
-       "date": "2026-11-20"
+       "title": "Cart fee increase (from January 2027)",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "Official ambassador recruitment",
+       "date": "2026-12-01"
       },
       {
        "title": "Christmas wishing tree",
        "date": "2026-11-20"
       },
       {
-       "title": "2-player same-day golf event (November/December)",
+       "title": "December two-player same-day event",
        "date": "2026-11-17"
       },
       {
-       "title": "2026 year-end ladies' golf tournament (12/02)",
-       "date": "2026-11-09"
-      },
-      {
-       "title": "2027 annual booking and group booking recruitment guidance",
+       "title": "2027 annual and group booking recruitment",
        "date": "2026-10-26"
       },
       {
-       "title": "2027 Year of the Fire Goat sunrise package",
+       "title": "2027 New Year sunrise package",
        "date": "2026-10-26"
       },
       {
@@ -726,8 +751,16 @@
        "date": "2026-10-26"
       },
       {
-       "title": "December 2026 rates",
+       "title": "Winter rates guidance",
        "date": "2026-10-23"
+      },
+      {
+       "title": "Winter 27-hole event",
+       "date": "2026-08-31"
+      },
+      {
+       "title": "Receipt review event",
+       "date": "2026-03-10"
       }
      ]
     },
@@ -789,14 +822,19 @@
     "membership_type": "大衆制"
    },
    "fee": {
-    "weekday_text": "145,000〜175,000ウォン",
-    "basis": "公式料金表",
+    "weekday_text": "105,000ウォン（3〜4名、月〜金）",
+    "basis": "公式冬季利用料金（2026年12月14日〜2027年2月28日）",
     "cart": {
-     "text": "チーム当たり（公式サイト案内）"
+     "text": "1チーム80,000ウォン（2027年1月から100,000ウォン）"
     },
     "market": {
      "source": "ティーピック予約・ティーピックゴルフ",
      "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+    },
+    "weekend_text": "145,000ウォン（3〜4名、土・日・祝日）",
+    "note": "2026年12月14日〜2027年2月28日の冬季料金です。18ホール4名基準の1名グリーンフィーで、カート代は別です。3〜4名は月〜金105,000ウォン、土・日・祝日145,000ウォン、2名は平日155,000ウォン、土・日・祝日215,000ウォンです。一般カートは1チーム80,000ウォンですが2027年1月1日から100,000ウォンに上がり、リムジンカートは200,000ウォン、キャディフィは1チーム150,000ウォンです。36ホール1泊2日パッケージは1名225,000ウォン（月〜金）から、54ホール2泊3日パッケージは365,000ウォン（月〜金）からです。3チーム以上の団体は食事・施設割引を別途ご相談ください。",
+    "caddie": {
+     "text": "1チーム150,000ウォン"
     }
    },
    "cancel": {
@@ -836,40 +874,48 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月利用料金を適用（12/13まで）、2027年の年ブッキング・年団体を募集中です\n• 2名ゴルフ当日イベント（11・12月）、12/2 忘年会レディースゴルフ大会\n• クリスマス特選ディナー・夕食パッケージ、初日の出パッケージ",
+    "recent_notice_text": "最近のお知らせです。\n• 12月14日から冬季料金が適用され、2027年1月からカート代が1チーム100,000ウォンに上がります\n• 12月の2名当日イベントと冬季27ホールイベントを実施しています\n• クリスマスの願い事ツリー・ディナーパッケージと2027年の年団体募集も掲載されています",
     "notices": {
      "items": [
       {
-       "title": "クリスマス特選ディナー",
+       "title": "カート代改定のお知らせ（2027年1月から）",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "公式アンバサダー募集",
+       "date": "2026-12-01"
+      },
+      {
+       "title": "クリスマス願い事ツリー",
        "date": "2026-11-20"
       },
       {
-       "title": "クリスマス ウィッシュツリー",
-       "date": "2026-11-20"
-      },
-      {
-       "title": "2名ゴルフ当日イベント（11月/12月）",
+       "title": "12月2名当日イベント",
        "date": "2026-11-17"
       },
       {
-       "title": "26年忘年会レディースゴルフ大会（12/02）",
-       "date": "2026-11-09"
-      },
-      {
-       "title": "27年 年ブッキング・年団体募集案内",
+       "title": "2027年年団体・団体募集案内",
        "date": "2026-10-26"
       },
       {
-       "title": "27年 丁未年 初日の出パッケージ",
+       "title": "2027年初日の出パッケージ",
        "date": "2026-10-26"
       },
       {
-       "title": "クリスマス夕食パッケージ",
+       "title": "クリスマスディナーパッケージ",
        "date": "2026-10-26"
       },
       {
-       "title": "26年12月利用料金",
+       "title": "冬季利用料金のご案内",
        "date": "2026-10-23"
+      },
+      {
+       "title": "冬季27ホールイベント",
+       "date": "2026-08-31"
+      },
+      {
+       "title": "レシートレビューイベント",
+       "date": "2026-03-10"
       }
      ]
     },

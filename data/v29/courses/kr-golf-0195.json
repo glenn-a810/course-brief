@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0195",
@@ -242,12 +243,14 @@
    "value": null
   },
   "three_player": {
-   "value": "3인으로 라운드하면 4인 그린피를 내야 해요",
+   "value": "4인 예약 후 3인으로 라운드하면 4인 그린피를 내고, 3인 예약 후 4인으로 늘리면 1인 그린피를 현장에서 더 내요.",
    "evidence": [
-    "4인 예약 후 3인 내장 시 4인 그린피 적용"
+    "4인 예약 후 3인 내장 시 4인 그린피 적용 / 3인 예약 후 4인 내장 시 1인 그린피 추가 현장결제"
    ],
-   "source_url": "https://www.kakao.golf/golf/86",
-   "checked_at": "2026-11-29"
+   "source_url": "https://www.kakao.golf/golf/87",
+   "checked_at": "2026-12-09",
+   "confidence": "medium",
+   "source_type": "kakao_golf"
   },
   "five_player": {
    "value": null,
@@ -503,7 +506,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:14:00+09:00",
   "recent_notice_text": "3부 캐디피는 16만원이에요(10월 1일부터 인상했어요)\n• 3부 라운드는 5팀 미만이면 운영이 취소되고, 그늘집 대신 푸드트럭을 운영해요\n• 외부 음식물은 반입할 수 없어요",
   "course_notes": null,
   "alert": null,
@@ -626,7 +629,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "Playing as three is charged the four-player green fee."
+     "value": "Book four and play as three: you pay the four-player green fee. Book three and add a player: one green fee is paid on site."
     },
     "cart_type": {
      "value": "Single-seat carts are available: 50,000 won per player, playing no-caddy."
@@ -738,7 +741,7 @@
    },
    "ops": {
     "three_player": {
-     "value": "3名でラウンドすると4名分のグリーンフィを支払います。"
+     "value": "4名予約で3名プレーなら4名分のグリーンフィ、3名予約で4名に増やす場合は1名分を現地で追加します。"
     },
     "cart_type": {
      "value": "1人乗りシングルカートを運営しています。1名50,000ウォンでセルフプレーです。"

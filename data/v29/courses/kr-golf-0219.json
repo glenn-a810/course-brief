@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-09T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
  },
  "master": {
   "course_id": "kr-golf-0219",
@@ -422,11 +423,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": null,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": null,
+  "weekday": 180000,
+  "weekend": 230000,
+  "weekday_text": "주중 180,000원",
+  "weekend_text": "주말·공휴일 230,000원",
+  "basis": "공식 공지 12월 그린피",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -440,11 +441,11 @@
    "url": "https://www.kakao.golf/golf/9",
    "none": false
   },
-  "as_of": "2026-12-07",
-  "source_url": null,
-  "note": null,
+  "as_of": "2026-12-09",
+  "source_url": "https://www.fortunehills.co.kr/Board/BoardView.aspx?post=4179&cfgid=notice&page=1",
+  "note": "12월 그린피예요.\n• 12월 7~31일은 단부제로 주중 18만 원, 주말·공휴일 23만 원이에요\n• 12월 1~6일은 주중 16만~19만 원, 주말·공휴일 22만~24만 원이었어요\n• 12월 25일은 주말·공휴일 요금을 받고, 카트비 10만 원·캐디피 15만 원은 따로예요",
   "sources": [],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-09",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 140000,
@@ -746,7 +747,7 @@
     {
      "title": "2026년 12월 그린피",
      "date": "2026-11-12",
-     "url": "https://www.fortunehills.co.kr/board/BoardList.aspx?cfgid=notice&page=1"
+     "url": "https://www.fortunehills.co.kr/Board/BoardView.aspx?post=4179&cfgid=notice&page=1"
     }
    ],
    "tags": {}
@@ -760,7 +761,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-09T05:14:00+09:00",
   "recent_notice_text": "2인 플레이 이벤트를 진행해요\n• 12월 그린피를 공지했고, 1·2부 내장객에게 생수를 드리는 이벤트도 게시했어요",
   "course_notes": null,
   "alert": null,
@@ -798,7 +799,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.8,
-  "fee": 0.5,
+  "fee": 1.0,
   "ops": 0.21,
   "facility": 0.3,
   "briefing": 0.75,
@@ -976,7 +977,11 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "weekday_text": "180,000 won on weekdays",
+    "weekend_text": "230,000 won on weekends and holidays",
+    "basis": "Official notice (December green fees)",
+    "note": "December green fees.\n• From 7 to 31 December there is a single tee-time block: 180,000 won on weekdays and 230,000 won on weekends and holidays\n• From 1 to 6 December weekday rates were 160,000–190,000 won and weekend and holiday rates 220,000–240,000 won\n• 25 December is charged at the weekend and holiday rate; the 100,000 won cart fee and 150,000 won caddy fee are separate"
    }
   },
   "jp": {
@@ -1150,7 +1155,11 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "weekday_text": "平日180,000ウォン",
+    "weekend_text": "週末・祝日230,000ウォン",
+    "basis": "公式案内（12月グリーンフィ）",
+    "note": "12月のグリーンフィです。\n• 12月7日〜31日は1部制で、平日18万ウォン、週末・祝日23万ウォンです\n• 12月1日〜6日は平日16万〜19万ウォン、週末・祝日22万〜24万ウォンでした\n• 12月25日は週末・祝日料金で、カート10万ウォン・キャディ15万ウォンは別です"
    }
   }
  }
