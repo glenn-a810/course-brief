@@ -114,16 +114,16 @@ f["tax_included"] = None
 set_fee_text(
     cid,
     "weekday_text",
-    "60,000원~70,000원 (1월 이벤트, 월~금)",
-    "KRW 60,000–70,000 (January event, Monday–Friday)",
-    "60,000〜70,000ウォン（1月イベント、月〜金）",
+    "60,000원~70,000원 (12월·1월 이벤트, 월~금)",
+    "KRW 60,000–70,000 (December and January event, Monday–Friday)",
+    "60,000〜70,000ウォン（12月・1月イベント、月〜金）",
 )
 set_fee_text(
     cid,
     "weekend_text",
-    "90,000원~100,000원 (1월 이벤트, 토·공휴일) / 80,000원~90,000원 (일요일)",
-    "KRW 90,000–100,000 (January event, Saturdays and holidays) / KRW 80,000–90,000 (Sundays)",
-    "90,000〜100,000ウォン（1月イベント、土・祝日）／80,000〜90,000ウォン（日曜）",
+    "90,000원~100,000원 (12월·1월 이벤트, 토·공휴일) / 80,000원~90,000원 (일요일)",
+    "KRW 90,000–100,000 (December and January event, Saturdays and holidays) / KRW 80,000–90,000 (Sundays)",
+    "90,000〜100,000ウォン（12月・1月イベント、土・祝日）／80,000〜90,000ウォン（日曜）",
 )
 set_fee_text(
     cid,
