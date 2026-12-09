@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0030",
@@ -240,7 +241,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "source_url": null,
   "note": "2026년 12월 14일~2027년 2월 28일 동계 요금이에요. 18홀 4인 기준 1인 그린피이고 카트비는 따로예요. 3~4인은 월~금 105,000원, 토·일·공휴일 145,000원이고 2인은 평일 155,000원, 토·일·공휴일 215,000원이에요. 일반 카트는 팀당 80,000원인데 2027년 1월 1일부터 100,000원으로 올라가고, 리무진 카트는 200,000원, 캐디피는 팀당 150,000원이에요. 36홀 1박2일 패키지는 1인 225,000원(월~금)부터, 54홀 2박3일 패키지는 365,000원(월~금)부터예요. 3팀 이상 단체는 식사·부대시설 할인을 따로 상담해요.",
   "sources": [
@@ -255,16 +256,16 @@
     "checked_at": "2026-12-09"
    }
   ],
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-10",
   "market": {
-   "weekday_min": 76000,
-   "weekend_min": 106000,
+   "weekday_min": 55000,
+   "weekend_min": 95000,
    "part1": null,
    "part2": null,
-   "source": "티픽 예약·티픽골프장",
-   "url": "https://teepickgolf.com/course/%EC%9B%A8%EC%8A%A4%ED%8A%B8%EC%98%A4%EC%85%98cc",
-   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-06"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k338?d=2026-12-10",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -590,7 +591,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-09T05:20:00+09:00",
+  "collected_at": "2026-12-10T05:20:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 14일부터 동계 요금이 적용되고, 2027년 1월부터 카트비가 팀당 100,000원으로 올라가요\n• 12월 2인 골프 당일이벤트와 동절기 27홀 이벤트를 진행해요\n• 크리스마스 소원 트리·석식 패키지와 2027년 연부킹 모집도 함께 올라와 있어요",
   "course_notes": null,
   "alert": null,
@@ -673,8 +674,8 @@
      "text": "KRW 80,000 per team (KRW 100,000 from January 2027)"
     },
     "market": {
-     "source": "Teepick booking · Teepick Golf",
-     "note": "This is the latest observed low price compiled across public booking channels."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     },
     "weekend_text": "KRW 145,000 (3–4 players, Saturdays, Sundays and holidays)",
     "note": "These are the winter rates for 14 December 2026 to 28 February 2027, per player for four players over 18 holes, with the cart fee separate. Three or four players pay KRW 105,000 Monday–Friday and KRW 145,000 on Saturdays, Sundays and holidays; two players pay KRW 155,000 on weekdays and KRW 215,000 at weekends and on holidays. A standard cart is KRW 80,000 per team, rising to KRW 100,000 from 1 January 2027, a limousine cart is KRW 200,000 and the caddie fee is KRW 150,000 per team. The 36-hole two-day package starts at KRW 225,000 per player (Monday–Friday) and the 54-hole three-day package at KRW 365,000 (Monday–Friday). Groups of three teams or more can ask about meal and facility discounts.",
@@ -828,8 +829,8 @@
      "text": "1チーム80,000ウォン（2027年1月から100,000ウォン）"
     },
     "market": {
-     "source": "ティーピック予約・ティーピックゴルフ",
-     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     },
     "weekend_text": "145,000ウォン（3〜4名、土・日・祝日）",
     "note": "2026年12月14日〜2027年2月28日の冬季料金です。18ホール4名基準の1名グリーンフィーで、カート代は別です。3〜4名は月〜金105,000ウォン、土・日・祝日145,000ウォン、2名は平日155,000ウォン、土・日・祝日215,000ウォンです。一般カートは1チーム80,000ウォンですが2027年1月1日から100,000ウォンに上がり、リムジンカートは200,000ウォン、キャディフィは1チーム150,000ウォンです。36ホール1泊2日パッケージは1名225,000ウォン（月〜金）から、54ホール2泊3日パッケージは365,000ウォン（月〜金）からです。3チーム以上の団体は食事・施設割引を別途ご相談ください。",

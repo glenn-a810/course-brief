@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0175",
@@ -109,11 +110,11 @@
   "par": null
  },
  "fee": {
-  "weekday": 160000,
-  "weekend": null,
-  "weekday_text": null,
-  "weekend_text": null,
-  "basis": "1인·18홀 비회원(공개 요금 정보, 블로그·후기 인용)",
+  "weekday": 110000,
+  "weekend": 150000,
+  "weekday_text": "110,000원 (1월 단부제, 월~목)",
+  "weekend_text": "150,000원 (1월 단부제, 토·공휴일·일)",
+  "basis": "• 1인·18홀 기준이에요(2027년 1월 그린피 공지, 2026.11.23)\n• 1월은 단부제로 월~목 110,000원, 금요일 120,000원, 토·공휴일·일요일 150,000원이에요\n• 세부 금액은 실시간 예약창에서 확인할 수 있어요",
   "tax_included": null,
   "cart": {
    "value": 120000,
@@ -127,9 +128,9 @@
    "none": false,
    "note": "야간 캐디피 주간 150,000원 · 야간 160,000원 (팀)"
   },
-  "as_of": "2026-12-05",
-  "source_url": "https://blog.naver.com/lifeholeinone/224473357241",
-  "note": "11월 1부 기준 주중 160,000~190,000원, 토 270,000·일 260,000~270,000원",
+  "as_of": "2026-12-10",
+  "source_url": "https://www.sehyeoncc.com/board/view.asp?type=1&idx=194",
+  "note": "• 2027년 1월 그린피는 단부제로 월~목 110,000원, 금요일 120,000원, 토·공휴일·일요일 150,000원이에요(2026.11.23 공지)\n• 2026.12.14~2027.01.31 동계 패키지는 4인 1팀 주중 50만 원, 주말·공휴일 62만 원이고 그린피·카트비·식사·커피·그늘집 메뉴 1종이 포함돼요\n• 패키지는 인터넷 회원 4인 1팀 기준 상품이고, 일반 예약의 카트비 120,000원·캐디피 150,000원은 따로 받아요",
   "sources": [
    {
     "source": "공식 홈페이지(브라우저 수집)",
@@ -142,7 +143,7 @@
     "note": "11월 그린피는 1부 기준 주중 16만~19만 원·토요일 27만 원·일요일 26만~27만 원"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-10",
   "market": {
    "weekday_min": 100000,
    "weekend_min": 180000,
@@ -461,7 +462,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-10T05:45:00+09:00",
   "recent_notice_text": "여자 락카 온탕 공사 안내를 게시했어요\n• 12월·1월 예약일정과 그린피, 동계 패키지 안내도 올라왔어요\n• 2027년 연단체 결과 조회·신청도 안내해요",
   "course_notes": null,
   "alert": null,
@@ -499,7 +500,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.2,
-  "fee": 0.75,
+  "fee": 1.0,
   "ops": 0.21,
   "facility": 0.1,
   "briefing": 0.75,
@@ -524,15 +525,17 @@
     "night_light": "Available"
    },
    "fee": {
-    "note": "November, 1st tee time: weekday 160,000–190,000 won; Saturday 270,000 won; Sunday 260,000–270,000 won",
-    "basis": "Per player, 18 holes, non-member (public rate information cited from blogs and reviews)",
+    "note": "• January 2027 green fees run as a single-tee period: KRW 110,000 Monday–Thursday, KRW 120,000 on Fridays and KRW 150,000 on Saturdays, Sundays and holidays (notice of 23 November 2026)\n• The winter package from 2026.12.14 to 2027.01.31 is KRW 500,000 per four-player team on weekdays and KRW 620,000 on weekends and holidays, and includes green fees, the cart, a meal, coffee and one snack-house menu item\n• The package is for internet-member four-player teams; on regular bookings the cart (KRW 120,000) and caddie (KRW 150,000) are charged separately",
+    "basis": "• Per person, 18 holes (January 2027 green fee notice, 23 November 2026)\n• January runs a single-tee period: KRW 110,000 Monday–Thursday, KRW 120,000 on Fridays and KRW 150,000 on Saturdays, Sundays and holidays\n• The live booking window shows the exact amount",
     "caddie": {
      "note": "Caddy fee: daytime 150,000 won · night 160,000 won (per team)"
     },
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "weekday_text": "KRW 110,000 (January single-tee period, Monday–Thursday)",
+    "weekend_text": "KRW 150,000 (January single-tee period, Saturday, Sunday and holidays)"
    },
    "briefing": {
     "recent_notice_text": "Work on the women's locker room hot bath is posted\n• December and January booking schedules, green fees and the winter package are also up\n• 2027 annual group results and applications are explained too",
@@ -635,15 +638,17 @@
     "night_light": "営業中"
    },
    "fee": {
-    "note": "11月の1部基準：平日160,000〜190,000ウォン、土曜270,000・日曜260,000〜270,000ウォン",
-    "basis": "1名・18ホール非会員（公開料金情報、ブログ・口コミからの引用）",
+    "note": "• 2027年1月のグリーンフィーは単部制で、月〜木110,000ウォン、金曜120,000ウォン、土・祝日・日曜150,000ウォンです（2026.11.23のお知らせ）\n• 2026.12.14〜2027.01.31の冬季パッケージは4人1組で平日50万ウォン、週末・祝日62万ウォンで、グリーンフィー・カート代・食事・コーヒー・売店メニュー1品が含まれます\n• パッケージはインターネット会員の4人1組向け商品で、通常予約ではカート代120,000ウォン・キャディ代150,000ウォンを別途いただきます",
+    "basis": "• 1人・18ホール基準です（2027年1月グリーンフィーのお知らせ、2026.11.23）\n• 1月は単部制で月〜木110,000ウォン、金曜120,000ウォン、土・祝日・日曜150,000ウォンです\n• 詳細な金額はリアルタイム予約画面で確認できます",
     "caddie": {
      "note": "キャディフィ：日中150,000ウォン・夜間160,000ウォン（チーム）"
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "weekday_text": "110,000ウォン（1月 単部制、月〜木）",
+    "weekend_text": "150,000ウォン（1月 単部制、土・祝日・日）"
    },
    "briefing": {
     "recent_notice_text": "女性ロッカーの温水工事案内を掲載しました。\n• 12月・1月の予約日程とグリーンフィ、冬季パッケージの案内も掲載されています\n• 2027年の年間団体の結果照会・申請も案内します",

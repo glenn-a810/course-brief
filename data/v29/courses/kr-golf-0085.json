@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -64,7 +64,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0085",
@@ -177,7 +178,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "source_url": "http://www.sjraycastle.com/",
   "note": "12월 1일~10일은 주중·금요일 180,000원, 토·공휴일 240,000원, 일요일 220,000원이에요. 12월 11일~31일은 주중·금요일 170,000원, 토·공휴일 220,000원, 일요일 200,000원으로 내려가요. 12월 25일은 공휴일 요금이고, 인터넷 회원가입이 꼭 필요하며 미가입 시 정상가(주중 220,000원·주말·공휴일 300,000원)가 적용돼요.",
   "sources": [
@@ -193,16 +194,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-10",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 170000,
+   "weekend_min": 200000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장",
-   "url": null,
-   "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-06"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k398?d=2026-12-10",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -457,8 +458,14 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.sjraycastle.com/Board/BoardList.aspx?cfgid=notice",
+   "items": [
+    {
+     "title": "2027년 휴장안내",
+     "date": "2026-12-07",
+     "url": "https://www.sjraycastle.com/Board/BoardView.aspx?post=168&cfgid=notice"
+    }
+   ],
    "tags": {}
   },
   "recent_notice_text": null,
@@ -472,7 +479,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "closure",
+   "level": "caution",
+   "confirmed": true,
+   "summary": "2027년 1월 4일(월) 하루 휴장해요",
+   "detail": "코스와 시설 정비를 위해 2027년 1월 4일(월) 골프장을 쉬어요. 같은 기간 객실도 1월 3일(일)부터 4일(월)까지 운영하지 않아요.",
+   "period": {
+    "from": "2027-01-04",
+    "to": "2027-01-04",
+    "reopen": "2027-01-05"
+   },
+   "checked_at": "2026-12-10",
+   "source_url": "https://www.sjraycastle.com/Board/BoardView.aspx?post=168&cfgid=notice",
+   "source_file": "공식 공지사항(2027년 휴장안내)",
+   "raw": "골프 2027.01.04.(월) / 객실 2027.01.03.(일)~2027.01.04.(월)"
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -513,7 +535,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-09T05:20:00+09:00"
+  "collected_at": "2026-12-10T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -533,7 +555,7 @@
   "fee": 1.0,
   "ops": 0.14,
   "facility": 0.1,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -635,7 +657,19 @@
      "Golf shoe rental",
      "Taxes and public charges",
      "Booking notes"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "2027 closure guidance",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "Closed for one day on Monday 4 January 2027",
+     "detail": "The golf course is closed on Monday 4 January 2027 for course and facility maintenance. Rooms are also closed from Sunday 3 to Monday 4 January."
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -766,7 +800,19 @@
      "ゴルフシューズレンタル",
      "諸税公課",
      "予約備考"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "2027年 休場のご案内",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "2027年1月4日（月）は終日休場します",
+     "detail": "コースと施設の整備のため、2027年1月4日（月）はゴルフ場を休場します。同じ期間、客室も1月3日（日）から4日（月）まで運営しません。"
+    }
    },
    "rental": {
     "nearby_delivery": {

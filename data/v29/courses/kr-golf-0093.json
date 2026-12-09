@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0093",
@@ -281,14 +282,14 @@
   ],
   "checked_at": "2026-12-09",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 230000,
+   "weekend_min": 290000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장",
-   "url": "https://teepickgolf.com/course/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88%EB%B0%B8%EB%A6%AC",
-   "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-06"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k20?d=2026-12-10",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-10"
   },
   "official_green_evidence": [
    "| 우천시 정산안내 공지사항 구분 그린피 카트료 캐디피 기상관계로 인한 경기 중단시 1H 티샷 후 ~ 1홀 아웃 9H 정산 60,000 20,000 2H ~ 9H 9H 정산 60,000 80,000 10H ~ 18H 홀별 정산 120,000 160,000 골프장사정으로 인한 휴장시 홀별 정산 1.",
@@ -690,7 +691,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-09T05:20:00+09:00",
+  "collected_at": "2026-12-10T05:20:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -798,8 +799,8 @@
      ]
     },
     "market": {
-     "source": "Teepick Golf",
-     "note": "This is a members-only course, so no tee times are listed on public booking channels and we could not confirm a market price."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     },
     "basis": "Official price list (effective 2024.01.01)",
     "note": "Non-member rate per person for 18 holes: KRW 230,000 on weekdays and 290,000 at weekends. Booking is for a four-player team only; two players cannot play. Nine extra holes cost 125,560 on weekdays and 155,560 at weekends, the cart fee is 120,000 per team (limousine 200,000) and the caddie fee 160,000 per team."
@@ -962,8 +963,8 @@
      ]
     },
     "market": {
-     "source": "ティーピックゴルフ",
-     "note": "会員制ゴルフ場のため公開予約チャネルにティーが出ておらず、相場を確認できませんでした。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     },
     "basis": "公式料金表（2024.01.01施行）",
     "note": "非会員1名18ホールで平日230,000ウォン、週末290,000ウォンです。4名1組でのみ予約でき、2名プレーはできません。9ホール追加は平日125,560ウォン、週末155,560ウォン、カート代は1チーム120,000ウォン（リムジン200,000ウォン）、キャディフィは1チーム160,000ウォンです。"

@@ -55,7 +55,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -74,7 +74,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0280",
@@ -187,11 +188,11 @@
   "par": 36
  },
  "fee": {
-  "weekday": 140000,
-  "weekend": 170000,
-  "weekday_text": "140,000원 (18홀 기준, 주중)",
-  "weekend_text": "170,000원 (18홀 기준, 주말·공휴일)",
-  "basis": "9홀 코스를 두 바퀴 도는 18홀 기준 표기. 월·요일·시간대별 월별 공지 그린피로 변동",
+  "weekday": 100000,
+  "weekend": 120000,
+  "weekday_text": "100,000원 (2027년 1월, 18홀 기준, 주중)",
+  "weekend_text": "120,000원 (2027년 1월, 18홀 기준, 주말·공휴일)",
+  "basis": "• 1인·18홀 기준이에요(2027년 1월 그린피 공지)\n• 1부는 09:00~10:59, 2부는 11:06~13:40에 운영해요\n• 9홀 코스를 두 바퀴 도는 18홀 기준이에요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -202,9 +203,9 @@
    "text": "1·2부 150,000원/팀, 3부 160,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-09",
-  "source_url": "https://www.sngolfresort.co.kr",
-  "note": "• 18홀(9홀 코스를 두 바퀴) 기준 140,000원(주중) / 170,000원(주말·공휴일)\n• 월별·시간대별 공지 요금으로 변동",
+  "as_of": "2026-12-10",
+  "source_url": "https://www.sngolfresort.co.kr/Board/NewsView.aspx?cfgid=notice&strPostIdx=2170&CurrentPgae=1",
+  "note": "• 2027년 1월 1일부터 31일까지 그린피예요\n• 주중 100,000원, 주말·공휴일 120,000원이에요\n• 회원으로 가입하지 않으면 예약 그린피에서 10,000원을 더 내요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -212,7 +213,7 @@
     "checked_at": "2026-11-26 (공식 요금 안내 확인)"
    }
   ],
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-10",
   "market": {
    "weekday_min": 34000,
    "weekend_min": 53000,
@@ -221,7 +222,16 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k464",
    "note": "9홀 규모예요. 공개 예약처에 올라온 티타임 가운데 가장 싼 1인 그린피이며, 18홀 기준과는 달라요.",
-   "checked_at": "2026-12-09"
+   "checked_at": "2026-12-10"
+  },
+  "january_2027": {
+   "weekday": 100000,
+   "weekend": 120000,
+   "weekday_text": "주중 100,000원",
+   "weekend_text": "주말·공휴일 120,000원",
+   "basis": "1인·18홀 기준(2027.01.01~01.31). 1부 09:00~10:59, 2부 11:06~13:40",
+   "as_of": "2027년 1월 그린피 공지",
+   "source_url": "https://www.sngolfresort.co.kr/Board/NewsView.aspx?cfgid=notice&strPostIdx=2170&CurrentPgae=1"
   }
  },
  "cancel": {
@@ -438,10 +448,16 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "1월 그린피 안내",
+     "date": "2026-11-30",
+     "url": "https://www.sngolfresort.co.kr/Board/NewsView.aspx?cfgid=notice&strPostIdx=2170&CurrentPgae=1"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "2027년 1월 그린피를 알렸어요\n• 18홀 기준으로 주중 100,000원, 주말·공휴일 120,000원이에요\n• 1부는 09:00~10:59, 2부는 11:06~13:40에 운영해요",
   "course_notes": "보령 남포면 해안에 인접한 9홀 대중제(18홀은 2바퀴)예요. 천연잔디 9홀을 내세워요.",
   "review": {
    "score_5": 4.0,
@@ -492,7 +508,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-09T05:20:00+09:00"
+  "collected_at": "2026-12-10T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -512,7 +528,7 @@
   "fee": 1.0,
   "ops": 0.21,
   "facility": 0.2,
-  "briefing": 0.5,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -546,16 +562,16 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 140,000 (18-hole basis, weekdays)",
-    "weekend_text": "KRW 170,000 (18-hole basis, weekends and public holidays)",
-    "basis": "Shown on an 18-hole basis (two laps of the 9-hole course). Varies with the monthly green fee notice by month, day and time slot",
+    "weekday_text": "KRW 100,000 (January 2027, 18-hole basis, weekdays)",
+    "weekend_text": "KRW 120,000 (January 2027, 18-hole basis, weekends and public holidays)",
+    "basis": "• Per person, 18 holes (January 2027 green fee notice)\n• The first round runs 09:00–10:59 and the second 11:06–13:40\n• 18 holes means two laps of the 9-hole course",
     "cart": {
      "text": "KRW 100,000 per team"
     },
     "caddie": {
      "text": "Rounds 1 and 2 KRW 150,000 per team, round 3 KRW 160,000 per team"
     },
-    "note": "• 18 holes (two laps of the 9-hole course) KRW 140,000 (weekdays) / KRW 170,000 (weekends and public holidays)\n• Varies with the monthly notice and time slot",
+    "note": "• Green fees from 1 to 31 January 2027\n• KRW 100,000 on weekdays and KRW 120,000 on weekends and public holidays\n• Without membership registration KRW 10,000 is added to the booked green fee",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "This is a 9-hole course. The figure is the lowest per-person green fee among tee times listed on public booking channels, on a 9-hole basis, so it is not comparable with 18-hole rates."
@@ -625,7 +641,15 @@
     }
    },
    "briefing": {
-    "course_notes": "A 9-hole public course on the coast of Nampo-myeon, Boryeong (18 holes as two laps). It highlights its nine holes of natural turf."
+    "course_notes": "A 9-hole public course on the coast of Nampo-myeon, Boryeong (18 holes as two laps). It highlights its nine holes of natural turf.",
+    "notices": {
+     "items": [
+      {
+       "title": "January green fee notice"
+      }
+     ]
+    },
+    "recent_notice_text": "January 2027 green fees are posted\n• KRW 100,000 on weekdays and KRW 120,000 on weekends and public holidays on an 18-hole basis\n• The first round runs 09:00–10:59 and the second 11:06–13:40"
    }
   },
   "jp": {
@@ -658,16 +682,16 @@
     }
    },
    "fee": {
-    "weekday_text": "140,000ウォン（18ホール基準、平日）",
-    "weekend_text": "170,000ウォン（18ホール基準、週末・祝日）",
-    "basis": "9ホールコースを2周する18ホール基準の表記。月・曜日・時間帯別の月次告知グリーンフィーで変動",
+    "weekday_text": "100,000ウォン（2027年1月、18ホール基準、平日）",
+    "weekend_text": "120,000ウォン（2027年1月、18ホール基準、週末・祝日）",
+    "basis": "• 1人・18ホール基準です（2027年1月グリーンフィー案内）\n• 1部は09:00〜10:59、2部は11:06〜13:40です\n• 9ホールコースを2周する18ホール基準です",
     "cart": {
      "text": "100,000ウォン／組"
     },
     "caddie": {
      "text": "1・2部150,000ウォン／組、3部160,000ウォン／組"
     },
-    "note": "• 18ホール（9ホールコースを2周）140,000ウォン（平日）／170,000ウォン（週末・祝日）\n• 月別・時間帯別の告知料金で変動",
+    "note": "• 2027年1月1日〜31日のグリーンフィーです\n• 平日100,000ウォン、週末・祝日120,000ウォンです\n• 会員登録がない場合は予約グリーンフィーに10,000ウォンが加算されます",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "9ホール規模です。公開予約サイトに掲載されているティータイムのうち最も安い1人グリーンフィーで、18ホール基準とは異なります。"
@@ -737,7 +761,15 @@
     }
    },
    "briefing": {
-    "course_notes": "保寧・藍浦面の海岸に隣接する9ホールパブリック（18ホールは2周）です。天然芝9ホールを売りにしています。"
+    "course_notes": "保寧・藍浦面の海岸に隣接する9ホールパブリック（18ホールは2周）です。天然芝9ホールを売りにしています。",
+    "notices": {
+     "items": [
+      {
+       "title": "1月グリーンフィー案内"
+      }
+     ]
+    },
+    "recent_notice_text": "2027年1月のグリーンフィーを掲載しました\n• 18ホール基準で平日100,000ウォン、週末・祝日120,000ウォンです\n• 1部は09:00〜10:59、2部は11:06〜13:40です"
    }
   }
  }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0131",
@@ -221,7 +222,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-10",
   "source_url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1765&cfgid=notice&page=1",
   "note": "12월 1일~6일 주중 1부 100,000원·2부 120,000원, 주말 170,000원이고, 12월 7일~31일은 공휴일 포함 주중 100,000원·주말 140,000원이에요. 12월 7일부터 09:42~12:10 단부제로 운영해요. 정상 그린피는 주중 220,000원, 주말 280,000원이고 카트비 100,000원, 캐디피 150,000원은 따로 받아요.",
   "sources": [
@@ -242,7 +243,7 @@
     "checked_at": "2026-12-02"
    }
   ],
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-10",
   "official_green": {
    "value": 100000,
    "raw": "100,000원",
@@ -434,14 +435,14 @@
    "url": "https://www.ansungcc.co.kr/Guide/Fees.aspx"
   },
   "market": {
-   "weekday_min": 59000,
-   "weekend_min": 99000,
+   "weekday_min": 100000,
+   "weekend_min": 140000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장",
-   "url": "https://teepickgolf.com/course/%EC%95%88%EC%84%B1%EC%BB%A8%ED%8A%B8%EB%A6%AC%ED%81%B4%EB%9F%BD",
-   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-06"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k99?d=2026-12-10",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -511,17 +512,21 @@
   },
   "two_player": {
    "evidence": [
-    "클럽소개 클럽안내 주요연락처 연혁 오시는 길 안성CC 사계 인터넷예약 예약안내 인터넷예약 예약확인취소 코스소개 코스소개 코스공략도 코스갤러리 스코어카드 시설안내 락커 및 파우더룸 호반식당 프로샵 스타트하우스 그늘집 이용안내 이용안내 이용요금안내 위약규정 로컬룰 고객센터 공지사항 명예의전당 고객의말씀 조인게시판 포토갤러리 분실물센터 자주묻는질문 코스소개 코스공략도 코스갤러리 스코어카드 Home 코스소개 코스소개 코스안내 시간은 변하고 안성 컨트리클럽도 영원한 클래식으로 변하다… 안성 컨트리클럽은 기술력이 매우 뛰어난 골퍼들에게는 더 ",
-    "클럽소개 클럽안내 주요연락처 연혁 오시는 길 안성CC 사계 인터넷예약 예약안내 인터넷예약 예약확인취소 코스소개 코스소개 코스공략도 코스갤러리 스코어카드 시설안내 락커 및 파우더룸 호반식당 프로샵 스타트하우스 그늘집 이용안내 이용안내 이용요금안내 위약규정 로컬룰 고객센터 공지사항 명예의전당 고객의말씀 조인게시판 포토갤러리 분실물센터 자주묻는질문 예약안내 인터넷예약 예약확인취소 Home 인터넷예약 예약안내 예약안내 전반적인 운영에 대하여 당 클럽 운영목표를 첫째 공정한 예약관리, 둘째 아늑한 코-스 조성, 셋째 접객예절의 확립으로 정하",
-    "클럽소개 클럽안내 주요연락처 연혁 오시는 길 안성CC 사계 인터넷예약 예약안내 인터넷예약 예약확인취소 코스소개 코스소개 코스공략도 코스갤러리 스코어카드 시설안내 락커 및 파우더룸 호반식당 프로샵 스타트하우스 그늘집 이용안내 이용안내 이용요금안내 위약규정 로컬룰 고객센터 공지사항 명예의전당 고객의말씀 조인게시판 포토갤러리 분실물센터 자주묻는질문 이용안내 이용요금안내 위약규정 로컬룰 Home 이용안내 이용안내 이용안내 내장 및 복장 Tee Off시간 40분 전까지 내장하여 프론트에서 내장 등록을 해주시고 15분 전까지 카트탑승준비완료를"
+    "2인, 5인 플레이(18홀) — 운영 기간 12월 7일 ~ 1월 31일",
+    "2인: 캐디 1명 150,000원·카트 1대 100,000원, 5인: 전화 예약 필수·캐디 2명 300,000원·카트 2대 200,000원, 그린피는 인당 정산해요."
    ],
-   "value": null,
+   "value": "2인·5인 플레이 가능(18홀)",
    "third_party": {
     "two": null,
     "three": null,
     "source": "그린피가이드",
     "url": "https://greenfeeguide.co.kr/course/gc-0096/"
-   }
+   },
+   "source_url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1773&cfgid=notice",
+   "source_type": "official_site",
+   "confidence": "high",
+   "value_from": "daily_2026-12-10",
+   "checked_at": "2026-12-10"
   },
   "three_player": {
    "value": "4인을 기준으로 예약해요",
@@ -943,10 +948,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-09T05:20:00+09:00",
+  "collected_at": "2026-12-10T05:20:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 특별할인과 2부제 운영 안내가 올라와 있어요\n• 2인·5인 플레이 안내도 함께 확인할 수 있어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_notice",
+   "level": "info",
+   "confirmed": true,
+   "summary": "12월 10일~13일은 2부제로 운영해요",
+   "detail": "기온이 크게 떨어지는 기간에 원활하게 라운드할 수 있도록 12월 10일(목)부터 13일(일)까지 한시적으로 2부제로 운영해요.",
+   "period": {
+    "from": "2026-12-10",
+    "to": "2026-12-13"
+   },
+   "checked_at": "2026-12-10",
+   "source_url": "https://www.ansungcc.co.kr/Board/BoardView.aspx?post=1776&cfgid=notice",
+   "source_file": "공식 공지사항(2부제 운영 안내)"
+  },
   "unconfirmed": [
    "야간(3부) 운영 여부 미확인"
   ],
@@ -979,7 +997,7 @@
   "basic": 1.0,
   "course": 0.8,
   "fee": 1.0,
-  "ops": 0.5,
+  "ops": 0.57,
   "facility": 0.3,
   "briefing": 0.75,
   "rental": 0.5
@@ -1253,7 +1271,11 @@
     "unconfirmed": [
      "Night (third-round) operation not confirmed"
     ],
-    "recent_notice_text": "Recent notices include:\n• December green fee discounts and two-round operation guidance were posted\n• Two- and five-player play guidance is also available"
+    "recent_notice_text": "Recent notices include:\n• December green fee discounts and two-round operation guidance were posted\n• Two- and five-player play guidance is also available",
+    "alert": {
+     "summary": "Two-round operation from 10 to 13 December",
+     "detail": "The course runs two rounds a day (morning and afternoon) from Thursday 10 to Sunday 13 December to keep play smooth during the cold spell."
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -1561,7 +1583,11 @@
     "unconfirmed": [
      "ナイター（3部）運営の有無未確認"
     ],
-    "recent_notice_text": "最近のお知らせは次のとおりです。\n• 12月グリーンフィー特別割引と2部制運営の案内が掲載されました\n• 2名・5名プレーの案内もご確認いただけます"
+    "recent_notice_text": "最近のお知らせは次のとおりです。\n• 12月グリーンフィー特別割引と2部制運営の案内が掲載されました\n• 2名・5名プレーの案内もご確認いただけます",
+    "alert": {
+     "summary": "12月10日〜13日は2部制で運営します",
+     "detail": "気温が大きく下がる期間に円滑にラウンドできるよう、12月10日（木）から13日（日）まで一時的に2部制で運営します。"
+    }
    },
    "rental": {
     "nearby_delivery": {

@@ -115,7 +115,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -136,7 +136,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0475",
@@ -240,24 +241,26 @@
   "length_m": 6774
  },
  "fee": {
-  "weekday": 188000,
-  "weekend": 247000,
-  "weekday_text": "188,000원",
-  "weekend_text": "247,000원",
-  "basis": "1인·18홀 비회원",
+  "weekday": 60000,
+  "weekend": 90000,
+  "weekday_text": "60,000원~70,000원 (1월 이벤트, 월~금)",
+  "weekend_text": "90,000원~100,000원 (1월 이벤트, 토·공휴일) / 80,000원~90,000원 (일요일)",
+  "basis": "• 1인·18홀 기준이에요(2027년 1월 이벤트 요금, 2026.11.25)\n• 홈페이지 예약 고객에게만 적용하는 요금이라 그린피와 식사 1식이 포함돼요\n• 단부제로 9:30~10:20은 주중 60,000원·토·공휴일 90,000원·일요일 80,000원, 10:30~11:50은 주중 70,000원·토·공휴일 100,000원·일요일 90,000원이에요",
   "tax_included": null,
   "cart": {
    "value": 100000,
-   "text": "100,000원/대"
+   "text": "1인 25,000원(4인 1대 100,000원)",
+   "note": "1월 이벤트 요금 이용 시 1인 25,000원"
   },
   "caddie": {
    "value": 150000,
    "text": "150,000원/팀",
-   "none": false
+   "none": false,
+   "note": "2~3인 플레이 시 1팀 160,000원"
   },
-  "as_of": "2026-12-02",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0237/",
-  "note": null,
+  "as_of": "2026-12-10",
+  "source_url": "http://www.bellastonecc.com/stone/board/boardDetail?boardCode=NOTICE&boardPostSeq=2382",
+  "note": "• 이 요금은 홈페이지 예약에만 적용되고 다른 예약 채널에는 적용되지 않아요\n• 1월 1일(금) 신정은 공휴일 요금을 받고, 주중 요금은 월~금에 적용해요\n• 인터넷 회원가입이 필요해요\n• 카트비는 1인 25,000원이고 캐디피는 따로예요\n• 2~3인으로도 플레이할 수 있고, 이때는 캐디 1팀 160,000원을 결제해요(그 밖의 추가요금은 없어요)",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -271,7 +274,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-10",
   "market": {
    "weekday_min": 50000,
    "weekend_min": 79000,
@@ -280,7 +283,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k161",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -332,27 +335,26 @@
    "evidence": []
   },
   "two_player": {
-   "value": "2인 라운딩 불가(1팀 4인 원칙) — 동계시즌에만 2인·5인 허용",
+   "value": "2인 플레이가 가능해요 — 1월 이벤트 요금으로 이용할 때 캐디 1팀 160,000원을 결제해요",
    "evidence": [
-    "1팀 4인 원칙이나, 1팀 2인 또는 5인은 라운딩을 하실 수 없습니다.(동계시즌 가능)"
+    "2~3인 플레이 가능 (캐디 1팀 16만원 결제 조건) — 이벤트 요금(그린피+식사)과 카트료(1인 2.5만원)는 이용 인원만큼 결제"
    ],
-   "source_url": "https://www.bellastonecc.com/stone/swp/use_guide",
-   "source_type": "official_site",
+   "source_url": "http://www.bellastonecc.com/stone/board/boardDetail?boardCode=NOTICE&boardPostSeq=2382",
+   "source_type": "official_notice",
    "confidence": "high",
-   "value_from": "user_batch3_2026_11_27(원문 재확인)",
-   "source_date": "2026-11-27(확인일)",
-   "checked_at": "2026-11-27"
+   "value_from": "daily_2026-12-10",
+   "checked_at": "2026-12-10"
   },
   "three_player": {
-   "value": "가능해요(공개 예약 채널에 3인 티가 올라와요)",
+   "value": "3인 플레이가 가능해요 — 1월 이벤트 요금으로 이용할 때 캐디 1팀 160,000원을 결제해요",
    "evidence": [
-    "3인 플레이 가능"
+    "2~3인 플레이 가능 (캐디 1팀 16만원 결제 조건) — 이벤트 요금(그린피+식사)과 카트료(1인 2.5만원)는 이용 인원만큼 결제"
    ],
-   "source_url": "https://inwon.kr/c/k161",
-   "source_type": "booking_channel",
-   "confidence": "medium",
-   "value_from": "daily_2026_11_30",
-   "checked_at": "2026-11-30"
+   "source_url": "http://www.bellastonecc.com/stone/board/boardDetail?boardCode=NOTICE&boardPostSeq=2382",
+   "source_type": "official_notice",
+   "confidence": "high",
+   "value_from": "daily_2026-12-10",
+   "checked_at": "2026-12-10"
   },
   "five_player": {
    "value": "5인 라운딩 불가(1팀 4인 원칙) — 동계시즌에만 2인·5인 허용",
@@ -540,7 +542,13 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "2027년 1월 그린피 안내",
+     "date": "2026-11-25",
+     "url": "http://www.bellastonecc.com/stone/board/boardDetail?boardCode=NOTICE&boardPostSeq=2382"
+    }
+   ],
    "tags": {}
   },
   "recent_notice_text": null,
@@ -600,7 +608,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-09T05:45:00+09:00"
+  "collected_at": "2026-12-10T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -620,7 +628,7 @@
   "fee": 1.0,
   "ops": 0.43,
   "facility": 0.3,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -660,26 +668,29 @@
     }
    },
    "fee": {
-    "weekday_text": "188,000 won",
-    "weekend_text": "247,000 won",
-    "basis": "1 person, 18 holes, non-member",
+    "weekday_text": "KRW 60,000–70,000 (January event, Monday–Friday)",
+    "weekend_text": "KRW 90,000–100,000 (January event, Saturdays and holidays) / KRW 80,000–90,000 (Sundays)",
+    "basis": "• Per person, 18 holes (January 2027 event rate, 25 November 2026)\n• The rate applies only to bookings made on the club's website and includes green fees and one meal\n• With single tee times, 09:30–10:20 costs KRW 60,000 on weekdays, KRW 90,000 on Saturdays and holidays and KRW 80,000 on Sundays, and 10:30–11:50 costs KRW 70,000, KRW 100,000 and KRW 90,000",
     "cart": {
-     "text": "100,000 won/unit"
+     "text": "KRW 25,000 per person (KRW 100,000 per cart for four)",
+     "note": "KRW 25,000 per person with the January event rate"
     },
     "caddie": {
-     "text": "150,000 won/team"
+     "text": "KRW 150,000 per team",
+     "note": "KRW 160,000 per team for two or three players"
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
-    }
+    },
+    "note": "• The rate applies only to bookings made on the club's website, not to other booking channels\n• 1 January (Friday) is charged at the holiday rate, and the weekday rate covers Monday to Friday\n• An internet membership is required\n• The cart costs KRW 25,000 per person and the caddie fee is separate\n• Two or three players can play; in that case KRW 160,000 is paid for one caddie per team, with no other surcharge"
    },
    "cancel": {
     "open_cycle": "Reservation from 09:00 on Tuesday 3 weeks in advance to 17:00 1 day prior to the date of use"
    },
    "ops": {
     "two_player": {
-     "value": "Two-person rounding is not allowed (principle of 4 people per team) — 2 and 5 players are allowed only in the winter season"
+     "value": "Two players can play; with the January event rate, KRW 160,000 is paid for one caddie per team"
     },
     "five_player": {
      "value": "No 5-person rounding (4-person per team rule) — 2- and 5-person rounds allowed only in the winter season"
@@ -695,7 +706,7 @@
      "note": "It was based on public information compiled from official golf course information."
     },
     "three_player": {
-     "value": "Available (3-player tee times are listed on public booking channels)"
+     "value": "Three players can play; with the January event rate, KRW 160,000 is paid for one caddie per team"
     }
    },
    "facilities": {
@@ -769,7 +780,15 @@
      "Course layout",
      "Taxes",
      "Booking notes"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "January 2027 green fee notice",
+       "date": "2026-11-25"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -808,26 +827,29 @@
     }
    },
    "fee": {
-    "weekday_text": "188,000ウォン",
-    "weekend_text": "247,000ウォン",
-    "basis": "1人・18ホール非会員",
+    "weekday_text": "60,000〜70,000ウォン（1月イベント、月〜金）",
+    "weekend_text": "90,000〜100,000ウォン（1月イベント、土・祝日）／80,000〜90,000ウォン（日曜）",
+    "basis": "• 1人・18ホール基準です（2027年1月イベント料金、2026.11.25）\n• ホームページ予約のお客様限定の料金で、グリーンフィーと食事1食が含まれます\n• 単部制で、9:30〜10:20は平日60,000ウォン・土祝日90,000ウォン・日曜80,000ウォン、10:30〜11:50は平日70,000ウォン・土祝日100,000ウォン・日曜90,000ウォンです",
     "cart": {
-     "text": "100,000ウォン/台"
+     "text": "1人25,000ウォン（4人1台100,000ウォン）",
+     "note": "1月イベント料金利用時は1人25,000ウォン"
     },
     "caddie": {
-     "text": "150,000ウォン/チーム"
+     "text": "150,000ウォン／組",
+     "note": "2〜3人プレー時は1組160,000ウォン"
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
-    }
+    },
+    "note": "• この料金はホームページ予約にのみ適用され、他の予約チャネルには適用されません\n• 1月1日（金）は祝日料金で、平日料金は月〜金に適用されます\n• インターネット会員登録が必要です\n• カート代は1人25,000ウォン、キャディ代は別途です\n• 2〜3人でもプレーでき、その場合はキャディ1組160,000ウォンを支払います（その他の追加料金はありません）"
    },
    "cancel": {
     "open_cycle": "平日の3週間前火曜日09:00から利用日の1日前17:00まで予約"
    },
    "ops": {
     "two_player": {
-     "value": "2人ラウンディング不可（1チーム4人原則） — 冬季シーズンのみ2人・5人許可"
+     "value": "2人でプレーできます。1月イベント料金の場合はキャディ1組160,000ウォンを支払います"
     },
     "five_player": {
      "value": "5人ラウンディング不可（1チーム4人原則） — 冬季シーズンのみ2人・5人許可"
@@ -843,7 +865,7 @@
      "note": "ゴルフ場公式案内をまとめた公開情報を基準にしました"
     },
     "three_player": {
-     "value": "可能（公開予約チャネルに3人のティーが掲載されています）"
+     "value": "3人でプレーできます。1月イベント料金の場合はキャディ1組160,000ウォンを支払います"
     }
    },
    "facilities": {
@@ -917,7 +939,15 @@
      "コース構成",
      "税・公課",
      "予約備考"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "2027年1月グリーンフィーのご案内",
+       "date": "2026-11-25"
+      }
+     ]
+    }
    }
   }
  }

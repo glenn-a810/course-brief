@@ -89,7 +89,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -108,7 +108,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0279",
@@ -204,11 +205,11 @@
   "extra_courses": null
  },
  "fee": {
-  "weekday": 105000,
-  "weekend": 125000,
-  "weekday_text": "월~목 75,000~95,000원 / 금 85,000~105,000원 (12월 정상가, 1인·18홀, 시간대별)",
-  "weekend_text": "토·공휴일 105,000~125,000원 / 일 95,000~115,000원 (12월 정상가)",
-  "basis": "• 기준: 1인·18홀 12월 정상가(시간대 최고가 기준)\n• 12/1~13: 월~목 75,000~95,000원, 금 85,000~105,000원\n• 12/14~31 단부제(09:40~10:30 1부): 주중 75,000~85,000원, 토 95,000~105,000원, 일 85,000~95,000원\n• 인터넷 회원가입 필수(미가입 10,000원 추가)\n• 3인 플레이 주중 +10,000원 · 주말 +15,000원",
+  "weekday": 60000,
+  "weekend": 80000,
+  "weekday_text": "60,000원 (2027년 1월 1부, 월~금, 1인·18홀)",
+  "weekend_text": "80,000원 (2027년 1월 1부, 토·공휴일) / 70,000원 (일요일)",
+  "basis": "• 1인·18홀 기준이에요(2027년 1월 그린피 공지, 2026.11.20)\n• 1부 그린피는 주중 60,000원, 토·공휴일 80,000원, 일요일 70,000원이에요\n• 1월 1일은 공휴일 요금을 받아요\n• 인터넷 회원가입이 필요하고, 가입하지 않으면 10,000원을 더 내요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -220,9 +221,9 @@
    "none": false,
    "note": "야간 캐디피 하우스캐디 1·2부·3부(야간) 모두 150,000원"
   },
-  "as_of": "2026-12-09",
-  "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&page=1&postidx=3152",
-  "note": "• 대영베이스 계열(모카CC·대영힐스·알프스대영)이에요\n• 보령베이스 콘도가 함께 있어요\n• 12월 1일부터 12월 그린피가 적용돼요\n• 3인은 주중 1만원·주말 1만 5천원을 더하고, 5인은 전화로 문의해 주세요",
+  "as_of": "2026-12-10",
+  "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243",
+  "note": "• 대영베이스 계열(모카CC·대영힐스·알프스대영)이에요\n• 보령베이스 콘도가 함께 있어요\n• 2027년 1월 1일부터 31일까지 1부 그린피예요\n• 1월에는 2·3인 플레이 추가요금을 면제해요(카트비·캐디피는 4인 기준)",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -322,7 +323,7 @@
   },
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-10",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 59000,
@@ -331,7 +332,16 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k465",
    "note": "9홀 규모예요. 공개 예약처에 올라온 티타임 가운데 가장 싼 1인 그린피이며, 18홀 기준과는 달라요.",
-   "checked_at": "2026-12-09"
+   "checked_at": "2026-12-10"
+  },
+  "january_2027": {
+   "weekday": 60000,
+   "weekend": 80000,
+   "weekday_text": "1부 월~금 60,000원",
+   "weekend_text": "1부 토·공휴일 80,000원 / 일 70,000원",
+   "basis": "1인·18홀 1부 기준(2027.01.01~01.31). 1월 1일은 공휴일 요금. 2·3인 플레이 추가요금 면제(카트비·캐디피 4인 요금)",
+   "as_of": "2026-11-20(공식 1월 그린피 공지)",
+   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243"
   }
  },
  "cancel": {
@@ -378,12 +388,24 @@
    "evidence": []
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요 — 2027년 1월에는 2인 플레이 추가요금을 면제해요(카트비·캐디피는 4인 기준)",
+   "evidence": [
+    "보령베이스 2027년 1월 그린피 안내(2026-11-20) — 2인, 3인플레이 추가요금 면제(카트비/캐디피 4인요금)"
+   ],
+   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243",
+   "source_type": "official_notice",
+   "confidence": "high",
+   "checked_at": "2026-12-10"
   },
   "three_player": {
-   "value": "가능해요(주중 1만·주말 1.5만원 추가)",
-   "evidence": []
+   "value": "가능해요 — 12월에는 주중 10,000원·주말 15,000원을 더하고, 2027년 1월에는 추가요금을 면제해요",
+   "evidence": [
+    "보령베이스 2027년 1월 그린피 안내(2026-11-20) — 2인, 3인플레이 추가요금 면제(카트비/캐디피 4인요금)"
+   ],
+   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243",
+   "source_type": "official_notice",
+   "confidence": "high",
+   "checked_at": "2026-12-10"
   },
   "five_player": {
    "value": "가능해요(전화로 문의해 주세요)",
@@ -565,10 +587,16 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "2027년 1월 그린피 안내",
+     "date": "2026-11-20",
+     "url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "클럽하우스 프로샵 운영자 모집\n• 남자 사우나 냉탕 보수공사",
+  "recent_notice_text": null,
   "course_notes": "보령 옥마산 자락의 9홀 2그린 코스로 18홀을 라운드해요(9홀 시설을 2그린으로 운영해요). 대영베이스 계열(모카CC·대영힐스·알프스대영 같은 그룹)이에요.",
   "review": {
    "score_5": 4.1,
@@ -582,12 +610,12 @@
   "alert": {
    "type": "winter_operating",
    "level": "info",
-   "summary": "겨울에도 정상 운영해요 — 12월·1월 그린피를 연달아 공지했어요",
-   "detail": "12월에 이어 2026년 1월 그린피까지 공지했고 동계 휴장 공지는 없어요.",
+   "summary": "겨울에도 정상 운영해요 — 2027년 1월 그린피를 공지했어요",
+   "detail": "동계 휴장 공지 없이 1월 그린피를 공지해 겨울에도 운영해요.\n• 1월 1부 그린피는 주중 60,000원, 토·공휴일 80,000원, 일요일 70,000원이에요\n• 2·3인 플레이 추가요금은 면제해요",
    "period": null,
    "confirmed": true,
-   "checked_at": "2026-12-01",
-   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&page=1&postidx=3152",
+   "checked_at": "2026-12-10",
+   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243",
    "source_file": "2-golf_16_courses_fees_notices.json"
   },
   "unconfirmed": [
@@ -621,7 +649,7 @@
    "https://www.boryeongbase.co.kr/Board/List.aspx?cfgid=notice",
    "https://www.boryeongbase.co.kr/Golf/UseInfo.aspx"
   ],
-  "collected_at": "2026-12-09T05:20:00+09:00"
+  "collected_at": "2026-12-10T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -638,7 +666,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.57,
+  "ops": 0.64,
   "facility": 0.6,
   "briefing": 0.75,
   "rental": 0.25
@@ -666,9 +694,9 @@
     "night_light": "Open for twilight/night rounds — third round KRW 69,000–89,000"
    },
    "fee": {
-    "weekday_text": "Monday to Thursday KRW 75,000–95,000 / Friday KRW 85,000–105,000 (December regular rates, per person, 18 holes, by time slot)",
-    "weekend_text": "Sat and public holidays KRW 105,000–125,000 / Sunday KRW 95,000–115,000 (December regular rates)",
-    "basis": "• Basis: per person, 18 holes, December regular rate (highest price of the day)\n• 1–13 December: Monday–Thursday KRW 75,000–95,000, Friday KRW 85,000–105,000\n• 14–31 December single-tee period (first round 09:40–10:30): weekdays KRW 75,000–85,000, Saturday KRW 95,000–105,000, Sunday KRW 85,000–95,000\n• Online registration required (KRW 10,000 extra without it)\n• Three-player rounds +KRW 10,000 on weekdays, +KRW 15,000 at weekends",
+    "weekday_text": "KRW 60,000 (January 2027, first round, Monday to Friday, per person, 18 holes)",
+    "weekend_text": "KRW 80,000 (January 2027, first round, Saturday and public holidays) / KRW 70,000 (Sunday)",
+    "basis": "• Per person, 18 holes (January 2027 green fee notice, 20 November 2026)\n• First-round green fee is KRW 60,000 on weekdays, KRW 80,000 on Saturdays and public holidays, and KRW 70,000 on Sundays\n• 1 January is charged at the public holiday rate\n• Online registration is required; without it KRW 10,000 is added",
     "cart": {
      "text": "KRW 100,000 per team (up to 4 players) / KRW 130,000 (5 players)"
     },
@@ -676,7 +704,7 @@
      "text": "• House caddie KRW 150,000 per team (same for rounds 1–3, KRW 220,000 for five players)\n• Senior caddie KRW 100,000\n• Self (no caddie) KRW 120,000",
      "note": "Night caddie fee house caddie rounds 1, 2 and 3 (night) all KRW 150,000"
     },
-    "note": "• Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong)\n• Boryeong Base condominium on site\n• December green fees apply from 1 December\n• Three players add KRW 10,000 on weekdays and KRW 15,000 at weekends; for five players please call",
+    "note": "• Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong)\n• Boryeong Base condominium on site\n• First-round green fee from 1 to 31 January 2027\n• In January the surcharge for two- and three-player rounds is waived (cart and caddie charged for four players)",
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "This is a 9-hole course. The figure is the lowest per-person green fee among tee times listed on public booking channels, on a 9-hole basis, so it is not comparable with 18-hole rates."
@@ -705,7 +733,7 @@
      "value": "No caddie at certain times and on certain courses (KRW 20,000 extra per team)"
     },
     "three_player": {
-     "value": "Available (KRW 10,000 extra on weekdays, KRW 15,000 at weekends)"
+     "value": "Available — KRW 10,000 extra on weekdays and KRW 15,000 at weekends in December, waived in January 2027"
     },
     "five_player": {
      "value": "Available (enquire by phone)"
@@ -724,6 +752,9 @@
     },
     "pace": {
      "value": "In self (no-caddie) rounds, players who disrupt the flow by delaying play are removed after two warnings"
+    },
+    "two_player": {
+     "value": "Available — in January 2027 the surcharge for two-player rounds is waived (cart and caddie charged for four players)"
     }
    },
    "facilities": {
@@ -777,11 +808,17 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recruiting an operator for the clubhouse pro shop\n• Repair work on the men's sauna cold bath",
     "course_notes": "A 9-hole, two-green course in the Okmasan foothills of Boryeong played as 18 holes (the 9-hole facility has two greens). Part of the Daeyeong Base group (Moka CC, Daeyeong Hills, Alps Daeyeong and so on).",
     "alert": {
-     "summary": "Normal operation in winter too — December and January green fees announced one after the other",
-     "detail": "After December, January 2026 green fees were also announced, and there is no winter closure notice."
+     "summary": "Open through winter — January 2027 green fees are posted",
+     "detail": "The club posted January green fees without a winter closure notice, so it stays open through winter.\n• The January first-round green fee is KRW 60,000 on weekdays, KRW 80,000 on Saturdays and public holidays, and KRW 70,000 on Sundays\n• The surcharge for two- and three-player rounds is waived"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "January 2027 green fee notice"
+      }
+     ]
     }
    }
   },
@@ -807,9 +844,9 @@
     "night_light": "ナイト3部を実施 — 3部69,000〜89,000ウォン"
    },
    "fee": {
-    "weekday_text": "月〜木75,000〜95,000ウォン／金85,000〜105,000ウォン（12月正規料金、1人・18ホール、時間帯別）",
-    "weekend_text": "土・祝日105,000〜125,000ウォン／日95,000〜115,000ウォン（12月正規料金）",
-    "basis": "• 基準：1人・18ホール 12月の正規料金（時間帯最高価格基準）\n• 12/1〜13：月〜木75,000〜95,000ウォン、金85,000〜105,000ウォン\n• 12/14〜31 単部制（1部09:40〜10:30）：平日75,000〜85,000ウォン、土95,000〜105,000ウォン、日85,000〜95,000ウォン\n• インターネット会員登録必須（未登録は10,000ウォン追加）\n• 3人プレーは平日＋10,000ウォン・週末＋15,000ウォン",
+    "weekday_text": "60,000ウォン（2027年1月・1部、月〜金、1人・18ホール）",
+    "weekend_text": "80,000ウォン（2027年1月・1部、土・祝日）／70,000ウォン（日曜）",
+    "basis": "• 1人・18ホール基準です（2027年1月グリーンフィー案内、2026.11.20）\n• 1部のグリーンフィーは平日60,000ウォン、土・祝日80,000ウォン、日曜70,000ウォンです\n• 1月1日は祝日料金です\n• インターネット会員登録が必要で、未登録の場合は10,000ウォンが加算されます",
     "cart": {
      "text": "100,000ウォン／組（4名以下）／130,000ウォン（5名）"
     },
@@ -817,7 +854,7 @@
      "text": "• ハウスキャディ150,000ウォン／組（1・2・3部共通、5名は220,000ウォン）\n• シニアキャディ100,000ウォン\n• セルフ（キャディなし）120,000ウォン",
      "note": "ナイトキャディフィー ハウスキャディ1・2部・3部（ナイト）ともに150,000ウォン"
     },
-    "note": "• 大英ベース系列（モカCC・大英ヒルズ・アルプス大英）\n• 保寧ベースコンドミニアムが併設\n• 12月1日から12月のグリーンフィーが適用されます\n• 3名は平日1万・週末1万5千ウォン追加、5名は電話でお問い合わせください",
+    "note": "• 大英ベース系列（モカCC・大英ヒルズ・アルプス大英）です\n• 保寧ベースコンドが併設されています\n• 2027年1月1日〜31日の1部グリーンフィーです\n• 1月は2人・3人プレーの追加料金を免除します（カート・キャディは4人料金）",
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "9ホール規模です。公開予約サイトに掲載されているティータイムのうち最も安い1人グリーンフィーで、18ホール基準とは異なります。"
@@ -846,7 +883,7 @@
      "value": "一部の時間・コースのみキャディなし（1組につき20,000ウォン追加）"
     },
     "three_player": {
-     "value": "可能（平日1万・週末1.5万ウォン追加）"
+     "value": "可能 — 12月は平日10,000ウォン・週末15,000ウォンを加算し、2027年1月は追加料金を免除します"
     },
     "five_player": {
      "value": "可能（お電話でお問い合わせください）"
@@ -865,6 +902,9 @@
     },
     "pace": {
      "value": "セルフ（キャディなし）ラウンドで進行遅延などで流れを妨げる場合、2回の警告で退場"
+    },
+    "two_player": {
+     "value": "可能 — 2027年1月は2人プレーの追加料金を免除します（カート・キャディは4人料金）"
     }
    },
    "facilities": {
@@ -918,11 +958,17 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "クラブハウスプロショップの運営者募集\n• 男性サウナ冷水浴槽の補修工事",
     "course_notes": "保寧・玉馬山麓の9ホール2グリーンコースで18ホールをラウンドします（9ホール施設を2グリーンで運営）。大英ベース系列（モカCC・大英ヒルズ・アルプス大英などのグループ）です。",
     "alert": {
-     "summary": "冬も通常営業です — 12月・1月のグリーンフィーを続けて告知しました",
-     "detail": "12月に続いて2026年1月のグリーンフィーも告知され、冬季休場の告知はありません。"
+     "summary": "冬も通常営業です — 2027年1月のグリーンフィーを告知しました",
+     "detail": "冬季休場の告知がなく1月のグリーンフィーを告知したため、冬も営業します。\n• 1月の1部グリーンフィーは平日60,000ウォン、土・祝日80,000ウォン、日曜70,000ウォンです\n• 2人・3人プレーの追加料金は免除します"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "2027年1月グリーンフィー案内"
+      }
+     ]
     }
    }
   }

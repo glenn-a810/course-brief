@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0184",
@@ -367,7 +368,7 @@
    "url": "https://greenfeeguide.com/course/gc-0011/",
    "note": "야간 캐디피 일반 150,000원(야간 160,000원) · 리무진 170,000원(야간 180,000원), 팀당"
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-10",
   "source_url": null,
   "note": null,
   "sources": [
@@ -379,14 +380,14 @@
   ],
   "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 210000,
+   "weekday_min": 100000,
+   "weekend_min": 144000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%ED%94%8C%EB%9D%BC%EC%9E%90CC%20%EC%9A%A9%EC%9D%B8",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-05"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k166",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -752,7 +753,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-10T05:45:00+09:00",
   "recent_notice_text": "12월 1일 시스템 정기점검으로 온라인 서비스를 중단해요\n• 용인 12월 그린피와 레스토랑 운영시간(12/1~)을 안내해요\n• 제주 그릴 동절기 운영(12/1~)과 2027년 연단체 접수도 함께 게시했어요",
   "course_notes": null,
   "alert": null,
@@ -877,8 +878,8 @@
      "note": "Caddy fee: standard 150,000 won (night 160,000) · limousine 170,000 won (night 180,000), per team"
     },
     "market": {
-     "source": "Teepick Golf (observed transactions)",
-     "note": "This is not an official price but the lowest recently booked price."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "briefing": {
@@ -1059,8 +1060,8 @@
      "note": "キャディフィ：一般150,000ウォン（夜間160,000ウォン）・リムジン170,000ウォン（夜間180,000ウォン）、1チーム"
     },
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "briefing": {

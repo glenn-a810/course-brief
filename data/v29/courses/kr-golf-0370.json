@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -40,7 +40,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0370",
@@ -155,7 +156,7 @@
    "text": "140,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0397/",
   "note": null,
   "sources": [
@@ -174,7 +175,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k298",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-09"
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -233,15 +234,15 @@
    "evidence": []
   },
   "two_player": {
-   "value": "가능해요 — 3부 야간에는 2인 플레이도 할 수 있어요",
+   "value": "가능해요 — 12월에는 1부·3부 2인 라운드를 하루 4팀까지 받아요(카트비 90,000원, 유선 예약 필수)",
    "evidence": [
-    "3월 양산 CC 3부 2인플레이 가능하다는 홍보물을 보고 25년 3월 26일, 친구와 둘이서 3부(야간) 가온>누리 코스를 다녀왔어요"
+    "양산CC 12월 2인 플레이 공지(2026-11-27) — 1부·3부, 1인 그린피 본인 해당 요금, 카트비 90,000원, 유선 예약 필수, 일일 선착순 4팀, 캐디피 별도 140,000원"
    ],
-   "source_url": "https://ureful.tistory.com/entry/%EB%B6%80%EC%82%B0-%EA%B7%BC%EA%B5%90-%EA%B3%A8%ED%94%84%EC%9E%A5-%ED%9B%84%EA%B8%B0-%EC%96%91%EC%82%B0-CC-3%EB%B6%80-2%EC%9D%B8-%ED%94%8C%EB%A0%88%EC%9D%B4-%EA%B0%80%EC%98%A8-%EB%88%84%EB%A6%AC-%EC%BD%94%EC%8A%A4",
-   "source_type": "blog",
-   "confidence": "low",
+   "source_url": "https://www.yangsancc.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=181&seq=0&depth=0&open_state=2",
+   "source_type": "official_notice",
+   "confidence": "high",
    "value_from": "user_batch7_2026_11_27(외부 검수본 재확인)",
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-10"
   },
   "three_player": {
    "value": "3인 팀은 단체할인을 적용할 수 없어요",
@@ -440,10 +441,16 @@
  "briefing": {
   "notices": {
    "url": null,
-   "items": [],
+   "items": [
+    {
+     "title": "12월 2인 플레이",
+     "date": "2026-11-27",
+     "url": "https://www.yangsancc.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=181&seq=0&depth=0&open_state=2"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "12월 2인 라운드 이벤트를 알렸어요\n• 1부·3부로 하루 4팀까지 받고 카트비는 90,000원이에요\n• 유선으로 예약해야 하고 홈페이지 회원가입이 필요해요",
   "course_notes": "모든 코스가 남향이라 사계절 라운드할 수 있어요. 누리코스는 페어웨이가 완만하지만 티~그린 기복이 강하고, 가온코스는 계곡 주변에 배치돼 있어요. 지역주민·여성 할인도 있어요",
   "review": {
    "score_5": 3.8,
@@ -487,7 +494,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-09T05:20:00+09:00"
+  "collected_at": "2026-12-10T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -507,7 +514,7 @@
   "fee": 1.0,
   "ops": 0.5,
   "facility": 0.5,
-  "briefing": 0.5,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -570,7 +577,7 @@
    },
    "ops": {
     "two_player": {
-     "value": "Available — two-player rounds are also possible in the night third round"
+     "value": "Available — in December rounds 1 and 3 take up to four two-player teams a day (cart KRW 90,000, phone booking required)"
     },
     "three_player": {
      "value": "Teams of three cannot use group discounts"
@@ -641,7 +648,15 @@
     }
    },
    "briefing": {
-    "course_notes": "All courses face south, so play is possible in every season. The Nuri course has gentle fairways but strong elevation changes from tee to green, and the Gaon course is laid out around a valley. Local resident and women's discounts are available"
+    "course_notes": "All courses face south, so play is possible in every season. The Nuri course has gentle fairways but strong elevation changes from tee to green, and the Gaon course is laid out around a valley. Local resident and women's discounts are available",
+    "notices": {
+     "items": [
+      {
+       "title": "December two-player play"
+      }
+     ]
+    },
+    "recent_notice_text": "A December two-player round event is posted\n• Rounds 1 and 3 take up to four teams a day and the cart fee is KRW 90,000\n• Booking is by phone and online registration is required"
    }
   },
   "jp": {
@@ -703,7 +718,7 @@
    },
    "ops": {
     "two_player": {
-     "value": "可能 — 3部ナイトでは2人プレーもできます"
+     "value": "可能 — 12月は1部・3部で2人ラウンドを1日4組まで受け付けます（カート90,000ウォン、電話予約必須）"
     },
     "three_player": {
      "value": "3名のチームは団体割引を適用できません"
@@ -774,7 +789,15 @@
     }
    },
    "briefing": {
-    "course_notes": "全コースが南向きのため四季を通じてラウンドできます。ヌリコースはフェアウェイが緩やかですがティー〜グリーンの起伏が強く、ガオンコースは渓谷の周辺に配置されています。地域住民・女性割引もあります"
+    "course_notes": "全コースが南向きのため四季を通じてラウンドできます。ヌリコースはフェアウェイが緩やかですがティー〜グリーンの起伏が強く、ガオンコースは渓谷の周辺に配置されています。地域住民・女性割引もあります",
+    "notices": {
+     "items": [
+      {
+       "title": "12月2人プレー"
+      }
+     ]
+    },
+    "recent_notice_text": "12月の2人ラウンドイベントを掲載しました\n• 1部・3部で1日4組まで受け付け、カート代は90,000ウォンです\n• 電話予約が必要で、ホームページの会員登録が必要です"
    }
   }
  }

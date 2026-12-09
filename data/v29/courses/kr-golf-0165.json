@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0165",
@@ -312,9 +313,9 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0016/"
   },
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "source_url": null,
-  "note": "1월 비회원 그린피예요.\n• 주중은 21만 원, 토요일·공휴일·일요일은 26만 원이에요\n• 1월 경기 시간은 9:40~12:00이고, 1월 19~29일은 동계휴장이에요",
+  "note": "1월 비회원 그린피는 정상가 기준 주중 21만 원, 주말·공휴일 26만 원이에요.\n• 1월에는 전 시간 주중 10만 원, 주말·공휴일 16만 원을 적용해요\n• 1월 경기 시간은 9:40~12:00이고, 1월 19~29일은 동계휴장이에요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -853,8 +854,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-09T05:14:00+09:00",
-  "recent_notice_text": "1월 비회원 그린피와 경기 시간 안내를 올렸어요\n• 주중은 21만 원, 주말·공휴일은 26만 원이에요\n• 1월 경기 시간은 9:40~12:00이에요",
+  "collected_at": "2026-12-10T05:45:00+09:00",
+  "recent_notice_text": "1월 비회원 그린피와 경기 시간 안내를 올렸어요\n• 1월에는 전 시간 주중 10만 원, 주말·공휴일 16만 원을 적용해요(정상가 21만·26만 원)\n• 1월 경기 시간은 9:40~12:00이고, 1월 19~29일은 동계휴장이에요",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
@@ -1032,10 +1033,10 @@
     },
     "weekday_text": "210,000 won on weekdays",
     "weekend_text": "260,000 won on weekends and holidays",
-    "note": "January non-member green fees.\n• 210,000 won on weekdays and 260,000 won on Saturdays, Sundays and holidays\n• January tee times run 09:40–12:00, and the course is closed from 19 to 29 January"
+    "note": "January visitor green fees are 210,000 won on weekdays and 260,000 won on weekends and holidays at list price.\n• In January the applied rate is 100,000 won on weekdays and 160,000 won on weekends and holidays at all tee times\n• January tee times run 09:40–12:00, and the course is closed for winter from January 19 to 29"
    },
    "briefing": {
-    "recent_notice_text": "January non-member green fees and play times are posted\n• 210,000 won on weekdays and 260,000 won on weekends and holidays\n• January tee times run 09:40–12:00",
+    "recent_notice_text": "January visitor green fees and play times are posted\n• In January the applied rate is 100,000 won on weekdays and 160,000 won on weekends and holidays at all tee times (list price 210,000 and 260,000 won)\n• January tee times run 09:40–12:00, and the course is closed for winter from January 19 to 29",
     "notices": {
      "items": [
       {
@@ -1280,10 +1281,10 @@
     },
     "weekday_text": "平日210,000ウォン",
     "weekend_text": "週末・祝日260,000ウォン",
-    "note": "1月の非会員グリーンフィです。\n• 平日21万ウォン、土曜・祝日・日曜は26万ウォンです\n• 1月の競技時間は9:40〜12:00で、1月19日〜29日は冬季休業です"
+    "note": "1月のビジターグリーンフィーは正規料金で平日21万ウォン、週末・祝日26万ウォンです。\n• 1月は全時間帯で平日10万ウォン、週末・祝日16万ウォンを適用します\n• 1月の競技時間は9:40〜12:00で、1月19日〜29日は冬季休場です"
    },
    "briefing": {
-    "recent_notice_text": "1月の非会員グリーンフィと競技時間案内を掲載しました\n• 平日21万ウォン、週末・祝日26万ウォンです\n• 1月の競技時間は9:40〜12:00です",
+    "recent_notice_text": "1月のビジターグリーンフィーと競技時間の案内を掲載しました\n• 1月は全時間帯で平日10万ウォン、週末・祝日16万ウォンを適用します（正規料金21万・26万ウォン）\n• 1月の競技時間は9:40〜12:00で、1月19日〜29日は冬季休場です",
     "notices": {
      "items": [
       {

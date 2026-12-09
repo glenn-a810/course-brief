@@ -59,7 +59,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-10T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -80,7 +80,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
  },
  "master": {
   "course_id": "kr-golf-0438",
@@ -189,7 +190,7 @@
    "text": "160,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-10",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0214/",
   "note": null,
   "sources": [
@@ -214,7 +215,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k150",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-10"
   }
  },
  "cancel": {
@@ -452,17 +453,17 @@
   "alert": {
    "type": "winter_closure",
    "level": "closure",
-   "summary": "2027년 1월 4일부터 13일까지 휴장이에요",
-   "detail": "예약 캘린더에 2027년 1월 4일부터 13일까지 휴장으로 표시돼 있어요. 이후 날짜는 아직 예약이 열리지 않았어요.",
+   "summary": "2027년 1월 4일부터 14일까지 휴장이에요",
+   "detail": "예약 캘린더에 2027년 1월 4일부터 14일까지 휴장으로 표시돼 있어요. 1월 1일부터 3일까지도 예약이 열려 있지 않고, 1월 15일 이후 날짜도 아직 열리지 않았어요.",
    "period": {
     "from": "2027-01-04",
-    "to": "2027-01-13",
+    "to": "2027-01-14",
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-10",
    "source_url": "https://www.parkvalley.co.kr/",
-   "raw": "예약 캘린더 2027.01.04~01.13 휴장 표시",
+   "raw": "예약 캘린더 2027.01.04~01.14 휴장 표시",
    "currently_closed": false
   },
   "unconfirmed": [
@@ -505,7 +506,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-09T05:45:00+09:00"
+  "collected_at": "2026-12-10T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -646,8 +647,24 @@
      "Taxes"
     ],
     "alert": {
-     "summary": "Closed from January 4 to January 13, 2027",
-     "detail": "The booking calendar marks January 4 to 13, 2027 as closed. Later dates are not open for booking yet."
+     "summary": "Closed from January 4 to January 14, 2027",
+     "detail": "The booking calendar marks January 4 to 14, 2027 as closed. January 1 to 3 are not open for booking either, and dates after January 15 are not open yet."
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "December green fee notice",
+       "date": "2026-11-10"
+      },
+      {
+       "title": "2027 annual group bookings: additional recruitment",
+       "date": "2026-11-02"
+      },
+      {
+       "title": "November green fee notice",
+       "date": "2026-10-12"
+      }
+     ]
     }
    }
   },
@@ -768,8 +785,24 @@
      "税・公課"
     ],
     "alert": {
-     "summary": "2027年1月4日から13日まで休業です",
-     "detail": "予約カレンダーに2027年1月4日から13日まで休業と表示されています。それ以降の日付はまだ予約できません。"
+     "summary": "2027年1月4日から14日まで休業です",
+     "detail": "予約カレンダーに2027年1月4日から14日まで休業と表示されています。1月1日から3日も予約できず、1月15日以降もまだ予約できません。"
+    },
+    "notices": {
+     "items": [
+      {
+       "title": "12月グリーンフィーのご案内",
+       "date": "2026-11-10"
+      },
+      {
+       "title": "2027年 年間団体 追加募集のご案内",
+       "date": "2026-11-02"
+      },
+      {
+       "title": "11月グリーンフィーのご案内",
+       "date": "2026-10-12"
+      }
+     ]
     }
    }
   }
