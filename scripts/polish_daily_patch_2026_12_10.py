@@ -44,51 +44,63 @@ def set_fee_text(cid: str, key: str, ko: str, en: str, jp: str) -> None:
 # ---------------------------------------------------------------- 1) 세현 0175
 cid = "kr-golf-0175"
 f = fee(cid)
-f["weekday"] = 110000
-f["weekend"] = 150000
+f["weekday"] = 130000
+f["weekend"] = 230000
 f["as_of"] = "2026-12-10"
-f["source_url"] = "https://www.sehyeoncc.com/board/view.asp?type=1&idx=194"
+f["source_url"] = "https://www.sehyeoncc.com/board/view.asp?type=1&idx=192"
 f["checked_at"] = "2026-12-10"
 set_fee_text(
     cid,
     "weekday_text",
-    "110,000원 (1월 단부제, 월~목)",
-    "KRW 110,000 (January single-tee period, Monday–Thursday)",
-    "110,000ウォン（1月 単部制、月〜木）",
+    "130,000원~150,000원 (12월 1부, 월~금)",
+    "KRW 130,000–150,000 (December first round, Monday–Friday)",
+    "130,000〜150,000ウォン（12月1部、月〜金）",
 )
 set_fee_text(
     cid,
     "weekend_text",
-    "150,000원 (1월 단부제, 토·공휴일·일)",
-    "KRW 150,000 (January single-tee period, Saturday, Sunday and holidays)",
-    "150,000ウォン（1月 単部制、土・祝日・日）",
+    "230,000원~250,000원 (12월 1부, 토·공휴일) / 220,000원~240,000원 (일요일)",
+    "KRW 230,000–250,000 (December first round, Saturdays and holidays) / KRW 220,000–240,000 (Sundays)",
+    "230,000〜250,000ウォン（12月1部、土・祝日）／220,000〜240,000ウォン（日曜）",
 )
 set_fee_text(
     cid,
     "basis",
-    "• 1인·18홀 기준이에요(2027년 1월 그린피 공지, 2026.11.23)\n"
-    "• 1월은 단부제로 월~목 110,000원, 금요일 120,000원, 토·공휴일·일요일 150,000원이에요\n"
-    "• 세부 금액은 실시간 예약창에서 확인할 수 있어요",
-    "• Per person, 18 holes (January 2027 green fee notice, 23 November 2026)\n"
-    "• January runs a single-tee period: KRW 110,000 Monday–Thursday, KRW 120,000 on Fridays and KRW 150,000 on Saturdays, Sundays and holidays\n"
-    "• The live booking window shows the exact amount",
-    "• 1人・18ホール基準です（2027年1月グリーンフィーのお知らせ、2026.11.23）\n"
-    "• 1月は単部制で月〜木110,000ウォン、金曜120,000ウォン、土・祝日・日曜150,000ウォンです\n"
-    "• 詳細な金額はリアルタイム予約画面で確認できます",
+    "• 1인·18홀 기준이에요(2026년 12월 예약일정 및 그린피 공지, 2026.11.08)\n"
+    "• 12월 1~13일 1부는 월요일 130,000~140,000원, 화요일 140,000~150,000원, 수~금 150,000~160,000원, 토·공휴일 230,000~250,000원, 일요일 220,000~240,000원이에요\n"
+    "• 2부는 요일별로 1부와 비슷하거나 조금 높고, 시간대별 금액은 실시간 예약창에서 확인할 수 있어요",
+    "• Per person, 18 holes (December 2026 booking schedule and green fee notice, 8 November 2026)\n"
+    "• For the first round of 1–13 December the fee runs 130,000–140,000 won on Mondays, 140,000–150,000 won on Tuesdays, 150,000–160,000 won Wednesday to Friday, 230,000–250,000 won on Saturdays and holidays and 220,000–240,000 won on Sundays\n"
+    "• The second round is similar or slightly higher by day, and the live booking window shows the amount for each tee time",
+    "• 1人・18ホール基準です（2026年12月の予約日程・グリーンフィー案内、2026.11.08）\n"
+    "• 12月1〜13日の1部は月曜130,000〜140,000ウォン、火曜140,000〜150,000ウォン、水〜金150,000〜160,000ウォン、土・祝日230,000〜250,000ウォン、日曜220,000〜240,000ウォンです\n"
+    "• 2部は曜日ごとに1部と同程度か少し高く、時間帯別の金額はリアルタイム予約画面で確認できます",
 )
 set_fee_text(
     cid,
     "note",
-    "• 2027년 1월 그린피는 단부제로 월~목 110,000원, 금요일 120,000원, 토·공휴일·일요일 150,000원이에요(2026.11.23 공지)\n"
+    "• 12월 14~27일 그린피는 아직 게시되지 않았어요\n"
     "• 2026.12.14~2027.01.31 동계 패키지는 4인 1팀 주중 50만 원, 주말·공휴일 62만 원이고 그린피·카트비·식사·커피·그늘집 메뉴 1종이 포함돼요\n"
+    "• 2027년 1월은 단부제로 월~목 110,000원, 금요일 120,000원, 토·공휴일·일요일 150,000원이에요(2026.11.23 공지)\n"
     "• 패키지는 인터넷 회원 4인 1팀 기준 상품이고, 일반 예약의 카트비 120,000원·캐디피 150,000원은 따로 받아요",
-    "• January 2027 green fees run as a single-tee period: KRW 110,000 Monday–Thursday, KRW 120,000 on Fridays and KRW 150,000 on Saturdays, Sundays and holidays (notice of 23 November 2026)\n"
+    "• Green fees for 14–27 December are not posted yet\n"
     "• The winter package from 2026.12.14 to 2027.01.31 is KRW 500,000 per four-player team on weekdays and KRW 620,000 on weekends and holidays, and includes green fees, the cart, a meal, coffee and one snack-house menu item\n"
+    "• January 2027 runs a single-tee period at KRW 110,000 Monday–Thursday, KRW 120,000 on Fridays and KRW 150,000 on Saturdays, Sundays and holidays (notice of 23 November 2026)\n"
     "• The package is for internet-member four-player teams; on regular bookings the cart (KRW 120,000) and caddie (KRW 150,000) are charged separately",
-    "• 2027年1月のグリーンフィーは単部制で、月〜木110,000ウォン、金曜120,000ウォン、土・祝日・日曜150,000ウォンです（2026.11.23のお知らせ）\n"
+    "• 12月14〜27日のグリーンフィーはまだ掲載されていません\n"
     "• 2026.12.14〜2027.01.31の冬季パッケージは4人1組で平日50万ウォン、週末・祝日62万ウォンで、グリーンフィー・カート代・食事・コーヒー・売店メニュー1品が含まれます\n"
+    "• 2027年1月は単部制で月〜木110,000ウォン、金曜120,000ウォン、土・祝日・日曜150,000ウォンです（2026.11.23のお知らせ）\n"
     "• パッケージはインターネット会員の4人1組向け商品で、通常予約ではカート代120,000ウォン・キャディ代150,000ウォンを別途いただきます",
 )
+f["january_2027"] = {
+    "weekday": 110000,
+    "weekend": 150000,
+    "weekday_text": "월~목 110,000원 / 금 120,000원 (단부제)",
+    "weekend_text": "토·공휴일·일 150,000원 (단부제)",
+    "basis": "1인·18홀 기준(2027.01.01~01.31). 실시간 예약창에서 세부 금액 확인",
+    "as_of": "2026.11.23(공식 1월 그린피 공지)",
+    "source_url": "https://www.sehyeoncc.com/board/view.asp?type=1&idx=194",
+}
 
 # ---------------------------------------------------------------- 2) 벨라스톤 0475
 cid = "kr-golf-0475"
@@ -116,13 +128,16 @@ set_fee_text(
 set_fee_text(
     cid,
     "basis",
-    "• 1인·18홀 기준이에요(2027년 1월 이벤트 요금, 2026.11.25)\n"
+    "• 1인·18홀 기준이에요(2026년 12월·2027년 1월 이벤트 요금, 2026.10.28·11.25 공지)\n"
+    "• 12월 7~31일과 1월 1~31일 모두 같은 이벤트 요금표를 적용해요\n"
     "• 홈페이지 예약 고객에게만 적용하는 요금이라 그린피와 식사 1식이 포함돼요\n"
     "• 단부제로 9:30~10:20은 주중 60,000원·토·공휴일 90,000원·일요일 80,000원, 10:30~11:50은 주중 70,000원·토·공휴일 100,000원·일요일 90,000원이에요",
-    "• Per person, 18 holes (January 2027 event rate, 25 November 2026)\n"
+    "• Per person, 18 holes (December 2026 and January 2027 event rates, notices of 28 October and 25 November 2026)\n"
+    "• The same event rate sheet applies from 7 to 31 December and from 1 to 31 January\n"
     "• The rate applies only to bookings made on the club's website and includes green fees and one meal\n"
     "• With single tee times, 09:30–10:20 costs KRW 60,000 on weekdays, KRW 90,000 on Saturdays and holidays and KRW 80,000 on Sundays, and 10:30–11:50 costs KRW 70,000, KRW 100,000 and KRW 90,000",
-    "• 1人・18ホール基準です（2027年1月イベント料金、2026.11.25）\n"
+    "• 1人・18ホール基準です（2026年12月・2027年1月イベント料金、2026.10.28・11.25のお知らせ）\n"
+    "• 12月7〜31日と1月1〜31日は同じイベント料金表を適用します\n"
     "• ホームページ予約のお客様限定の料金で、グリーンフィーと食事1食が含まれます\n"
     "• 単部制で、9:30〜10:20は平日60,000ウォン・土祝日90,000ウォン・日曜80,000ウォン、10:30〜11:50は平日70,000ウォン・土祝日100,000ウォン・日曜90,000ウォンです",
 )
