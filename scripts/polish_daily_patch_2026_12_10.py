@@ -523,7 +523,46 @@ for c in data["courses"]:
         buf.setdefault("notices", {})["items"] = out
         filled += 1
 
+# --------------------------- 7) 일본어 'グリーンフィ/キャディフィ' 끝 장음 누락 정리
+JP_FIX = [
+    (re.compile(r"グリーンフィ(?!ー)"), "グリーンフィー"),
+    (re.compile(r"キャディフィ(?!ー)"), "キャディフィー"),
+]
+
+
+def fix_jp(obj):
+    if isinstance(obj, dict):
+        return {k: fix_jp(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [fix_jp(v) for v in obj]
+    if isinstance(obj, str):
+        out = obj
+        for pat, rep in JP_FIX:
+            out = pat.sub(rep, out)
+        return out
+    return obj
+
+
+def jp_count(obj):
+    if isinstance(obj, dict):
+        return sum(jp_count(v) for v in obj.values())
+    if isinstance(obj, list):
+        return sum(jp_count(v) for v in obj)
+    if isinstance(obj, str):
+        return sum(len(pat.findall(obj)) for pat, _ in JP_FIX)
+    return 0
+
+
+jp_fixed = 0
+for c in data["courses"]:
+    jpb = (c.get("i18n") or {}).get("jp")
+    if not jpb:
+        continue
+    jp_fixed += jp_count(jpb)
+    c["i18n"]["jp"] = fix_jp(jpb)
+
 SRC.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+print(f"일본어 장음 표기 정리: {jp_fixed}곳")
 print(f"저장: {SRC}")
 print(f"공지 번역 채움: {filled}개 언어 블록")
 if missing_titles:
