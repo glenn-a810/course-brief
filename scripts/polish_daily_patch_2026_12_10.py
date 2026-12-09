@@ -576,6 +576,38 @@ for c in data["courses"]:
     jp_fixed += jp_count(jpb)
     c["i18n"]["jp"] = fix_jp(jpb)
 
+# --------------------------- 8) 알림 카드·공지 목록과 겹치는 공지 요약 문구 정리
+cid = "kr-golf-0165"
+brief(cid)["recent_notice_text"] = (
+    "1월 비회원 그린피와 경기 시간 안내를 올렸어요\n"
+    "• 1월에는 전 시간 주중 10만 원, 주말·공휴일 16만 원을 적용해요(정상가 21만·26만 원)\n"
+    "• 1월 경기 시간은 9:40~12:00이에요"
+)
+i18n(cid, "en").setdefault("briefing", {})["recent_notice_text"] = (
+    "January visitor green fees and play times are posted\n"
+    "• In January the applied rate is 100,000 won on weekdays and 160,000 won on weekends and holidays at all tee times (list price 210,000 and 260,000 won)\n"
+    "• January tee times run 09:40–12:00"
+)
+i18n(cid, "jp").setdefault("briefing", {})["recent_notice_text"] = (
+    "1月のビジターグリーンフィーと競技時間の案内を掲載しました\n"
+    "• 1月は全時間帯で平日10万ウォン、週末・祝日16万ウォンを適用します（正規料金21万・26万ウォン）\n"
+    "• 1月の競技時間は9:40〜12:00です"
+)
+
+cid = "kr-golf-0438"
+brief(cid)["recent_notice_text"] = (
+    "12월 그린피와 2027년 연단체 추가모집 공지가 올라와 있어요\n"
+    "• 3인 내장 추가요금은 3~11월 인당 2만 원, 12~2월 인당 1만 원이에요"
+)
+i18n(cid, "en").setdefault("briefing", {})["recent_notice_text"] = (
+    "December green fees and the 2027 annual group booking notice are posted\n"
+    "• The extra charge for three players is 20,000 won per person from March to November and 10,000 won from December to February"
+)
+i18n(cid, "jp").setdefault("briefing", {})["recent_notice_text"] = (
+    "12月のグリーンフィーと2027年 年間団体 追加募集のお知らせを掲載しました\n"
+    "• 3人での入場は1人あたり3〜11月2万ウォン、12〜2月1万ウォンの追加料金がかかります"
+)
+
 SRC.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(f"일본어 장음 표기 정리: {jp_fixed}곳")
 print(f"저장: {SRC}")
