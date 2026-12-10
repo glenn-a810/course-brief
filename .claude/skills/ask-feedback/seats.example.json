@@ -1,0 +1,54 @@
+{
+  "_설명": "ask-feedback 좌석 명부. 이 파일을 seats.json 으로 복사해 두면 그 안에 적힌 좌석만 쓴다. seats.json 이 없으면 lib/select-seats.sh 의 내장 시드를 쓴다.",
+  "_위치": "1) $ASK_FEEDBACK_SEATS  2) <저장소>/.claude/skills/ask-feedback/seats.json  3) <저장소>/skills/ask-feedback/seats.json  4) ~/.claude/ask-feedback/seats.json — 먼저 찾은 하나만 쓰고 병합하지 않는다",
+  "_쓰는법": "catalog 는 참고용 전체 목록이고 좌석을 띄우지 않는다. 실제로 도는 것은 presets 뿐이다 — catalog 에서 골라 presets 로 옮긴다. select-seats.sh 는 catalog 를 읽지 않는다",
+  "_실측": "catalog 의 모든 항목은 2026-09-15 카나리아로 실제 응답을 확인했다(claude 좌석 rc=0, agy 는 agy models 목록 + 3.6/3.7/3.8 실측). 모델 목록은 CLI 업데이트마다 바뀌므로 좌석을 바꿀 때 --output-format json 의 modelUsage·stats.models 로 실제 모델을 한 번 확인한다",
+  "_effort": "claude 는 low|medium (좌석은 medium 이하). agy 는 모델 ID 접미사와 같은 값을 적고, 접미사 없는 모델은 빈 칸. 어기면 select-seats.sh 가 거부한다",
+  "_deny": "여기 적은 모델은 프리셋에 있어도 빠진다. glob 가능. 소유자 결정으로 항상 빠지는 모델(gpt-oss-120b-medium · claude-sonnet-4-6 · gemini-3.1-pro-* · claude-opus-4-6-thinking · gemma-4-*)은 select-seats.sh 에 내장돼 있어 여기 적지 않아도 된다",
+  "_agy_allow": "선택. glob 목록. 있으면 그 밖의 agy 모델은 좌석에서 빠지고, 쿼터 대체도 이 범위 안에서만 고른다. 없으면 대체 후보는 이 명부에 적힌 agy 모델(presets·catalog)뿐이다. 예: [\"gemini-4-argon-*\", \"gemini-3.8-flash-*\"]",
+  "_제외_CLI": "gemini CLI 는 2026-10-06 소유자 결정으로 좌석에서 빠졌다(지원 종료). cli 칸에 적으면 select-seats.sh 가 오류로 멈춘다 — 쓸 수 있는 CLI 는 claude·agy 뿐이다",
+
+  "version": 1,
+  "deny": [],
+
+  "catalog": {
+    "_주석": "쓸 수 있는 에이전트/모델 전체. 제외된 모델은 여기 싣지 않는다",
+    "claude": [
+      { "model": "opus",                      "실제ID": "claude-opus-5",              "effort": ["low", "medium"], "셸": true, "비고": "발견 품질 최상. 기본 좌석. 가장 비싸다(1회차 약 1.5달러)" },
+      { "model": "sonnet",                    "실제ID": "claude-sonnet-5",            "effort": ["low", "medium"], "셸": true, "비고": "기본 좌석. opus 보다 싸고 빠르다" },
+      { "model": "claude-haiku-4-5-20251001", "실제ID": "claude-haiku-4-5-20251001",  "effort": ["low", "medium"], "셸": true, "비고": "fast 프리셋용. 별칭 haiku 를 쓰지 않는다 — Sonnet 을 돌린 실측이 있어 정확한 ID 로만 부른다" },
+      { "model": "fable",                     "실제ID": "claude-fable-5",             "effort": ["low", "medium"], "셸": true, "비고": "thinking 을 끌 수 없다(MAX_THINKING_TOKENS=0 무시) — 느리고 비싸다. 좌석 기본값 아님" }
+    ],
+    "agy": [
+      { "model": "gemini-3.8-flash-medium", "실제ID": "gemini-3.8-flash-medium", "effort": ["medium"], "셸": true, "비고": "기본 좌석. agy 좌석 중 명령 실행·정답이 가장 안정적" },
+      { "model": "gemini-3.8-flash-low",    "실제ID": "gemini-3.8-flash-low",    "effort": ["low"],    "셸": true, "비고": "fast 프리셋용" },
+      { "model": "gemini-3.8-flash-high",   "실제ID": "gemini-3.8-flash-high",   "effort": ["high"],   "셸": true, "비고": "effort 되돌림 판정에서 medium 좌석을 한 단계 올릴 때" },
+      { "model": "gemini-3.7-flash-medium", "실제ID": "gemini-3.7-flash-medium", "effort": ["medium"], "셸": true, "비고": "max 프리셋용. 3.8 과 같은 모델군이라 의견이 겹칠 수 있다" },
+      { "model": "gemini-3.7-flash-low",    "실제ID": "gemini-3.7-flash-low",    "effort": ["low"],    "셸": true, "비고": "" },
+      { "model": "gemini-3.7-flash-high",   "실제ID": "gemini-3.7-flash-high",   "effort": ["high"],   "셸": true, "비고": "" },
+      { "model": "gemini-3.6-flash-medium", "실제ID": "gemini-3.6-flash-medium", "effort": ["medium"], "셸": true, "비고": "max 프리셋용" },
+      { "model": "gemini-3.6-flash-low",    "실제ID": "gemini-3.6-flash-low",    "effort": ["low"],    "셸": true, "비고": "" },
+      { "model": "gemini-3.6-flash-high",   "실제ID": "gemini-3.6-flash-high",   "effort": ["high"],   "셸": true, "비고": "" }
+    ]
+  },
+
+  "presets": {
+    "_주석": "실제로 좌석을 띄우는 곳. 두 에이전트(claude·agy)를 모두 넣고, 명령을 돌리는 셸 좌석(claude·agy)을 최소 2석 둔다. agy 좌석을 맨 앞에 둔다 — 기동 경쟁에 가장 약하다",
+    "default": [
+      { "cli": "agy",    "model": "gemini-3.8-flash-medium", "effort": "medium" },
+      { "cli": "claude", "model": "opus",                    "effort": "medium" },
+      { "cli": "claude", "model": "sonnet",                  "effort": "medium" }
+    ],
+    "fast": [
+      { "cli": "agy",    "model": "gemini-3.8-flash-low",      "effort": "low" },
+      { "cli": "claude", "model": "claude-haiku-4-5-20251001", "effort": "low" }
+    ],
+    "max": [
+      { "cli": "agy",    "model": "gemini-3.8-flash-medium", "effort": "medium" },
+      { "cli": "claude", "model": "opus",                    "effort": "medium" },
+      { "cli": "claude", "model": "sonnet",                  "effort": "medium" },
+      { "cli": "agy",    "model": "gemini-3.7-flash-medium", "effort": "medium" },
+      { "cli": "agy",    "model": "gemini-3.6-flash-medium", "effort": "medium" }
+    ]
+  }
+}
