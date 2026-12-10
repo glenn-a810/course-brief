@@ -111,6 +111,27 @@ MARKET_REASON = {
     },
 }
 
+PARKVALLEY = {
+    "ko": {
+        "weekday_text": "189,000원(정상가) — 12월 49,000~89,000원",
+        "weekend_text": "249,000원(정상가) — 12월 토 69,000~119,000원·일 69,000~109,000원",
+        "basis": "1인·18홀 비회원. 공식 정상가는 189,000원/249,000원이고, 12월은 날짜·시간대별 탄력 그린피를 적용해요. 원주·횡성 주민은 8,000원 할인(최저 105,000원)이에요.",
+        "bullet": "• 12월은 날짜·시간대별 탄력 그린피로 주중 49,000~89,000원, 토요일 69,000~119,000원, 일요일 69,000~109,000원이에요(햄팩·과자·음료 포함)",
+    },
+    "en": {
+        "weekday_text": "KRW 189,000 (standard) — KRW 49,000–89,000 in December",
+        "weekend_text": "KRW 249,000 (standard) — December: Sat KRW 69,000–119,000, Sun KRW 69,000–109,000",
+        "basis": "Per person, 18 holes, non-member. The standard rate is KRW 189,000 on weekdays and KRW 249,000 at weekends; December uses a flexible rate by date and tee time. Wonju and Hoengseong residents get KRW 8,000 off (minimum KRW 105,000).",
+        "bullet": "• December uses a flexible green fee by date and tee time: KRW 49,000–89,000 on weekdays, KRW 69,000–119,000 on Saturdays and KRW 69,000–109,000 on Sundays, including a hamper with snacks and drinks",
+    },
+    "jp": {
+        "weekday_text": "189,000ウォン（正規料金）— 12月は49,000〜89,000ウォン",
+        "weekend_text": "249,000ウォン（正規料金）— 12月は土曜69,000〜119,000ウォン・日曜69,000〜109,000ウォン",
+        "basis": "1人18ホール・ビジター。正規料金は平日189,000ウォン・週末249,000ウォンで、12月は日付・時間帯別の変動グリーンフィーを適用します。原州・横城の住民は8,000ウォン割引（最低105,000ウォン）です。",
+        "bullet": "• 12月は日付・時間帯別の変動グリーンフィーで、平日49,000〜89,000ウォン、土曜69,000〜119,000ウォン、日曜69,000〜109,000ウォンです（ハムパック・菓子・飲み物込み）",
+    },
+}
+
 TEEPICK_REVERT = {
     # course_id: (fee.as_of, market.checked_at, meta.normalized_at)
     "kr-golf-0390": ("2026-12-10", "2026-12-10", "2026-12-10T05:45:00+09:00"),
@@ -196,6 +217,30 @@ def main() -> None:
         c["i18n"]["en"]["fee"]["market"]["note"] = table["en"]
         c["i18n"]["jp"]["fee"]["market"]["note"] = table["jp"]
         changes.append(f"{cid} 관측 최저가 비움 사유 정정")
+
+    # 6) 파크밸리 0438 — 공식 정상가와 12월 탄력 요금 병기
+    c = idx["kr-golf-0438"]
+    f = c["fee"]
+    f["weekday_text"] = PARKVALLEY["ko"]["weekday_text"]
+    f["weekend_text"] = PARKVALLEY["ko"]["weekend_text"]
+    f["basis"] = PARKVALLEY["ko"]["basis"]
+    note = f.get("note") or ""
+    if PARKVALLEY["ko"]["bullet"] not in note:
+        lines = note.split("\n") if note else []
+        lines.insert(0, PARKVALLEY["ko"]["bullet"])
+        f["note"] = "\n".join(lines)
+    f["source_url"] = "https://www.parkvalley.co.kr/Board/View.aspx?cfgid=notice&post=579"
+    for lang in ("en", "jp"):
+        lf = c["i18n"][lang]["fee"]
+        lf["weekday_text"] = PARKVALLEY[lang]["weekday_text"]
+        lf["weekend_text"] = PARKVALLEY[lang]["weekend_text"]
+        lf["basis"] = PARKVALLEY[lang]["basis"]
+        lnote = lf.get("note") or ""
+        if PARKVALLEY[lang]["bullet"] not in lnote:
+            llines = lnote.split("\n") if lnote else []
+            llines.insert(0, PARKVALLEY[lang]["bullet"])
+            lf["note"] = "\n".join(llines)
+    changes.append("0438 파크밸리 정상가와 12월 탄력 그린피 병기")
 
     for line in changes:
         print(" -", line)
