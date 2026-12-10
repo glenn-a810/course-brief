@@ -1,50 +1,35 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# course-brief Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Verified Values Only
+Every value carries its source and confirmation time. Unconfirmed values stay `null` and appear only as 미확인 in admin mode. "No information" is never interpreted as "none"; public screens show only confirmed values.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Shared JSON Data
+The static web (Cloudflare Pages) and the React Native app use the same `data/v29/` JSON: a 540-course lightweight index plus per-course detail files. Types in `shared/types/` are shared by both.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Static Site, Zero Backend
+TypeScript source bundled with esbuild, zero runtime dependencies, served as a static site. There is no backend: error reports open a prefilled GitHub issue page, and the admin password is stored only as a SHA-256 hash.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Freshness (90 Days)
+Fees and notices older than 90 days are flagged `90일+` and "재확인 권장" on cards and detail pages.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Search by Contract
+Browser static search is the default (Korean chosung, partial match, multi-token AND, filters). Elasticsearch (nori) is an optional adapter behind the `SearchAdapter` contract in `shared/types/search.ts`, never a hard dependency.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### VI. Sources Stay in Admin Mode
+Sources, evidence text, coverage, and schema render only in admin mode. Public screens show only the update date (`YYYY.MM.DD`).
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Additional Constraints
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+The data pipeline is Python (`npm run data:build`, `data:check`); the site build is `npm run check` (build + verify). Per-course prerendered pages (`/c/{id}/`) carry og tags, canonical, and JSON-LD (`GolfCourse`), with `sitemap.xml` and `robots.txt`. The PWA caches the app shell and recent course JSON with the build version in the cache name.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+
+Muse/Pickle handle idea, MVP, and handover; on PC, agy develops, Claude verifies, and Codex assists — roles are preferences, not fixed assignments. Sessions start with `git fetch` and `git pull --ff-only` on the default branch; the PC and outside never work on the same branch at once. Commits are Conventional Commits in Korean imperative, with the body explaining why and the footer carrying the spec path. The lightweight track is the default; the full pipeline is for big features only.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other practices in this repository. Amendments require documentation and a `BREAKING CHANGE:` footer in the commit. All PRs and reviews must verify compliance; complexity must be justified. Runtime guidance lives in `CLAUDE.md` and `docs/agents.md`.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-12-10 | **Last Amended**: 2026-12-10
