@@ -1,35 +1,43 @@
-# course-brief Constitution
+# course-brief 헌법
 
-## Core Principles
+## 핵심 원칙
 
-### I. Verified Values Only
-Every value carries its source and confirmation time. Unconfirmed values stay `null` and appear only as 미확인 in admin mode. "No information" is never interpreted as "none"; public screens show only confirmed values.
+### I. 확인된 값만 표시
+모든 값에는 출처와 확인 시점이 붙는다. 미확인 값은 `null`로 남으며 관리자 모드에서만 미확인으로 표시된다. "정보 없음"을 "없음"으로 해석하지 않으며, 공개 화면에는 확인된 값만 표시한다.
 
-### II. Shared JSON Data
-The static web (Cloudflare Pages) and the React Native app use the same `data/v29/` JSON: a 540-course lightweight index plus per-course detail files. Types in `shared/types/` are shared by both.
+### II. 공용 JSON 데이터
+정적 웹(Cloudflare Pages)과 React Native 앱은 같은 `data/v29/` JSON을 쓴다: 540개 코스 경량 색인과 코스별 상세 파일. `shared/types/`의 타입은 양쪽이 공유한다.
 
-### III. Static Site, Zero Backend
-TypeScript source bundled with esbuild, zero runtime dependencies, served as a static site. There is no backend: error reports open a prefilled GitHub issue page, and the admin password is stored only as a SHA-256 hash.
+### III. 정적 사이트, 백엔드 0
+TypeScript 소스를 esbuild로 번들하며 런타임 의존성은 0개이고 정적 사이트로 제공한다. 백엔드가 없다. 오류 제보는 미리 채워진 GitHub 이슈 페이지를 열고, 관리자 비밀번호는 SHA-256 해시로만 저장한다.
 
-### IV. Freshness (90 Days)
-Fees and notices older than 90 days are flagged `90일+` and "재확인 권장" on cards and detail pages.
+### IV. 90일 신선도
+90일이 지난 요금과 공지는 카드와 상세 페이지에 `90일+`와 "재확인 권장"으로 표시한다.
 
-### V. Search by Contract
-Browser static search is the default (Korean chosung, partial match, multi-token AND, filters). Elasticsearch (nori) is an optional adapter behind the `SearchAdapter` contract in `shared/types/search.ts`, never a hard dependency.
+### V. 계약 기반 검색
+브라우저 정적 검색이 기본이다(한국어 초성, 부분 일치, 다중 토큰 AND, 필터). Elasticsearch(nori)는 `shared/types/search.ts`의 `SearchAdapter` 계약 뒤에 있는 선택 어댑터이며, 절대 하드 의존성이 아니다.
 
-### VI. Sources Stay in Admin Mode
-Sources, evidence text, coverage, and schema render only in admin mode. Public screens show only the update date (`YYYY.MM.DD`).
+### VI. 출처는 관리자 모드 전용
+출처, 근거 문구, 커버리지, 스키마는 관리자 모드에서만 렌더링한다. 공개 화면에는 업데이트 날짜(`YYYY.MM.DD`)만 표시한다.
 
-## Additional Constraints
+## 추가 제약
 
-The data pipeline is Python (`npm run data:build`, `data:check`); the site build is `npm run check` (build + verify). Per-course prerendered pages (`/c/{id}/`) carry og tags, canonical, and JSON-LD (`GolfCourse`), with `sitemap.xml` and `robots.txt`. The PWA caches the app shell and recent course JSON with the build version in the cache name.
+데이터 파이프라인은 Python(`npm run data:build`, `data:check`)이며, 사이트 빌드는 `npm run check`(빌드 + 검증)다. 코스별 사전 렌더링 페이지(`/c/{id}/`)에는 og 태그, canonical, JSON-LD(`GolfCourse`)가 있으며 `sitemap.xml`과 `robots.txt`도 있다. PWA는 앱 셸과 최근 코스 JSON을 캐시하며 캐시 이름에 빌드 버전을 넣는다.
 
-## Development Workflow
+## 개발 방식
 
-Muse/Pickle handle idea, MVP, and handover; on PC, agy develops, Claude verifies, and Codex assists — roles are preferences, not fixed assignments. Sessions start with `git fetch` and `git pull --ff-only` on the default branch; the PC and outside never work on the same branch at once. Commits are Conventional Commits in Korean imperative, with the body explaining why and the footer carrying the spec path. The lightweight track is the default; the full pipeline is for big features only.
+뮤즈/피클이 아이디어, MVP, 인수인계를 맡고, PC에서는 agy가 개발하고 Claude가 검증하며 Codex가 보조한다 — 역할은 선호도이며 고정 배정이 아니다. 세션은 기본 브랜치에서 `git fetch`와 `git pull --ff-only`로 시작한다. PC와 외부에서는 같은 브랜치에서 동시에 작업하지 않는다. 경량 트랙이 기본이며, 풀 파이프라인은 큰 기능에만 쓴다.
+
+- 계약을 먼저 정하고 테스트를 먼저 쓴다(MUST).
+- 커밋 메시지는 한국어로 쓴다(MUST). 커밋은 Conventional Commits이며 본문은 왜를 설명하고 푸터에는 spec 경로를 적는다.
+- `main` 브랜치에 직접 작업하지 않고 기능 브랜치와 PR을 통해 머지한다(MUST).
 
 ## Governance
 
-This constitution supersedes all other practices in this repository. Amendments require documentation and a `BREAKING CHANGE:` footer in the commit. All PRs and reviews must verify compliance; complexity must be justified. Runtime guidance lives in `CLAUDE.md` and `docs/agents.md`.
+- 이 헌법은 다른 모든 관행보다 우선한다.
+- 원칙을 어기려면 헌법을 먼저 고친다. 예외를 코드에 몰래 두지 않는다(MUST NOT).
+- 개정할 때는 무엇이 왜 바뀌었는지 명확히 기록한다(MUST). 개정 커밋에는 `BREAKING CHANGE:` 푸터를 넣는다.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-10 | **Last Amended**: 2026-12-10
+모든 PR과 리뷰는 준수 여부를 검증해야 하며, 복잡성은 정당화해야 한다. 실행 시 지침은 `CLAUDE.md`와 `docs/agents.md`에 있다.
+
+**버전**: 1.0.0 | **제정**: 2026-12-10 | **마지막 개정**: 2026-12-10
