@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -27,7 +27,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0012",
@@ -270,9 +271,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0454/",
    "none": false
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-11",
   "source_url": null,
-  "note": null,
+  "note": "2027년 1월 패키지는 1박2일 월~금 155,000원, 금~토 180,000원, 토~일·공휴일 190,000원, 일~월 165,000원이에요. 2박3일은 240,000~285,000원이고 그린피와 2인실 숙박이 포함돼요. 카트비는 4인 기준 70,000원, 기본요금은 18홀 기준 1인 7,000원이고 캐디피는 별도예요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -283,13 +284,13 @@
   "checked_at": "2026-12-09",
   "market": {
    "weekday_min": 40000,
-   "weekend_min": 50000,
+   "weekend_min": 45000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k321?d=2026-12-10",
+   "url": "https://inwon.kr/c/k321?d=2026-12-11",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-10"
+   "checked_at": "2026-12-11"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -617,6 +618,11 @@
    "url": "https://www.happinesscc.com/html/board/waiting_book.asp",
    "items": [
     {
+     "title": "2027년 1월 패키지 요금 안내",
+     "date": "2026-12-10",
+     "url": "https://www.happinesscc.com/html/board/notice_view.asp?b_idx=583&GotoPage="
+    },
+    {
      "title": "12월 패키지 요금 안내",
      "date": "2026-11-06",
      "url": "https://www.happinesscc.com/html/board/notice_view.asp?b_idx=582&GotoPage="
@@ -651,8 +657,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-10T05:20:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-11T05:30:00+09:00",
+  "recent_notice_text": "2027년 1월 패키지 요금을 안내했어요\n• 1박2일은 월~금 155,000원, 금~토 180,000원, 토~일·공휴일 190,000원, 일~월 165,000원이에요\n• 2박3일은 240,000~285,000원이고, 1박2일·2박3일 모두 그린피와 2인실 숙박이 포함돼요\n• 카트비는 4인 기준 70,000원, 기본요금은 18홀 기준 1인 7,000원이고 캐디피는 별도예요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -693,7 +699,7 @@
   "fee": 1.0,
   "ops": 0.5,
   "facility": 0.7,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -751,7 +757,8 @@
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
-    }
+    },
+    "note": "The January 2027 package is 155,000 won Mon–Fri, 180,000 won Fri–Sat, 190,000 won Sat–Sun and holidays and 165,000 won Sun–Mon for one night and two days. Two nights and three days costs 240,000–285,000 won and includes green fees and a two-person room. The cart fee is 70,000 won per four players, the base fee is 7,000 won per person for 18 holes, and caddie fees are separate."
    },
    "cancel": {
     "open_cycle": "• Membership courses: full members 30 days ahead, non-members 25 days ahead\n• Public courses: open 30 days ahead\n• All bookings can be made online only",
@@ -813,6 +820,10 @@
     "notices": {
      "items": [
       {
+       "title": "January 2027 package rates",
+       "date": "2026-12-10"
+      },
+      {
        "title": "December package rate guidance",
        "date": "2026-11-06"
       },
@@ -836,7 +847,8 @@
      "Dress code",
      "Pace of play",
      "Closure days"
-    ]
+    ],
+    "recent_notice_text": "January 2027 package rates are posted\n• A one-night, two-day package is 155,000 won Mon–Fri, 180,000 won Fri–Sat, 190,000 won Sat–Sun and holidays, and 165,000 won Sun–Mon\n• Two nights and three days costs 240,000–285,000 won, and both packages include green fees and a two-person room\n• The cart fee is 70,000 won per four players, the base fee is 7,000 won per person for 18 holes, and caddie fees are separate"
    },
    "rental": {
     "nearby_delivery": {
@@ -923,7 +935,8 @@
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
-    }
+    },
+    "note": "2027年1月のパッケージは1泊2日で月〜金155,000ウォン、金〜土180,000ウォン、土〜日・祝日190,000ウォン、日〜月165,000ウォンです。2泊3日は240,000〜285,000ウォンで、グリーンフィーと2人部屋の宿泊が含まれます。カート代は4人基準70,000ウォン、基本料金は18ホール基準1人7,000ウォンで、キャディフィーは別です。"
    },
    "cancel": {
     "open_cycle": "• 会員制：正会員30日前、非会員25日前\n• 大衆制：30日前からオープン\n• すべての予約はインターネットのみ",
@@ -985,6 +998,10 @@
     "notices": {
      "items": [
       {
+       "title": "2027年1月パッケージ料金案内",
+       "date": "2026-12-10"
+      },
+      {
        "title": "12月パッケージ料金案内",
        "date": "2026-11-06"
       },
@@ -1008,7 +1025,8 @@
      "服装",
      "進行時間",
      "休場日"
-    ]
+    ],
+    "recent_notice_text": "2027年1月のパッケージ料金を案内しました\n• 1泊2日は月〜金155,000ウォン、金〜土180,000ウォン、土〜日・祝日190,000ウォン、日〜月165,000ウォンです\n• 2泊3日は240,000〜285,000ウォンで、どちらもグリーンフィーと2人部屋の宿泊が含まれます\n• カート代は4人基準70,000ウォン、基本料金は18ホール基準1人7,000ウォンで、キャディフィーは別です"
    },
    "rental": {
     "nearby_delivery": {

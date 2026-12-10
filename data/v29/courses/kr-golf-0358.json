@@ -66,7 +66,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -83,7 +83,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0358",
@@ -209,7 +210,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-11",
   "source_url": "https://ananti.kr/ko/namhae/golfclub/information",
   "note": "• 문체부 등록은 9홀이지만 공식 요금표는 18홀 단일 코스 기준 단일가\n• 3인 플레이 시 갤러리 1인 입장 가능(주중 110,000·주말 120,000)",
   "sources": [
@@ -221,14 +222,14 @@
   ],
   "checked_at": "2026-12-04",
   "market": {
-   "weekday_min": 430000,
+   "weekday_min": null,
    "weekend_min": null,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%95%84%EB%82%9C%ED%8B%B0%20%EB%82%A8%ED%95%B4cc",
-   "note": "공개 예약처에 쌓인 최근 실거래를 바탕으로 한 4인 18홀 1인 최저 그린피예요. 실제 예약할 때와 다를 수 있어요.",
-   "checked_at": "2026-12-03"
+   "note": "공개 예약처에 18홀 티타임이 공식 그린피(주중 180,000원)의 두 배가 넘는 값만 올라와 있어 시세에서 뺐어요. 공식 그린피는 1인 18홀 기준 주중 180,000원, 주말·공휴일 240,000원이에요.",
+   "checked_at": "2026-12-11"
   }
  },
  "cancel": {
@@ -546,7 +547,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-08T05:20:00+09:00"
+  "collected_at": "2026-12-11T05:25:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -606,7 +607,7 @@
     "note": "• Registered with the Ministry of Culture, Sports and Tourism as 9 holes, but the official fee table gives a single price for the 18-hole course\n• With three players one gallery may enter (weekday KRW 110,000, weekend KRW 120,000)",
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "The lowest per-person green fee for a 4-player, 18-hole round based on recent deals listed on public booking channels. It may differ when you actually book."
+     "note": "Only 18-hole tee times priced at more than twice the official weekday fee (KRW 180,000) were listed on public booking channels, so they are left out of the market figure. The official green fee is KRW 180,000 per person for 18 holes on weekdays and KRW 240,000 at weekends and on public holidays."
     }
    },
    "cancel": {
@@ -759,7 +760,7 @@
     "note": "• 文化体育観光部への登録は9ホールだが、公式料金表は18ホール単一コースの単一価格\n• 3人プレーの場合ギャラリー1名の入場が可能（平日110,000・週末120,000）",
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公開予約サイトに蓄積された最近の実取引をもとにした4人・18ホールの1人最低グリーンフィーです。実際の予約時とは異なる場合があります。"
+     "note": "公開予約サイトには公式グリーンフィー（平日180,000ウォン）の2倍を超える18ホールのティータイムしか掲載されていなかったため、相場から外しました。公式グリーンフィーは1人18ホール基準で平日180,000ウォン、週末・祝日240,000ウォンです。"
     }
    },
    "cancel": {

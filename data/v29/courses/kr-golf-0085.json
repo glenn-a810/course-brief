@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -65,7 +65,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0085",
@@ -163,10 +164,10 @@
   "length_m": 7095
  },
  "fee": {
-  "weekday": 180000,
-  "weekend": 240000,
-  "weekday_text": "인터넷 회원: 주중(월~목)·금요일 180,000원(12월 1일~10일)",
-  "weekend_text": "인터넷 회원: 토·공휴일 240,000원·일요일 220,000원(12월 1일~10일)",
+  "weekday": 170000,
+  "weekend": 220000,
+  "weekday_text": "인터넷 회원: 주중(월~목)·금요일 170,000원(12월 11일~31일)",
+  "weekend_text": "인터넷 회원: 토·공휴일 220,000원·일요일 200,000원(12월 11일~31일)",
   "basis": "1인·18홀. 대중제 기준요금 199,000원/259,000원이 함께 게시되어 있어 예약 경로(회원가·정상가)에 따라 다름",
   "tax_included": null,
   "cart": {
@@ -178,9 +179,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source_url": "http://www.sjraycastle.com/",
-  "note": "12월 1일~10일은 주중·금요일 180,000원, 토·공휴일 240,000원, 일요일 220,000원이에요. 12월 11일~31일은 주중·금요일 170,000원, 토·공휴일 220,000원, 일요일 200,000원으로 내려가요. 12월 25일은 공휴일 요금이고, 인터넷 회원가입이 꼭 필요하며 미가입 시 정상가(주중 220,000원·주말·공휴일 300,000원)가 적용돼요.",
+  "note": "12월 11일~31일은 주중·금요일 170,000원, 토·공휴일 220,000원, 일요일 200,000원이에요. 12월 1일~10일에는 주중·금요일 180,000원, 토·공휴일 240,000원, 일요일 220,000원이었어요. 12월 25일은 공휴일 요금이고, 인터넷 회원가입이 꼭 필요하며 미가입 시 정상가(주중 220,000원·주말·공휴일 300,000원)가 적용돼요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -201,9 +202,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k398?d=2026-12-10",
+   "url": "https://inwon.kr/c/k398?d=2026-12-11",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-10"
+   "checked_at": "2026-12-11"
   }
  },
  "cancel": {
@@ -535,7 +536,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-10T05:20:00+09:00"
+  "collected_at": "2026-12-11T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -583,8 +584,8 @@
     "membership_type": "Public course"
    },
    "fee": {
-    "weekday_text": "Internet member: Mon–Thu and Friday KRW 180,000 (December 1–10)",
-    "weekend_text": "Internet member: Sat & holidays KRW 240,000 · Sunday KRW 220,000 (December 1–10)",
+    "weekday_text": "Internet member: Mon–Thu and Friday KRW 170,000 (December 11–31)",
+    "weekend_text": "Internet member: Sat & holidays KRW 220,000 · Sunday KRW 200,000 (December 11–31)",
     "basis": "Per player, 18 holes. The public standard rates of KRW 199,000/259,000 are posted alongside, so the price depends on the booking channel (member or standard rate)",
     "cart": {
      "text": "KRW 100,000 per team"
@@ -593,10 +594,10 @@
      "text": "KRW 150,000 per team"
     },
     "market": {
-     "source": "Teepick Golf",
-     "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     },
-    "note": "From December 1 to 10 the rate is KRW 180,000 on weekdays and Fridays, KRW 240,000 on Saturdays and holidays and KRW 220,000 on Sundays. From December 11 to 31 it drops to KRW 170,000 on weekdays and Fridays, KRW 220,000 on Saturdays and holidays and KRW 200,000 on Sundays. December 25 uses the holiday rate. Internet membership is required; without it the standard rate applies (KRW 220,000 on weekdays, KRW 300,000 at weekends and on holidays)."
+    "note": "From December 11 to 31 the rate is KRW 170,000 on weekdays and Friday, KRW 220,000 on Saturdays and holidays and KRW 200,000 on Sundays. From December 1 to 10 it was KRW 180,000, KRW 240,000 and KRW 220,000. December 25 follows holiday rates, and internet membership is required — without it the standard rates (KRW 220,000 weekdays, KRW 300,000 weekends and holidays) apply."
    },
    "cancel": {
     "open_cycle": "Online bookings open a month ahead all at once",
@@ -726,8 +727,8 @@
     "membership_type": "大衆制"
    },
    "fee": {
-    "weekday_text": "インターネット会員：平日（月〜木）・金曜 180,000ウォン（12月1日〜10日）",
-    "weekend_text": "インターネット会員：土曜・祝日 240,000ウォン・日曜 220,000ウォン（12月1日〜10日）",
+    "weekday_text": "インターネット会員：平日（月〜木）・金曜 170,000ウォン（12月11日〜31日）",
+    "weekend_text": "インターネット会員：土曜・祝日 220,000ウォン・日曜 200,000ウォン（12月11日〜31日）",
     "basis": "1名・18ホール。大衆制基準料金199,000/259,000ウォンも併記されているため、予約経路（会員価格・通常価格）により異なります",
     "cart": {
      "text": "100,000ウォン/チーム"
@@ -736,10 +737,10 @@
      "text": "150,000ウォン/チーム"
     },
     "market": {
-     "source": "ティーピックゴルフ",
-     "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     },
-    "note": "12月1日〜10日は平日・金曜180,000ウォン、土曜・祝日240,000ウォン、日曜220,000ウォンです。12月11日〜31日は平日・金曜170,000ウォン、土曜・祝日220,000ウォン、日曜200,000ウォンに下がります。12月25日は祝日料金です。インターネット会員登録が必須で、未登録の場合は通常料金（平日220,000ウォン、週末・祝日300,000ウォン）が適用されます。"
+    "note": "12月11日〜31日は平日・金曜170,000ウォン、土曜・祝日220,000ウォン、日曜200,000ウォンです。12月1日〜10日は平日・金曜180,000ウォン、土曜・祝日240,000ウォン、日曜220,000ウォンでした。12月25日は祝日料金で、インターネット会員登録が必須です。未登録の場合は正規料金（平日220,000ウォン・週末・祝日300,000ウォン）が適用されます。"
    },
    "cancel": {
     "open_cycle": "インターネット予約は1か月前にまとめてオープン",

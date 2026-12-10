@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -29,7 +29,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0183",
@@ -399,9 +400,9 @@
    "url": "https://greenfeeguide.com/course/gc-0025/",
    "note": "야간 그린피 월~목·일 75,000원 · 금·토·공휴일 95,000원 (야간 노캐디) · 야간 라이트 경기, 야간은 노캐디"
   },
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source_url": null,
-  "note": null,
+  "note": "12월 비회원 그린피는 주중 17만~23만 원, 토요일·일요일·공휴일 30만 원이에요.\n• 12월 14일부터는 주중 09:30~11:43 티타임으로 23만 원을 받아요\n• 예약 홈페이지 회원이 아니면 요금에 1만 원이 더 붙어요",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -796,8 +797,19 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.gakorea.com/korea/board/list.asp",
+   "items": [
+    {
+     "title": "AI 전화 응대 제한 안내",
+     "date": "2026-12-10",
+     "url": "https://www.gakorea.com/korea/board/list.asp"
+    },
+    {
+     "title": "코리아CC 12월 비회원 그린피 안내",
+     "date": "2026-12-09",
+     "url": "https://www.gakorea.com/korea/board/list.asp"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -809,8 +821,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-10T05:45:00+09:00",
-  "recent_notice_text": "2인으로 내장하면 라운드할 수 없어요\n• 특가·이벤트 상품은 18홀 라운드를 끝내야 적용돼요\n• 지역주민 할인은 중복되지 않아요",
+  "collected_at": "2026-12-11T05:22:00+09:00",
+  "recent_notice_text": "코리아CC 새 공지를 두 건 올렸어요\n• AI 비서나 자동 통화로는 예약·변경·취소를 할 수 없고, 예약자가 직접 전화해야 해요\n• 12월 비회원 그린피는 주중 17만~23만 원, 토요일·일요일·공휴일 30만 원이에요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [],
@@ -850,7 +862,7 @@
   "fee": 1.0,
   "ops": 0.71,
   "facility": 0.5,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -942,10 +954,21 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "This is not an official price but the lowest recently booked price."
-    }
+    },
+    "note": "December visitor green fees run 170,000–230,000 won on weekdays and 300,000 won on Saturdays, Sundays and holidays.\n• From 14 December weekday play is a single 09:30–11:43 tee time at 230,000 won\n• Non-members of the booking website pay 10,000 won more"
    },
    "briefing": {
-    "recent_notice_text": "Two-player play is not possible\n• Special and event offers apply only after an 18-hole round\n• Local resident discounts cannot be combined"
+    "recent_notice_text": "Two new notices are posted for Korea CC\n• Bookings, changes and cancellations cannot be made through AI assistants or automated calls; the person booking must call directly\n• December visitor green fees are 170,000–230,000 won on weekdays and 300,000 won on Saturdays, Sundays and holidays",
+    "notices": {
+     "items": [
+      {
+       "title": "Notice on limits to AI phone handling"
+      },
+      {
+       "title": "Korea CC December visitor green fee notice"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -1134,10 +1157,21 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
-    }
+    },
+    "note": "12月のビジターグリーンフィーは平日17万〜23万ウォン、土曜・日曜・祝日30万ウォンです。\n• 12月14日からは平日09:30〜11:43のティータイムで23万ウォンをいただきます\n• 予約サイトの会員でない場合は料金に1万ウォンが加算されます"
    },
    "briefing": {
-    "recent_notice_text": "2名で登録するとラウンドできません。\n• 特価・イベント商品は18ホールのラウンドを終えないと適用されません\n• 地域住民割引は併用できません"
+    "recent_notice_text": "コリアCCの新しいお知らせを2件掲載しました\n• AIアシスタントや自動通話では予約・変更・キャンセルができず、予約者ご本人が直接電話する必要があります\n• 12月のビジターグリーンフィーは平日17万〜23万ウォン、土曜・日曜・祝日30万ウォンです",
+    "notices": {
+     "items": [
+      {
+       "title": "AI電話対応の制限に関するお知らせ"
+      },
+      {
+       "title": "コリアCC 12月ビジターグリーンフィー案内"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

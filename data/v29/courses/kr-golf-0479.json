@@ -48,7 +48,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-09T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -66,7 +66,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신"
+  "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0479",
@@ -392,10 +393,16 @@
  "briefing": {
   "notices": {
    "url": "https://www.wellihillipark.com/home/customer/notice",
-   "items": [],
+   "items": [
+    {
+     "title": "웰리힐리CC 동계 휴장 안내",
+     "date": "2026-11-20",
+     "url": "https://www.wellihillipark.com/home/customer/notice"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": "리조트 공통 공지로 동계 휴장 안내가 올라와 있어요.\n• 웰리힐리CC 동계 휴장 안내\n• 퍼블릭 코스의 휴장 일정은 공지 본문에서 확인하지 못했어요",
+  "recent_notice_text": "웰리힐리CC가 2026년 11월 30일부터 동계휴장에 들어갔어요\n• 퍼블릭 코스만의 휴장 일정은 따로 공지되지 않았어요\n• 방문 전에 운영 여부를 확인해 주세요",
   "course_notes": "웰리힐리CC 회원제 옆의 10홀 퍼블릭(9홀+서비스 1홀). 초보·연습 라운드 용도",
   "review": {
    "score_5": 4.1,
@@ -406,7 +413,21 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_unverified",
+   "level": "caution",
+   "summary": "웰리힐리CC는 11월 30일부터 동계휴장이에요",
+   "detail": "웰리힐리CC가 2026년 11월 30일부터 동계휴장에 들어갔어요. 퍼블릭 코스만의 휴장 일정은 따로 공지되지 않아서 방문 전에 운영 여부를 확인해 주세요.",
+   "period": {
+    "from": "2026-11-30",
+    "to": null,
+    "reopen": null
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-11",
+   "source_url": "https://www.wellihillipark.com/home/customer/notice",
+   "raw": "공지 '웰리힐리CC 동계 휴장 안내'(2026-11-20) — CC 기준, 퍼블릭 별도 공지 없음"
+  },
   "unconfirmed": [
    "야간 라이트",
    "잔디(티)",
@@ -449,7 +470,7 @@
    "https://wapi.wellihillipark.com/sub3/eng/guide/guide_01_new.asp?idx=312",
    "https://greenfeeguide.co.kr/course/gc-0234/"
   ],
-  "collected_at": "2026-12-09T05:45:00+09:00"
+  "collected_at": "2026-12-11T05:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -468,7 +489,7 @@
   "fee": 0.0,
   "ops": 0.0,
   "facility": 0.3,
-  "briefing": 0.75,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -548,7 +569,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Notice of winter closure is posted in the resort's common notice.\n• Welli Hilli CC winter closure notice\n• The closure schedule for the public course could not be confirmed in the text of the notice.",
+    "recent_notice_text": "Welli Hilli CC closed for the winter from November 30, 2026\n• No separate closing schedule has been posted for the public course\n• Please check that it is open before visiting",
     "course_notes": "10 holes public (9 holes + 1 service hole) next to Welli Hilli CC membership system. For beginners and practice rounds",
     "unconfirmed": [
      "Night lighting",
@@ -582,7 +603,19 @@
      "Golf shoe rental",
      "Taxes",
      "Booking notes"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "Welli Hilli CC winter closure notice",
+       "date": "2026-11-20"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "Welli Hilli CC is closed for the winter from November 30",
+     "detail": "Welli Hilli CC closed for the winter from November 30, 2026. No separate closing schedule has been posted for the public course, so please check that it is open before visiting."
+    }
    }
   },
   "jp": {
@@ -661,7 +694,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "リゾート共通のお知らせで冬季休場案内が上がっています。\n•ウェリーヒリーCC冬季休暇案内\n•パブリックコースの休日スケジュールはお知らせ本文で確認できませんでした。",
+    "recent_notice_text": "ウェリヒルCCが2026年11月30日から冬季休場に入りました\n• パブリックコース単独の休場日程は別途案内されていません\n• 訪問前に営業状況をご確認ください",
     "course_notes": "ウェリーヒリーCC会員制横の10ホールパブリック（9ホール+サービス1ホール）。初心者・練習ラウンド用途",
     "unconfirmed": [
      "ナイトライト",
@@ -695,7 +728,19 @@
      "ゴルフシューズレンタル",
      "税・公課",
      "予約備考"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "ウェリヒルCC冬季休場のお知らせ",
+       "date": "2026-11-20"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "ウェリヒルCCは11月30日から冬季休場です",
+     "detail": "ウェリヒルCCが2026年11月30日から冬季休場に入りました。パブリックコース単独の休場日程は別途案内されていないため、訪問前に営業状況をご確認ください。"
+    }
    }
   }
  }

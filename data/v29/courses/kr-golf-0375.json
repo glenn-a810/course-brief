@@ -37,7 +37,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -56,7 +56,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0375",
@@ -171,7 +172,7 @@
    "none": true,
    "text": "없음(노캐디, 수동카트 직접 운반)"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-11",
   "source_url": "https://xn--289a6cv80bnhpdlav75a4vlwrc.kr/",
   "note": null,
   "sources": [
@@ -189,8 +190,8 @@
    "part2": null,
    "source": "공개 예약처 없음",
    "url": "https://inwon.kr/c/k587",
-   "note": "온라인 예약처에 빈자리를 올리지 않아 공개된 티타임 시세가 없어요. 공식 홈페이지나 전화로 예약해 주세요.",
-   "checked_at": "2026-12-08"
+   "note": "홈페이지 예약 달력에 빈자리가 보이지만 가격은 공개하지 않아요. 공개된 티타임 가격이 없어 시세를 비워 두었어요.",
+   "checked_at": "2026-12-11"
   }
  },
  "cancel": {
@@ -432,6 +433,11 @@
    "url": "https://xn--289a6cv80bnhpdlav75a4vlwrc.kr/Board/List?cfgid=notice",
    "items": [
     {
+     "title": "12월 할인 이용요금 이벤트 안내",
+     "date": "2026-12-10",
+     "url": "https://xn--289a6cv80bnhpdlav75a4vlwrc.kr/Board/View?cfgid=notice&page=1&post=35119"
+    },
+    {
      "title": "12월 예약타임지 안내",
      "date": "2026-11-23",
      "url": "https://xn--289a6cv80bnhpdlav75a4vlwrc.kr/Board/View?cfgid=notice&page=1&post=35059"
@@ -444,7 +450,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 예약타임지를 올렸어요\n• 12월 21일은 셋째 월요일로 휴장해요",
+  "recent_notice_text": "12월 할인 이용요금 이벤트를 알렸어요\n• 1월·2월·3월 할인 이벤트는 따로 공지할 예정이에요",
   "course_notes": "남강변 평지에 조성한 워킹 코스라 경사가 크지 않아요. 9홀치고 코스가 긴 편이에요. 화학농약·화학비료 없이 관리하는 친환경 골프장이에요",
   "review": {
    "score_5": 4.1,
@@ -482,7 +488,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-08T05:20:00+09:00"
+  "collected_at": "2026-12-11T05:25:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -544,7 +550,7 @@
     },
     "market": {
      "source": "No public booking channel",
-     "note": "This course does not list open tee times on online booking channels, so there is no public market price."
+     "note": "The website booking calendar shows open tee times, but prices are not published. With no public tee-time price, the market figure is left empty."
     }
    },
    "cancel": {
@@ -641,14 +647,17 @@
     "notices": {
      "items": [
       {
-       "title": "December booking timetable"
+       "title": "December discount rate event"
+      },
+      {
+       "title": "December booking tee-time chart"
       },
       {
        "title": "2027 annual group team selection"
       }
      ]
     },
-    "recent_notice_text": "The December booking timetable is posted\n• Closed on Monday 21 December as the third Monday",
+    "recent_notice_text": "A December discount rate event was posted\n• January, February and March discount events will be announced separately",
     "course_notes": "A walking course laid out on flat land along the Namgang river, so gradients are gentle. It is long for nine holes. An eco-friendly course managed without chemical pesticides or fertiliser"
    }
   },
@@ -690,7 +699,7 @@
     },
     "market": {
      "source": "公開予約チャネルなし",
-     "note": "オンライン予約サイトに空きティータイムを掲載していないため、公開されている市場価格はありません。"
+     "note": "ホームページの予約カレンダーに空きは表示されますが、価格は公開していません。公開されたティータイム価格がないため、相場は空欄にしています。"
     }
    },
    "cancel": {
@@ -787,14 +796,17 @@
     "notices": {
      "items": [
       {
-       "title": "12月予約タイム表のご案内"
+       "title": "12月割引利用料金イベント案内"
       },
       {
-       "title": "2027年度 年間団体チーム選定のご案内"
+       "title": "12月予約タイム表案内"
+      },
+      {
+       "title": "2027年度 年団体チーム選定案内"
       }
      ]
     },
-    "recent_notice_text": "12月の予約タイム表を掲載しました\n• 12月21日は第3月曜日のため休場です",
+    "recent_notice_text": "12月の割引利用料金イベントを掲載しました\n• 1月・2月・3月の割引イベントは別途告知する予定です",
     "course_notes": "南江沿いの平地に造成したウォーキングコースで、傾斜が大きくありません。9ホールにしてはコースが長めです。化学農薬・化学肥料を使わずに管理する環境にやさしいゴルフ場です"
    }
   }

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -27,7 +27,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0044",
@@ -251,7 +252,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0466/",
    "none": false
   },
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-11",
   "source_url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=188&GotoPage=1&strSearchWord=&strSearchString=",
   "note": "정상 그린피는 주중 155,000원, 주말·공휴일 175,000원이에요. 12월 1일~31일에는 18홀 1인 기준 1부 75,000원부터, 2부 85,000원부터 시작하고 시간대와 팀 수(1~2팀·3~5팀)에 따라 달라져요. 토요일은 105,000원부터, 일요일은 110,000원부터이고, 카트비는 팀당 100,000원을 따로 받아요.",
   "sources": [
@@ -268,14 +269,14 @@
   ],
   "checked_at": "2026-12-09",
   "market": {
-   "weekday_min": 106000,
-   "weekend_min": 131000,
+   "weekday_min": 68000,
+   "weekend_min": 88000,
    "part1": null,
    "part2": null,
-   "source": "티픽 예약·티픽골프장",
-   "url": "https://teepickgolf.com/course/%ED%99%94%EC%88%9C%EC%97%98%EB%A6%AC%EC%B2%B4%28%EA%B5%AC.%EB%82%A8%EA%B4%91%EC%A3%BC%29",
-   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-06"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k347?d=2026-12-11",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-11"
   },
   "official_green": {
    "value": 50000,
@@ -611,7 +612,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-10T05:20:00+09:00",
+  "collected_at": "2026-12-11T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요\n• 2027년 연단체 신규 모집 소식이 있어요",
   "course_notes": null,
   "alert": null,
@@ -692,8 +693,8 @@
      ]
     },
     "market": {
-     "source": "Teepick booking · Teepick Golf",
-     "note": "This is the latest observed low price compiled across public booking channels."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     },
     "weekday_text": "From KRW 75,000 (varies by time and team size)",
     "weekend_text": "From KRW 105,000 (varies by day)",
@@ -823,8 +824,8 @@
      ]
     },
     "market": {
-     "source": "ティーピック予約・ティーピックゴルフ",
-     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     },
     "weekday_text": "75,000ウォンから（時間帯・組数別）",
     "weekend_text": "105,000ウォンから（曜日別）",

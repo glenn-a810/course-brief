@@ -59,7 +59,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -81,7 +81,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0438",
@@ -190,9 +191,9 @@
    "text": "160,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0214/",
-  "note": null,
+  "note": "• 2027년 1월 4일부터 22일까지 클럽하우스 바닥재 교체공사로 휴장해요\n• 1월 그린피는 09:30~10:00에 주중 49,000원·토요일 69,000원·일요일 59,000원, 10:00~12:00에 주중 59,000원·토요일 79,000원·일요일 69,000원이에요\n• 햄팩과 과자·음료가 포함되고, 캐디피 160,000원과 카트비 100,000원은 팀당 따로예요\n• 3인 팀은 추가요금을 받지 않아요\n• 1월 1일은 휴장해요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -215,7 +216,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k150",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-10"
+   "checked_at": "2026-12-11"
   }
  },
  "cancel": {
@@ -422,6 +423,16 @@
    "url": "https://www.parkvalley.co.kr/Board/List.aspx?cfgid=notice",
    "items": [
     {
+     "title": "파크밸리 휴장 안내",
+     "date": "2026-12-10",
+     "url": "https://www.parkvalley.co.kr/Board/View.aspx?cfgid=notice&post=582"
+    },
+    {
+     "title": "1월 그린피 안내",
+     "date": "2026-12-10",
+     "url": "https://www.parkvalley.co.kr/Board/View.aspx?cfgid=notice&post=581"
+    },
+    {
      "title": "12월 그린피 안내",
      "date": "2026-11-10",
      "url": "https://www.parkvalley.co.kr/Board/View.aspx?cfgid=notice&post=579"
@@ -439,7 +450,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피와 2027년 연단체 추가모집 공지가 올라와 있어요\n• 3인 내장 추가요금은 3~11월 인당 2만 원, 12~2월 인당 1만 원이에요",
+  "recent_notice_text": "2027년 1월 그린피와 휴장 일정을 올렸어요\n• 1월 4일~22일은 클럽하우스 바닥재 교체공사로 휴장해요\n• 1월 그린피는 시간대별로 주중 49,000~59,000원, 토요일 69,000~79,000원, 일요일 59,000~69,000원이에요",
   "course_notes": "원그린·벤트그라스 그린.",
   "review": {
    "score_5": 4.2,
@@ -453,17 +464,17 @@
   "alert": {
    "type": "winter_closure",
    "level": "closure",
-   "summary": "2027년 1월 4일부터 14일까지 휴장이에요",
-   "detail": "예약 캘린더에 2027년 1월 4일부터 14일까지 휴장으로 표시돼 있어요. 1월 1일부터 3일까지도 예약이 열려 있지 않고, 1월 15일 이후 날짜도 아직 열리지 않았어요.",
+   "summary": "2027년 1월 4일부터 22일까지 휴장이에요",
+   "detail": "클럽하우스 바닥재를 교체하는 공사 때문에 2027년 1월 4일(월)부터 1월 22일(금)까지 휴장해요. 공사가 끝나면 정상 운영해요.",
    "period": {
     "from": "2027-01-04",
-    "to": "2027-01-14",
+    "to": "2027-01-22",
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-10",
-   "source_url": "https://www.parkvalley.co.kr/",
-   "raw": "예약 캘린더 2027.01.04~01.14 휴장 표시",
+   "checked_at": "2026-12-11",
+   "source_url": "https://www.parkvalley.co.kr/Board/View.aspx?cfgid=notice&post=582",
+   "raw": "휴장일시 1월 4일(월) ~ 1월 22일(금) — 클럽하우스 바닥재 교체공사",
    "currently_closed": false
   },
   "unconfirmed": [
@@ -506,7 +517,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-10T05:30:00+09:00"
+  "collected_at": "2026-12-11T05:35:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -572,7 +583,8 @@
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
-    }
+    },
+    "note": "The course is closed from January 4 to January 22, 2027 while the clubhouse floor is replaced. January green fees are KRW 49,000 on weekdays, 69,000 on Saturdays and 59,000 on Sundays for 09:30–10:00, and KRW 59,000 on weekdays, 79,000 on Saturdays and 69,000 on Sundays for 10:00–12:00. A hamper with snacks and drinks is included, and the caddie fee of 160,000 and cart fee of 100,000 are charged per team. Three-player teams pay no extra. The course is closed on January 1."
    },
    "cancel": {
     "cancel_policy": "I was unable to confirm the general cancellation deadline.\n• In case of rainy weather, if you cancel based on the forecast alone, a penalty will be applied, and cancellation will be on-site in principle (cancellation will be notified without a cancellation fee if precipitation is forecast to continue over 4mm)",
@@ -620,7 +632,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December green fees and the 2027 annual group booking notice are posted\n• The extra charge for three players is 20,000 won per person from March to November and 10,000 won from December to February",
+    "recent_notice_text": "January green fees and the closure schedule are posted\n• The course is closed January 4–22 for clubhouse flooring work\n• January green fees run KRW 49,000–59,000 on weekdays, 69,000–79,000 on Saturdays and 59,000–69,000 on Sundays",
     "course_notes": "One green, bentgrass green.",
     "unconfirmed": [
      "Night lighting",
@@ -647,21 +659,29 @@
      "Taxes"
     ],
     "alert": {
-     "summary": "Closed from January 4 to January 14, 2027",
-     "detail": "The booking calendar marks January 4 to 14, 2027 as closed. January 1 to 3 are not open for booking either, and dates after January 15 are not open yet."
+     "summary": "Closed January 4–22, 2027",
+     "detail": "The course is closed from January 4 (Mon) to January 22 (Fri), 2027 for clubhouse flooring work, and runs normally after that."
     },
     "notices": {
      "items": [
       {
-       "title": "December green fee notice",
+       "title": "Park Valley closure notice",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "January green fees",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "December green fees",
        "date": "2026-11-10"
       },
       {
-       "title": "2027 annual group bookings: additional recruitment",
+       "title": "2027 annual group recruitment (additional)",
        "date": "2026-11-02"
       },
       {
-       "title": "November green fee notice",
+       "title": "November green fees",
        "date": "2026-10-12"
       }
      ]
@@ -710,7 +730,8 @@
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
-    }
+    },
+    "note": "2027年1月4日から22日までクラブハウスの床材交換工事のため休場します。1月のグリーンフィーは09:30~10:00が平日49,000ウォン・土曜69,000ウォン・日曜59,000ウォン、10:00~12:00が平日59,000ウォン・土曜79,000ウォン・日曜69,000ウォンです。ハムパックと菓子・飲み物が付き、キャディフィー160,000ウォンとカートフィー100,000ウォンはチームごとに別途です。3人チームは追加料金がありません。1月1日は休場します。"
    },
    "cancel": {
     "cancel_policy": "一般キャンセル期限を確認できませんでした\n•雨天時の予報だけで任意キャンセルするとペナルティ適用、現場のキャンセルが原則",
@@ -758,7 +779,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィーと2027年 年間団体 追加募集のお知らせを掲載しました\n• 3人での入場は1人あたり3〜11月2万ウォン、12〜2月1万ウォンの追加料金がかかります",
+    "recent_notice_text": "2027年1月のグリーンフィーと休場日程を掲載しました\n• 1月4日~22日はクラブハウスの床材交換工事のため休場します\n• 1月のグリーンフィーは平日49,000~59,000ウォン、土曜69,000~79,000ウォン、日曜59,000~69,000ウォンです",
     "course_notes": "ワングリーン・ベントグラスグリーン",
     "unconfirmed": [
      "ナイトライト",
@@ -785,21 +806,29 @@
      "税・公課"
     ],
     "alert": {
-     "summary": "2027年1月4日から14日まで休業です",
-     "detail": "予約カレンダーに2027年1月4日から14日まで休業と表示されています。1月1日から3日も予約できず、1月15日以降もまだ予約できません。"
+     "summary": "2027年1月4日から22日まで休場",
+     "detail": "クラブハウスの床材交換工事のため2027年1月4日（月）から1月22日（金）まで休場し、以降は通常営業します。"
     },
     "notices": {
      "items": [
       {
-       "title": "12月グリーンフィーのご案内",
+       "title": "パークバレー休場案内",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "1月グリーンフィー案内",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "12月グリーンフィー案内",
        "date": "2026-11-10"
       },
       {
-       "title": "2027年 年間団体 追加募集のご案内",
+       "title": "2027年年度団体追加募集案内",
        "date": "2026-11-02"
       },
       {
-       "title": "11月グリーンフィーのご案内",
+       "title": "11月グリーンフィー案内",
        "date": "2026-10-12"
       }
      ]

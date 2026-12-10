@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-11T05:48:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -29,7 +29,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
  },
  "master": {
   "course_id": "kr-golf-0154",
@@ -455,7 +456,7 @@
    "url": "https://www.onetheclub.com/reservation/golf",
    "none": false
   },
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source_url": null,
   "note": null,
   "sources": [],
@@ -703,9 +704,15 @@
    "value_from": "capital_supplement(official_site)"
   },
   "closed_days": {
-   "evidence": [],
+   "evidence": [
+    "2027년 동계휴장 및 새해 운영 안내 — 신라CC 정상 영업 / 27년 1월 1일 전 업장 정상 영업(듄스 제외)"
+   ],
    "third_party": null,
-   "value": null
+   "value": "동계 휴장 없이 정상 영업해요. 2027년 1월 1일도 정상 영업해요.",
+   "source_url": "https://www.onetheclub.com/board/boardDetail?boardCode=NOTICE&boardPostSeq=6262",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-12-11"
   },
   "shuttle": {
    "evidence": [
@@ -817,7 +824,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-10T05:45:00+09:00",
+  "collected_at": "2026-12-11T05:22:00+09:00",
   "recent_notice_text": "2027년 동계휴장과 새해 운영 안내를 올렸어요\n• 신라CC는 휴장 없이 정상 운영해요",
   "course_notes": null,
   "alert": null,
@@ -857,7 +864,7 @@
   "course": 0.6,
   "fee": 0.5,
   "ops": 0.5,
-  "facility": 0.3,
+  "facility": 0.4,
   "briefing": 0.75,
   "rental": 0.25
  },
@@ -1028,6 +1035,9 @@
     },
     "night": {
      "value": "Night rounds are offered."
+    },
+    "closed_days": {
+     "value": "It stays open through the winter with no seasonal closure, including 1 January 2027."
     }
    },
    "briefing": {
@@ -1210,6 +1220,9 @@
     },
     "night": {
      "value": "ナイターラウンドを運営しています。"
+    },
+    "closed_days": {
+     "value": "冬季休場はなく通常営業です。2027年1月1日も通常営業します。"
     }
    },
    "briefing": {
