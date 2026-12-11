@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -28,7 +28,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0103",
@@ -264,14 +265,14 @@
   ],
   "checked_at": "2026-12-09",
   "market": {
-   "weekday_min": 200000,
-   "weekend_min": 280000,
+   "weekday_min": 150000,
+   "weekend_min": 200000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EA%B3%A4%EC%A7%80%EC%95%94",
-   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-06"
+   "note": "공개 채널에 올라온 최근 실거래 가운데 가장 싼 1인 그린피예요. 2026.12.14부터 동계휴장이라 그 전에 잡힌 값이에요.",
+   "checked_at": "2026-12-12"
   },
   "official_green_evidence": [],
   "official_rental": {
@@ -1042,7 +1043,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-10T05:20:00+09:00",
+  "collected_at": "2026-12-12T05:55:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 26년 11월 곤지암 신규 BI 상품 출시와 '26년 하반기 에어레이션 안내가 있어요",
   "course_notes": null,
   "alert": {
@@ -1272,7 +1273,7 @@
     },
     "market": {
      "source": "Teepick Golf",
-     "note": "This is the latest observed low price compiled across public booking channels."
+     "note": "The lowest per-person green fee among recent deals on public channels. The course closes for winter from 2026.12.14, so the figure is from before the closure."
     }
    },
    "cancel": {
@@ -1590,7 +1591,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ",
-     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+     "note": "公開チャネルに出た最近の実取引のうち最も安い1人グリーンフィーです。2026.12.14から冬季休場のため、それ以前の取引の値です。"
     }
    },
    "cancel": {

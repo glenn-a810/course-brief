@@ -71,7 +71,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-10T05:45:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -90,7 +90,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신"
+  "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0390",
@@ -222,7 +223,7 @@
    "text": "150,000원(4인) / 210,000원(5인, 캐디 2명)",
    "none": false
   },
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-12",
   "source_url": "https://volcanocc.co.kr",
   "note": "• 2026-03 공식 요금표 기준 비도민 정상가예요\n• 공식 이용요금 페이지에는 10·11월 도민 요금(주중 100,000·주말 120,000)만 게시돼 있고, 비도민은 예약실 전화예약으로 안내해요\n• 현재 비도민 그린피는 유선으로 확인해 주세요",
   "sources": [
@@ -242,10 +243,10 @@
    "weekend_min": 135000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EB%B3%BC%EC%B9%B4%EB%85%B8",
-   "note": "공개 예약처에 쌓인 최근 실거래를 바탕으로 한 4인 18홀 1인 최저 그린피예요. 실제 예약할 때와 다를 수 있어요.",
-   "checked_at": "2026-12-10"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k380",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-12"
   },
   "checked_at": "2026-11-30"
  },
@@ -574,7 +575,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-11T05:25:00+09:00"
+  "collected_at": "2026-12-12T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -650,7 +651,7 @@
     "note": "• Regular non-resident rates per the official fee table of March 2026\n• The official fee page lists only resident rates for October and November (weekdays KRW 100,000, weekends KRW 120,000); non-residents are guided by phone booking with the reservations office\n• Please confirm current non-resident green fees by phone",
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "The lowest per-person green fee for a 4-player, 18-hole round based on recent deals listed on public booking channels. It may differ when you actually book."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "cancel": {
@@ -827,7 +828,7 @@
     "note": "• 2026年3月の公式料金表基準の非道民正規料金\n• 公式利用料金ページには10・11月の道民料金（平日100,000・週末120,000）のみ掲載され、非道民は予約室への電話予約で案内\n• 現在の非道民グリーンフィーは電話でご確認ください",
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公開予約サイトに蓄積された最近の実取引をもとにした4人・18ホールの1人最低グリーンフィーです。実際の予約時とは異なる場合があります。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "cancel": {

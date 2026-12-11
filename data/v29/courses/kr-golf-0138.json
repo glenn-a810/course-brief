@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -28,7 +28,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0138",
@@ -424,7 +425,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0077/",
    "none": false
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "source_url": null,
   "note": null,
   "sources": [
@@ -443,7 +444,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k51",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-11"
+   "checked_at": "2026-12-12"
   },
   "official_green": {
    "value": 920000,
@@ -699,9 +700,15 @@
    "value": null
   },
   "closed_days": {
-   "evidence": [],
+   "evidence": [
+    "동절기 휴장 안내 — 기간: 2026년 12월 28일(월) ~ 2027년 2월 10일(수) (폭설 등 기상상황에 따라 당겨질 수 있음)"
+   ],
    "third_party": null,
-   "value": null
+   "value": "동절기 휴장으로 2026.12.28~2027.02.10 쉬어요. 폭설 같은 기상 상황에 따라 휴장 기간이 당겨질 수 있어요.",
+   "source_url": "https://lakewood.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=228",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-12-12"
   },
   "shuttle": {
    "evidence": [],
@@ -815,14 +822,14 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-11T05:22:00+09:00",
+  "collected_at": "2026-12-12T05:24:00+09:00",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
    "level": "closure",
    "confirmed": true,
    "summary": "동절기 휴장이에요 (2026.12.28~2027.02.10)",
-   "detail": "폭설 같은 기상 상황에 따라 휴장 기간이 길어질 수 있어요.\n• 휴장 기간에도 예약실은 오전 9시~오후 5시에 운영해요(주말·공휴일 제외)\n• 2027년 2월 11일부터 다시 운영해요",
+   "detail": "폭설 같은 기상 상황에 따라 휴장 기간이 당겨질 수 있어요.\n• 휴장 기간에도 예약실은 오전 9시~오후 5시에 운영해요(주말·공휴일 제외)\n• 2027년 2월 11일부터 다시 운영해요",
    "period": {
     "from": "2026-12-28",
     "to": "2027-02-10",
@@ -850,7 +857,8 @@
     "url": "https://www.kakao.golf/golf/51",
     "checked_at": "2026-11-27"
    }
-  ]
+  ],
+  "recent_notice_text": "동절기 휴장 안내를 게시했어요\n• 2026.12.28~2027.02.10 쉬어요\n• 폭설 같은 기상 상황에 따라 휴장 기간이 당겨질 수 있어요"
  },
  "collection": {
   "official_site": "ok",
@@ -869,8 +877,8 @@
   "course": 0.8,
   "fee": 1.0,
   "ops": 0.21,
-  "facility": 0.4,
-  "briefing": 0.5,
+  "facility": 0.5,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -981,8 +989,9 @@
     },
     "alert": {
      "summary": "Winter closure from 28 Dec 2026 to 10 Feb 2027",
-     "detail": "Heavy snow or other weather can extend the closure.\n• The reservation desk runs 9:00-17:00 during the closure (closed at weekends and holidays)\n• The course reopens on 11 February 2027"
-    }
+     "detail": "Heavy snow or other weather can bring the closure forward.\n• The reservation desk runs 9:00-17:00 during the closure (closed at weekends and holidays)\n• The course reopens on 11 February 2027"
+    },
+    "recent_notice_text": "A winter closure notice is posted\n• The course is closed from 2026.12.28 to 2027.02.10 and reopens on 2027.02.11\n• Heavy snow or other weather can bring the closure forward"
    },
    "rental": {
     "fee_text": "50,000 won for 18 holes",
@@ -1057,6 +1066,9 @@
     },
     "indoor_range": {
      "value": "There is an indoor screen-golf practice room."
+    },
+    "closed_days": {
+     "value": "It closes for the winter from 2026.12.28 to 2027.02.10. Heavy snow or other weather can bring the closure forward."
     }
    }
   },
@@ -1167,8 +1179,9 @@
     },
     "alert": {
      "summary": "冬季休場です（2026.12.28〜2027.02.10）",
-     "detail": "大雪などの気象状況により休場期間が延びる場合があります。\n• 休場期間中も予約室は9:00〜17:00で運営します（週末・祝日を除く）\n• 2027年2月11日から再開します"
-    }
+     "detail": "大雪などの気象状況により休場期間が前倒しになる場合があります。\n• 休場期間中も予約室は9:00〜17:00で運営します（週末・祝日を除く）\n• 2027年2月11日から再開します"
+    },
+    "recent_notice_text": "冬季休場の案内を掲載しました\n• 2026.12.28〜2027.02.10は休業し、2027.02.11から営業します\n• 大雪などの気象状況により休場期間が前倒しになることがあります"
    },
    "rental": {
     "fee_text": "18ホール基準で50,000ウォン",
@@ -1243,6 +1256,9 @@
     },
     "indoor_range": {
      "value": "室内スクリーンゴルフ練習場を運営しています。"
+    },
+    "closed_days": {
+     "value": "冬季休場で2026.12.28〜2027.02.10は休業します。大雪などの気象状況により休場期間が前倒しになることがあります。"
     }
    }
   }

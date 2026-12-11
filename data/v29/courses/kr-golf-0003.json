@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -29,7 +29,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0003",
@@ -482,9 +483,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k348?d=2026-12-11",
+   "url": "https://inwon.kr/c/k348?d=2026-12-12",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-11"
+   "checked_at": "2026-12-12"
   },
   "official_green_evidence": [
    "주중/주말 7일전 취소 예약 관리 규정의 공지 위반내용 처리기간 인터넷 취소 가능기간 주중 주말 동일 적용 노쇼 당일취소 비회원 정상그린피 50% (4인) 위약금 납부전까지 정지 1일전 (팀당) 주중 10만 , 주말 20만 위약금 납부전까지 정지 2일전 3주 예약정지 3일전 2주 예약정지 4~6일전 1주 예약정지 나."
@@ -654,8 +655,14 @@
    "checked_at": "2026-11-29"
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "3인 플레이가 가능해요",
+   "evidence": [
+    "공개 예약처 골프장 특징: 3인 플레이 가능"
+   ],
+   "source_url": "https://inwon.kr/c/k348",
+   "source_type": "public_booking",
+   "confidence": "medium",
+   "checked_at": "2026-12-12"
   },
   "five_player": {
    "value": "가능(카트비 1인 25,000원 추가, 캐디피 5인 210,000원)",
@@ -934,7 +941,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-11T05:30:00+09:00",
+  "collected_at": "2026-12-12T05:55:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -964,7 +971,7 @@
   "basic": 0.89,
   "course": 0.6,
   "fee": 1.0,
-  "ops": 0.36,
+  "ops": 0.43,
   "facility": 0.5,
   "briefing": 0.5,
   "rental": 1.0
@@ -1056,6 +1063,9 @@
     },
     "sauna": {
      "value": "Available — men's and women's sauna"
+    },
+    "three_player": {
+     "value": "Three-player rounds are available"
     }
    },
    "facilities": {
@@ -1236,6 +1246,9 @@
     },
     "sauna": {
      "value": "運営 · 男性サウナ・女性サウナ"
+    },
+    "three_player": {
+     "value": "3名プレーが可能です"
     }
    },
    "facilities": {

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -29,7 +29,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0144",
@@ -126,7 +127,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "source_url": "https://www.yeojoocc.co.kr/swp/charge",
   "note": "비회원 18홀 요금이고 입장료와 세금이 모두 포함된 금액이에요. 카트 120,000원, 캐디피 150,000원은 따로예요.",
   "sources": [
@@ -138,14 +139,14 @@
   ],
   "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 90000,
-   "weekend_min": 90000,
+   "weekday_min": 70000,
+   "weekend_min": 98000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/YJC%EA%B3%A8%ED%94%84%ED%81%B4%EB%9F%BD(%EA%B5%AC%20%EC%97%AC%EC%A3%BCCC)",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-05"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요.",
+   "checked_at": "2026-12-12"
   },
   "official_green_evidence": [
    "이용요금: 비회원 그린피 18홀 주중 210,000·주말 270,000(세금 포함 합계)"
@@ -333,9 +334,15 @@
    "value": null
   },
   "closed_days": {
-   "evidence": [],
+   "evidence": [
+    "2026년 동절기 휴장 안내 — 휴장기간: 2026년 12월 07일(월) ~ 2027년 02월 28일(일), 예약실 운영: 2027년 02월 01일부터 평일 10시~16시(주말·공휴일 휴무)"
+   ],
    "third_party": null,
-   "value": null
+   "value": "동절기 휴장으로 2026.12.07~2027.02.28 쉬어요. 예약실은 2027.02.01부터 평일 10시~16시에 운영해요.",
+   "source_url": "https://www.yeojoocc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=1031",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-12-12"
   },
   "shuttle": {
    "evidence": [],
@@ -463,8 +470,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-11T05:22:00+09:00",
-  "recent_notice_text": "12월 그린피와 2027년 연단체 운영 안내를 게시했어요",
+  "collected_at": "2026-12-12T05:24:00+09:00",
+  "recent_notice_text": "동절기 휴장 안내를 게시했어요\n• 2026.12.07~2027.02.28 쉬어요\n• 예약실은 2027.02.01부터 평일 10시~16시에 운영해요",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
@@ -523,7 +530,7 @@
   "course": 0.2,
   "fee": 0.5,
   "ops": 0.21,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.75,
   "rental": 0.25
  },
@@ -544,7 +551,7 @@
     "address_lot": "Gyeonggi-do Yeoju-si Wolsong-dong 308"
    },
    "briefing": {
-    "recent_notice_text": "The December green fee and the 2027 annual-group notice are posted",
+    "recent_notice_text": "A winter closure notice is posted\n• The course is closed from 2026.12.07 to 2027.02.28 and reopens on 2027.03.01\n• The booking office runs from 2027.02.01 on weekdays between 10:00 and 16:00",
     "notices": {
      "items": [
       {
@@ -632,12 +639,15 @@
     },
     "locker_sauna": {
      "value": "Locker rooms available"
+    },
+    "closed_days": {
+     "value": "It closes for the winter from 2026.12.07 to 2027.02.28. The booking office runs from 2027.02.01 on weekdays between 10:00 and 16:00."
     }
    },
    "fee": {
     "market": {
-     "source": "Teepick Golf (observed transactions)",
-     "note": "This is not an official price but the lowest recently booked price."
+     "source": "TeePick (recent actual bookings)",
+     "note": "The lowest price among recent actual bookings rather than a published rate."
     },
     "weekday_text": "KRW 210,000",
     "weekend_text": "KRW 270,000",
@@ -661,7 +671,7 @@
     "address_lot": "Gyeonggi-do Yeoju-si Wolsong-dong 308"
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィーと2027年団体案内を掲載しました",
+    "recent_notice_text": "冬季休場の案内を掲載しました\n• 2026.12.07〜2027.02.28は休業し、2027.03.01から営業します\n• 予約室は2027.02.01から平日10時〜16時に運営します",
     "notices": {
      "items": [
       {
@@ -749,12 +759,15 @@
     },
     "locker_sauna": {
      "value": "ロッカールームを運営しています"
+    },
+    "closed_days": {
+     "value": "冬季休場で2026.12.07〜2027.02.28は休業します。予約室は2027.02.01から平日10時〜16時に運営します。"
     }
    },
    "fee": {
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
+     "source": "ティーピック（最近の実取引）",
+     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。"
     },
     "weekday_text": "210,000ウォン",
     "weekend_text": "270,000ウォン",

@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -77,7 +77,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0246",
@@ -195,11 +196,11 @@
   "length_m": 5798
  },
  "fee": {
-  "weekday": 181000,
-  "weekend": 231000,
-  "weekday_text": "181,000원(실시간·월별 변동)",
-  "weekend_text": "231,000원(실시간·월별 변동)",
-  "basis": "공식 요금이 실시간·월별 공지 형식. 카트·캐디 별도",
+  "weekday": 110000,
+  "weekend": 150000,
+  "weekday_text": "130,000~145,000원 (12월 1~13일) / 110,000원 (12월 14~31일 단부제)",
+  "weekend_text": "170,000~190,000원 (12월 1~13일) / 150,000원 (12월 14~31일 단부제)",
+  "basis": "1인·18홀 기준(2026년 12월·2027년 1월 그린피 공지). 카트비 100,000원·캐디피 150,000원은 따로예요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -210,9 +211,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-11",
-  "source_url": "https://www.golfzoncounty.com/",
-  "note": "공개 요금 정보 기준으로 주중 181,000원·주말 231,000원이에요",
+  "as_of": "2026-12-12",
+  "source_url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubInfoTableSeq=809&golfclubSeq=4",
+  "note": "• 12월 1~13일은 2부제로 주중 130,000~145,000원, 토요일 180,000~190,000원, 일요일 170,000~180,000원이에요\n• 12월 14~31일은 단부제로 주중 110,000원, 토요일 160,000원, 일요일 150,000원을 받아요\n• 2027년 1월도 단부제로 주중 126,000원, 토요일 166,000원, 일요일 156,000원이고 1월 1~31일 전체 기준으로 공지돼 있어요\n• 금요일은 주중 요금에 1만 원이 더 붙고, 12월 25일과 1월 1일은 토요일 요금을 적용해요\n• 5인 플레이는 카트비 125,000원, 캐디피 200,000원이고, 이번 겨울 동계휴장 공지는 없어요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -235,13 +236,13 @@
   "checked_at": "2026-12-05",
   "market": {
    "weekday_min": 51000,
-   "weekend_min": 70000,
+   "weekend_min": 75000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k668",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-11"
+   "checked_at": "2026-12-12"
   }
  },
  "cancel": {
@@ -444,7 +445,7 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee",
+   "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee?golfclubSeq=4",
    "items": [
     {
      "title": "진천_12월 그린피 안내",
@@ -454,7 +455,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피를 공지했어요 — 이달의 그린피에서 날짜와 시간대별 요금을 확인해 주세요",
+  "recent_notice_text": "12월과 2027년 1월 그린피를 공지했어요\n• 12월 14일부터 단부제로 주중 110,000원, 토요일 160,000원, 일요일 150,000원이에요\n• 2027년 1월은 주중 126,000원, 토요일 166,000원, 일요일 156,000원이고 동계휴장 공지는 없어요",
   "course_notes": "진천읍에 있는 27홀이에요(옛 아트밸리CC, 2020년 3월 골프존카운티 진천으로 개칭). 5인 플레이는 하루 한 팀만 운영해요.",
   "review": {
    "score_5": 4.3,
@@ -501,7 +502,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-11T05:22:00+09:00"
+  "collected_at": "2026-12-12T05:24:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -550,10 +551,10 @@
     }
    },
    "fee": {
-    "weekday_text": "181,000 won (real-time, changes monthly)",
-    "weekend_text": "231,000 won (real-time, changes monthly)",
-    "note": "Public rate information shows KRW 181,000 on weekdays and KRW 231,000 at weekends.",
-    "basis": "Official rates are announced in real time and monthly. Cart and caddy are separate.",
+    "weekday_text": "KRW 130,000–145,000 (1–13 Dec) / KRW 110,000 (14–31 Dec, single flight)",
+    "weekend_text": "KRW 170,000–190,000 (1–13 Dec) / KRW 150,000 (14–31 Dec, single flight)",
+    "note": "• 1–13 December runs two flights: KRW 130,000–145,000 on weekdays, KRW 180,000–190,000 on Saturdays and KRW 170,000–180,000 on Sundays\n• 14–31 December runs a single flight at KRW 110,000 on weekdays, KRW 160,000 on Saturdays and KRW 150,000 on Sundays\n• January 2027 also runs a single flight: KRW 126,000 on weekdays, KRW 166,000 on Saturdays and KRW 156,000 on Sundays, posted for the whole of 1–31 January\n• Fridays add 10,000 won to the weekday rate, and 25 December and 1 January follow Saturday rates\n• Five-player rounds pay a 125,000 won cart fee and a 200,000 won caddie fee, and no winter closure notice has been posted this season",
+    "basis": "Per person, 18 holes, based on the official December 2026 and January 2027 green fee notices. Cart fee of KRW 100,000 and caddie fee of KRW 150,000 are separate.",
     "cart": {
      "text": "100,000 won per team (18 holes)"
     },
@@ -567,7 +568,7 @@
    },
    "briefing": {
     "course_notes": "A 27-hole course in Jincheon-eup (formerly Art Valley CC, renamed Golfzon County Jincheon in March 2020). Five-player play is limited to one team a day.",
-    "recent_notice_text": "The December green fee is posted — check this month's green fees for rates by date and tee time",
+    "recent_notice_text": "December and January 2027 green fees are posted\n• From 14 December a single flight runs at KRW 110,000 on weekdays, KRW 160,000 on Saturdays and KRW 150,000 on Sundays\n• January 2027 is KRW 126,000 on weekdays, KRW 166,000 on Saturdays and KRW 156,000 on Sundays, and no winter closure notice has been posted",
     "notices": {
      "items": [
       {
@@ -660,10 +661,10 @@
     }
    },
    "fee": {
-    "weekday_text": "181,000ウォン（リアルタイム・月別変動）",
-    "weekend_text": "231,000ウォン（リアルタイム・月別変動）",
-    "note": "公開料金情報では平日181,000ウォン・週末231,000ウォンです",
-    "basis": "公式料金がリアルタイム・月別案内の形式。カート・キャディは別途",
+    "weekday_text": "130,000〜145,000ウォン（12月1〜13日）／110,000ウォン（12月14〜31日 単部制）",
+    "weekend_text": "170,000〜190,000ウォン（12月1〜13日）／150,000ウォン（12月14〜31日 単部制）",
+    "note": "• 12月1〜13日は2部制で平日130,000〜145,000ウォン、土曜180,000〜190,000ウォン、日曜170,000〜180,000ウォンです\n• 12月14〜31日は単部制で平日110,000ウォン、土曜160,000ウォン、日曜150,000ウォンです\n• 2027年1月も単部制で平日126,000ウォン、土曜166,000ウォン、日曜156,000ウォンで、1月1〜31日の全日程で案内されています\n• 金曜日は平日料金に1万ウォンが加算され、12月25日と1月1日は土曜料金を適用します\n• 5人プレーはカート代125,000ウォン、キャディフィー200,000ウォンで、今冬の冬季休場のお知らせはありません",
+    "basis": "1人・18ホール基準（2026年12月・2027年1月の公式グリーンフィー案内）。カート代100,000ウォン・キャディフィー150,000ウォンは別途です。",
     "cart": {
      "text": "100,000ウォン／チーム（18ホール基準）"
     },
@@ -677,7 +678,7 @@
    },
    "briefing": {
     "course_notes": "鎮川邑にある27ホールです（旧アートバレーCC、2020年3月にゴルフゾンカウンティ鎮川へ改称）。5名プレーは1日1チームのみです。",
-    "recent_notice_text": "12月のグリーンフィーを案内しました — 今月のグリーンフィーで日付・時間帯別の料金をご確認ください",
+    "recent_notice_text": "12月と2027年1月のグリーンフィーを案内しました\n• 12月14日からは単部制で平日110,000ウォン、土曜160,000ウォン、日曜150,000ウォンです\n• 2027年1月は平日126,000ウォン、土曜166,000ウォン、日曜156,000ウォンで、冬季休場のお知らせはありません",
     "notices": {
      "items": [
       {

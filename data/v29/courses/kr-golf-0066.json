@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-06T05:45:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -23,7 +23,8 @@
   "daily_patch_2026_12_03": "일일 패치 445곳 병합 — 12월 요금·동계휴장 5곳·시세 111곳",
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
-  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)"
+  "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0066",
@@ -258,14 +259,14 @@
   ],
   "checked_at": "2026-12-06",
   "market": {
-   "weekday_min": 160000,
-   "weekend_min": 200000,
+   "weekday_min": 140000,
+   "weekend_min": 180000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C",
-   "note": "공개 예약 채널을 모아 집계한 최신 관측 최저가예요.",
-   "checked_at": "2026-12-06"
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-12"
   }
  },
  "cancel": {
@@ -550,7 +551,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-06T05:30:00+09:00",
+  "collected_at": "2026-12-12T05:55:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 할인 안내, 2027년도 연단체 배정 공고\n• 그린 개선 작업 안내가 있어요",
   "course_notes": null,
   "alert": null,
@@ -652,7 +653,7 @@
     },
     "market": {
      "source": "Teepick Golf",
-     "note": "This is the latest observed low price compiled across public booking channels."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "cancel": {
@@ -775,7 +776,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ",
-     "note": "公開予約チャネルを集計した最新の観測最低価格です。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "cancel": {

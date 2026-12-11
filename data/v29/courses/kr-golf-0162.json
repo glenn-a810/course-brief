@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -29,7 +29,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0162",
@@ -506,7 +507,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "source_url": "https://www.jayurocc.com/Board/View?cfgid=notice&post=1841",
   "note": "12월 1주차 18홀 1인 요금이고 주차별로 달라져요. 3주차는 단부제로 주중 100,000원, 토 110,000원, 일 90,000원이에요.",
   "sources": [
@@ -518,14 +519,14 @@
   ],
   "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 85000,
-   "weekend_min": 130000,
+   "weekday_min": 100000,
+   "weekend_min": 115000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%9E%90%EC%9C%A0%EB%A1%9Ccc",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-05"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요.",
+   "checked_at": "2026-12-12"
   },
   "official_green_evidence": [
    "26년 12월 이용요금(만원): 1주차 1부 월~금 13·토 16·일 15, 2부 토 18·일 16, 3주차 단부제 주중 10·토 11·일 9"
@@ -790,10 +791,14 @@
   },
   "closed_days": {
    "evidence": [
-    "휴장일 임시휴장 : 천재지변 등 부득이한 경우나 코스관리를 위해 조치가 필요한 경우 임시로 휴장을 하게 됩니다."
+    "27년 동계휴장 안내 — 휴장: 27년 1월 1일 ~ 2월 10일, 개장: 27년 2월 11일(목), 27년 1월 20일(수) 오전 10시 2월 예약 일괄 오픈"
    ],
    "third_party": null,
-   "value": null
+   "value": "동계 휴장으로 2027.01.01~2027.02.10 쉬고, 2027.02.11부터 운영해요. 2027년 2월 예약은 2027.01.20 오전 10시에 열려요.",
+   "source_url": "http://www.jayurocc.com/Board/View?cfgid=notice&post=1844",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-12-12"
   },
   "shuttle": {
    "evidence": [],
@@ -971,8 +976,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-11T05:22:00+09:00",
-  "recent_notice_text": "12월 이용요금과 단체 카트비 면제 이벤트, 장기보관 분실물 폐기 안내를 올렸어요",
+  "collected_at": "2026-12-12T05:24:00+09:00",
+  "recent_notice_text": "27년 동계휴장 안내를 게시했어요\n• 2027.01.01~2027.02.10 쉬고 2027.02.11부터 운영해요\n• 2027년 2월 예약은 2027.01.20 오전 10시에 열려요",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
@@ -1019,7 +1024,7 @@
   "course": 1.0,
   "fee": 0.5,
   "ops": 0.57,
-  "facility": 0.2,
+  "facility": 0.3,
   "briefing": 0.75,
   "rental": 0.25
  },
@@ -1148,7 +1153,7 @@
       }
      ]
     },
-    "recent_notice_text": "December fees, the group cart-fee waiver event and a notice on disposing of long-stored lost items are posted",
+    "recent_notice_text": "A winter closure notice for 2027 is posted\n• The course is closed from 2027.01.01 to 2027.02.10 and reopens on 2027.02.11\n• February 2027 bookings open at 10:00 on 2027.01.20",
     "alert": {
      "summary": "Winter closure confirmed (1 Jan – 10 Feb 2027).",
      "detail": "The club closes for the winter and reopens on Thursday 11 February 2027. February bookings all open at 10:00 on Wednesday 20 January."
@@ -1229,12 +1234,15 @@
     },
     "night": {
      "value": "The last four holes are floodlit, with night rounds until 22:00."
+    },
+    "closed_days": {
+     "value": "It closes for the winter from 2027.01.01 to 2027.02.10 and reopens on 2027.02.11. February 2027 bookings open at 10:00 on 2027.01.20."
     }
    },
    "fee": {
     "market": {
-     "source": "Teepick Golf (observed transactions)",
-     "note": "This is not an official price but the lowest recently booked price."
+     "source": "TeePick (recent actual bookings)",
+     "note": "The lowest price among recent actual bookings rather than a published rate."
     },
     "weekday_text": "KRW 130,000–140,000",
     "weekend_text": "KRW 150,000–180,000",
@@ -1366,7 +1374,7 @@
       }
      ]
     },
-    "recent_notice_text": "12月の利用料金、団体カート費免除イベント、長期保管の落とし物廃棄案内を掲載しました",
+    "recent_notice_text": "2027年の冬季休場の案内を掲載しました\n• 2027.01.01〜2027.02.10は休業し、2027.02.11から営業します\n• 2027年2月の予約は2027.01.20の午前10時にオープンします",
     "alert": {
      "summary": "冬季休業が確定しました（2027年1月1日～2月10日）。",
      "detail": "冬季の間は休業し、2027年2月11日（木）に再開します。2月分の予約は1月20日（水）午前10時に一斉にオープンします。"
@@ -1447,12 +1455,15 @@
     },
     "night": {
      "value": "後半4ホールに照明を設置し、22時までナイターラウンドを運営しています。"
+    },
+    "closed_days": {
+     "value": "冬季休場で2027.01.01〜2027.02.10は休業し、2027.02.11から営業します。2027年2月の予約は2027.01.20の午前10時にオープンします。"
     }
    },
    "fee": {
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
+     "source": "ティーピック（最近の実取引）",
+     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。"
     },
     "weekday_text": "130,000〜140,000ウォン",
     "weekend_text": "150,000〜180,000ウォン",

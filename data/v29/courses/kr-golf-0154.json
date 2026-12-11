@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-12T05:36:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -30,7 +30,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_12": "일일 패치(12-12)"
  },
  "master": {
   "course_id": "kr-golf-0154",
@@ -456,7 +457,7 @@
    "url": "https://www.onetheclub.com/reservation/golf",
    "none": false
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "source_url": null,
   "note": null,
   "sources": [],
@@ -468,8 +469,8 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%8B%A0%EB%9D%BC",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-05"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요.",
+   "checked_at": "2026-12-12"
   },
   "official_green_evidence": [
    "확인 취소 Close 알펜시아리조트 호텔/콘도 분양회원의 그린피 결제 안내 레저플러스에서 알펜시아700GC를 이용하시는 KH강원개발의 알펜시아리조트 호텔/콘도 분양회원(이하 \"분양회원\")께 그린피 결제 등에 대해 안내 말씀 올립니다.",
@@ -824,7 +825,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-11T05:22:00+09:00",
+  "collected_at": "2026-12-12T05:24:00+09:00",
   "recent_notice_text": "2027년 동계휴장과 새해 운영 안내를 올렸어요\n• 신라CC는 휴장 없이 정상 운영해요",
   "course_notes": null,
   "alert": null,
@@ -956,8 +957,8 @@
      "text": "Per team (official website)"
     },
     "market": {
-     "source": "Teepick Golf (observed transactions)",
-     "note": "This is not an official price but the lowest recently booked price."
+     "source": "TeePick (recent actual bookings)",
+     "note": "The lowest price among recent actual bookings rather than a published rate."
     }
    },
    "rental": {
@@ -1141,8 +1142,8 @@
      "text": "1チーム（公式サイト案内）"
     },
     "market": {
-     "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
+     "source": "ティーピック（最近の実取引）",
+     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。"
     }
    },
    "rental": {
