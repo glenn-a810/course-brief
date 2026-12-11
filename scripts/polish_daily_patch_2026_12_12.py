@@ -236,7 +236,13 @@ def main() -> None:
     basis = get_path(c, "fee.basis")
     if basis and "2026-11" in basis:
         set_path(c, "fee.basis", basis.replace("2026-11", "2026.11"))
-    changes.append("0469 동계휴장 확정 알림 추가")
+    # 확정 알림과 같은 내용을 공지 요약이 또 말하므로 요약 문장은 비운다(알림 카드만 남긴다)
+    set_path(c, "briefing.recent_notice_text", None)
+    for lang in ("en", "jp"):
+        brief = ((c.get("i18n") or {}).get(lang) or {}).get("briefing")
+        if isinstance(brief, dict):
+            brief.pop("recent_notice_text", None)
+    changes.append("0469 동계휴장 확정 알림 추가(중복되는 공지 요약 문장 제거)")
 
     # 5) 진천 — 대표 그린피를 공식 12월 값으로
     c = rows["kr-golf-0246"]
