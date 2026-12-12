@@ -232,7 +232,8 @@ def patch_course(c, cid: str, changes: list[str]) -> None:
             if isinstance(node, dict):
                 node["source"] = SANTEHILL_MARKET[lang]["source"]
                 node["note"] = SANTEHILL_MARKET[lang]["note"]
-        changes.append(f"{cid}({name}) 18홀 페이지 공유 시세 비움·6홀 표기 정정")
+        c["fee"]["holes"] = 6
+        changes.append(f"{cid}({name}) 18홀 페이지 공유 시세 비움·fee.holes 6홀 표기")
 
     elif cid == "kr-golf-0415":
         c["fee"]["market"]["checked_at"] = "2026-12-13"
