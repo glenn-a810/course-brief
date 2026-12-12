@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-13T07:35:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -118,7 +118,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
  },
  "master": {
   "course_id": "kr-golf-0316",
@@ -210,7 +211,7 @@
   "weekend": 55000,
   "weekday_text": null,
   "weekend_text": null,
-  "basis": "9홀 1인 기준(18홀은 주중 60,000~65,000원·주말 80,000~95,000원)",
+  "basis": "9홀 1인 기준이에요(공식 12월 그린피)\n• 9홀 주중 35,000원 · 주말·공휴일 55,000원이에요\n• 18홀은 주중 30,000~50,000원 · 주말·공휴일 50,000~70,000원이에요\n• 노캐디는 5,000원을 더해요. 카트비 90,000원·캐디피 140,000원은 팀 기준이에요",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -223,7 +224,7 @@
    "source": "오늘골프(공공데이터·공식 요금)",
    "url": "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0306/"
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-13",
   "source_url": "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0306/",
   "note": null,
   "sources": [
@@ -263,10 +264,11 @@
   "official_rental": null,
   "holes": 9,
   "market": {
-   "weekday_min": 30000,
-   "weekend_min": 30000,
-   "checked_at": "2026-12-07",
-   "note": "9홀 규모예요. 공개 예약처에 올라온 티타임 가운데 가장 싼 1인 그린피이며, 18홀 기준과는 달라요."
+   "weekday_min": null,
+   "weekend_min": null,
+   "checked_at": "2026-12-13",
+   "note": "공개 예약처에 티타임을 올리지 않아 시세를 비웠어요. 공식 요금표를 참고해 주세요.",
+   "source": "공개 예약 시세 없음"
   }
  },
  "cancel": {
@@ -588,8 +590,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:20:00+09:00",
-  "recent_notice_text": "12월 스페셜 그린피 적용(12/1~12/20)",
+  "collected_at": "2026-12-13T05:30:00+09:00",
+  "recent_notice_text": "12월 스페셜 그린피 적용(12/1~12/31)",
   "course_notes": "경북 고령군에 있는 대중제 9홀 골프장이에요. 최근접 IC는 고령IC이고 거리는 약 4.4km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -648,9 +650,9 @@
     "membership_type": "Public"
    },
    "fee": {
-    "basis": "Per person for 9 holes (18 holes weekdays KRW 60,000–65,000 and weekends KRW 80,000–95,000)",
+    "basis": "Per person for 9 holes (official December green fee). Nine holes are KRW 35,000 on weekdays and KRW 55,000 on weekends and public holidays; 18 holes are KRW 30,000-50,000 on weekdays and KRW 50,000-70,000 on weekends and public holidays. A no-caddie round adds KRW 5,000. The cart fee of KRW 90,000 and caddie fee of KRW 140,000 are per team.",
     "market": {
-     "note": "This is a 9-hole course. The figure is the lowest per-person green fee among tee times listed on public booking channels, on a 9-hole basis, so it is not comparable with 18-hole rates."
+     "note": "No tee times are listed on public booking channels, so the market price is left blank. Please refer to the official fee table."
     }
    },
    "cancel": {
@@ -746,7 +748,7 @@
       }
      ]
     },
-    "recent_notice_text": "December special green fees apply (12/1–12/20)",
+    "recent_notice_text": "December special green fees apply (12/1–12/31)",
     "course_notes": "A 9-hole public course in Goryeong-gun, Gyeongbuk. The nearest IC is Goryeong IC, about 4.4 km away."
    }
   },
@@ -770,9 +772,9 @@
     "membership_type": "パブリック"
    },
    "fee": {
-    "basis": "9ホール1人基準（18ホールは平日60,000〜65,000ウォン・週末80,000〜95,000ウォン）",
+    "basis": "9ホール1人あたりの料金です（公式の12月グリーンフィー）。9ホールは平日35,000ウォン・週末と祝日55,000ウォン、18ホールは平日30,000～50,000ウォン・週末と祝日50,000～70,000ウォンです。ノーキャディは5,000ウォンが加算されます。カート代90,000ウォンとキャディ代140,000ウォンはチーム単位です。",
     "market": {
-     "note": "9ホール規模です。公開予約サイトに掲載されているティータイムのうち最も安い1人グリーンフィーで、18ホール基準とは異なります。"
+     "note": "公開予約サイトにティータイムが掲載されていないため、相場は空欄です。公式の料金表をご確認ください。"
     }
    },
    "cancel": {
@@ -868,7 +870,7 @@
       }
      ]
     },
-    "recent_notice_text": "12月スペシャルグリーンフィー適用（12/1〜12/20）",
+    "recent_notice_text": "12月スペシャルグリーンフィー適用（12/1〜12/31）",
     "course_notes": "慶北高霊郡にあるパブリック9ホールのゴルフ場です。最寄りICは高霊ICで距離は約4.4kmです。"
    }
   }

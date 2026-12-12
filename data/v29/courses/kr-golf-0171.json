@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-12T05:36:00+09:00",
+  "normalized_at": "2026-12-13T07:35:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -24,7 +24,8 @@
   "daily_patch_2026_12_04": "일일 패치 516곳 — 동계휴장 3곳·12월 요금·관측최저가·렌탈 권역 basis 재생성",
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
-  "daily_patch_2026_12_12": "일일 패치(12-12)"
+  "daily_patch_2026_12_12": "일일 패치(12-12)",
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
  },
  "master": {
   "course_id": "kr-golf-0171",
@@ -215,7 +216,7 @@
    "url": "https://www.benestgolf.com/reve/pc/gr-club-info/green-fee.do",
    "none": false
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-13",
   "source_url": null,
   "note": "9홀 1회(또는 9홀×2) 기준 요금",
   "sources": [
@@ -232,8 +233,8 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B8%80%EB%A0%8C%EB%A1%9C%EC%8A%A4cc",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요.",
-   "checked_at": "2026-12-12"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
+   "checked_at": "2026-12-13"
   },
   "official_browser": {
    "green_offseason": {
@@ -479,7 +480,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-08T05:40:00+09:00",
+  "collected_at": "2026-12-13T05:40:00+09:00",
   "recent_notice_text": "11월 이용요금과 Npay 제휴 안내를 게시했어요",
   "course_notes": null,
   "alert": null,
@@ -565,7 +566,7 @@
     "note": "Rate for one 9-hole round (or 9 holes × 2)",
     "market": {
      "source": "TeePick (recent actual bookings)",
-     "note": "The lowest price among recent actual bookings rather than a published rate."
+     "note": "The lowest price among recent actual bookings rather than a published rate. It may include transferred or discounted tee times."
     }
    },
    "briefing": {
@@ -666,7 +667,7 @@
     "note": "9ホール1回（または9ホール×2）基準の料金",
     "market": {
      "source": "ティーピック（最近の実取引）",
-     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。"
+     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。譲渡・割引のチータイムが含まれることがあります。"
     }
    },
    "briefing": {

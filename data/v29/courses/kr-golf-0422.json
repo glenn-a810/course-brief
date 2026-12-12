@@ -155,7 +155,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-12T05:36:00+09:00",
+  "normalized_at": "2026-12-13T07:35:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -174,7 +174,8 @@
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
-  "daily_patch_2026_12_12": "일일 패치(12-12)"
+  "daily_patch_2026_12_12": "일일 패치(12-12)",
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
  },
  "master": {
   "course_id": "kr-golf-0422",
@@ -302,7 +303,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k167",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-12"
+   "checked_at": "2026-12-13"
   }
  },
  "cancel": {
@@ -403,7 +404,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "sauna": {
    "value": null,
@@ -414,7 +415,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "dress": {
    "value": null,
@@ -435,7 +436,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "indoor_range": {
    "value": null,
@@ -450,7 +451,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "snack_bar": {
    "value": "운영해요",
@@ -461,7 +462,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "locker_sauna": {
    "value": "남녀 분리 라커룸, 사우나, 샤워실",
@@ -472,7 +473,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "lodging": {
    "value": "파인밸리 골프텔",
@@ -483,7 +484,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "other": {
    "value": null,
@@ -511,7 +512,7 @@
    "confidence": "medium",
    "source_type": "public_info(1n2d-golf)",
    "checked_at": "2026-11-27",
-   "note": "1박2일골프 시설·기타 요약(2차 공개자료, 2026-11-27 조회) — 예약 전 공식 채널 재확인 권장"
+   "note": "부대시설과 운영 정보는 바뀔 수 있어요. 예약 전에 공식 채널에서 한 번 더 확인해 주세요."
   },
   "ev_charge": {
    "value": null,
@@ -622,7 +623,7 @@
    "https://inwon.kr/c/k167",
    "https://1n2d-golf.co.kr/samcheok-pinevalley/course/"
   ],
-  "collected_at": "2026-12-12T05:50:00+09:00"
+  "collected_at": "2026-12-13T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -703,36 +704,36 @@
     },
     "locker": {
      "value": "Separate locker rooms for men and women, sauna, shower room",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     },
     "sauna": {
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     }
    },
    "facilities": {
     "practice": {
      "value": "Driving range, putting green",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     },
     "food": {
      "value": "Clubhouse restaurant (Korean/Western food), 2 concession stands",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     },
     "snack_bar": {
      "value": "Available",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     },
     "locker_sauna": {
      "value": "Separate locker rooms for men and women, sauna, shower room",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     },
     "lodging": {
      "value": "Pine Valley Golftel",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     },
     "proshop": {
      "value": "Available",
-     "note": "One Night Two Days Golf facility summary (2nd public data, viewed 2026-11-27) — Recommended to re-check the official channel before making a reservation"
+     "note": "Facility and operating details can change. Please check the official channel once more before booking."
     }
    },
    "rental": {
@@ -850,36 +851,36 @@
     },
     "locker": {
      "value": "男女分離ロッカールーム、サウナ、シャワールーム",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     },
     "sauna": {
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     }
    },
    "facilities": {
     "practice": {
      "value": "ドライビングレンジ、パッティンググリーン",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     },
     "food": {
      "value": "クラブハウスレストラン（韓国料理・洋食）、売店2棟",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     },
     "snack_bar": {
      "value": "運営しています",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     },
     "locker_sauna": {
      "value": "男女分離ロッカールーム、サウナ、シャワールーム",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     },
     "lodging": {
      "value": "パインバレーゴルフテル",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     },
     "proshop": {
      "value": "運営しています",
-     "note": "1泊2日ゴルフ施設・その他まとめ（2次公開資料、2026-11-27閲覧）"
+     "note": "施設・運営情報は変わることがあります。予約前に公式チャネルで今一度ご確認ください。"
     }
    },
    "rental": {

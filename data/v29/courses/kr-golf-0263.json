@@ -103,7 +103,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-12T05:36:00+09:00",
+  "normalized_at": "2026-12-13T07:35:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -124,7 +124,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
-  "daily_patch_2026_12_12": "일일 패치(12-12)"
+  "daily_patch_2026_12_12": "일일 패치(12-12)",
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
  },
  "master": {
   "course_id": "kr-golf-0263",
@@ -240,7 +241,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "source_url": "https://www.starcc.net/Moonos",
   "note": "18홀 상시 요금표 기준 80,000(주중)/140,000(주말·공휴일)원이에요.\n• 2027년 1~2월은 비회원 주중 8만 8천 원, 토요일·일요일·공휴일 9만 8천 원이고 카트비는 팀당 12만 원이에요(셀프라운드)\n• 3부·야간 요금은 별도로 안내해요",
   "sources": [
@@ -258,7 +259,7 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%8A%A4%ED%83%80CC",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 중 가장 낮은 금액이에요.",
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티만 있어서 공식 그린피와 차이가 커요.",
    "checked_at": "2026-12-05"
   }
  },
@@ -603,7 +604,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-12T05:24:00+09:00"
+  "collected_at": "2026-12-13T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -657,7 +658,7 @@
     },
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "This is not an official price but the lowest recently booked price."
+     "note": "The lowest price among recent actual bookings rather than a published rate. Only transferred or discounted tee times are listed, so it is far below the official green fee."
     }
    },
    "briefing": {
@@ -777,7 +778,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公示料金ではなく、最近実際に予約された中で最も安い金額です。"
+     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。譲渡・割引のチータイムのみのため、公式のグリーンフィーとは大きく異なります。"
     }
    },
    "briefing": {

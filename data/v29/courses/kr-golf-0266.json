@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-12T05:36:00+09:00",
+  "normalized_at": "2026-12-13T07:35:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -80,7 +80,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
-  "daily_patch_2026_12_12": "일일 패치(12-12)"
+  "daily_patch_2026_12_12": "일일 패치(12-12)",
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
  },
  "master": {
   "course_id": "kr-golf-0266",
@@ -193,9 +194,9 @@
    "text": "1·2부 150,000원, 3부 160,000원",
    "none": false
   },
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "source_url": "https://elevencc.co.kr/",
-  "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
+  "note": "• 2026.12.14~12.31에는 4인 내장 시 2인, 3인 내장 시 1인 그린피를 면제해 줘요(전화·홈페이지 예약 대상)\n• 12월 주중 재방문 시 1인당 5,000원을 더 할인해 줘요\n• 업체를 통한 예약은 이벤트가 적용되지 않아요\n• 홀별로 정산해도 그린피 면제가 그대로 적용돼요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -211,13 +212,13 @@
   "checked_at": "2026-12-05",
   "market": {
    "weekday_min": 40000,
-   "weekend_min": 55000,
+   "weekend_min": 90000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k399",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-12"
+   "checked_at": "2026-12-13"
   }
  },
  "cancel": {
@@ -526,6 +527,11 @@
    "url": null,
    "items": [
     {
+     "title": "12월14일 ~ 12월31일 그린피 면제 이벤트",
+     "date": "2026-12-12",
+     "url": "https://elevencc.co.kr/board/boardDetail?boardCode=NOTICE&boardPostSeq=764"
+    },
+    {
      "title": "12월 플레이 혜택 총정리",
      "date": "2026-11-24",
      "url": "https://elevencc.co.kr/"
@@ -538,7 +544,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 플레이 혜택과 2027년 연단체 모집을 안내해요",
+  "recent_notice_text": "12월 그린피 면제 이벤트를 공지했어요\n• 2026.12.14~12.31 전 타임에서 4인 내장 시 2인, 3인 내장 시 1인 그린피를 면제해 줘요\n• 12월 주중에 다시 방문하면 1인당 5,000원을 더 깎아 줘요\n• 전화·홈페이지 예약 고객이 대상이고 예약 전에 적용 여부를 확인해야 해요",
   "course_notes": "충주 앙성면에 있는 18홀 대중제예요. 오픈 시점이 2~4주 전이라 임박 예약에 유리해요.",
   "review": {
    "score_5": 3.8,
@@ -587,7 +593,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-12T05:24:00+09:00"
+  "collected_at": "2026-12-13T05:40:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -632,7 +638,7 @@
    "fee": {
     "weekday_text": "110,000–150,000 won (weekday, daytime 1st/2nd tee time, 18 holes, online member)",
     "weekend_text": "185,000–225,000 won (Saturday and holidays, daytime 1st/2nd tee time, 18 holes, online member)",
-    "note": "The amount actually charged may differ by season, tee time and remaining availability.",
+    "note": "• From 2026.12.14 to 12.31 two green fees are waived for a four-player group and one for a three-player group (phone and website bookings)\n• A weekday revisit in December takes another 5,000 won off per person\n• Bookings through agencies are not eligible for the event\n• The green-fee waiver still applies when a round is settled hole by hole",
     "basis": "The range of published regular rates from the official rate sheet. Rates vary by weekday, tee time and season, so the low-to-high range is shown.",
     "cart": {
      "text": "18 holes 100,000 won"
@@ -650,6 +656,9 @@
     "notices": {
      "items": [
       {
+       "title": "Green fee waiver event, 14–31 December"
+      },
+      {
        "title": "December play benefits at a glance"
       },
       {
@@ -657,7 +666,7 @@
       }
      ]
     },
-    "recent_notice_text": "December play benefits and 2027 annual group recruitment are posted"
+    "recent_notice_text": "A December green fee waiver event is posted\n• From 2026.12.14 to 12.31 all tee times waive two green fees for a four-player group and one for a three-player group\n• A weekday revisit in December takes another 5,000 won off per person\n• The event is for phone and website bookings, and eligibility should be checked before booking"
    },
    "rental": {
     "nearby_delivery": {
@@ -762,7 +771,7 @@
    "fee": {
     "weekday_text": "110,000〜150,000ウォン（平日・日中1・2部18ホール・インターネット会員）",
     "weekend_text": "185,000〜225,000ウォン（土曜・祝日、日中1・2部18ホール・インターネット会員）",
-    "note": "季節・時間帯・残予約により実際の支払額は異なる場合があります。",
+    "note": "• 2026.12.14〜12.31は4名入場なら2名分、3名入場なら1名分のグリーンフィーを免除します（電話・ホームページ予約対象）\n• 12月の平日に再訪すると1人5,000ウォンを追加で割引します\n• 業者経由の予約はイベント対象外です\n• ホール単位で精算してもグリーンフィー免除は適用されます",
     "basis": "公式料金表で確認した公示通常価格の範囲です。曜日・時間帯・季節によって変わるため、最低〜最高で表記しています。",
     "cart": {
      "text": "18ホール100,000ウォン"
@@ -780,6 +789,9 @@
     "notices": {
      "items": [
       {
+       "title": "12月14日〜31日グリーンフィー免除イベント"
+      },
+      {
        "title": "12月プレー特典まとめ"
       },
       {
@@ -787,7 +799,7 @@
       }
      ]
     },
-    "recent_notice_text": "12月のプレー特典と2027年の年間団体募集を案内しています"
+    "recent_notice_text": "12月のグリーンフィー免除イベントを掲載しました\n• 2026.12.14〜12.31の全ティータイムで、4名入場なら2名分、3名入場なら1名分のグリーンフィーを免除します\n• 12月の平日に再訪すると1人5,000ウォンを追加で割引します\n• 電話・ホームページ予約のお客様が対象で、予約前に適用可否を確認する必要があります"
    },
    "rental": {
     "nearby_delivery": {
