@@ -35,7 +35,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-13T07:35:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -58,7 +58,8 @@
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0463",
@@ -191,9 +192,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k174",
-   "note": "평일 기준 가장 싼 1인 그린피예요. 주말은 4인 18홀 티타임이 없어요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-13"
+   "url": "https://inwon.kr/c/k174?d=2026-12-14",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-14"
   }
  },
  "cancel": {
@@ -221,8 +222,14 @@
    "evidence": []
   },
   "three_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(3인 내장 시 4인 요금)",
+   "evidence": [
+    "공개 예약처 골프장 공지"
+   ],
+   "source_url": "https://www.kakao.golf/golf/174",
+   "source_type": "public_booking",
+   "confidence": "high",
+   "checked_at": "2026-12-14"
   },
   "five_player": {
    "value": null,
@@ -444,7 +451,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-13T05:20:00+09:00"
+  "collected_at": "2026-12-14T06:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -462,7 +469,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.07,
+  "ops": 0.14,
   "facility": 0.1,
   "briefing": 1.0,
   "rental": 0.25
@@ -515,12 +522,15 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "This is the lowest per-person green fee for weekdays. No 4-player, 18-hole tee times are listed for weekends. Prices can vary by time of day."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "ops": {
     "nocaddie": {
      "value": "Session 3 (Night) No Caddy product operates during some tee times (not all times)"
+    },
+    "three_player": {
+     "value": "Available (3 players are charged the 4-player rate)"
     }
    },
    "rental": {
@@ -648,12 +658,15 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "平日基準で最も安い1人グリーンフィーです。週末は4人・18ホールのティータイムがありません。時間帯によって変わることがあります。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "ops": {
     "nocaddie": {
      "value": "3部（夜間）ノーキャディー商品が一部ティータイムに運営します（全タイムではない）"
+    },
+    "three_player": {
+     "value": "可能です（3名の場合は4名分の料金）"
     }
    },
    "rental": {

@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-08T05:56:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -40,7 +40,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
-  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리"
+  "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0373",
@@ -153,7 +154,7 @@
   "weekend": 230000,
   "weekday_text": "190,000원 (비회원 18홀, 월~금)",
   "weekend_text": "230,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원(2026.11.01 공식 요금표)",
+  "basis": "1인·18홀 비회원 정상가(2026.11.01 공식 요금표)",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -164,17 +165,22 @@
    "text": "140,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-01",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0393/",
-  "note": null,
+  "as_of": "2026-12-14",
+  "source_url": "https://www.tongdocc.co.kr/board/view.asp?idx=1,006",
+  "note": "12월 16일~31일 비회원 그린피는 18홀 기준 평일 110,000~160,000원(월 1부 110,000원, 화~금 120,000원부터), 주말·공휴일 160,000~180,000원이에요. 카트비 100,000원과 캐디피 140,000원은 팀 기준으로 따로 받아요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0393/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 공지사항",
+    "url": "https://www.tongdocc.co.kr/board/view.asp?idx=1,006",
+    "checked_at": "2026-12-14"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-14",
   "market": {
    "weekday_min": 90000,
    "weekend_min": 148000,
@@ -470,15 +476,15 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
+   "url": "https://www.tongdocc.co.kr/board/list.asp",
    "items": [
     {
-     "title": "(비회원 그린피) 12/1(화) ~ 20(일)",
-     "date": "2026-10-26",
-     "url": "https://www.tongdocc.co.kr/board/view.asp?idx=1,004"
+     "title": "(비회원 그린피) 12/16(수) ~ 31(목)",
+     "date": "2026-12-12",
+     "url": "https://www.tongdocc.co.kr/board/view.asp?idx=1,006"
     },
     {
-     "title": "2026년 12월 예약 및 시간 안내",
+     "title": "(비회원 그린피) 12/1(화) ~ 15(화)",
      "date": "2026-10-26",
      "url": "https://www.tongdocc.co.kr/board/view.asp?idx=1,005"
     },
@@ -490,7 +496,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 비회원 그린피(12/1~12/13)·12월 예약 시간 안내\n• 3부 요금(11/9~11/29)",
+  "recent_notice_text": "12월 16일~31일 비회원 그린피를 다시 올렸어요\n• 평일은 1부 110,000원부터, 주말·공휴일은 1부 160,000원부터예요\n• 카트비 100,000원과 캐디피 140,000원은 팀 기준으로 따로예요",
   "course_notes": "1984년 8월에 개장한 36홀이에요. 각 코스가 큰 나무와 계절 꽃으로 둘러싸여 다른 홀 플레이가 거의 보이지 않아요",
   "review": {
    "score_5": 4.0,
@@ -537,7 +543,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-08T05:20:00+09:00"
+  "collected_at": "2026-12-14T05:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -597,7 +603,7 @@
    "fee": {
     "weekday_text": "KRW 190,000 (non-member 18 holes, Monday to Friday)",
     "weekend_text": "KRW 230,000 (Sat, Sun and public holidays)",
-    "basis": "Per person, 18 holes, non-member (official fee table of 2026.11.01)",
+    "basis": "Per person, 18 holes, non-member standard rate (official fee table of 2026.11.01)",
     "cart": {
      "text": "KRW 100,000 per team (5-seat riding electric cart)"
     },
@@ -607,7 +613,8 @@
     "market": {
      "source": "Teepick Golf (observed transactions)",
      "note": "The lowest per-person green fee for a 4-player, 18-hole round based on recent deals listed on public booking channels. It may differ when you actually book."
-    }
+    },
+    "note": "For 16–31 December the non-member green fee is KRW 110,000–160,000 on weekdays (from KRW 110,000 in Monday's first session and KRW 120,000 Tuesday to Friday) and KRW 160,000–180,000 at weekends and on public holidays for 18 holes. The cart fee of KRW 100,000 and the caddie fee of KRW 140,000 are charged per team on top."
    },
    "cancel": {
     "cancel_policy": "• Non-members: a penalty applies when cancelling after 14:00 four days before the intended entry date\n• By 14:00 three days before weekdays KRW 150,000 and weekends KRW 250,000 · two days before KRW 200,000/300,000 · one day before KRW 250,000/350,000 · failure to enter on the day KRW 300,000/400,000\n• Unpaid penalties lead to suspension (6 months for members, permanent for non-members)",
@@ -714,17 +721,17 @@
     "notices": {
      "items": [
       {
-       "title": "(Non-member green fees) 12/1 (Tue) to 12/20 (Sun)"
+       "title": "(Non-member green fee) 16–31 December"
       },
       {
-       "title": "December 2026 booking and time notice"
+       "title": "(Non-member green fee) 1–15 December"
       },
       {
-       "title": "(Third-round fees) 11/9 (Mon) to 11/29 (Sun)"
+       "title": "(Third-round fee) 9–29 November"
       }
      ]
     },
-    "recent_notice_text": "December non-member green fees (12/1–12/13) and December booking times\n• Third-round fees (11/9–11/29)",
+    "recent_notice_text": "The non-member green fee for 16–31 December was posted\n• Weekday rounds start at KRW 110,000 for the first round, and weekend and holiday rounds at KRW 160,000\n• The cart fee of KRW 100,000 and the caddie fee of KRW 140,000 are per team on top",
     "course_notes": "36 holes opened in August 1984. Each course is surrounded by large trees and seasonal flowers, so other holes are hardly visible"
    }
   },
@@ -764,7 +771,7 @@
    "fee": {
     "weekday_text": "190,000ウォン（ビジター18ホール、月〜金）",
     "weekend_text": "230,000ウォン（土・日・祝日）",
-    "basis": "1人・18ホールのビジター（2026.11.01公式料金表）",
+    "basis": "1人・18ホールのビジター通常料金（2026.11.01公式料金表）",
     "cart": {
      "text": "100,000ウォン／組（5人乗り乗用電動カート）"
     },
@@ -774,7 +781,8 @@
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
      "note": "公開予約サイトに蓄積された最近の実取引をもとにした4人・18ホールの1人最低グリーンフィーです。実際の予約時とは異なる場合があります。"
-    }
+    },
+    "note": "12月16日〜31日のビジターグリーンフィーは18ホール基準で、平日110,000〜160,000ウォン（月曜1部110,000ウォン、火〜金120,000ウォンから）、週末・祝日160,000〜180,000ウォンです。カート代100,000ウォンとキャディ代140,000ウォンはチーム単位で別途かかります。"
    },
    "cancel": {
     "cancel_policy": "• ビジター：入場予定日4日前14時以降のキャンセルは違約金発生\n• 3日前14時まで 平日15万・週末25万ウォン・2日前20万・30万ウォン・1日前25万・35万ウォン・当日未入場30万・40万ウォン\n• 違約金未納時は予約停止（会員6か月・ビジター永久停止）",
@@ -881,17 +889,17 @@
     "notices": {
      "items": [
       {
-       "title": "（ビジターグリーンフィー）12/1（火）〜20（日）"
+       "title": "（ビジターグリーンフィー）12月16日〜31日"
       },
       {
-       "title": "2026年12月の予約および時間案内"
+       "title": "（ビジターグリーンフィー）12月1日〜15日"
       },
       {
-       "title": "（3部料金）11/9（月）〜11/29（日）"
+       "title": "（3部料金）11月9日〜29日"
       }
      ]
     },
-    "recent_notice_text": "12月のビジターグリーンフィー（12/1〜12/13）・12月の予約時間案内\n• 3部料金（11/9〜11/29）",
+    "recent_notice_text": "12月16日〜31日のビジターグリーンフィーを掲載しました\n• 平日は1部110,000ウォンから、週末・祝日は1部160,000ウォンからです\n• カート代100,000ウォンとキャディ代140,000ウォンはチーム単位で別途です",
     "course_notes": "1984年8月に開場した36ホールです。各コースが大きな木と季節の花に囲まれ、他のホールのプレーがほとんど見えません"
    }
   }

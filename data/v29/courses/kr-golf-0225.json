@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-13T07:35:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -31,7 +31,8 @@
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0225",
@@ -141,14 +142,14 @@
   "sources": [],
   "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 40000,
-   "weekend_min": 45000,
+   "weekday_min": 35000,
+   "weekend_min": 40000,
    "part1": null,
    "part2": null,
    "source": "인원(예약 채널 최저가)",
    "url": "https://inwon.kr/c/k510",
-   "note": "공개 예약 채널에 올라온 앞으로 7일 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
-   "checked_at": "2026-12-01"
+   "note": "공개 예약 채널에 올라온 앞으로 2주 1인 그린피 중 주중·주말 최저가예요. 9홀·조인 상품도 포함돼요.",
+   "checked_at": "2026-12-14"
   },
   "official_green_evidence": [
    "배차간격 45분 위치 : 수원역 AK플라자 앞 (03-022) 노선 : 수원역 AK플라자 → 기안동 입구 → 기안중 → 수원대학교 → 그린피아호텔 → 남산공단입구 → 수원과학대학 병점역 병점역 35-1번 (오산시 부광운수 마을버스) ·",
@@ -440,7 +441,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-13T05:40:00+09:00",
+  "collected_at": "2026-12-14T05:40:00+09:00",
   "recent_notice_text": "2~3인으로 예약하면 현장에서 조인이 생길 수 있어요(조인을 거부하면 4인 요금)\n• 예약한 인원은 현장에서 바꿀 수 없어요\n• 이벤트 상품은 18홀을 마쳐야 적용돼요",
   "course_notes": null,
   "alert": null,
@@ -588,7 +589,7 @@
    "fee": {
     "market": {
      "source": "Inwon (lowest on booking channels)",
-     "note": "The lowest one-person green fee for the next seven days across public booking channels. Nine-hole and join products are included."
+     "note": "The lowest one-person green fee for the next two weeks across public booking channels. Nine-hole and join products are included."
     }
    }
   },
@@ -692,7 +693,7 @@
    "fee": {
     "market": {
      "source": "インワン（予約チャネル最安値）",
-     "note": "公開予約チャネルに掲載された今後7日間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
+     "note": "公開予約チャネルに掲載された今後2週間の1人グリーンフィーのうち、平日・週末の最安値です。9ホールや同組商品も含みます。"
     }
    }
   }

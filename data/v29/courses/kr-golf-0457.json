@@ -198,7 +198,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -219,7 +219,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0457",
@@ -386,8 +387,8 @@
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k175",
-   "note": "주말 4인 18홀 티타임만 남아 있어요. 남은 평일은 티타임이 없고, 2026.12.14부터 동계 휴장이에요.",
-   "checked_at": "2026-12-11"
+   "note": "2026.12.14부터 동계 휴장이라 지금은 예약할 수 없어요. 값은 휴장 전에 마지막으로 관측된 시세예요.",
+   "checked_at": "2026-12-14"
   }
  },
  "cancel": {
@@ -673,11 +674,11 @@
     "reopen": null
    },
    "confirmed": true,
-   "checked_at": "2026-12-06",
-   "source_url": null,
+   "checked_at": "2026-12-14",
+   "source_url": "https://www.alpensia.com/guide/total-use-cost-golf.do",
    "source_file": "기존 수집값(원문 문장)",
    "raw": "2026 시즌 영업 종료 12/13.",
-   "currently_closed": false
+   "currently_closed": true
   },
   "unconfirmed": [
    "야간 라이트",
@@ -715,7 +716,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-11T05:35:00+09:00"
+  "collected_at": "2026-12-14T06:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -797,7 +798,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "Only weekend 4-player, 18-hole tee times remain. No weekday times are left, and the winter closure starts on 2026.12.14."
+     "note": "The course is closed for winter from 2026.12.14, so it cannot be booked now. The figure is the last price observed before the closure."
     }
    },
    "cancel": {
@@ -922,6 +923,10 @@
        "date": "2026-11-26"
       }
      ]
+    },
+    "alert": {
+     "summary": "The 2026 season ended on 12/13; winter break from 12/14",
+     "detail": "The 2026 season ran from 3/20 to 12/13, and the winter break starts on 12/14. Winter rates (KRW 230,000 on weekdays, KRW 300,000 at weekends) applied from 11/1 to 12/13."
     }
    }
   },
@@ -983,7 +988,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "週末の4人・18ホールのティータイムのみ残っています。平日のティータイムはなく、2026.12.14から冬季クローズです。"
+     "note": "2026.12.14から冬季休場のため現在は予約できません。値は休場前に最後に観測した相場です。"
     }
    },
    "cancel": {
@@ -1108,6 +1113,10 @@
        "date": "2026-11-26"
       }
      ]
+    },
+    "alert": {
+     "summary": "2026シーズンは12/13で営業終了、12/14から冬季休場",
+     "detail": "2026シーズンは3/20〜12/13の営業で、12/14から冬季休場に入ります。11/1〜12/13は冬季料金（平日230,000ウォン・週末300,000ウォン）が適用されました。"
     }
    }
   }

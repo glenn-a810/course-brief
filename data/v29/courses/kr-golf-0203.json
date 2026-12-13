@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-13T07:35:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -28,7 +28,8 @@
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0203",
@@ -735,8 +736,19 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.seowongolf.co.kr/valley/main",
+   "items": [
+    {
+     "title": "27년 01~03월 주말예약신청안내",
+     "date": "2026-12-03",
+     "url": "https://www.seowongolf.co.kr/valley/main"
+    },
+    {
+     "title": "26년 12월~27년 1월 밸리·힐스 통합운영 및 이용요금 안내",
+     "date": "2026-12-01",
+     "url": "https://www.seowongolf.co.kr/valley/main"
+    }
+   ],
    "tags": {}
   },
   "review": {
@@ -748,8 +760,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-13T05:40:00+09:00",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-14T05:40:00+09:00",
+  "recent_notice_text": "27년 1~3월 주말 예약 신청과 12월~27년 1월 밸리·힐스 통합운영·이용요금 안내를 게시했어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -786,7 +798,7 @@
   "fee": 1.0,
   "ops": 0.21,
   "facility": 0.3,
-  "briefing": 0.25,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -935,6 +947,19 @@
     "proshop": {
      "value": "A pro shop is operated."
     }
+   },
+   "briefing": {
+    "recent_notice_text": "Weekend booking applications for January–March 2027 and the December 2026–January 2027 joint operation and fee notice for Valley and Hills are posted",
+    "notices": {
+     "items": [
+      {
+       "title": "Weekend booking applications for January–March 2027"
+      },
+      {
+       "title": "December 2026–January 2027 joint operation and fees for Valley and Hills"
+      }
+     ]
+    }
    }
   },
   "jp": {
@@ -1081,6 +1106,19 @@
     },
     "proshop": {
      "value": "プロショップを運営しています。"
+    }
+   },
+   "briefing": {
+    "recent_notice_text": "2027年1〜3月の週末予約申込と、2026年12月〜2027年1月のバレー・ヒルズ統合運営・利用料金の案内を掲載しました",
+    "notices": {
+     "items": [
+      {
+       "title": "2027年1〜3月 週末予約申込案内"
+      },
+      {
+       "title": "2026年12月〜2027年1月 バレー・ヒルズ統合運営および利用料金案内"
+      }
+     ]
     }
    }
   }

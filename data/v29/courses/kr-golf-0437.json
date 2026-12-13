@@ -70,7 +70,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-13T07:35:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -93,7 +93,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0437",
@@ -189,8 +190,11 @@
   "basis": "1인 기준, 일자별 공지 요금·실시간 예약가. 카트비 9홀 40,000원·18홀 70,000원",
   "tax_included": null,
   "cart": {
-   "value": 40000,
-   "text": "40,000원/팀(9홀), 70,000원/팀(18홀, 승용카트)"
+   "value": 50000,
+   "text": "동절기 9홀 30,000원·18홀 50,000원/팀(2026.11.25~2027.02.28)",
+   "note": "2026.12.01~12.31 18홀 예약 시 카트비 10,000원 할인도 함께 해요",
+   "source": "공개 예약처 안내",
+   "url": "https://www.kakao.golf/golf/475"
   },
   "caddie": {
    "value": null,
@@ -226,9 +230,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k475",
+   "url": "https://inwon.kr/c/k475?d=2026-12-14",
    "note": "9홀 규모라 9홀 기준으로 가장 싼 1인 그린피예요. 18홀 요금과 바로 비교하기는 어려워요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-13"
+   "checked_at": "2026-12-14"
   },
   "holes": 9
  },
@@ -500,7 +504,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-13T05:20:00+09:00"
+  "collected_at": "2026-12-14T06:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -557,7 +561,8 @@
     "basis": "Announced rate/real-time reservation price per person, per day. Cart fee: 40,000 won for 9 holes, 70,000 won for 18 holes",
     "note": "Real-time rate plan by day instead of fixed rate schedule for 9 holes only\n• 2026-11 actual transaction: 9 holes 30,000~40,000 won on weekdays, 40,000 won on weekends~, 18 holes (2 9 holes) 70,000~80,000 won on weekdays, 80,000 won on weekends~",
     "cart": {
-     "text": "40,000 won/team (9 holes), 70,000 won/team (18 holes, passenger cart)"
+     "text": "Winter rate: KRW 30,000 for 9 holes and KRW 50,000 for 18 holes per team (2026.11.25–2027.02.28)",
+     "note": "An 18-hole booking from 2026.12.01 to 12.31 also gets KRW 10,000 off the cart fee"
     },
     "caddie": {
      "text": "None (no caddy)"
@@ -686,7 +691,8 @@
     "basis": "1人基準、日付別お知らせ料金・リアルタイム予約が。カート料金9ホール40,000ウォン・18ホール70,000ウォン",
     "note": "9ホール専用固定料金表の代わりに日付別リアルタイム料金制\n•2026-11実取引：9ホール平日30,000～40,000ウォン・週末40,000ウォン～、18ホール（9ホール2回）平日70,000～80,000ウォン・週末80,000ウォン～",
     "cart": {
-     "text": "40,000ウォン/チーム(9ホール)、70,000ウォン/チーム(18ホール、乗用カート)"
+     "text": "冬季料金：9ホール30,000ウォン・18ホール50,000ウォン（1組、2026.11.25〜2027.02.28）",
+     "note": "2026.12.01〜12.31の18ホール予約はカート料金から10,000ウォン割引もあります"
     },
     "caddie": {
      "text": "なし（ノーキャディ）"

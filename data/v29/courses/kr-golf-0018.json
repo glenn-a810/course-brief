@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-13T07:35:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -30,7 +30,8 @@
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0018",
@@ -232,7 +233,13 @@
   "weekend_text": "169,000원",
   "basis": "공식 11~12월 이용요금 안내",
   "tax_included": null,
-  "cart": null,
+  "cart": {
+   "value": 80000,
+   "raw": "카트비 80,000원(1월부터 100,000원)",
+   "label": "공개 예약처 안내",
+   "url": "https://inwon.kr/c/k342",
+   "source": "공개 예약처"
+  },
   "caddie": {
    "value": 140000,
    "raw": "캐디피 140,000원",
@@ -263,9 +270,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k342?d=2026-12-13",
+   "url": "https://inwon.kr/c/k342?d=2026-12-14",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-13"
+   "checked_at": "2026-12-14"
   },
   "official_green_evidence": [
    "11~12월 이용요금: 18홀 4인 기준 주중 1부 125,000·2부 135,000, 주말·공휴일 169,000, 카트피 팀당 100,000 포함"
@@ -537,7 +544,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-13T05:20:00+09:00",
+  "collected_at": "2026-12-14T05:30:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 1월 1일부터 2월 28일까지 2·3인 플레이에 추가비용을 받지 않고, 여성 1인이 포함되면 1인 그린피를 면제해요(월요일 1·2부, 화~금 1부)\n• 1~2월 동절기 이용요금은 주중 1부 75,000~85,000원, 2부 95,000원, 주말 135,000원이에요",
   "course_notes": null,
   "alert": null,
@@ -588,7 +595,7 @@
  "coverage": {
   "basic": 0.89,
   "course": 0.2,
-  "fee": 0.75,
+  "fee": 1.0,
   "ops": 0.29,
   "facility": 0.0,
   "briefing": 0.75,
@@ -625,6 +632,9 @@
     "note": "The November–December rate is per player for four players over 18 holes and includes the green fee, basic fee and cart fee: KRW 125,000 for the weekday first round, KRW 135,000 for the second round and KRW 169,000 at weekends and on public holidays. In the winter period from 1 January to 28 February 2027 the weekday rate is KRW 75,000 before 08:00, KRW 85,000 before 09:00 and KRW 95,000 for the second round, and weekends and holidays are KRW 135,000. A team with one woman pays KRW 10,000 more per player, and two-player rounds are not available. Groups of three or fewer pay KRW 25,000 more for the cart, the caddie fee is KRW 120,000, and nine-hole rounds do not receive the discounted rate.",
     "caddie": {
      "raw": "Caddie fee KRW 140,000"
+    },
+    "cart": {
+     "raw": "Cart fee KRW 80,000"
     }
    },
    "ops": {
@@ -753,6 +763,9 @@
     "note": "11〜12月の利用料金は18ホール4名基準の1名料金で、グリーンフィー・基本料金・カート代がすべて含まれています。平日1部125,000ウォン、2部135,000ウォン、週末・祝日169,000ウォンです。2027年1月1日〜2月28日の冬季は、平日1部8時前75,000ウォン、1部9時前85,000ウォン、2部95,000ウォン、週末・祝日135,000ウォンです。女性1名を含むチームは1名グリーンフィーが10,000ウォン追加され、2名プレーはできません。3名以下の場合はカート代25,000ウォンが加算され、キャディフィーは120,000ウォンです。9ホールのみの場合は割引料金が適用されません。",
     "caddie": {
      "raw": "キャディ費 140,000ウォン"
+    },
+    "cart": {
+     "raw": "カート費 80,000ウォン"
     }
    },
    "ops": {

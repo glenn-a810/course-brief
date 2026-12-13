@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-13T07:35:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -45,7 +45,8 @@
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지"
+  "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0369",
@@ -155,7 +156,7 @@
   "weekend": 200000,
   "weekday_text": "170,000원 (비회원 18홀, 월~금)",
   "weekend_text": "200,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원(2026.11.01 공식 요금표)",
+  "basis": "1인·18홀 기본요금이에요(공식 이용요금표). 매달 적용되는 공지요금은 공지사항에서 따로 확인해요.",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -166,17 +167,22 @@
    "text": "140,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0413/",
-  "note": null,
+  "note": "12월 공지요금은 18홀 기준 평일 110,000~160,000원, 토요일 150,000~185,000원, 일요일 150,000~180,000원이에요. 12월 25일은 토요일 요금을 받아요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0413/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 12월 그린피 안내",
+    "url": "https://www.dongwonroyalcc.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=106&seq=0&depth=0&open_state=2",
+    "checked_at": "2026-12-14"
    }
   ],
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-14",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 80000,
@@ -185,7 +191,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k235",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-13"
+   "checked_at": "2026-12-14"
   }
  },
  "cancel": {
@@ -481,11 +487,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.dongwonroyalcc.co.kr/pagesite/information/notice.asp",
+   "items": [
+    {
+     "title": "12월 그린피 안내",
+     "url": "https://www.dongwonroyalcc.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=106&seq=0&depth=0&open_state=2",
+     "date": "2026-11-16"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "12월 그린피를 시간대별로 나눠 알렸어요\n• 평일은 110,000~160,000원, 토요일은 150,000~185,000원, 일요일은 150,000~180,000원이에요\n• 12월 25일은 토요일 요금을 받고 카트비 90,000원·캐디피 140,000원은 팀 기준으로 따로예요",
   "course_notes": "2018년 6월에 개장한 산악지형 18홀이에요. IP 지점은 페어웨이 폭 60m 이상, 그린 800㎡ 이상으로 넓고 연못 12개와 계류 폭포가 있어요. 지역주민 할인도 있어요",
   "review": {
    "score_5": 3.9,
@@ -529,7 +541,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-13T05:30:00+09:00"
+  "collected_at": "2026-12-14T05:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -549,7 +561,7 @@
   "fee": 1.0,
   "ops": 0.64,
   "facility": 0.4,
-  "briefing": 0.5,
+  "briefing": 1.0,
   "rental": 1.0
  },
  "i18n": {
@@ -583,7 +595,7 @@
    "fee": {
     "weekday_text": "KRW 170,000 (non-member, 18 holes, Monday to Friday)",
     "weekend_text": "KRW 200,000 (Saturday, Sunday and public holidays)",
-    "basis": "Per person, 18 holes, non-member (official fee table of 2026.11.01)",
+    "basis": "Base rate per person for 18 holes (official rate table). The monthly posted rate is announced separately in the notices.",
     "cart": {
      "text": "KRW 90,000 per team (one cart for 4 players)"
     },
@@ -593,7 +605,8 @@
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
-    }
+    },
+    "note": "The posted December rate for 18 holes is KRW 110,000–160,000 on weekdays, KRW 150,000–185,000 on Saturdays and KRW 150,000–180,000 on Sundays. Christmas Day, 25 December, is charged at the Saturday rate."
    },
    "cancel": {
     "cancel_policy": "• Weekdays: cancelling by 17:00 three days before the booking date (excluding the day) carries no penalty\n• Weekends: cancelling by 17:00 four days before carries no penalty\n• Group bookings: cancellation or change by 17:00 seven days before carries no penalty",
@@ -706,7 +719,15 @@
     }
    },
    "briefing": {
-    "course_notes": "A mountainous 18 holes opened in June 2018. At the IP point the fairways are over 60 m wide and the greens over 800 m², with 12 ponds and a stream waterfall. Local resident discounts are available"
+    "course_notes": "A mountainous 18 holes opened in June 2018. At the IP point the fairways are over 60 m wide and the greens over 800 m², with 12 ponds and a stream waterfall. Local resident discounts are available",
+    "notices": {
+     "items": [
+      {
+       "title": "December green fee"
+      }
+     ]
+    },
+    "recent_notice_text": "The December green fee was posted by time of day\n• Weekdays KRW 110,000–160,000, Saturdays KRW 150,000–185,000 and Sundays KRW 150,000–180,000\n• 25 December is charged at the Saturday rate, and the cart fee of KRW 90,000 and caddie fee of KRW 140,000 are per team on top"
    }
   },
   "jp": {
@@ -739,7 +760,7 @@
    "fee": {
     "weekday_text": "170,000ウォン（ビジター18ホール、月〜金）",
     "weekend_text": "200,000ウォン（土・日・祝日）",
-    "basis": "1人・18ホールのビジター（2026.11.01公式料金表）",
+    "basis": "1人・18ホールの基本料金です（公式料金表）。毎月適用される届出料金はお知らせで別途ご確認ください。",
     "cart": {
      "text": "90,000ウォン／組（4名1台）"
     },
@@ -749,7 +770,8 @@
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
-    }
+    },
+    "note": "12月の届出料金は18ホール基準で、平日110,000〜160,000ウォン、土曜150,000〜185,000ウォン、日曜150,000〜180,000ウォンです。12月25日は土曜料金を適用します。"
    },
    "cancel": {
     "cancel_policy": "• 平日：予約日（当日を除く）3日前17時までにキャンセルすれば違約なし\n• 週末：4日前17時までにキャンセルすれば違約なし\n• 団体予約：7日前17時までにキャンセル・変更すれば違約なし",
@@ -862,7 +884,15 @@
     }
    },
    "briefing": {
-    "course_notes": "2018年6月に開場した山岳地形の18ホールです。IP地点はフェアウェイ幅60m以上、グリーン800㎡以上と広く、池12か所と渓流の滝があります。地域住民割引もあります"
+    "course_notes": "2018年6月に開場した山岳地形の18ホールです。IP地点はフェアウェイ幅60m以上、グリーン800㎡以上と広く、池12か所と渓流の滝があります。地域住民割引もあります",
+    "notices": {
+     "items": [
+      {
+       "title": "12月のグリーンフィー"
+      }
+     ]
+    },
+    "recent_notice_text": "12月のグリーンフィーを時間帯別に掲載しました\n• 平日110,000〜160,000ウォン、土曜150,000〜185,000ウォン、日曜150,000〜180,000ウォンです\n• 12月25日は土曜料金を適用し、カート代90,000ウォンとキャディ代140,000ウォンはチーム単位で別途です"
    }
   }
  }

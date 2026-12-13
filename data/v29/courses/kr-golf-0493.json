@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-11T05:48:00+09:00",
+  "normalized_at": "2026-12-14T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -25,7 +25,8 @@
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
-  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영"
+  "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
+  "daily_patch_2026_12_14": "일일 패치 반영"
  },
  "master": {
   "course_id": "kr-golf-0493",
@@ -120,8 +121,19 @@
   "weekend_text": null,
   "basis": null,
   "tax_included": null,
-  "cart": null,
-  "caddie": null,
+  "cart": {
+   "value": 60000,
+   "text": "18홀 기준 60,000원/팀",
+   "source": "공개 예약처 안내",
+   "url": "https://www.kakao.golf/golf/539"
+  },
+  "caddie": {
+   "value": null,
+   "none": true,
+   "text": "없음(전 타임 노캐디)",
+   "source": "공개 예약처 안내",
+   "url": "https://www.kakao.golf/golf/539"
+  },
   "as_of": "2026-11-30",
   "source_url": null,
   "note": null,
@@ -351,7 +363,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-11T05:35:00+09:00",
+  "collected_at": "2026-12-14T06:30:00+09:00",
   "recent_notice_text": "모든 티타임은 온라인이나 전화로 예약해요\n• 노캐디로 운영하고 카트비는 60,000원이에요\n• 인원별 그린피와 군민 할인이 적용돼요",
   "course_notes": null,
   "alert": null,
@@ -397,7 +409,7 @@
  "coverage": {
   "basic": 1.0,
   "course": 0.2,
-  "fee": 0.0,
+  "fee": 0.25,
   "ops": 0.21,
   "facility": 0.0,
   "briefing": 0.75,
@@ -488,6 +500,12 @@
     "market": {
      "source": "No booking price found",
      "note": "No 4-player, 18-hole tee times are listed on public booking channels, so no market price is available."
+    },
+    "cart": {
+     "text": "KRW 60,000 per team for 18 holes"
+    },
+    "caddie": {
+     "text": "None (no caddie at any tee time)"
     }
    }
   },
@@ -575,6 +593,12 @@
     "market": {
      "source": "予約相場なし",
      "note": "公開予約サイトに4人・18ホールのティータイムがないため、市場価格を確認できませんでした。"
+    },
+    "cart": {
+     "text": "18ホール基準1組60,000ウォン"
+    },
+    "caddie": {
+     "text": "なし（全ティータイムでノーキャディ）"
     }
    }
   }
