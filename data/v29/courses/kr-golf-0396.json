@@ -76,7 +76,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-14T05:45:00+09:00",
+  "normalized_at": "2026-12-15T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -100,7 +100,9 @@
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
-  "daily_patch_2026_12_14": "일일 패치 반영"
+  "daily_patch_2026_12_14": "일일 패치 반영",
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "polish_2026_12_15": "알림 카드와 같은 내용을 두 번 적던 공지 요약 정리"
  },
  "master": {
   "course_id": "kr-golf-0396",
@@ -210,7 +212,7 @@
    "text": "150,000원/팀(3~4백), 2백 140,000원, 9홀 80,000원(캐디에게 직접 지급)",
    "none": false
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "source_url": "https://jungmungolf.visitkorea.or.kr/swp/use",
   "note": null,
   "sources": [
@@ -230,13 +232,13 @@
   "checked_at": "2026-12-11",
   "market": {
    "weekday_min": 121000,
-   "weekend_min": 140000,
+   "weekend_min": 158000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%A4%91%EB%AC%B8GC",
    "note": "공식 예약창은 다시 열렸지만 가격은 공개하지 않아요. 여기 값은 공개 예약처·양도 채널에 올라온 최근 실거래 가운데 가장 낮은 금액이라 정상 예약가와 다를 수 있어요.",
-   "checked_at": "2026-12-14"
+   "checked_at": "2026-12-15"
   }
  },
  "cancel": {
@@ -572,7 +574,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "2027년 1월 예약과 요금 안내를 올렸어요\n• 18홀 그린피는 주중 101,000원, 주말·공휴일 138,000원이에요\n• 평일은 2인, 주말·공휴일은 3인 이상부터 예약할 수 있어요",
+  "recent_notice_text": null,
   "course_notes": "동시 티업이고 10분 전에 티잉그라운드에 도착해요. 악천후 기준(기상청 예래동)은 시간당 3mm, 적설, 가시거리 100m, 풍속 14m/s예요. 제주에서 유일한 정통 해안 코스(OUT 한라산 조망·IN 해안 조망)이고 중문관광단지 안에서 도보로 이동할 수 있어요.",
   "review": {
    "score_5": 4.3,
@@ -624,7 +626,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-14T05:15:00+09:00"
+  "collected_at": "2026-12-15T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -644,7 +646,7 @@
   "fee": 1.0,
   "ops": 0.29,
   "facility": 0.4,
-  "briefing": 1.0,
+  "briefing": 0.75,
   "rental": 1.0
  },
  "i18n": {
@@ -802,7 +804,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "January 2027 reservations and rates were posted\n• The 18-hole green fee is KRW 101,000 on weekdays and KRW 138,000 at weekends and on public holidays\n• Weekday bookings are open to two players, and weekend and holiday bookings to three or more",
+    "recent_notice_text": null,
     "course_notes": "Simultaneous tee-off, arriving at the teeing ground 10 minutes before. Bad-weather criteria (KMA, Yerae-dong) are 3 mm of rain per hour, snow cover, visibility of 100 m and wind speed of 14 m/s. It is Jeju's only authentic seaside course (OUT with Hallasan views, IN with coastal views) and can be reached on foot within the Jungmun tourist complex.",
     "notices": {
      "items": [
@@ -974,7 +976,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2027年1月の予約と料金案内を掲載しました\n• 18ホールのグリーンフィーは平日101,000ウォン、週末・祝日138,000ウォンです\n• 平日は2人、週末・祝日は3人以上から予約できます",
+    "recent_notice_text": null,
     "course_notes": "同時ティーアップで、10分前にティーインググラウンドへ到着します。悪天候基準（気象庁・イェレ洞）は1時間3mmの雨、積雪、視程100m、風速14m/sです。済州で唯一の本格的な海岸コース（OUTは漢拏山の眺め・INは海岸の眺め）で、中文観光団地内を徒歩で移動できます。",
     "notices": {
      "items": [

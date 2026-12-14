@@ -100,7 +100,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-14T05:45:00+09:00",
+  "normalized_at": "2026-12-15T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -125,7 +125,8 @@
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
-  "daily_patch_2026_12_14": "일일 검수 정정"
+  "daily_patch_2026_12_14": "일일 검수 정정",
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0247",
@@ -232,11 +233,11 @@
   "length_m": 6633
  },
  "fee": {
-  "weekday": 116000,
-  "weekend": 126000,
-  "weekday_text": "1부 156,000~166,000 · 2부 171,000~181,000 · 3부 116,000원 (11월 주중)",
-  "weekend_text": "토: 1·2부 216,000~226,000원 · 3부 136,000원\n일: 1부 206,000~216,000 · 2부 196,000~216,000 · 3부 106,000~126,000원",
-  "basis": "2026년 11월 '이달의 그린피' 1인·18홀 시간대별. 금요일은 주중요금+10,000원. 12월 그린피는 별도 게시",
+  "weekday": 100000,
+  "weekend": 140000,
+  "weekday_text": "12월 주중 그린피예요\n• 12월 1일~13일(2부제): 1부 125,000~130,000원 · 2부 140,000원 · 13시대 130,000원\n• 2026.12.14~12.31(단부제): 100,000원\n• 금요일은 주중 요금에 10,000원을 더해요",
+  "weekend_text": "12월 주말 그린피예요\n• 토요일: 1부 160,000~170,000원 · 2부 180,000원 · 13시대 175,000원\n• 일요일: 1부 150,000~160,000원 · 2부 170,000원 · 13시대 165,000원\n• 2026.12.14~12.31은 단부제로 토요일 150,000원·일요일 140,000원이에요",
+  "basis": "2026년 12월 그린피 공지의 1인·18홀 기준이에요. 카트비는 4인 100,000원, 캐디피는 4인 150,000원이에요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -247,7 +248,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-15",
   "source_url": "https://www.golfzoncounty.com/",
   "note": null,
   "sources": [
@@ -261,9 +262,14 @@
     "url": "https://greenfeeguide.co.kr/course/gc-0278/",
     "quote": "요금 확인일 2026-11-01 (그린피가이드 2026-11-27 조회)",
     "checked_at": "2026-11-27"
+   },
+   {
+    "source": "공식 홈페이지(12월 그린피 공지)",
+    "url": "https://golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubSeq=52&golfclubInfoTableSeq=797",
+    "checked_at": "2026-12-15"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-15",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 59000,
@@ -272,7 +278,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k667",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-14"
+   "checked_at": "2026-12-15"
   }
  },
  "cancel": {
@@ -415,7 +421,7 @@
    "evidence": []
   },
   "night": {
-   "value": "3부 야간 라운드를 운영해요. 11월 16일부터는 2부제로 돌아가요.",
+   "value": "여름에는 3부 야간 라운드를 해요. 12월은 2부제(12월 1일~13일)와 단부제(2026.12.14~12.31)로 운영해서 야간 라운드는 하지 않아요.",
    "evidence": []
   },
   "closed_days": {
@@ -485,14 +491,14 @@
    "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee",
    "items": [
     {
-     "title": "화랑_12월 그린피 안내",
-     "date": "2026-12-01",
-     "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee?golfclub=hwarang"
+     "title": "12월 그린피 안내",
+     "date": "2026-11-01",
+     "url": "https://golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubSeq=52&golfclubInfoTableSeq=797"
     }
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피를 공지했어요 — 이달의 그린피에서 날짜와 시간대별 요금을 확인해 주세요",
+  "recent_notice_text": "12월 그린피를 공지했어요 — 12월 1일~13일은 2부제, 2026.12.14~12.31은 단부제로 운영해요",
   "course_notes": "진천 문백면에 있는 18홀이에요. 금요일 요금이 주중보다 1만원 높아요.",
   "review": {
    "score_5": 4.1,
@@ -536,7 +542,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-14T05:40:00+09:00"
+  "collected_at": "2026-12-15T05:50:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -589,9 +595,9 @@
     }
    },
    "fee": {
-    "weekday_text": "1st tee time 156,000–166,000 · 2nd tee time 171,000–181,000 · 3rd tee time 116,000 won (November, weekday)",
-    "weekend_text": "Sat: 1st/2nd tee time 216,000–226,000 won · 3rd tee time 136,000 won\nSun: 1st tee time 206,000–216,000 · 2nd tee time 196,000–216,000 · 3rd tee time 106,000–126,000 won",
-    "basis": "November 2026 \"green fee of the month\", per player, 18 holes, by tee time. Fridays are the weekday rate plus 10,000 won. December green fees are posted separately.",
+    "weekday_text": "December weekday green fees\n• Dec 1–13 (two flights): 1st 125,000–130,000 won · 2nd 140,000 won · 13:00 block 130,000 won\n• Dec 14–31, 2026 (single flight): 100,000 won\n• Fridays add 10,000 won to the weekday rate",
+    "weekend_text": "December weekend green fees\n• Saturday: 1st 160,000–170,000 won · 2nd 180,000 won · 13:00 block 175,000 won\n• Sunday: 1st 150,000–160,000 won · 2nd 170,000 won · 13:00 block 165,000 won\n• From Dec 14 to 31, 2026 a single flight runs at 150,000 won on Saturday and 140,000 won on Sunday",
+    "basis": "Based on the December 2026 green fee notice, per player, 18 holes. Cart 100,000 won and caddie 150,000 won per four players.",
     "cart": {
      "text": "100,000 won per team"
     },
@@ -604,12 +610,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The December green fee is posted — check this month's green fees for rates by date and tee time",
+    "recent_notice_text": "The December green fees are posted — two flights from Dec 1 to 13, a single flight from Dec 14 to 31, 2026",
     "course_notes": "An 18-hole course in Munbaek-myeon, Jincheon. Friday rates are 10,000 won higher than other weekdays.",
     "notices": {
      "items": [
       {
-       "title": "Hwarang - December green fee notice"
+       "title": "December green fee notice"
       }
      ]
     }
@@ -672,7 +678,7 @@
      "value": "Club rental rates are posted."
     },
     "night": {
-     "value": "A 3rd tee time night round is offered; from November 16 it returns to a two-flight system."
+     "value": "A 3rd night tee time runs in summer. In December the course runs two flights (Dec 1–13) and a single flight (Dec 14–31, 2026), so there is no night round."
     }
    }
   },
@@ -705,9 +711,9 @@
     }
    },
    "fee": {
-    "weekday_text": "1部156,000〜166,000・2部171,000〜181,000・3部116,000ウォン（11月平日）",
-    "weekend_text": "土：1・2部216,000〜226,000ウォン・3部136,000ウォン\n日：1部206,000〜216,000・2部196,000〜216,000・3部106,000〜126,000ウォン",
-    "basis": "2026年11月「今月のグリーンフィー」1名・18ホールの時間帯別。金曜は平日料金＋10,000ウォン。12月のグリーンフィーは別途掲載",
+    "weekday_text": "12月の平日グリーンフィーです\n• 12月1日〜13日（2フライト制）：1部 125,000〜130,000ウォン・2部 140,000ウォン・13時台 130,000ウォン\n• 2026.12.14〜12.31（単一フライト制）：100,000ウォン\n• 金曜日は平日料金に10,000ウォンを加算します",
+    "weekend_text": "12月の週末グリーンフィーです\n• 土曜日：1部 160,000〜170,000ウォン・2部 180,000ウォン・13時台 175,000ウォン\n• 日曜日：1部 150,000〜160,000ウォン・2部 170,000ウォン・13時台 165,000ウォン\n• 2026.12.14〜12.31は単一フライト制で、土曜日150,000ウォン・日曜日140,000ウォンです",
+    "basis": "2026年12月のグリーンフィー案内による1人・18ホール基準です。カートは4人100,000ウォン、キャディは4人150,000ウォンです。",
     "cart": {
      "text": "1チーム100,000ウォン"
     },
@@ -720,12 +726,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィーを案内しました — 今月のグリーンフィーで日付・時間帯別の料金をご確認ください",
+    "recent_notice_text": "12月のグリーンフィーを掲載しました — 12月1日〜13日は2フライト制、2026.12.14〜12.31は単一フライト制です",
     "course_notes": "鎮川郡文白面にある18ホールです。金曜の料金が平日より1万ウォン高いです。",
     "notices": {
      "items": [
       {
-       "title": "花郎_12月グリーンフィー案内"
+       "title": "12月グリーンフィー案内"
       }
      ]
     }
@@ -788,7 +794,7 @@
      "value": "ゴルフクラブのレンタル料金を掲載しています。"
     },
     "night": {
-     "value": "3部ナイターラウンドを運営しています。11月16日からは2部制に戻ります。"
+     "value": "夏は3部のナイター営業があります。12月は2フライト制（12月1日〜13日）と単一フライト制（2026.12.14〜12.31）で運営するため、ナイターは行いません。"
     }
    }
   }

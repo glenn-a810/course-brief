@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-14T05:45:00+09:00",
+  "normalized_at": "2026-12-15T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -93,7 +93,9 @@
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
-  "daily_patch_2026_12_14": "일일 패치 반영"
+  "daily_patch_2026_12_14": "일일 패치 반영",
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "polish_2026_12_15": "공지 원문 정정 — 윈터 라운드 데이 이벤트(원 플러스 원 혜택·2인 플레이 전화 예약 한정)"
  },
  "master": {
   "course_id": "kr-golf-0326",
@@ -194,7 +196,7 @@
    "url": "https://golf.gtc.co.kr/ANDONGLAKE/content/info-greenfee.asp",
    "none": false
   },
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "source_url": null,
   "note": null,
   "sources": [
@@ -211,8 +213,8 @@
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k260",
-   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요. 주말 최저가로 잡히는 값은 공식 그린피보다 크게 낮은 특가 티여서 주말 값은 이전에 확인한 값을 그대로 뒀어요.",
-   "checked_at": "2026-12-14"
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요. 주말 티타임은 아직 올라오지 않아 주말 값은 이전에 확인한 값을 그대로 두었어요.",
+   "checked_at": "2026-12-15"
   },
   "official_browser": {
    "green": {
@@ -356,8 +358,14 @@
    "value": null
   },
   "two_player": {
-   "evidence": [],
-   "value": null
+   "evidence": [
+    "■동계시즌2인플레이운영 혜택:2인그린피(카트별도) 기간:26.12.19~27.1.31"
+   ],
+   "value": "12월 19일~1월 31일에는 2인 플레이를 받아요(2인 그린피에 카트비는 따로, 전화 예약만)",
+   "source_url": "https://golf.gtc.co.kr/ANDONGLAKE/lounge/lounge_event_view.asp?type=2&idx=31",
+   "confidence": "high",
+   "source_type": "notice",
+   "checked_at": "2026-12-15"
   },
   "three_player": {
    "value": null,
@@ -566,9 +574,14 @@
    "url": "https://golf.gtc.co.kr/ANDONGLAKE/lounge/lounge_news.asp",
    "items": [
     {
+     "title": "윈터 라운드 데이 이벤트 안내",
+     "date": "2026-12-07",
+     "url": "https://golf.gtc.co.kr/ANDONGLAKE/lounge/lounge_event_view.asp?type=2&idx=31"
+    },
+    {
      "title": "12월 하반기 입장 요금 안내",
      "date": "2026-11-24",
-     "url": "https://golf.gtc.co.kr/ANDONGLAKE/lounge/lounge_news.asp"
+     "url": "https://golf.gtc.co.kr/ANDONGLAKE/lounge/lounge_news_view.asp?type=1&idx=135"
     }
    ],
    "tags": {}
@@ -582,8 +595,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-14T05:15:00+09:00",
-  "recent_notice_text": "12월 하반기 입장 요금 안내\n• 프리미엄 리무진카트 이벤트",
+  "collected_at": "2026-12-15T05:20:00+09:00",
+  "recent_notice_text": "12월 19일부터 1월 31일까지 동계 이벤트를 진행해요\n• 12월 19일~1월 8일: 그린피 50% 할인(경상북도 국립경국대학교 의과대학 유치 기념)\n• 1월 9일~31일: 원 플러스 원 이벤트로 그린피 50% 할인과 마일리지 적립\n• 12월 19일~1월 31일: 동계 2인 플레이 운영(2인 그린피에 카트비는 따로, 전화 예약만)",
   "course_notes": "경북 안동시에 있는 대중제 18홀 골프장이에요. 최근접 IC는 남안동IC이고 거리는 약 16.9km예요.",
   "alert": null,
   "unconfirmed": [],
@@ -616,7 +629,7 @@
   "basic": 0.89,
   "course": 0.2,
   "fee": 1.0,
-  "ops": 0.29,
+  "ops": 0.36,
   "facility": 0.2,
   "briefing": 1.0,
   "rental": 1.0
@@ -644,7 +657,7 @@
    "fee": {
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day. The lowest weekend price listed was a special tee far below the official green fee, so the weekend figure is the one confirmed earlier."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day. No weekend tee times are listed yet, so the weekend figure is the one confirmed earlier."
     }
    },
    "cancel": {
@@ -697,6 +710,9 @@
     },
     "sauna": {
      "value": "Sauna on site"
+    },
+    "two_player": {
+     "value": "Two-player rounds are accepted from 19 December to 31 January (two-player green fee, cart fee separate, phone booking only)"
     }
    },
    "facilities": {
@@ -745,11 +761,14 @@
     "notices": {
      "items": [
       {
-       "title": "December second-half entry fee notice"
+       "title": "Winter round day event"
+      },
+      {
+       "title": "Entry fees for the second half of December"
       }
      ]
     },
-    "recent_notice_text": "December second-half entry fees\n• Premium limousine cart event",
+    "recent_notice_text": "A winter event runs from 19 December to 31 January\n• 19 December–8 January: 50% off green fees (marking the push for a national medical school in Gyeongbuk)\n• 9–31 January: a one-plus-one event with 50% off green fees and mileage accrual\n• 19 December–31 January: two-player rounds are available (two-player green fee, cart fee separate, phone booking only)",
     "course_notes": "An 18-hole public course in Andong, Gyeongbuk. The nearest IC is Nam-Andong IC, about 16.9 km away."
    }
   },
@@ -775,7 +794,7 @@
    "fee": {
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。 週末の最安値として出ていたのは公式グリーンフィーより大幅に安い特価ティーだったため、週末の金額は以前に確認した値のままです。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。 週末のティータイムはまだ掲載されておらず、週末の金額は以前に確認した値のままです。"
     }
    },
    "cancel": {
@@ -828,6 +847,9 @@
     },
     "sauna": {
      "value": "サウナを運営"
+    },
+    "two_player": {
+     "value": "12月19日〜1月31日は2人プレーを受け付けます（2人グリーンフィー、カート代は別、電話予約のみ）"
     }
    },
    "facilities": {
@@ -876,11 +898,14 @@
     "notices": {
      "items": [
       {
-       "title": "12月後半の入場料金案内"
+       "title": "ウィンターラウンドデイイベント"
+      },
+      {
+       "title": "12月下半期の入場料金案内"
       }
      ]
     },
-    "recent_notice_text": "12月後半の入場料金案内\n• プレミアムリムジンカートイベント",
+    "recent_notice_text": "12月19日から1月31日まで冬季イベントを実施します\n• 12月19日〜1月8日：グリーンフィー50%割引（慶尚北道の国立慶国大学医学部誘致記念）\n• 1月9日〜31日：ワンプラスワンイベントでグリーンフィー50%割引とマイル積立\n• 12月19日〜1月31日：冬季2人プレーを実施（2人グリーンフィー、カート代は別、電話予約のみ）",
     "course_notes": "慶北安東市にあるパブリック18ホールのゴルフ場です。最寄りICは南安東ICで距離は約16.9kmです。"
    }
   }
