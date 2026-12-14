@@ -74,6 +74,9 @@ function statusOf(item: AlertItem, base = today()): Status {
   const from = parseISO(item.from);
   const to = parseISO(item.to ?? item.from);
   if (!from) return "undated";
+  // 종료일이 없는 알림(동계휴장·영업종료처럼 재개장이 아직 공지되지 않은 건)은
+  // 시작일 하루짜리 일정이 아니라 지금도 이어지는 상태로 본다 — '지남'으로 숨기지 않는다.
+  if (!item.to) return daysBetween(base, from) > 0 ? "upcoming" : "ongoing";
   if (to && daysBetween(base, to) < 0) return "past";
   if (daysBetween(base, from) > 0) return "upcoming";
   return "ongoing";
