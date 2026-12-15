@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -28,7 +28,8 @@
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
   "daily_patch_2026_12_14": "일일 패치 반영",
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
-  "polish_2026_12_15": "공식 요금표(27.1.1 적용) 대조 — 그린피 210,000/270,000 동일, 카트료는 2027년부터 110,000"
+  "polish_2026_12_15": "공식 요금표(27.1.1 적용) 대조 — 그린피 210,000/270,000 동일, 카트료는 2027년부터 110,000",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합"
  },
  "master": {
   "course_id": "kr-golf-0171",
@@ -211,7 +212,8 @@
   "cart": {
    "value": 100000,
    "source": "공식(브라우저 수집)",
-   "url": "https://www.benestgolf.com/reve/pc/gr-club-info/green-fee.do"
+   "url": "https://www.benestgolf.com/reve/pc/gr-club-info/green-fee.do",
+   "note": "2027.01.01부터 18홀 카트료가 팀당 110,000원으로 올라요."
   },
   "caddie": {
    "value": 150000,
@@ -219,7 +221,7 @@
    "url": "https://www.benestgolf.com/reve/pc/gr-club-info/green-fee.do",
    "none": false
   },
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "source_url": null,
   "note": "18홀 비수기(1·2·3·7·8·12월) 그린피예요. 평일 210,000원·휴일 270,000원이고, 9홀은 그날 18홀 요금의 절반이에요.",
   "sources": [
@@ -237,7 +239,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B8%80%EB%A0%8C%EB%A1%9C%EC%8A%A4cc",
    "note": "18홀 기준으로 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 9홀로 도는 팀은 18홀 요금의 절반 수준이에요.",
-   "checked_at": "2026-12-15"
+   "checked_at": "2026-12-16"
   },
   "official_browser": {
    "green_offseason": {
@@ -483,7 +485,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-15T05:50:00+09:00",
+  "collected_at": "2026-12-16T05:20:00+09:00",
   "recent_notice_text": "11월 이용요금과 Npay 제휴 안내를 게시했어요",
   "course_notes": null,
   "alert": null,
@@ -571,7 +573,10 @@
      "source": "TeePick (recent actual bookings)",
      "note": "The lowest price among recent actual bookings for 18 holes. A 9-hole team pays about half the 18-hole rate."
     },
-    "basis": "Based on 18-hole off-season green fees"
+    "basis": "Based on 18-hole off-season green fees",
+    "cart": {
+     "note": "From 1 January 2027 the 18-hole cart fee rises to 110,000 won per team."
+    }
    },
    "briefing": {
     "notices": {
@@ -673,7 +678,10 @@
      "source": "ティーピック（最近の実取引）",
      "note": "18ホール基準で最近実際に予約された金額のうち最も低い料金です。9ホールのチームは18ホール料金の半額ほどです。"
     },
-    "basis": "18ホールのオフシーズングリーンフィー基準"
+    "basis": "18ホールのオフシーズングリーンフィー基準",
+    "cart": {
+     "note": "2027.01.01から18ホールのカート料金が1チーム110,000ウォンに上がります。"
+    }
    },
    "briefing": {
     "notices": {

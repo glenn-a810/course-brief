@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -27,7 +27,8 @@
   "daily_patch_2026_12_12": "일일 패치(12-12)",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치1 병합"
  },
  "master": {
   "course_id": "kr-golf-0066",
@@ -269,7 +270,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C",
    "note": "공개 채널에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 양도·할인 티와 조인 매물까지 넣어 본 값이라 정상 예약가와 다를 수 있어요.",
-   "checked_at": "2026-12-15"
+   "checked_at": "2026-12-16"
   }
  },
  "cancel": {
@@ -279,7 +280,38 @@
   "evidence": [
    "주말 (회원) 3주 전 화요일 9시 / 주중 (회원) 3주 전 목요일 9시 / 비회원 2주 전부터 가능 … 선착순 예약 (https://contents.premium.naver.com/cleek/economiclaboratory/contents/260429101649653lv)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": null,
+     "member": "비회원",
+     "text": "2주 전"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": "목",
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전 목요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "non_member",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "회원 주말 예약은 3주 전 화요일 09:00, 주중은 3주 전 목요일 09:00이에요. 비회원은 2주 전부터 예약할 수 있어요(선착순)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -523,7 +555,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-15T05:30:00+09:00",
+  "collected_at": "2026-12-16T05:40:00+09:00",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 할인 안내, 2027년도 연단체 배정 공고\n• 그린 개선 작업 안내가 있어요",
   "course_notes": null,
   "alert": null,

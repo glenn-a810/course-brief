@@ -32,7 +32,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -54,7 +54,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치4 병합"
  },
  "master": {
   "course_id": "kr-golf-0413",
@@ -175,7 +176,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-16",
   "source_url": "https://www.tameuscc.co.kr/swp/penalty",
   "note": null,
   "sources": [
@@ -201,7 +202,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%83%80%EB%AF%B8%EC%9A%B0%EC%8A%A4",
    "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-15"
+   "checked_at": "2026-12-16"
   }
  },
  "cancel": {
@@ -209,7 +210,47 @@
   "open_cycle": "홈페이지 실시간예약(로그인), 전화·팩스. 조인예약 메뉴 운영해요",
   "notes": "객실은 8일 전까지 취소(1박 요금). 연중무휴예요",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 7
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "3~1일 전: 3인 그린피 또는 3개월"
+    },
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "7~4일 전: 동반자 2인 그린피 위약 또는 2개월 정지"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "7일 전까지 취소 권장"
+   ],
+   "penalty_text": [
+    "7~4일 전: 동반자 2인 그린피 위약 또는 2개월 정지",
+    "3~1일 전: 3인 그린피 또는 3개월"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -463,7 +504,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-15T05:40:00+09:00"
+  "collected_at": "2026-12-16T06:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",

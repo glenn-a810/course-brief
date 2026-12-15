@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -32,7 +32,8 @@
   "daily_patch_2026_12_12": "일일 패치(12-12)",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치1 병합"
  },
  "master": {
   "course_id": "kr-golf-0035",
@@ -418,9 +419,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k337?d=2026-12-15",
+   "url": "https://inwon.kr/c/k337?d=2026-12-16",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-15"
+   "checked_at": "2026-12-16"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -432,7 +433,26 @@
   "evidence": [
    "① 비회원 이용자가 주말이나 공휴일인 이용예정일로부터 4일전까지, 평일인 이용예정일로부터 3일전까지 예약을 취소한 경우에는 예약금의 전액을 환불하여야 한다. (출처: https://www.purunsolgc.co.kr/Policy/Service.aspx, 2026-11-27 확인)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "non_member",
+   "confidence": "medium",
+   "basis_text": [
+    "비회원 기준이에요 — 주말·공휴일 이용예정일 4일 전",
+    "평일 이용예정일 3일 전까지 취소하면 예약금을 전액 환불해요"
+   ],
+   "penalty_text": []
+  }
  },
  "ops": {
   "nocaddie": {
@@ -706,7 +726,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-15T05:30:00+09:00",
+  "collected_at": "2026-12-16T05:40:00+09:00",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

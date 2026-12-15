@@ -157,7 +157,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -179,7 +179,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치4 병합"
  },
  "master": {
   "course_id": "kr-golf-0465",
@@ -303,7 +304,7 @@
    "text": "170,000원/팀",
    "none": false
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-16",
   "source_url": "https://www.sagewood.co.kr/hongcheon/golf",
   "note": null,
   "sources": [
@@ -322,7 +323,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%84%B8%EC%9D%B4%EC%A7%80%EC%9A%B0%EB%93%9C%20%ED%99%8D%EC%B2%9C",
    "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요. 양도·할인 티까지 포함한 금액이에요.",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-16"
   }
  },
  "cancel": {
@@ -330,7 +331,38 @@
   "open_cycle": "주중(월~금)은 라운드 2달 전 해당 요일부터, 주말(토~일)은 2달 전 수요일부터. 개인 예약 월 5회, 단체(3팀 이상) 유선",
   "notes": "• 1팀 4인 1캐디, 티오프 간격 주중 9분·주말 8분\n• 노캐디(셀프) 라운드는 방문 3회 이상 고객 권장\n• 셀프 이용 시 면허 소지 지정 운전자, 잔디 진입 금지, 2볼·레슨 금지\n• 9홀 2시간 10분 진행 수칙 안내",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "month",
+     "before": 2,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "2달 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "month",
+     "before": 2,
+     "weekday": "수",
+     "time": null,
+     "member": null,
+     "text": "2달 전 수요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "주중(월~금)은 라운드 2달 전 해당 요일부터, 주말(토~일)은 2달 전 수요일부터. 개인 예약 월 5회, 단체(3팀 이상) 유선"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -618,7 +650,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-15T05:40:00+09:00"
+  "collected_at": "2026-12-16T06:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",

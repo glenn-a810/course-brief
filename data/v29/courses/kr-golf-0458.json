@@ -121,7 +121,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -145,7 +145,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치4 병합"
  },
  "master": {
   "course_id": "kr-golf-0458",
@@ -300,7 +301,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-16",
   "source_url": "https://www.yongpyong.co.kr/kor/golf/appointment/priceInfo.do",
   "note": null,
   "sources": [
@@ -324,8 +325,8 @@
    "part2": null,
    "source": "공개 예약 채널(실거래 관측)",
    "url": "https://inwon.kr/c/k180",
-   "note": "동계 휴장 중이라 지금은 예약할 수 없어요. 주말 303,000원은 카트·캐디까지 포함해 올라온 티라 그린피만 분리하면 240,000원이고, 평일 100,000원은 휴장 전 마지막으로 관측된 값이에요.",
-   "checked_at": "2026-12-11"
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요. 2026.11.16부터 동계 휴장이라 지금은 예약할 수 없어요. 값은 휴장 전에 관측된 시세예요.",
+   "checked_at": "2026-12-16"
   }
  },
  "cancel": {
@@ -337,7 +338,48 @@
   "open_cycle": "회원제\n• 정회원: 2개월 전 2번째 수요일 09:00(주중), 주말 추첨(접수마감 17:00)\n• 지정회원 10:00, 주중회원 1개월 단위 동시 오픈\n• 비회원은 인터넷 예약(월별 일정 공지), 예약 1522-3111",
   "notes": "노캐디 팀당 20,000원 추가. 정기 휴장 월 2회 월요일(법정공휴일·하계시즌 제외)",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7
+    },
+    "weekend": {
+     "days_before": 10
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "버치힐CC: 예약일 미포함 주중 7일 전",
+    "주말·공휴일·여름성수기 10일 전까지 취소 가능해요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "month",
+     "before": 2,
+     "weekday": null,
+     "time": null,
+     "member": "정회원",
+     "text": "2개월 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "lottery",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "회원제\n• 정회원: 2개월 전 2번째 수요일 09:00(주중), 주말 추첨(접수마감 17:00)\n• 지정회원 10:00, 주중회원 1개월 단위 동시 오픈\n• 비회원은 인터넷 예약(월별 일정 공지), 예약 1522-…"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -615,7 +657,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-15T05:40:00+09:00"
+  "collected_at": "2026-12-16T06:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -699,7 +741,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The course is closed for the winter, so it cannot be booked right now. The 303,000 won weekend listing included cart and caddie, so the green fee alone is 240,000 won; the weekday figure of 100,000 won is the last price observed before the closure."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day. The course is closed for winter from 2026.11.16, so it cannot be booked now, and the figure is the price observed before the closure."
     }
    },
    "cancel": {
@@ -870,7 +912,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "冬季クローズ中のため、今は予約できません。週末の303,000ウォンはカート・キャディ込みで掲載されたものなので、グリーンフィーだけに分けると240,000ウォンです。平日の100,000ウォンはクローズ前に最後に確認された価格です。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。2026.11.16から冬季休場のため現在は予約できず、値は休場前に観測した相場です。"
     }
    },
    "cancel": {

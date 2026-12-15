@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "daily_patch_2026_12_12": "일일 패치(12-12)",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합"
  },
  "master": {
   "course_id": "kr-golf-0224",
@@ -138,7 +139,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0039/"
   },
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "source_url": null,
   "note": null,
   "sources": [
@@ -157,7 +158,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B8%B0%ED%9D%A5",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-15"
+   "checked_at": "2026-12-16"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -167,7 +168,36 @@
   "open_cycle": "• 주말·공휴일과 회원의 날은 8주 전 월요일 오전 9시에 오픈해요\n• 평일은 매월 1일과 16일 오전 9시에 다음 달 보름치씩 오픈하고, 5일·20일에 2차 재예약을 받아요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 8,
+     "weekday": "월",
+     "time": "09:00",
+     "member": "회원",
+     "text": "8주 전 월요일"
+    }
+   ],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": null,
+     "scope": "weekday"
+    }
+   ],
+   "weekly": null,
+   "method": null,
+   "recurring": true,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 주말·공휴일과 회원의 날은 8주 전 월요일 오전 9시에 오픈해요\n• 평일은 매월 1일과 16일 오전 9시에 다음 달 보름치씩 오픈하고, 5일·20일에 2차 재예약을 받아요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -434,7 +464,12 @@
    "url": "https://www.ghcc.kr/mobile/board/board.asp",
    "items": [
     {
-     "title": "12/19(토), 20(일) 비회원 그린피 할인 요금 안내",
+     "title": "12/21(월) 비회원 그린피 할인 요금 안내",
+     "date": "2026-12-15",
+     "url": "https://www.ghcc.kr/mobile/board/board.asp"
+    },
+    {
+     "title": "12/19(토), 20(일) 비회원 주말 그린피 할인 요금 안내",
      "date": "2026-12-09",
      "url": "https://www.ghcc.kr/mobile/board/board_view.asp?seqid=1178&pageno=1&pagesize=10&keyword="
     },
@@ -470,8 +505,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-15T05:50:00+09:00",
-  "recent_notice_text": "12월 비회원 그린피 할인 일정을 안내했어요\n• 12월 19~20일은 1인 16만~18만 원, 평일은 13만~15만 원이에요",
+  "collected_at": "2026-12-16T05:20:00+09:00",
+  "recent_notice_text": "12월 비회원 그린피 할인 일정을 안내했어요\n• 12월 19~20일은 1인 16만~18만 원, 평일은 13만~15만 원이에요\n• 12월 21일(월) 할인 요금 안내도 올라왔어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -542,9 +577,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December non-member green fee discounts are posted\n• 12/19–20 is 160,000–180,000 won per person, and weekdays are 130,000–150,000 won",
+    "recent_notice_text": "December non-member green fee discounts are posted\n• 12/19–20 is 160,000–180,000 won per person, and weekdays are 130,000–150,000 won\n• A discount notice for 12/21 (Mon) is also posted",
     "notices": {
      "items": [
+      {
+       "title": "Non-member green fee discount for 12/21 (Mon)"
+      },
       {
        "title": "Non-member green fee discounts for 12/19 (Sat) and 12/20 (Sun)"
       },
@@ -661,9 +699,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月の非会員グリーンフィー割引日程を案内しています\n• 12月19〜20日は1人16万〜18万ウォン、平日は13万〜15万ウォンです",
+    "recent_notice_text": "12月の非会員グリーンフィー割引日程を案内しています\n• 12月19〜20日は1人16万〜18万ウォン、平日は13万〜15万ウォンです\n• 12月21日(月)の割引料金案内も掲載しました",
     "notices": {
      "items": [
+      {
+       "title": "12/21(月) 非会員グリーンフィー割引料金案内"
+      },
       {
        "title": "12/19(土)・20(日) 非会員グリーンフィー割引料金案内"
       },
@@ -674,7 +715,7 @@
        "title": "12/14(月)〜31(木) 非会員平日グリーンフィー割引料金案内"
       },
       {
-       "title": "12/07(月)〜11(金) 非会員グリーンフィー割引料金案内"
+       "title": "12/07(月)〜11(金) 非会員平日グリーンフィー割引料金案内"
       },
       {
        "title": "冬期 競技時間案内"

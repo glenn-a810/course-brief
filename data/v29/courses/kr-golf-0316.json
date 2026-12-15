@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -120,7 +120,8 @@
   "daily_patch_2026_12_07": "일일 패치(12-07): 540곳 전수 점검·동계휴장·요금 정정·관측최저가 4인18홀 통일",
   "daily_patch_2026_12_08": "일일 패치(12-08): 459곳 요금·휴장·관측최저가 4인 18홀 기준 재수집·묵은 공지 정리",
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치3 병합"
  },
  "master": {
   "course_id": "kr-golf-0316",
@@ -225,7 +226,7 @@
    "source": "오늘골프(공공데이터·공식 요금)",
    "url": "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0306/"
   },
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-16",
   "source_url": "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0306/",
   "note": null,
   "sources": [
@@ -265,11 +266,14 @@
   "official_rental": null,
   "holes": 9,
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
-   "checked_at": "2026-12-15",
-   "note": "공개 예약처에 티타임을 올리지 않아 시세를 비웠어요. 공식 요금표를 참고해 주세요.",
-   "source": "공개 예약 시세 없음"
+   "weekday_min": 30000,
+   "weekend_min": 50000,
+   "checked_at": "2026-12-16",
+   "note": "9홀 코스를 두 번 도는 18홀(9홀×2) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요.",
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "part1": null,
+   "part2": null,
+   "url": "https://inwon.kr/c/t437"
   }
  },
  "cancel": {
@@ -293,7 +297,78 @@
     "checked_at": "2026-11-27",
     "source_type": "public_info"
    }
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 3
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후에는 2일 전 10%·1일 전 20%·당일 취소·미내장 30% 위약이에요"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후에는 2일 전 10%·1일 전 20%·당일 취소·미내장 30% 위약이에요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주중·주말 모두 3일 전까지 취소할 수 있고"
+   ],
+   "penalty_text": [
+    "이후에는 2일 전 10%·1일 전 20%·당일 취소·미내장 30% 위약이에요",
+    "이후에는 2일 전 10%·1일 전 20%·당일 취소·미내장 30% 위약이에요"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": "13:00",
+     "member": null,
+     "text": "2주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "목",
+     "time": "14:00",
+     "member": null,
+     "text": "2주 전 목요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "평일 2주 전 13:00, 주말·공휴일 2주 전 목요일 14:00"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -520,7 +595,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-15T05:20:00+09:00",
+  "collected_at": "2026-12-16T05:30:00+09:00",
   "recent_notice_text": "12월 스페셜 그린피 적용(12/1~12/31)",
   "course_notes": "경북 고령군에 있는 대중제 9홀 골프장이에요. 최근접 IC는 고령IC이고 거리는 약 4.4km예요.",
   "alert": null,
@@ -582,7 +657,7 @@
    "fee": {
     "basis": "Per person for 9 holes (official December green fee). Nine holes are KRW 35,000 on weekdays and KRW 55,000 on weekends and public holidays; 18 holes are KRW 30,000-50,000 on weekdays and KRW 50,000-70,000 on weekends and public holidays. A no-caddie round adds KRW 5,000. The cart fee of KRW 90,000 and caddie fee of KRW 140,000 are per team.",
     "market": {
-     "note": "This course does not list tee times on public booking channels, so the market price is left blank. Please refer to the official rate table."
+     "note": "The lowest per-person green fee among 4-player tee times for 18 holes (two rounds of the nine-hole course). It differs from the price of a single nine-hole round."
     }
    },
    "cancel": {
@@ -704,7 +779,7 @@
    "fee": {
     "basis": "9ホール1人あたりの料金です（公式の12月グリーンフィー）。9ホールは平日35,000ウォン・週末と祝日55,000ウォン、18ホールは平日30,000～50,000ウォン・週末と祝日50,000～70,000ウォンです。ノーキャディは5,000ウォンが加算されます。カート代90,000ウォンとキャディ代140,000ウォンはチーム単位です。",
     "market": {
-     "note": "公開予約サイトにティータイムを掲載していないため、相場は空欄にしています。公式料金表をご確認ください。"
+     "note": "9ホールを2回まわる18ホール（9ホール×2）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。"
     }
    },
    "cancel": {

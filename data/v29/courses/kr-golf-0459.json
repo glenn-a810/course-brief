@@ -121,7 +121,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -145,7 +145,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치4 병합"
  },
  "master": {
   "course_id": "kr-golf-0459",
@@ -289,7 +290,7 @@
    "text": "75,000원/팀(9홀 1회 기준)",
    "none": false
   },
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-16",
   "source_url": "https://www.yongpyong.co.kr/kor/golf/appointment/priceInfo.do",
   "note": null,
   "sources": [
@@ -314,7 +315,7 @@
    "source": "확인된 부킹 시세 없음",
    "url": null,
    "note": "9홀 대중골프장은 공개 부킹 목록에 따로 올라오지 않아 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-16"
   },
   "holes": 9
  },
@@ -323,7 +324,46 @@
   "open_cycle": "매월 첫 번째 목요일 09:00 온라인 예약 오픈(1개월 단위)",
   "notes": "9홀 단위 예약. 모노카트 셀프 운영해요",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 14
+    },
+    "weekend": {
+     "days_before": 14
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소는 이용일 14일 전까지",
+    "예약 변경은 7일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [],
+   "monthly": [
+    {
+     "day": null,
+     "weekday": "목",
+     "time": "09:00",
+     "scope": "both",
+     "ordinal": "first"
+    }
+   ],
+   "weekly": null,
+   "method": "online",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "매월 첫 번째 목요일 09:00 온라인 예약 오픈(1개월 단위)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -596,7 +636,7 @@
    "https://greenfeeguide.co.kr/course/gc-0242/",
    "https://todaygolfgo.com/regions/gangwon/"
   ],
-  "collected_at": "2026-12-15T05:40:00+09:00"
+  "collected_at": "2026-12-16T06:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",

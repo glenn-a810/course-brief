@@ -103,7 +103,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-15T05:45:00+09:00",
+  "normalized_at": "2026-12-16T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -127,7 +127,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
   "daily_patch_2026_12_14": "일일 패치 반영",
-  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치4 병합"
  },
  "master": {
   "course_id": "kr-golf-0440",
@@ -244,7 +245,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-16",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0247/",
   "note": "• 2026 시즌 영업은 12월 7일(월)에 끝나요. 그 전까지만 라운드할 수 있어요\n• 18홀 비회원 요금은 주중·주말 모두 110,000~140,000원이고 시즌·시간대별로 달라져요\n• 카트비와 캐디피는 따로예요",
   "sources": [
@@ -268,8 +269,8 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%95%98%EC%9D%B4%EC%9B%90",
-   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요.\n• 주말 최저가가 정가(140,000원)의 두 배가 넘어 4인 18홀 정상 라운드로 보기 어려워 비워 두었어요\n• 평일 최저가는 12월 관측값이에요",
-   "checked_at": "2026-12-04"
+   "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요.\n• 2026.12.08부터 겨울 휴장이라 지금은 예약할 수 없고, 평일 값은 휴장 전에 관측된 시세예요\n• 주말 최저가가 정가(140,000원)의 두 배가 넘어 4인 18홀 정상 라운드로 보기 어려워 비워 두었어요",
+   "checked_at": "2026-12-16"
   }
  },
  "cancel": {
@@ -286,7 +287,68 @@
    "※ 예약취소는 경기일 기준 주말(4일전),주중(3일전) 17시까지 취소해야 합니다.",
    "정기예약 접수일자-예약접수일(매주 화요일) (https://www.high1.com/golf/contents.do?key=760)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 4,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "주말 이용 4일 전·주중 이용 3일 전 17:00까지 취소 가능해요 주말",
+    "주말 이용 4일 전·주중 이용 3일 전 17:00까지 취소 가능해요 주말"
+   ],
+   "penalty_text": [
+    "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%",
+    "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": "10:00",
+     "scope": "both"
+    }
+   ],
+   "weekly": {
+    "weekday": "화",
+    "time": null
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "low",
+   "text": "매주 화요일 정기예약 접수(약 3개월 전 일정) — 같은 페이지에 '매월 1일 10:00 오픈' 안내도 병존"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -575,7 +637,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-15T05:40:00+09:00"
+  "collected_at": "2026-12-16T06:15:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -647,7 +709,7 @@
     },
     "market": {
      "source": "Teepick Golf (observed transactions)",
-     "note": "This is not a list price but the lowest actual price posted on public booking channels.\n• The weekend low was more than double the list price of KRW 140,000, so it did not look like a normal four-person 18-hole round and was left blank.\n• The weekday low is today’s observation."
+     "note": "This is not a list price but the lowest actual price posted on public booking channels.\n• The course has been closed for winter since 2026.12.08, so it cannot be booked now; the weekday figure is the price observed before the closure.\n• The weekend low was more than double the list price of KRW 140,000, so it did not look like a normal four-person 18-hole round and was left blank."
     },
     "note": "• The 2026 season ends on Monday, December 7, so rounds are available only before that.\n• Non-member 18-hole rates are KRW 110,000–140,000 on both weekdays and weekends and vary by season and tee time.\n• Cart and caddie fees are separate."
    },
@@ -813,7 +875,7 @@
     },
     "market": {
      "source": "ティーピックゴルフ（実取引の観測）",
-     "note": "公示価格ではなく、公開予約チャネルに掲載された実際の最安値です。\n• 週末最安値が正規料金（140,000ウォン）の2倍を超え、4人18ホールの通常ラウンドとは見なしにくいため空欄にしました。\n• 平日最安値は本日の観測値です。"
+     "note": "公示価格ではなく、公開予約チャネルに掲載された実際の最安値です。\n• 2026.12.08から冬季休場のため現在は予約できず、平日の値は休場前に観測した相場です。\n• 週末最安値が正規料金（140,000ウォン）の2倍を超え、4人18ホールの通常ラウンドとは見なしにくいため空欄にしました。"
     },
     "note": "• 2026年シーズンの営業は12月7日（月）で終了するため、それ以前のみラウンドできます。\n• 18ホール非会員料金は平日・週末とも110,000～140,000ウォンで、シーズンや時間帯によって異なります。\n• カート代とキャディフィーは別です。"
    },
