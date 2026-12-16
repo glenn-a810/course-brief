@@ -492,6 +492,82 @@ ok(bundle.includes("#/embed") || bundle.includes("/embed/"), "app.js 에 임베�
 ok(bundle.includes("embedSnippet") || bundle.includes("iframe"), "app.js 에 임베드 코드 생성");
 ok(!locs.some((u) => u.includes("/embed/")), "sitemap 에 임베드 페이지 없음(noindex)");
 
+// 12) 관측최저가 시세 이력(data/v29/market_price_history — dist 에는 넣지 않는 분석용 원본)
+//   정정한 구장의 과거 기록 모순(오귀속 잔존 · 오늘 기록과 상세 불일치)을 배포 전에 걸러 낸다.
+const mhDir = path.join(root, "data/v29/market_price_history");
+const mhFiles = (await readdir(mhDir)).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).sort();
+ok(mhFiles.length >= 2, `market_price_history 월별 파일 ${mhFiles.length}개`);
+const mhDays = {};
+let mhSchemaBad = 0;
+let mhCountsBad = 0;
+for (const f of mhFiles) {
+  const doc = JSON.parse(await readFile(path.join(mhDir, f), "utf8"));
+  if (doc.dataset?.schema !== "coursebrief/market-price-history-1") mhSchemaBad++;
+  const d = doc.days ?? {};
+  const byDay = Object.fromEntries(Object.entries(d).map(([day, v]) => [day, Object.keys(v).length]));
+  const recCount = Object.values(byDay).reduce((a, b) => a + b, 0);
+  const cids = new Set(Object.values(d).flatMap((v) => Object.keys(v)));
+  const c = doc.dataset?.counts ?? {};
+  const byDaySame =
+    Object.keys(byDay).length === Object.keys(c.by_day ?? {}).length &&
+    Object.entries(byDay).every(([k, v]) => c.by_day?.[k] === v);
+  if (c.records !== recCount || c.days !== Object.keys(d).length || c.courses !== cids.size || !byDaySame) mhCountsBad++;
+  Object.assign(mhDays, d);
+}
+ok(mhSchemaBad === 0, "market_price_history 스키마");
+ok(mhCountsBad === 0, "market_price_history counts(일·구장·건수) 실제와 일치");
+
+let mhBadRec = 0;
+for (const recs of Object.values(mhDays)) {
+  for (const r of Object.values(recs)) {
+    const w = r.weekday, e = r.weekend;
+    if (w == null && e == null) mhBadRec++;
+    else if ([w, e].some((v) => v != null && !(typeof v === "number" && v > 0))) mhBadRec++;
+    if (typeof r.checked_at !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(r.checked_at)) mhBadRec++;
+  }
+}
+ok(mhBadRec === 0, `market_price_history 레코드 값 정상(0원·양쪽 null·확인일 형식 위반 ${mhBadRec}건)`);
+
+// 오늘(최신일) 기록은 현재 상세 fee.market 과 1:1 이어야 한다.
+const mhDates = Object.keys(mhDays).sort();
+const mhLatest = mhDates[mhDates.length - 1];
+let mhNowMiss = 0;
+let mhNowDiff = 0;
+let mhSeen = 0;
+for (const f of files) {
+  const obj = JSON.parse(await readFile(path.join(dir, f), "utf8"));
+  const m = obj.fee?.market ?? {};
+  const priced = m.weekday_min != null || m.weekend_min != null;
+  const rec = mhDays[mhLatest]?.[obj.course_id];
+  if (!priced) continue;
+  if (!rec) { mhNowMiss++; continue; }
+  mhSeen++;
+  const checked = m.checked_at ?? obj.fee?.checked_at ?? null;
+  if ((rec.weekday ?? null) !== (m.weekday_min ?? null) || (rec.weekend ?? null) !== (m.weekend_min ?? null) ||
+      (rec.source ?? null) !== (m.source ?? null) || (rec.checked_at ?? null) !== checked) mhNowDiff++;
+}
+if (Object.keys(mhDays[mhLatest] ?? {}).length !== mhSeen) mhNowDiff++; // 값 없는 구장이 오늘 기록에 남은 경우
+ok(mhNowMiss === 0, `시세 이력 최신일(${mhLatest})에 관측값 있는 구장 모두 기록 (누락 ${mhNowMiss}건)`);
+ok(mhNowDiff === 0, `시세 이력 최신일(${mhLatest})이 현재 상세 fee.market 과 일치 (불일치 ${mhNowDiff}건)`);
+
+// 정정(제외) 목록 — 오귀속으로 빼낸 (구장·날짜) 기록이 다시 들어오지 않았는지.
+const corrPath = path.join(mhDir, "corrections.json");
+let corrOk = await exists(corrPath);
+let corrRows = 0;
+const corrigenda = [];
+if (corrOk) {
+  const corr = JSON.parse(await readFile(corrPath, "utf8"));
+  corrOk = corr.dataset?.schema === "coursebrief/market-history-corrections-1" && Array.isArray(corr.removed);
+  if (corrOk) {
+    for (const row of corr.removed) {
+      corrRows += Array.isArray(row.dates) ? row.dates.length : 0;
+      for (const day of row.dates ?? []) if (mhDays[day]?.[row.course_id]) corrigenda.push(`${row.course_id}@${day}`);
+    }
+  }
+}
+ok(corrOk && corrRows >= 47, `market_price_history 정정 목록(corrections.json) ${corrRows}건 로드`);
+ok(corrigenda.length === 0, `정정(제외)한 오귀속 기록이 이력에 다시 없음${corrigenda.length ? " — " + corrigenda.slice(0, 5).join(", ") : ""}`);
+
 // 11) 결과
 console.log(notes.map((n) => `  ✓ ${n}`).join("\n"));
 if (errors.length) {

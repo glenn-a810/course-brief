@@ -429,6 +429,7 @@ data/v29/
 - **값이 바뀌지 않아도 매일 남깁니다** — 날씨와 날짜로 맞물려 봐야 하므로 `price_history.json`(값이 바뀐 날만)과 규칙이 다릅니다.
 - 그날 관측최저가가 없는 구장은 그날 기록하지 않습니다(2026-11-29 기준 278곳).
 - 갱신: `npm run data:market` (`scripts/record_market_snapshot.py`, `--date`/`--dry-run` 지원). 배포본에는 복사하지 않습니다.
+- **정정(제외) 목록**: 같은 폴더의 `corrections.json` (schema `coursebrief/market-history-corrections-1`)에 예약처 오귀속 등으로 판명돼 뺀 (구장·날짜) 기록을 사유·PR와 함께 적어 둡니다. `npm run verify` 가 이 기록이 이력에 다시 생기지 않았는지, 최신일 기록이 현재 상세 `fee.market`(값·출처·확인일)과 1:1 인지, `counts` 와 값 형식이 맞는지 검사합니다.
 
 ---
 
