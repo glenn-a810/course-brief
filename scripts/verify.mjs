@@ -151,6 +151,7 @@ const KEYS = ["course_id", "meta", "master", "course", "fee", "cancel", "ops", "
 let keyIssues = 0;
 let marketCount = 0;
 let marketPriced = 0;
+const marketNullIds = [];
 let i18nCount = 0;
 let i18nBroken = 0;
 let ratingCount = 0;
@@ -188,6 +189,7 @@ for (const f of files) {
   const market = obj.fee?.market;
   if (market && typeof market === "object") marketCount++;
   if (market && (market.weekday_min != null || market.weekend_min != null)) marketPriced++;
+  if (market === null) marketNullIds.push(obj.course_id);
   if (obj.i18n?.en && obj.i18n?.jp) {
     i18nCount++;
     i18nBroken += scanI18n(obj, obj.i18n.en) + scanI18n(obj, obj.i18n.jp);
@@ -206,6 +208,12 @@ ok(legacyRating === 0, `10점 만점 잔여 필드 없음 (${legacyRating}건)`)
 ok(courses.every((c) => c.rating == null || (c.rating > 0 && c.rating <= 5)), "index rating 도 0 < 값 ≤ 5");
 ok(marketCount >= 500, `관측최저가 fee.market ${marketCount}곳 ≥ 500`);
 ok(marketPriced >= 370, `관측최저가 값 보유 ${marketPriced}곳 ≥ 370`);
+// 상세에서 관측최저가를 비운(fee.market = null) 구장은 목록 index.json 에도 green_fee(basis=market)가 남지 않아야 한다.
+const indexById = new Map(courses.map((c) => [c.id, c]));
+const marketNullInIndex = marketNullIds.filter((id) => indexById.get(id)?.green_fee?.basis === "market");
+ok(marketNullInIndex.length === 0,
+  `관측최저가 없는(fee.market null) 구장 ${marketNullIds.length}곳은 index green_fee.basis 가 market 이 아님` +
+  (marketNullInIndex.length ? ` — ${marketNullInIndex.slice(0, 5).join(", ")}` : ""));
 ok(i18nCount >= 530, `구장 본문 번역 i18n.en/jp ${i18nCount}곳 ≥ 530`);
 ok(i18nBroken === 0, `번역 경로가 원문과 모두 맞물림${i18nBroken ? ` — 맞지 않는 잎 ${i18nBroken}개` : ""}`);
 ok(keyIssues === 0, `12키 구조·파일명 일치 (문제 ${keyIssues}건)`);
@@ -565,7 +573,7 @@ if (corrOk) {
     }
   }
 }
-ok(corrOk && corrRows >= 47, `market_price_history 정정 목록(corrections.json) ${corrRows}건 로드`);
+ok(corrOk && corrRows >= 55, `market_price_history 정정 목록(corrections.json) ${corrRows}건 로드`);
 ok(corrigenda.length === 0, `정정(제외)한 오귀속 기록이 이력에 다시 없음${corrigenda.length ? " — " + corrigenda.slice(0, 5).join(", ") : ""}`);
 
 // 11) 결과

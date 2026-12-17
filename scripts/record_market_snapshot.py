@@ -10,13 +10,17 @@ L3. 관측최저가 일일 스냅샷 — `data/v29/market_price_history/YYYY-MM.
      (`source`, `checked_at` 도 함께 옮긴다)
   2. `fee.market` 이 없거나 비어 있고 `fee.weekday_basis`/`fee.weekend_basis` 가 `market` 이면
      `fee.weekday`/`fee.weekend` 를 market 시드로 기록
-  3. 그것도 없으면 `index.json` 의 `green_fee.basis == "market"` 인 값(`green_fee.weekday`/`weekend`)을 시드로 기록
+  3. 그것도 없으면 `index.json` 의 `green_fee.basis == "market"` 인 값(`green_fee.weekday`/`weekend`)을 시드로 기록.
+     단, 상세 `fee` 에 `market` 키가 있는데 값이 비어 있으면(명시적 `null` 포함) 상세가 우선이므로
+     `index.json` 폴백을 타지 않는다 — 상세에서 지운 오귀속 가격이 다시 끌어와지지 않게.
   → 셋 다 없으면 그 구장은 그날 기록하지 않는다(0 이 아니라 '없음').
 
 기록 규칙
   - 하루에 한 벌: 값이 바뀌지 않아도 그날 값을 남긴다. 날씨와 날짜로 맞물려 봐야 하므로
     `price_history.json`(값이 바뀐 날만)과 달리 매일 기록한다.
   - 같은 날 다시 돌리면 값이 같은 구장은 그대로 두고, 달라진 구장만 갱신한다(멱등).
+  - 같은 날 다시 돌렸을 때 이번 스냅샷(`records`)에 없는 구장이 그날 기존 기록에 남아 있으면 삭제한다
+    (`removed` 로 집계) — 관측값이 비워진 구장이 그날 이력에 남지 않게.
   - 없는 값은 `null`.
   - 파일은 달마다 하나. `--date` 가 지난달이면 지난달 파일에 쓴다.
 
@@ -107,6 +111,11 @@ def market_of(detail: dict, idx_row: dict) -> dict | None:
                 "checked_at": fee.get("checked_at"),
             }
 
+    # 상세 fee 에 market 키가 있는데 값이 비어 있으면(명시적 null 포함) 상세가 우선이다.
+    # index.json 의 green_fee(basis=market)에 남은 옛 시세를 다시 끌어와 오귀속을 되살리지 않는다.
+    if "market" in fee:
+        return None
+
     # 3) index.json 의 green_fee.basis == market 시드
     g = (idx_row or {}).get("green_fee") or {}
     if g.get("basis") == "market":
@@ -175,6 +184,11 @@ def main() -> int:
         else:
             updated += 1
         day_map[cid] = rec
+    # 같은 날 재실행 — 이번 스냅샷에 없는 구장(관측값이 비워진 구장)은 그날 기록에서 삭제한다.
+    removed_ids = sorted(cid for cid in day_map if cid not in records)
+    for cid in removed_ids:
+        del day_map[cid]
+    removed = len(removed_ids)
     days[day] = {k: day_map[k] for k in sorted(day_map)}
 
     by_day = {d: len(days[d]) for d in sorted(days)}
@@ -187,9 +201,12 @@ def main() -> int:
     doc["days"] = {d: days[d] for d in sorted(days)}
 
     print(f"{day} 관측최저가 — 상세 {len(files)}곳 중 값 있음 {len(records)}곳 "
-          f"(새로 {added} · 갱신 {updated} · 그대로 {same})")
+          f"(새로 {added} · 갱신 {updated} · 그대로 {same} · 삭제 {removed})")
     for src, n in sorted(src_count.items(), key=lambda kv: -kv[1]):
         print(f"  · {src}: {n}곳")
+    if removed_ids:
+        shown = ", ".join(removed_ids[:20]) + (" …" if len(removed_ids) > 20 else "")
+        print(f"  · 삭제 {removed}곳: {shown}")
     if args.dry_run:
         print(f"(dry-run — {os.path.relpath(path, ROOT)} 쓰지 않았습니다)")
         return 0

@@ -425,7 +425,8 @@ data/v29/
 }
 ```
 
-- 값은 상세 `fee.market` 의 실거래 관측 최저가(`weekday_min` → `weekday`, `weekend_min` → `weekend`)입니다. `fee.market` 이 없으면 `fee.weekday_basis`/`weekend_basis` 가 `market` 인 요금, 그것도 없으면 `index.json` 의 `green_fee.basis == "market"` 값을 시드로 씁니다.
+- 값은 상세 `fee.market` 의 실거래 관측 최저가(`weekday_min` → `weekday`, `weekend_min` → `weekend`)입니다. 상세 `fee` 에 `market` 키가 있는데 값이 비어 있으면(명시적 `null` 포함) 상세가 우선이므로 `index.json` 폴백을 타지 않습니다. `fee.market` 키 자체가 없을 때만 `fee.weekday_basis`/`weekend_basis` 가 `market` 인 요금, 그것도 없으면 `index.json` 의 `green_fee.basis == "market"` 값을 시드로 씁니다.
+- **같은 날 재실행** 시 이번 스냅샷에 없는 구장(관측값이 비워진 구장)은 그날 기록에서 삭제합니다(`removed` 로 집계).
 - **값이 바뀌지 않아도 매일 남깁니다** — 날씨와 날짜로 맞물려 봐야 하므로 `price_history.json`(값이 바뀐 날만)과 규칙이 다릅니다.
 - 그날 관측최저가가 없는 구장은 그날 기록하지 않습니다(2026-11-29 기준 278곳).
 - 갱신: `npm run data:market` (`scripts/record_market_snapshot.py`, `--date`/`--dry-run` 지원). 배포본에는 복사하지 않습니다.
