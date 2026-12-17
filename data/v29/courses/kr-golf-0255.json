@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-16T05:45:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -71,7 +71,8 @@
   "daily_patch_2026_12_13": "일일 패치 395곳 병합 — 관측최저가 재수집·12월 요금·신규 공지",
   "daily_patch_2026_12_14": "일일 패치 반영",
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
-  "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합"
+  "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0255",
@@ -178,11 +179,11 @@
   "length_m": 2970
  },
  "fee": {
-  "weekday": 70000,
-  "weekend": 120000,
-  "weekday_text": "70,000~160,000원 (주중, 1·2부 18홀·일반캐디(9홀 별도))",
-  "weekend_text": "120,000~180,000원 (토·공휴일, 1·2부 18홀·일반캐디(9홀 별도))",
-  "basis": "공식 요금표에서 확인한 공시 정상가 범위예요. 요일·시간대·계절에 따라 달라서 최저~최고로 표기해요.",
+  "weekday": 40000,
+  "weekend": 40000,
+  "weekday_text": "40,000~70,000원 (12월 주중 1·2부)\n• 월~목: 1부 40,000~60,000원 · 2부 40,000~70,000원\n• 금요일: 1부 40,000~70,000원 · 2부 40,000~80,000원\n• 2026.12.22~12.31은 1부제로 월~목 40,000~60,000원 · 금요일 50,000~70,000원이에요",
+  "weekend_text": "40,000~95,000원 (12월 토·공휴일 1·2부)\n• 토·공휴일: 1부 40,000~95,000원 · 2부 50,000~95,000원\n• 일요일: 1부 40,000~80,000원 · 2부 60,000~80,000원\n• 2026.12.22~12.31은 1부제로 60,000~80,000원이에요",
+  "basis": "공식 12월 그린피 안내 기준이에요. 18홀 그린피이고 카트비·캐디피는 따로예요. 2026.12.25에는 공휴일 요금이 적용돼요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -193,9 +194,9 @@
    "text": "18홀 150,000원/팀, 9홀 75,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-18",
   "source_url": "http://www.ochangedincc.com",
-  "note": "계절·시간대·잔여예약에 따라 실제 결제가는 달라질 수 있음.",
+  "note": "계절·시간대·잔여 예약에 따라 실제 결제 금액이 달라질 수 있어요.",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -206,18 +207,23 @@
     "source": "원더골프(공식 요금표 정리)",
     "url": "https://wondergolf.co.kr/courses/kr-kakao-12411550",
     "checked_at": "2026-11-27"
+   },
+   {
+    "source": "공식 홈페이지(12월 그린피 안내)",
+    "url": "http://www.ochangedincc.com/Board/Detail?bd_main_seq=3093",
+    "checked_at": "2026-12-18"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-18",
   "market": {
    "weekday_min": 30000,
-   "weekend_min": 140000,
+   "weekend_min": 35000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%97%90%EB%94%98%EB%B2%84%EB%9F%ACcc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-16"
+   "checked_at": "2026-12-18"
   }
  },
  "cancel": {
@@ -500,7 +506,7 @@
    "https://greenfeeguide.co.kr/course/gc-0275/",
    "https://wondergolf.co.kr/courses/kr-kakao-12411550"
   ],
-  "collected_at": "2026-12-16T05:20:00+09:00"
+  "collected_at": "2026-12-18T05:20:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -542,10 +548,10 @@
     "night_light": "Night tee times available (confirmed 2026)"
    },
    "fee": {
-    "weekday_text": "70,000–160,000 won (weekday, 1st/2nd tee time, 18 holes, standard caddy; 9 holes separate)",
-    "weekend_text": "120,000–180,000 won (Saturday and holidays, 1st/2nd tee time, 18 holes, standard caddy; 9 holes separate)",
+    "weekday_text": "KRW 40,000–70,000 (weekdays, 1st/2nd tee time in December)\n• Mon–Wed: 1st KRW 40,000–60,000, 2nd KRW 40,000–70,000\n• Friday: 1st KRW 40,000–70,000, 2nd KRW 40,000–80,000\n• From 22 to 31 December a single tee time runs at KRW 40,000–60,000 on Mon–Wed and KRW 50,000–70,000 on Friday",
+    "weekend_text": "KRW 40,000–95,000 (Saturdays, Sundays and holidays, 1st/2nd tee time in December)\n• Saturday and holidays: 1st KRW 40,000–95,000, 2nd KRW 50,000–95,000\n• Sunday: 1st KRW 40,000–80,000, 2nd KRW 60,000–80,000\n• From 22 to 31 December a single tee time runs at KRW 60,000–80,000",
     "note": "The amount actually charged may differ by season, tee time and remaining availability.",
-    "basis": "The range of published regular rates from the official rate sheet. Rates vary by weekday, tee time and season, so the low-to-high range is shown.",
+    "basis": "Based on the official December green fee notice, 18 holes; cart and caddy fees are separate. Christmas Day, 25 December 2026, is charged at the holiday rate.",
     "cart": {
      "text": "18 holes 100,000 won per team, 9 holes 50,000 won per team"
     },
@@ -663,10 +669,10 @@
     "night_light": "夜間営業あり（2026年確認）"
    },
    "fee": {
-    "weekday_text": "70,000〜160,000ウォン（平日・1・2部18ホール・一般キャディ（9ホールは別途））",
-    "weekend_text": "120,000〜180,000ウォン（土曜・祝日、1・2部18ホール・一般キャディ（9ホールは別途））",
+    "weekday_text": "40,000～70,000ウォン（12月平日・1部2部）\n• 月～水：1部40,000～60,000ウォン・2部40,000～70,000ウォン\n• 金曜：1部40,000～70,000ウォン・2部40,000～80,000ウォン\n• 2026.12.22～12.31はワンティー制で月～水40,000～60,000ウォン・金曜50,000～70,000ウォンです",
+    "weekend_text": "40,000～95,000ウォン（12月土曜・祝日・日曜・1部2部）\n• 土曜・祝日：1部40,000～95,000ウォン・2部50,000～95,000ウォン\n• 日曜：1部40,000～80,000ウォン・2部60,000～80,000ウォン\n• 2026.12.22～12.31はワンティー制で60,000～80,000ウォンです",
     "note": "季節・時間帯・残予約により実際の支払額は異なる場合があります。",
-    "basis": "公式料金表で確認した公示通常価格の範囲です。曜日・時間帯・季節によって変わるため、最低〜最高で表記しています。",
+    "basis": "公式の12月グリーンフィー案内に基づく18ホールの料金で、カート・キャディ費は別です。2026.12.25は祝日料金が適用されます。",
     "cart": {
      "text": "18ホール100,000ウォン／チーム、9ホール50,000ウォン／チーム"
     },

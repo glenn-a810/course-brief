@@ -63,7 +63,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-17T05:35:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -91,7 +91,8 @@
   "daily_patch_2026_12_14": "일일 패치 반영",
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치3 병합",
-  "daily_patch_2026_12_17": "일일 패치 배치3 — 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_17": "일일 패치 배치3 — 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0347",
@@ -201,7 +202,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "source_url": "https://www.debeach.co.kr/",
   "note": "공식 표제가 \"1. 그린피 제세금\"이라 세금 포함 여부 문구로는 확정할 수 없어요(예약 시 확인). 폭우·폭설 중단 시 9홀 정산(카트 50,000·캐디 80,000).",
   "sources": [
@@ -213,14 +214,14 @@
   ],
   "checked_at": "2026-12-06",
   "market": {
-   "weekday_min": 120000,
-   "weekend_min": 160000,
+   "weekday_min": 110000,
+   "weekend_min": 150000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k234",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-17"
+   "checked_at": "2026-12-18"
   }
  },
  "cancel": {
@@ -438,8 +439,13 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://www.debeach.co.kr/customer/notice/9187",
+   "url": "https://www.debeach.co.kr/customer/notice/9193",
    "items": [
+    {
+     "title": "1월 그린피 안내",
+     "date": "2026-12-17",
+     "url": "https://www.debeach.co.kr/customer/notice/9193"
+    },
     {
      "title": "12월 그린피 안내",
      "date": "2026-11-16",
@@ -448,7 +454,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피 안내",
+  "recent_notice_text": "1월 주중·주말 그린피 안내를 올렸어요\n• 2027.01.01~01.31 적용, 정상요금은 주중 210,000원·주말 260,000원이에요\n• 1부 7시대는 주중 150,000원·주말 190,000원, 8시대는 주중 160,000원·주말 200,000원이에요\n• 2부는 주중 190,000원·주말 260,000원이고, 1월 1일은 공휴일 요금을 적용해요",
   "course_notes": "3면이 바다로 둘러싸인 시사이드 링크스(설계 송호), 18홀 중 12개 홀 바다 조망, 해안 바람 영향이 큼. 2023년 1~3월 1·3·7·14·15번홀 리노베이션과 페어웨이 중지 전면 교체, 아웃 9번홀 비치벙커 조성.",
   "review": {
    "score_5": 4.3,
@@ -489,7 +495,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-17T05:30:00+09:00"
+  "collected_at": "2026-12-18T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -640,10 +646,13 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December green fees",
+    "recent_notice_text": "January weekday and weekend green fees are posted\n• Effective 1 to 31 January 2027; standard rates are KRW 210,000 on weekdays and KRW 260,000 on weekends\n• First-round 7 o'clock slots are KRW 150,000 on weekdays and KRW 190,000 on weekends; 8 o'clock slots are KRW 160,000 on weekdays and KRW 200,000 on weekends\n• Second round is KRW 190,000 on weekdays and KRW 260,000 on weekends; 1 January uses holiday rates",
     "course_notes": "A seaside links surrounded by sea on three sides (designed by Song Ho), with sea views from 12 of the 18 holes and a strong coastal wind. In January–March 2023 holes 1, 3, 7, 14 and 15 were renovated, the fairways fully replaced with zoysia and a beach bunker built on the out nine's 9th hole.",
     "notices": {
      "items": [
+      {
+       "title": "January green fee notice"
+      },
       {
        "title": "December green fee notice"
       }
@@ -778,10 +787,13 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月のグリーンフィー",
+    "recent_notice_text": "1月の平日・週末グリーンフィー案内を掲載しました\n• 2027.01.01〜01.31適用、通常料金は平日210,000ウォン・週末260,000ウォンです\n• 1部7時台は平日150,000ウォン・週末190,000ウォン、8時台は平日160,000ウォン・週末200,000ウォンです\n• 2部は平日190,000ウォン・週末260,000ウォンで、1月1日は祝日料金を適用します",
     "course_notes": "三方を海に囲まれたシーサイドリンクス（設計：宋虎）で、18ホールのうち12ホールから海を望み、海岸の風の影響が大きいです。2023年1〜3月に1・3・7・14・15番ホールをリノベーションし、フェアウェイの中芝を全面張り替え、アウト9番ホールにビーチバンカーを造成しました。",
     "notices": {
      "items": [
+      {
+       "title": "1月グリーンフィー案内"
+      },
       {
        "title": "12月グリーンフィー案内"
       }

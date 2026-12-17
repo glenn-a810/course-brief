@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-17T05:35:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -26,7 +26,8 @@
   "daily_patch_2026_12_09": "일일 패치 395곳 병합 — 동계휴장·12월 요금 정정·관측최저가 갱신",
   "daily_patch_2026_12_10": "일일 패치(12-10): 540곳 전수 관측최저가(4인·18홀)·동계휴장·2027년 1월 요금·묵은 알림 정리·렌탈 갱신",
   "daily_patch_2026_12_11": "일일 패치(12-11): 540곳 전수 점검·관측최저가 4인 18홀 재수집 및 1월 요금·동계휴장 반영",
-  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0113",
@@ -237,7 +238,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0053/",
    "none": false
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-18",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0053/",
   "note": null,
   "sources": [
@@ -255,14 +256,14 @@
   ],
   "official_rental": null,
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 50000,
+   "weekend_min": 69000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장",
-   "url": "https://inwon.kr/c/k439?d=2026-12-17",
-   "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-17"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k439?d=2026-12-18",
+   "note": "9홀 코스를 두 번 도는 18홀(9홀×2) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요.",
+   "checked_at": "2026-12-18"
   }
  },
  "cancel": {
@@ -617,27 +618,8 @@
  "briefing": {
   "notices": {
    "url": "https://www.clublonge.com/Board?categoryCode=notice&unit=120",
-   "items": [
-    {
-     "title": "[양평TPC] 양평 TPC 연예인 자선 골프대회 영상",
-     "date": "2026-10-06",
-     "url": "https://www.clublonge.com/Board?categoryCode=notice&unit=100"
-    },
-    {
-     "title": "[양평TPC] [보도자료] 한국에 딱 하나뿐인 ‘TPC’…태양·달·별 품은 27홀, ‘양평TPC’의 품격",
-     "date": "2026-09-23",
-     "url": "https://www.clublonge.com/Board?categoryCode=notice&unit=100"
-    }
-   ],
-   "tags": {
-    "이벤트": [
-     {
-      "title": "[양평TPC] 양평 TPC 연예인 자선 골프대회 영상",
-      "date": "2026-10-06",
-      "url": "https://www.clublonge.com/Board?categoryCode=notice&unit=100"
-     }
-    ]
-   }
+   "items": [],
+   "tags": {}
   },
   "review": {
    "score_5": 3.4,
@@ -648,7 +630,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-17T05:40:00+09:00",
+  "collected_at": "2026-12-18",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,
@@ -689,7 +671,7 @@
   "fee": 1.0,
   "ops": 0.43,
   "facility": 0.5,
-  "briefing": 0.5,
+  "briefing": 0.25,
   "rental": 0.25
  },
  "i18n": {
@@ -730,8 +712,8 @@
      "text": "Per team (four players)"
     },
     "market": {
-     "source": "Teepick Golf",
-     "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player 18-hole tee times played as two rounds of the nine-hole course (9 holes × 2). It differs from the price for a single nine-hole round."
     }
    },
    "cancel": {
@@ -784,16 +766,7 @@
    },
    "briefing": {
     "notices": {
-     "items": [
-      {
-       "title": "[Yangpyeong TPC] Yangpyeong TPC celebrity charity golf tournament video",
-       "date": "2026-10-06"
-      },
-      {
-       "title": "[Yangpyeong TPC] [Press release] Korea's one and only 'TPC'… 27 holes holding the sun, moon and stars, the class of Yangpyeong TPC",
-       "date": "2026-09-23"
-      }
-     ]
+     "items": []
     },
     "unconfirmed": [
      "Caddie fee not confirmed",
@@ -877,8 +850,8 @@
      "text": "チーム当たり（4名基準）"
     },
     "market": {
-     "source": "ティーピックゴルフ",
-     "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "9ホールコースを2回回る18ホール（9ホール×2）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。"
     }
    },
    "cancel": {
@@ -931,16 +904,7 @@
    },
    "briefing": {
     "notices": {
-     "items": [
-      {
-       "title": "[楊平TPC] 楊平TPC 芸能人チャリティゴルフ大会映像",
-       "date": "2026-10-06"
-      },
-      {
-       "title": "[楊平TPC] [報道資料] 韓国にただ一つだけの「TPC」…太陽・月・星を抱く27ホール、「楊平TPC」の品格",
-       "date": "2026-09-23"
-      }
-     ]
+     "items": []
     },
     "unconfirmed": [
      "キャディフィー未確認",

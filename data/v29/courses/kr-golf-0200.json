@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-17T05:35:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -35,7 +35,8 @@
   "daily_patch_2026_12_14": "일일 패치 반영",
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합",
-  "daily_patch_2026_12_17": "일일 패치 배치2 — 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_17": "일일 패치 배치2 — 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0200",
@@ -249,11 +250,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 170000,
-  "weekend": 220000,
-  "weekday_text": "170,000원 ~ 210,000원",
-  "weekend_text": "200,000원 ~ 220,000원",
-  "basis": "공식 요금표(12월 전반)",
+  "weekday": 120000,
+  "weekend": 160000,
+  "weekday_text": "120,000원 (주중, 1·2부 동일)",
+  "weekend_text": "토요일·공휴일 160,000원 · 일요일 150,000원",
+  "basis": "공식 이용료 안내의 단부제 기준이에요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -267,17 +268,22 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0062/"
   },
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "source_url": null,
-  "note": "11월 30일~12월 6일 공지 기준이에요. 주중 1부 170,000원·2부 210,000원, 토요일·공휴일 1부 220,000원, 일요일 1부 200,000원이고, 3인 내장 시 1인당 3만~4만 원이 더 붙어요.",
+  "note": "2026.12.14~2027.01.03 단부제 기준이에요. 주중 120,000원, 토요일·공휴일 160,000원, 일요일 150,000원이고 2027.01.04~01.31은 모든 요일 120,000원이에요. 3인 내장 시 1인당 주중 3만 원·주말 4만 원이 더 붙어요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
     "url": "https://greenfeeguide.com/course/gc-0062/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 홈페이지(이용료 안내, 단부제)",
+    "url": "https://www.npcc.co.kr/guide/fee.asp",
+    "checked_at": "2026-12-18"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-18",
   "market": {
    "weekday_min": 110000,
    "weekend_min": 160000,
@@ -286,7 +292,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%85%B8%EC%8A%A4%ED%8C%9C",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-17"
+   "checked_at": "2026-12-18"
   },
   "official_green_evidence": [
    "※ 최종 적용 요금은 예약 진행 시 표시되는 그린피 금액을 기준으로 합니다.",
@@ -684,7 +690,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-17T05:20:00+09:00",
+  "collected_at": "2026-12-18T05:20:00+09:00",
   "recent_notice_text": "3인 플레이를 하면 1인당 주중 3만원·주말 4만원을 더 내요\n• 특가·이벤트 상품은 4인 내장으로 18홀을 끝내야 적용돼요",
   "course_notes": null,
   "alert": null,
@@ -774,10 +780,10 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 170,000–210,000",
-    "weekend_text": "KRW 200,000–220,000",
-    "note": "Based on the notice for 30 November – 6 December: weekday first tee time KRW 170,000 and second KRW 210,000, Saturday and holiday first tee time KRW 220,000, Sunday first tee time KRW 200,000. A three-player group pays KRW 30,000–40,000 more per player.",
-    "basis": "Official rate sheet (first half of December)",
+    "weekday_text": "KRW 120,000 (weekday, same for both tee times)",
+    "weekend_text": "KRW 160,000 on Saturdays and holidays, KRW 150,000 on Sundays",
+    "note": "Single tee-time rates from 14 December 2026 to 3 January 2027: KRW 120,000 on weekdays, KRW 160,000 on Saturdays and holidays, and KRW 150,000 on Sundays. From 4 to 31 January 2027 the rate is KRW 120,000 every day. A three-player group pays KRW 30,000 more per player on weekdays and KRW 40,000 on weekends.",
+    "basis": "Based on the single tee-time rates on the official fee page.",
     "cart": {
      "note": "Per team (one cart for four players)"
     },
@@ -910,10 +916,10 @@
     }
    },
    "fee": {
-    "weekday_text": "170,000ウォン～210,000ウォン",
-    "weekend_text": "200,000ウォン～220,000ウォン",
-    "note": "11月30日～12月6日の案内に基づきます。平日1部170,000ウォン・2部210,000ウォン、土曜・祝日1部220,000ウォン、日曜1部200,000ウォンで、3名で登録すると1名あたり3万～4万ウォンが追加されます。",
-    "basis": "公式料金表（12月前半）",
+    "weekday_text": "120,000ウォン（平日・1部2部同額）",
+    "weekend_text": "土曜・祝日160,000ウォン／日曜150,000ウォン",
+    "note": "2026.12.14～2027.01.03のワンティー制料金です。平日120,000ウォン、土曜・祝日160,000ウォン、日曜150,000ウォンで、2027.01.04～01.31は全日120,000ウォンです。3名で登録すると1名あたり平日3万ウォン・週末4万ウォンが追加されます。",
+    "basis": "公式利用料金案内のワンティー制料金に基づきます。",
     "cart": {
      "note": "1チーム（4名1台）"
     },

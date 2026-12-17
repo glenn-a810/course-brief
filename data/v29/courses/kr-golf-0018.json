@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-17T05:35:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "daily_patch_2026_12_14": "일일 패치 반영",
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치1 병합",
-  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0018",
@@ -251,7 +252,7 @@
    "source": "공개 예약처",
    "none": false
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-18",
   "source_url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1636&PageNum=1",
   "note": "11~12월 이용요금은 18홀 4인 기준 1인 요금이고 그린피·기본요금·카트비가 모두 포함돼 있어요. 주중 1부 125,000원, 2부 135,000원, 주말·공휴일 169,000원이에요. 2027년 1월 1일~2월 28일 동절기에는 주중 1부 8시 이전 75,000원, 1부 9시 이전 85,000원, 2부 95,000원이고 주말·공휴일은 135,000원이에요. 여성 1인이 포함된 팀은 1인 그린피가 10,000원 추가되고, 2인 플레이는 안 돼요. 3인 이하로 입장하면 카트비 25,000원이 더 붙고 캐디피는 120,000원이에요. 9홀만 돌면 할인요금이 적용되지 않아요.",
   "sources": [
@@ -269,13 +270,13 @@
   "checked_at": "2026-12-09",
   "market": {
    "weekday_min": 50000,
-   "weekend_min": 95000,
+   "weekend_min": 75000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k342?d=2026-12-17",
+   "url": "https://inwon.kr/c/k342?d=2026-12-18",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-17"
+   "checked_at": "2026-12-18"
   },
   "official_green_evidence": [
    "11~12월 이용요금: 18홀 4인 기준 주중 1부 125,000·2부 135,000, 주말·공휴일 169,000, 카트피 팀당 100,000 포함"
@@ -496,9 +497,19 @@
    "url": "https://www.muancleanvalley.com/04customers/customers01.asp",
    "items": [
     {
-     "title": "1~2월 동절기 이용요금 안내",
-     "date": "2026-12-02",
-     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1639"
+     "title": "1~2월 동절기 이벤트 요금 안내",
+     "date": "2026-12-14",
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1646"
+    },
+    {
+     "title": "11월~12월 이용요금안내",
+     "date": "2026-12-14",
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1645"
+    },
+    {
+     "title": "12월 특가이벤트",
+     "date": "2026-12-10",
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1643"
     },
     {
      "title": "동절기 이벤트",
@@ -511,29 +522,24 @@
      "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1637"
     },
     {
-     "title": "11월~12월 이용요금안내",
-     "date": "2026-11-02",
-     "url": "https://www.muancleanvalley.com/04customers/customers01.asp"
-    },
-    {
      "title": "2027년 연단체(연부킹) 모집안내",
      "date": "2026-10-08",
-     "url": "https://www.muancleanvalley.com/04customers/customers01.asp"
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1633"
     },
     {
      "title": "가을 특가 추가 이벤트",
      "date": "2026-09-29",
-     "url": "https://www.muancleanvalley.com/04customers/customers01.asp"
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1622"
     },
     {
      "title": "가을 특가 이벤트",
      "date": "2026-09-15",
-     "url": "https://www.muancleanvalley.com/04customers/customers01.asp"
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1621"
     },
     {
      "title": "9월~10월 이용요금안내",
      "date": "2026-09-08",
-     "url": "https://www.muancleanvalley.com/04customers/customers01.asp"
+     "url": "https://www.muancleanvalley.com/04customers/content.asp?bbstype=1&intIdx=1620"
     }
    ],
    "tags": {}
@@ -547,7 +553,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-17T05:40:00+09:00",
+  "collected_at": "2026-12-18",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 1월 1일부터 2월 28일까지 2·3인 플레이에 추가비용을 받지 않고, 여성 1인이 포함되면 1인 그린피를 면제해요(월요일 1·2부, 화~금 1부)\n• 1~2월 동절기 이용요금은 주중 1부 75,000~85,000원, 2부 95,000원, 주말 135,000원이에요",
   "course_notes": null,
   "alert": null,
@@ -664,8 +670,16 @@
     "notices": {
      "items": [
       {
-       "title": "January–February winter rate guidance",
-       "date": "2026-12-02"
+       "title": "January–February winter event rate guidance",
+       "date": "2026-12-14"
+      },
+      {
+       "title": "November–December rate guidance",
+       "date": "2026-12-14"
+      },
+      {
+       "title": "December special offer",
+       "date": "2026-12-10"
       },
       {
        "title": "Winter event",
@@ -674,10 +688,6 @@
       {
        "title": "December first-round special event",
        "date": "2026-11-30"
-      },
-      {
-       "title": "November–December rate guidance",
-       "date": "2026-11-02"
       },
       {
        "title": "2027 annual group booking recruitment guidance",
@@ -795,35 +805,39 @@
     "notices": {
      "items": [
       {
-       "title": "1〜2月冬季利用料金案内",
-       "date": "2026-12-02"
+       "title": "1〜2月 冬季イベント料金のご案内",
+       "date": "2026-12-14"
+      },
+      {
+       "title": "11月〜12月 利用料金のご案内",
+       "date": "2026-12-14"
+      },
+      {
+       "title": "12月 特別価格イベント",
+       "date": "2026-12-10"
       },
       {
        "title": "冬季イベント",
        "date": "2026-12-02"
       },
       {
-       "title": "12月1部特価イベント",
+       "title": "12月 1部 特別価格イベント",
        "date": "2026-11-30"
       },
       {
-       "title": "11月〜12月利用料金案内",
-       "date": "2026-11-02"
-      },
-      {
-       "title": "2027年 年団体（年ブッキング）募集案内",
+       "title": "2027年 年間団体（年予約）募集のご案内",
        "date": "2026-10-08"
       },
       {
-       "title": "秋の特価追加イベント",
+       "title": "秋 特別価格 追加イベント",
        "date": "2026-09-29"
       },
       {
-       "title": "秋の特価イベント",
+       "title": "秋 特別価格イベント",
        "date": "2026-09-15"
       },
       {
-       "title": "9月〜10月利用料金案内",
+       "title": "9月〜10月 利用料金のご案内",
        "date": "2026-09-08"
       }
      ]

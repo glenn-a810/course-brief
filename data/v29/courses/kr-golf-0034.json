@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-17T05:35:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -22,7 +22,8 @@
   "daily_patch_2026_12_05": "일일 패치(12-05): 539곳 전수 최신화 및 문구·날짜·중복 정리",
   "daily_patch_2026_12_06": "2026-12-06 일일 데이터 업데이트(450곳)",
   "daily_patch_2026_12_12": "일일 패치(12-12)",
-  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0034",
@@ -121,7 +122,7 @@
    "url": "https://woori-cc.co.kr/guide/guide02"
   },
   "caddie": null,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-18",
   "source_url": null,
   "note": null,
   "sources": [
@@ -133,14 +134,14 @@
   ],
   "checked_at": "2026-12-06",
   "market": {
-   "weekday_min": null,
-   "weekend_min": null,
+   "weekday_min": 60000,
+   "weekend_min": 75000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장",
-   "url": "https://teepickgolf.com/course/%EB%B0%B1%EC%96%91%EC%9A%B0%EB%A6%ACCC",
-   "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-17"
+   "source": "인원(카카오골프·티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k521?d=2026-12-18",
+   "note": "지금은 9홀 티타임만 공개돼 있어요. 올라온 9홀 4인 티 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-18"
   },
   "holes": 9
  },
@@ -394,7 +395,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-17T05:40:00+09:00",
+  "collected_at": "2026-12-18",
   "recent_notice_text": "2인 플레이를 운영하고 있어요",
   "course_notes": null,
   "alert": null,
@@ -474,8 +475,8 @@
    "fee": {
     "basis": "Official price list",
     "market": {
-     "source": "Teepick Golf",
-     "note": "No tee times are listed on the public booking channels we checked, so we could not confirm a market price."
+     "source": "Inwon (Kakao Golf · TeeScanner tee times)",
+     "note": "Only 9-hole tee times are listed right now. This is the lowest per-person green fee among the 4-player 9-hole tee times on public booking channels. Prices can vary by time of day."
     }
    },
    "cancel": {
@@ -576,8 +577,8 @@
    "fee": {
     "basis": "公式料金表",
     "market": {
-     "source": "ティーピックゴルフ",
-     "note": "今回確認した公開予約チャネルにはティーが出ておらず、相場を確認できませんでした。"
+     "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
+     "note": "今は9ホールのティータイムだけが公開されています。掲載されている4人・9ホールのティーのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "cancel": {

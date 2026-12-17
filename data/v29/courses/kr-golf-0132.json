@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-17T05:35:00+09:00",
+  "normalized_at": "2026-12-18T05:32:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -33,7 +33,8 @@
   "daily_patch_2026_12_14": "일일 패치 반영",
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치1 병합",
-  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신"
+  "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0132",
@@ -145,7 +146,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.edenblue.co.kr/pagesite/use/charge.asp"
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-18",
   "source_url": "https://www.edenblue.co.kr/event_board/site/event/view.asp?groupcode=EVENT&kind=0&bbsno=318&seq=0&depth=0&open_state=2",
   "note": "12월 1일~13일 1부는 07:00~07:30 120,000원부터이고 2부는 140,000원까지예요. 토요일은 150,000~170,000원, 일요일은 140,000~160,000원이고 12월 25일은 일요일 요금을 적용해요. 12월 14일~31일은 09:30~11:59 단부제로 월~목 120,000원, 금 130,000원, 토 150,000원, 일 140,000원이에요. 캐디피 150,000원과 카트비 100,000원은 따로 받고, 요금에는 부가세가 포함돼 있어요.",
   "sources": [
@@ -173,9 +174,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k95?d=2026-12-17",
-   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-17"
+   "url": "https://inwon.kr/c/k95?d=2026-12-18",
+   "note": "공개 예약처에 올라온 4인 18홀 예약 티타임 가운데 가장 싼 1인 그린피예요. 양도 매물은 빼고 봤고, 회원가로 예약할 수 있는 티가 가장 낮아요.",
+   "checked_at": "2026-12-18"
   },
   "official_green": {
    "value": 30000,
@@ -627,7 +628,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-17T05:40:00+09:00",
+  "collected_at": "2026-12-18",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월 이용 요금 안내가 올라왔어요\n• 2026년 12월 이용 요금 안내도 게시돼 있어요",
   "course_notes": null,
   "alert": null,
@@ -730,7 +731,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
+     "note": "The lowest per-person green fee among 4-player, 18-hole booking tee times on public booking channels. Resale listings are excluded, and the lowest ones are member-price tee times."
     },
     "basis": "Official December rate notice",
     "weekday_text": "KRW 120,000–150,000 (by time slot)",
@@ -897,7 +898,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
+     "note": "公開予約サイトに掲載されている4人・18ホールの予約ティータイムのうち、最も安い1人グリーンフィーです。譲渡の出品は除いており、会員価格で予約できるティーが最も安くなっています。"
     },
     "basis": "公式12月利用料金案内",
     "weekday_text": "120,000〜150,000ウォン（時間帯別）",
