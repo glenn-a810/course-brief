@@ -123,6 +123,27 @@ NOTE_0091 = {
     "jp": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。現在は冬の特価50,000ウォンのティーが平日・週末とも最も安くなっています。",
 }
 
+EN_0420 = [
+    "Reservation office closure notice for December 2026 and January 2027",
+    "Network maintenance notice",
+    "January 2027 golf usage information",
+    "Four-player all-in-one package (2026.12.27-2027.1.7)",
+    "Merry Golfmas 2026",
+    "2026 year-end and new-year package",
+    "December 2026 golf usage information",
+    "2026-2027 wood-fired fireplace package",
+]
+JP_0420 = [
+    "2026年12月・2027年1月 予約室休業のお知らせ",
+    "ネットワーク点検のお知らせ",
+    "2027年1月ゴルフ利用案内",
+    "4人オールインワンパッケージ（2026.12.27～2027.1.7）",
+    "2026年メリーゴルフマス",
+    "2026年送旧迎新パッケージ",
+    "2026年12月ゴルフ利用案内",
+    "2026-2027 暖炉薪パッケージ",
+]
+
 RECENT_0420 = {
     "ko": "12월·2027년 1월 예약실 휴무 안내가 올라왔어요\n• 예약실은 매주 일요일과 12월 25일(성탄절), 1월 1일(신정)에 쉬어요 — 그날은 홈페이지나 모바일로 예약해 주세요\n• 2027년 1월 18홀 그린피는 4인 1인당 주중 199,000원·주말 259,000원이에요",
     "en": "A notice on reservation office closures for December 2026 and January 2027 was posted\n• The reservation office is closed every Sunday, on 25 December (Christmas Day) and on 1 January (New Year's Day); please book on the website or in the mobile app on those days\n• January 2027 green fees for 18 holes are KRW 199,000 per person on weekdays and KRW 259,000 on weekends for a four-player group",
@@ -220,9 +241,11 @@ def apply(doc: dict, apply_changes: bool) -> list[str]:
     after = [(i.get("date"), i.get("title")) for i in nb["items"]]
     if before != after:
         log.append("0420 공지 목록 게시일 최신순 정렬")
-    for lang in ("en", "jp"):
-        lst = (((c.get("i18n") or {}).get(lang) or {}).get("briefing") or {}).get("notices", {}).get("items") or []
-        lst.sort(key=lambda x: x.get("date") or "", reverse=True)
+    # 번역 배열은 date 가 없어 정렬이 먹지 않는다 → 화면이 인덱스로 합치므로 제목을 원문 순서에 맞춰 다시 세운다
+    en_items = [{"title": t, "date": n["date"]} for t, n in zip(EN_0420, nb["items"])]
+    jp_items = [{"title": t, "date": n["date"]} for t, n in zip(JP_0420, nb["items"])]
+    c["i18n"]["en"]["briefing"]["notices"]["items"] = en_items
+    c["i18n"]["jp"]["briefing"]["notices"]["items"] = jp_items
     c["briefing"]["recent_notice_text"] = RECENT_0420["ko"]
     for lang in ("en", "jp"):
         (((c["i18n"][lang]["briefing"]).setdefault("recent_notice_text", None)))
