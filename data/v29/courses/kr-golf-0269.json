@@ -34,7 +34,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-18T05:32:00+09:00",
+  "normalized_at": "2026-12-19T05:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -61,7 +61,8 @@
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합",
   "daily_patch_2026_12_17": "일일 패치 배치2 — 관측최저가·12월 요금·공지 갱신",
-  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0269",
@@ -182,7 +183,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "source_url": "https://www.kingsdale.co.kr/",
   "note": null,
   "sources": [
@@ -212,7 +213,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%82%B9%EC%8A%A4%EB%8D%B0%EC%9D%BCcc",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-18"
+   "checked_at": "2026-12-19"
   }
  },
  "cancel": {
@@ -493,8 +494,29 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.kingsdale.co.kr/",
+   "items": [
+    {
+     "title": "홈페이지 예약 고객 특별 할인 이벤트!",
+     "date": "2026-12-16",
+     "url": "https://www.kingsdale.co.kr/"
+    },
+    {
+     "title": "2027년 킹스데일GC 연단체 모집 안내",
+     "date": "2026-10-02",
+     "url": "https://www.kingsdale.co.kr/"
+    },
+    {
+     "title": "적립형 선불카드 한정판매",
+     "date": "2026-05-11",
+     "url": "https://www.kingsdale.co.kr/"
+    },
+    {
+     "title": "5인 플레이 예약 안내",
+     "date": "2026-05-11",
+     "url": "https://www.kingsdale.co.kr/"
+    }
+   ],
    "tags": {}
   },
   "recent_notice_text": null,
@@ -551,7 +573,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-18T05:20:00+09:00"
+  "collected_at": "2026-12-19T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -571,7 +593,7 @@
   "fee": 1.0,
   "ops": 0.07,
   "facility": 0.0,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -614,7 +636,23 @@
     }
    },
    "briefing": {
-    "course_notes": "An 18-hole public course in Judeok-eup, Chungju (the enterprise city)."
+    "course_notes": "An 18-hole public course in Judeok-eup, Chungju (the enterprise city).",
+    "notices": {
+     "items": [
+      {
+       "title": "Special discount event for customers booking on the website"
+      },
+      {
+       "title": "2027 Kingsdale GC annual group recruitment notice"
+      },
+      {
+       "title": "Limited sale of prepaid point cards"
+      },
+      {
+       "title": "Five-player round booking notice"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -697,7 +735,23 @@
     }
    },
    "briefing": {
-    "course_notes": "忠州の周徳邑（企業都市）にある18ホールの大衆制です。"
+    "course_notes": "忠州の周徳邑（企業都市）にある18ホールの大衆制です。",
+    "notices": {
+     "items": [
+      {
+       "title": "ホームページ予約客向け特別割引イベント！"
+      },
+      {
+       "title": "2027年キングスデールGC 年団体募集のご案内"
+      },
+      {
+       "title": "ポイント積立型プリペイドカード限定販売"
+      },
+      {
+       "title": "5人プレーの予約案内"
+      }
+     ]
+    }
    },
    "rental": {
     "nearby_delivery": {

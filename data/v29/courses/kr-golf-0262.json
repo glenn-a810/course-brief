@@ -100,7 +100,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-18T05:32:00+09:00",
+  "normalized_at": "2026-12-19T05:38:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -130,7 +130,8 @@
   "daily_patch_2026_12_15": "일일 패치(12-15): 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합",
   "daily_patch_2026_12_17": "일일 패치 배치2 — 관측최저가·12월 요금·공지 갱신",
-  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0262",
@@ -249,11 +250,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 179000,
-  "weekend": 229000,
-  "weekday_text": "139,000~179,000원 (11월, 시간대별)",
-  "weekend_text": "209,000~229,000원 (11월 토·일·공휴일)",
-  "basis": "1·2부 시간대별 비회원 요금(인터넷 회원가+10,000원)\n• 11/1~22: 평일 149,000~179,000원 · 주말 219,000~229,000원\n• 11/23~28: 평일 139,000~169,000원 · 주말 209,000~219,000원\n• 11/29·30: 카트+식사 포함 '꿀데이' 패키지로 일반 요금 제외\n• 월별 이미지 요금표로 공지",
+  "weekday": 89000,
+  "weekend": 129000,
+  "weekday_text": "89,000원 (2026.12.7~31 평일 단부제, 비회원)\n• 회원 79,000원 · 비회원 89,000원이에요\n• 2026.12.1~6 평일은 '꿀Day' 패키지(그린피+카트+라운드 전 식사)로 회원 159,000원 · 비회원 169,000원이에요\n• 2027.1.1~2.14 평일도 비회원 89,000원이에요",
+  "weekend_text": "129,000원 (2026.12.7~31 토·일요일 단부제, 비회원)\n• 회원 119,000원 · 비회원 129,000원이에요\n• 2026.12.1~6 토·일요일은 '꿀Day' 패키지로 회원 189,000원 · 비회원 199,000원이에요\n• 2027.1.1~2.14 토·일요일도 비회원 129,000원이에요",
+  "basis": "공식 12월 그린피 안내 기준이에요. 2026.12.7~31은 09:10~12:00 단부제 18홀 비회원 1인 요금이고, 2026.12.1~6은 '꿀Day'(그린피+카트+라운드 전 식사) 패키지로 운영해요.\n• 2027년 1~2월은 2.15~21 평일 99,000원·주말 139,000원, 2.22~26 평일 109,000원, 2.27~3.1 주말 159,000원이에요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -264,9 +265,9 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "source_url": "https://www.centeriumcc.com/",
-  "note": "• 옛 이름: 금강센테리움CC · 27홀\n• 예약: 희망일 5주 전 해당 요일 09:00 오픈(전화·PC·모바일)\n• 취소: 평일 5일 전·주말 7일 전 17:00까지\n• 3인 내장 시 카트료 30,000원 추가",
+  "note": "• 옛 이름: 금강센테리움CC · 27홀\n• 예약: 희망일 5주 전 해당 요일 09:00 오픈(전화·PC·모바일)\n• 취소: 평일 5일 전·주말 7일 전 17:00까지\n• 3인 내장 시 카트료 30,000원 추가\n• 예약자 미내장 시 내장자 회원 여부와 관계없이 1인 20,000원이 추가돼요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -284,6 +285,16 @@
     "url": "https://greenfeeguide.co.kr/course/gc-0271/",
     "quote": "요금 확인일 2026-11-03 (그린피가이드 2026-11-27 조회)",
     "checked_at": "2026-11-27"
+   },
+   {
+    "source": "공식 홈페이지(12월 그린피 안내)",
+    "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1815&ubbs_gbn=NN7",
+    "checked_at": "2026-12-19"
+   },
+   {
+    "source": "공식 홈페이지(2027년 1~2월 그린피 안내)",
+    "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1830&ubbs_gbn=NN7",
+    "checked_at": "2026-12-19"
    }
   ],
   "previous": {
@@ -329,7 +340,7 @@
   },
   "weekday_basis": "max",
   "weekend_basis": "max",
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-19",
   "market": {
    "weekday_min": 49000,
    "weekend_min": 59000,
@@ -338,7 +349,7 @@
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k188",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-18"
+   "checked_at": "2026-12-19"
   }
  },
  "cancel": {
@@ -607,6 +618,21 @@
    "url": null,
    "items": [
     {
+     "title": "2월 정월대보름",
+     "date": "2026-12-17",
+     "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1834&ubbs_gbn=NN7"
+    },
+    {
+     "title": "2월 발렌타인데이",
+     "date": "2026-12-17",
+     "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1833&ubbs_gbn=NN7"
+    },
+    {
+     "title": "1월 소한·대한",
+     "date": "2026-12-17",
+     "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1832&ubbs_gbn=NN7"
+    },
+    {
      "title": "1~2월 그린피 안내",
      "date": "2026-12-14",
      "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1830&ubbs_gbn=NN7"
@@ -619,7 +645,7 @@
     {
      "title": "12월 그린피 안내",
      "date": "2026-11-10",
-     "url": "https://www.centeriumcc.com/"
+     "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1815&ubbs_gbn=NN7"
     }
    ],
    "tags": {}
@@ -639,10 +665,10 @@
    "type": "winter_unverified",
    "level": "caution",
    "summary": "이번 시즌 동계휴장 공지는 아직 없어요 — 12~2월은 예약 전에 다시 확인해 주세요",
-   "detail": "지난 시즌에는 2025년 12월 17일 동계휴장 안내가 있었어요. 이번 시즌 휴장 공지는 아직 없고, 가장 최근 공지는 1~2월 그린피 안내예요.",
+   "detail": "지난 시즌에는 2025년 12월 17일 동계휴장 안내가 있었어요. 이번 시즌 휴장 공지는 아직 없고, 최근 공지는 1~2월 그린피와 이벤트 안내예요.",
    "period": null,
    "confirmed": false,
-   "checked_at": "2026-12-15",
+   "checked_at": "2026-12-19",
    "source_url": "https://www.centeriumcc.com/news/notice_list.asp",
    "source_file": "2-golf_16_courses_fees_notices.json"
   },
@@ -682,7 +708,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-18T05:20:00+09:00"
+  "collected_at": "2026-12-19T05:30:00+09:00"
  },
  "collection": {
   "official_site": "ok",
@@ -734,10 +760,10 @@
     }
    },
    "fee": {
-    "weekday_text": "139,000–179,000 won (November, by tee time)",
-    "weekend_text": "209,000–229,000 won (November, Saturday, Sunday and holidays)",
-    "note": "• Former name: Keumkang Centerium CC · 27 holes\n• Booking: opens 09:00 on the same weekday five weeks before the desired date (phone, PC, mobile)\n• Cancellation: until 17:00 five days before on weekdays and seven days before at weekends\n• A 30,000 won cart fee is added for three-player bookings",
-    "basis": "Non-member rates by tee time for 1st/2nd tee time (online member rate + 10,000 won)\n• 11/1–22: weekday 149,000–179,000 won · weekend 219,000–229,000 won\n• 11/23–28: weekday 139,000–169,000 won · weekend 209,000–219,000 won\n• 11/29–30: replaced by the \"Honey Day\" package including cart and meal, so standard rates do not apply\n• Announced as a monthly image rate sheet",
+    "weekday_text": "KRW 89,000 (weekdays, single tee time from 7 to 31 December 2026, non-member)\n• Members KRW 79,000, non-members KRW 89,000\n• From 1 to 6 December weekdays run as the \"Honey Day\" package (green fee, cart and pre-round meal) at KRW 159,000 for members and KRW 169,000 for non-members\n• From 1 January to 14 February 2027 the weekday non-member rate is also KRW 89,000",
+    "weekend_text": "KRW 129,000 (Saturdays and Sundays, single tee time from 7 to 31 December 2026, non-member)\n• Members KRW 119,000, non-members KRW 129,000\n• From 1 to 6 December Saturdays and Sundays run as the \"Honey Day\" package at KRW 189,000 for members and KRW 199,000 for non-members\n• From 1 January to 14 February 2027 the Saturday and Sunday non-member rate is also KRW 129,000",
+    "note": "• Former name: Keumkang Centerium CC · 27 holes\n• Booking: opens 09:00 on the same weekday five weeks before the desired date (phone, PC, mobile)\n• Cancellation: until 17:00 five days before on weekdays and seven days before at weekends\n• A 30,000 won cart fee is added for three-player bookings\n• When a booked group has an unfilled slot, KRW 20,000 per player is added regardless of whether the joining players are members",
+    "basis": "Based on the official December green fee notice. From 7 to 31 December 2026 a single tee time runs 09:10–12:00 at the 18-hole non-member per-player rate, and from 1 to 6 December the \"Honey Day\" package (green fee, cart and pre-round meal) applies.\n• For January–February 2027: 15–21 February weekday KRW 99,000 and weekend KRW 139,000; 22–26 February weekday KRW 109,000; 27 February–1 March weekend KRW 159,000",
     "cart": {
      "text": "100,000 won per team"
     },
@@ -752,11 +778,20 @@
    "briefing": {
     "alert": {
      "summary": "No winter closure notice for this season yet — check again before booking December–February",
-     "detail": "Last season the winter closure notice came on 17 December 2025. No closure notice for this season yet; the latest notice is the January–February green fee notice."
+     "detail": "Last season the winter closure notice came on 17 December 2025. No closure notice for this season yet; the latest notices cover January–February green fees and events."
     },
     "course_notes": "A 27-hole course in Noeun-myeon, Chungju. Its former name was Keumkang Centerium CC. Rates fall towards the end of November, so they move a lot within the month.",
     "notices": {
      "items": [
+      {
+       "title": "February Jeongwol Daeboreum"
+      },
+      {
+       "title": "February Valentine's Day"
+      },
+      {
+       "title": "January Sohan and Daehan"
+      },
       {
        "title": "January–February green fee notice"
       },
@@ -876,10 +911,10 @@
     }
    },
    "fee": {
-    "weekday_text": "139,000〜179,000ウォン（11月・時間帯別）",
-    "weekend_text": "209,000〜229,000ウォン（11月の土・日・祝日）",
-    "note": "• 旧名称：クムガンセンリウムCC・27ホール\n• 予約：希望日の5週間前の同じ曜日09:00にオープン（電話・PC・モバイル）\n• キャンセル：平日は5日前・週末は7日前の17:00まで\n• 3名で利用時はカート代30,000ウォン追加",
-    "basis": "1・2部の時間帯別非会員料金（インターネット会員料金＋10,000ウォン）\n• 11/1〜22：平日149,000〜179,000ウォン・週末219,000〜229,000ウォン\n• 11/23〜28：平日139,000〜169,000ウォン・週末209,000〜219,000ウォン\n• 11/29・30：カート＋食事込みの「ハニーデイ」パッケージのため通常料金の対象外\n• 月別の画像料金表で案内",
+    "weekday_text": "89,000ウォン（2026.12.7～31 平日ワンティー制・非会員）\n• 会員79,000ウォン・非会員89,000ウォンです\n• 2026.12.1～6の平日は「ハニーデイ」パッケージ（グリーンフィー＋カート＋ラウンド前の食事）で会員159,000ウォン・非会員169,000ウォンです\n• 2027.1.1～2.14の平日も非会員89,000ウォンです",
+    "weekend_text": "129,000ウォン（2026.12.7～31 土・日曜 ワンティー制・非会員）\n• 会員119,000ウォン・非会員129,000ウォンです\n• 2026.12.1～6の土・日曜は「ハニーデイ」パッケージで会員189,000ウォン・非会員199,000ウォンです\n• 2027.1.1～2.14の土・日曜も非会員129,000ウォンです",
+    "note": "• 旧名称：クムガンセンリウムCC・27ホール\n• 予約：希望日の5週間前の同じ曜日09:00にオープン（電話・PC・モバイル）\n• キャンセル：平日は5日前・週末は7日前の17:00まで\n• 3名で利用時はカート代30,000ウォン追加\n• 予約者に未着席の枠がある場合、同席者の会員資格に関係なく1名20,000ウォンを追加します",
+    "basis": "公式の12月グリーンフィー案内に基づきます。2026.12.7～31は09:10～12:00のワンティー制で18ホール非会員1名の料金、2026.12.1～6は「ハニーデイ」（グリーンフィー＋カート＋ラウンド前の食事）パッケージです。\n• 2027年1～2月は2.15～21が平日99,000ウォン・週末139,000ウォン、2.22～26が平日109,000ウォン、2.27～3.1が週末159,000ウォンです",
     "cart": {
      "text": "1チーム100,000ウォン"
     },
@@ -894,11 +929,20 @@
    "briefing": {
     "alert": {
      "summary": "今シーズンの冬季休場のお知らせはまだありません — 12〜2月は予約前に再度ご確認ください",
-     "detail": "前シーズンは2025年12月17日に冬季休場の案内がありました。今シーズンの休場案内はまだなく、最新の案内は1〜2月のグリーンフィー案内です。"
+     "detail": "前シーズンは2025年12月17日に冬季休場の案内がありました。今シーズンの休場案内はまだなく、最近のお知らせは1〜2月のグリーンフィーとイベント案内です。"
     },
     "course_notes": "忠州の老隠面にある27ホールです。旧名称はクムガンセンリウムCCです。11月末に近づくほど料金が下がり、月内の変動が大きいです。",
     "notices": {
      "items": [
+      {
+       "title": "2月チョンウォルデボルム"
+      },
+      {
+       "title": "2月バレンタインデー"
+      },
+      {
+       "title": "1月小寒・大寒"
+      },
       {
        "title": "1〜2月グリーンフィー案内"
       },
