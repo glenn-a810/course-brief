@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-20T05:42:00+09:00",
+  "normalized_at": "2026-12-21T05:40:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -270,7 +270,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0062/"
   },
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "source_url": null,
   "note": "2026.12.14~2027.01.03 단부제 기준이에요. 주중 120,000원, 토요일·공휴일 160,000원, 일요일 150,000원이고 2027.01.04~01.31은 모든 요일 120,000원이에요. 3인 내장 시 1인당 주중 3만 원·주말 4만 원이 더 붙어요.",
   "sources": [
@@ -287,14 +287,14 @@
   ],
   "checked_at": "2026-12-18",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 170000,
+   "weekday_min": 90000,
+   "weekend_min": 110000,
    "part1": null,
    "part2": null,
-   "source": "티픽골프장(실거래 관측)",
-   "url": "https://teepickgolf.com/course/%EB%85%B8%EC%8A%A4%ED%8C%9C",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-20"
+   "source": "인원(골프존 티스캐너 티타임)",
+   "url": "https://inwon.kr/c/k28?d=2026-12-21",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-21"
   },
   "official_green_evidence": [
    "※ 최종 적용 요금은 예약 진행 시 표시되는 그린피 금액을 기준으로 합니다.",
@@ -692,7 +692,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-20T05:30:00+09:00",
+  "collected_at": "2026-12-21T05:30:00+09:00",
   "recent_notice_text": "3인 플레이를 하면 1인당 주중 3만원·주말 4만원을 더 내요\n• 특가·이벤트 상품은 4인 내장으로 18홀을 끝내야 적용돼요",
   "course_notes": null,
   "alert": null,
@@ -790,8 +790,8 @@
      "note": "Per team (one cart for four players)"
     },
     "market": {
-     "source": "TeePick (recent actual bookings)",
-     "note": "The lowest price among recent actual bookings rather than a published rate. It may include transferred or discounted tee times."
+     "source": "Inwon (Golfzon TeeScanner tee times)",
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
     }
    },
    "briefing": {
@@ -926,8 +926,8 @@
      "note": "1チーム（4名1台）"
     },
     "market": {
-     "source": "ティーピック（最近の実取引）",
-     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。譲渡・割引のチータイムが含まれることがあります。"
+     "source": "インワン（ゴルフゾーン・ティースキャナーのティータイム）",
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
     }
    },
    "briefing": {
