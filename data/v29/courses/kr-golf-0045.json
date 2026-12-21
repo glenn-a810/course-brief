@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-21T05:40:00+09:00",
+  "normalized_at": "2026-12-22T05:45:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -157,9 +157,9 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0468/",
    "none": false
   },
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "source_url": null,
-  "note": null,
+  "note": "2027년 1월 31일까지 동절기 할인요금으로 카트비 포함 주중 60,000원, 주말·공휴일 90,000원이에요. 정상요금은 주중 90,000원, 주말·공휴일 125,000원이고, 시설이용요금(기본요금) 15,000원이 포함된 금액이에요. 18홀 정상 라운드 종료 기준이며, 우천·강설로 홀별 정산할 때는 정상요금이 적용돼요. 5인 플레이는 1카트 1캐디로 사전 전화 문의가 필요하고, 5인 모두 핸디캡 90 이내일 때만 가능해요.",
   "sources": [
    {
     "source": "그린피가이드(공식 요금표 확인)",
@@ -174,9 +174,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k420?d=2026-12-21",
+   "url": "https://inwon.kr/c/k420?d=2026-12-22",
    "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요.",
-   "checked_at": "2026-12-21"
+   "checked_at": "2026-12-22"
   },
   "official_green": {
    "value": 15000,
@@ -580,8 +580,13 @@
  },
  "briefing": {
   "notices": {
-   "url": "https://www.joavalleycc.co.kr/user/board/view/board_cd/notice/wr_no/166",
+   "url": "https://www.joavalleycc.co.kr/user/board/lists/board_cd/notice",
    "items": [
+    {
+     "title": "2026 동절기 할인요금안내",
+     "date": "2026-12-21",
+     "url": "https://www.joavalleycc.co.kr/user/board/view/board_cd/notice/wr_no/174"
+    },
     {
      "title": "캐디피인상안내",
      "date": "2024-07-01",
@@ -619,8 +624,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-21",
-  "recent_notice_text": null,
+  "collected_at": "2026-12-22",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2026 동절기 할인요금안내가 새로 올라왔어요\n• 2027년 1월 31일까지 카트비 포함 주중 60,000원, 주말·공휴일 90,000원이에요\n• 정상요금은 주중 90,000원, 주말·공휴일 125,000원이고 시설이용요금 15,000원이 포함돼 있어요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -662,7 +667,7 @@
   "fee": 1.0,
   "ops": 0.21,
   "facility": 0.4,
-  "briefing": 0.5,
+  "briefing": 0.75,
   "rental": 0.25
  },
  "i18n": {
@@ -755,7 +760,8 @@
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
      "note": "The lowest per-person green fee among 4-player tee times for 9 holes × 2 (18 holes), playing the nine-hole course twice. It differs from the price for a single nine-hole round."
-    }
+    },
+    "note": "Until 31 January 2027 the winter discount rate including the cart fee is KRW 60,000 on weekdays and KRW 90,000 on weekends and public holidays. The regular rate is KRW 90,000 on weekdays and KRW 125,000 on weekends and public holidays, and it includes a KRW 15,000 facility (base) fee. It applies to a regular 18-hole round; if a round is settled hole by hole because of rain or snow, the regular rate applies. Five-player rounds run with one cart and one caddie after a phone inquiry in advance, and only when all five players have a handicap of 90 or lower."
    },
    "cancel": {
     "open_cycle": "There is a notice about a change to the online booking opening time",
@@ -800,6 +806,10 @@
     "notices": {
      "items": [
       {
+       "title": "Winter 2026 discount rate guidance",
+       "date": "2026-12-21"
+      },
+      {
        "title": "Caddie fee increase guidance",
        "date": "2024-07-01"
       }
@@ -810,7 +820,8 @@
      "Dress code",
      "Pace of play",
      "Closure days"
-    ]
+    ],
+    "recent_notice_text": "Recent notices include:\n• A winter 2026 discount rate notice has been newly posted\n• Until 31 January 2027 the rate including the cart fee is KRW 60,000 on weekdays and KRW 90,000 on weekends and public holidays\n• The regular rate is KRW 90,000 on weekdays and KRW 125,000 on weekends and public holidays, with a KRW 15,000 facility fee included"
    },
    "rental": {
     "nearby_delivery": {
@@ -932,7 +943,8 @@
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
      "note": "9ホールを2回まわって18ホールを回る9ホール×2（18ホール）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。"
-    }
+    },
+    "note": "2027年1月31日までは冬季割引料金として、カート代込みで平日60,000ウォン、週末・祝日90,000ウォンです。 通常料金は平日90,000ウォン、週末・祝日125,000ウォンで、施設利用料（基本料金）15,000ウォンが含まれています。 18ホールの通常ラウンド終了時が基準で、雨天・降雪でホールごとに精算する場合は通常料金が適用されます。 5名プレーは1カート・1キャディで事前の電話問い合わせが必要で、5名全員のハンディキャップが90以内の場合のみ可能です。"
    },
    "cancel": {
     "open_cycle": "インターネット予約のオープン時間変更のお知らせがあります",
@@ -977,6 +989,10 @@
     "notices": {
      "items": [
       {
+       "title": "2026年 冬季割引料金案内",
+       "date": "2026-12-21"
+      },
+      {
        "title": "キャディフィー値上げ案内（",
        "date": "2024-07-01"
       }
@@ -987,7 +1003,8 @@
      "服装",
      "進行時間",
      "休場日"
-    ]
+    ],
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 2026年冬季割引料金案内が新しく掲載されました\n• 2027年1月31日までカート代込みで平日60,000ウォン、週末・祝日90,000ウォンです\n• 通常料金は平日90,000ウォン、週末・祝日125,000ウォンで、施設利用料15,000ウォンが含まれています"
    },
    "rental": {
     "nearby_delivery": {
