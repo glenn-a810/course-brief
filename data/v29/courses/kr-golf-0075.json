@@ -92,7 +92,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -120,7 +120,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0075",
@@ -242,7 +243,7 @@
    "text": "• 18홀 150,000원/팀(1·2부), 3부 160,000원/팀, 9홀 80,000원\n• 홀별 정산: 1~3홀 35,000원 ~ 16~18홀 150,000원(3부 40,000~160,000원)",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "http://www.hanmircc.com/",
   "note": "9홀 코스로 그린피는 일자·시간·기후별로 차등이 있어요(예약 페이지에서 확인). 카트·캐디피는 2025.08.01 적용 요금표 기준이고 홀별 정산표를 운영해요.",
   "sources": [
@@ -261,7 +262,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%9C%EB%AF%B8%EB%A5%B4%EB%8C%80%EB%8D%95",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   }
  },
  "cancel": {
@@ -271,47 +272,7 @@
   "evidence": [
    "https://www.hanmircc.com/Reservation/ReservInfo"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 6
-    },
-    "weekend": {
-     "days_before": 6
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 취소: 20%와 1년 예약·내장 금지예요"
-    },
-    {
-     "day": null,
-     "from_days": 5,
-     "to_days": 5,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "5일 전부터 위약 규정이 적용돼요"
-    }
-   ],
-   "basis": "team",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "취소할 수 있어요: 6일 전까지"
-   ],
-   "penalty_text": [
-    "5일 전부터 위약 규정이 적용돼요",
-    "1일 전 취소: 20%와 1년 예약·내장 금지예요"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -517,6 +478,11 @@
    "url": "https://www.hanmircc.com/Board/BoardList?board_idx=1",
    "items": [
     {
+     "title": "[공지] 27년 새해맞이 이벤트[01/01~01/14]",
+     "date": "2026-12-22",
+     "url": "https://www.hanmircc.com/Board/BoardView?bd_main_seq=1490"
+    },
+    {
      "title": "[공지] 12월 그린피 안내[12/14~12/31]",
      "date": "2026-12-14",
      "url": "https://www.hanmircc.com/Board/BoardView?bd_main_seq=1486"
@@ -579,7 +545,7 @@
     ]
    }
   },
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내(12/14~12/31)가 새로 게시됐어요\n• 12월 한정 특별 이벤트를 12월 31일까지 진행해요\n• 크리스마스 포토이벤트도 12월 31일까지 진행해요",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 27년 새해맞이 이벤트가 새로 올라왔어요(2027.01.01~01.14)\n• 12월 그린피 안내(12/14~12/31)가 게시됐어요\n• 12월 한정 특별 이벤트를 12월 31일까지 진행해요\n• 크리스마스 포토이벤트도 12월 31일까지 진행해요",
   "course_notes": "대전 대덕테크노밸리 안의 도심형 9홀 대중제예요. 2009년 금실대덕밸리CC로 개장했고, 2021-08 청신레저가 인수하며 한미르대덕CC로 개칭했어요. 외부음식 반입 금지·코스 내 금연이고, 3인부터 라운드할 수 있지만 4인으로 시작한 뒤에는 인원을 바꿀 수 없어요.",
   "review": {
    "score_5": 3.9,
@@ -625,7 +591,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-22"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",
@@ -783,10 +749,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• New December green fee guidance (12/14–12/31) is posted\n• A December-only special event runs to 31 December\n• A Christmas photo event also runs to 31 December",
+    "recent_notice_text": "Recent notices include:\n• A 2027 New Year event is newly posted (2027.01.01–01.14)\n• New December green fee guidance (12/14–12/31) is posted\n• A December-only special event runs to 31 December\n• A Christmas photo event also runs to 31 December",
     "course_notes": "A downtown 9-hole public course inside Daejeon's Daedeok Techno Valley. It opened in 2009 as Geumsil Daedeok Valley CC and was renamed Hanmir Daedeok CC in August 2021 when Cheongsin Leisure took over. Outside food is banned and smoking is not allowed on the course; rounds can start with three players, but the headcount cannot change once four have started.",
     "notices": {
      "items": [
+      {
+       "title": "[Notice] 2027 New Year event [01/01–01/14]",
+       "date": "2026-12-22"
+      },
       {
        "title": "[Notice] December green fees (12/14–12/31)",
        "date": "2026-12-14"
@@ -973,10 +943,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月グリーンフィー案内（12/14〜12/31）が新しく掲載されました\n• 12月限定特別イベントを12月31日まで行います\n• クリスマスフォトイベントも12月31日までです",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 27年の新年イベントが新しく掲載されました（2027.01.01〜01.14）\n• 12月グリーンフィー案内（12/14〜12/31）が掲載されています\n• 12月限定特別イベントを12月31日まで行います\n• クリスマスフォトイベントも12月31日までです",
     "course_notes": "大田の大徳テクノバレー内にある都市型9ホール大衆制です。2009年に金実大徳バレーCCとして開場し、2021-08に青新レジャーが買収してハンミル大徳CCに改称しました。外部飲食物の持ち込み禁止・コース内禁煙で、3名からラウンドできますが4名で開始した後は人数を変更できません。",
     "notices": {
      "items": [
+      {
+       "title": "【お知らせ】27年 新年イベント［01/01〜01/14］",
+       "date": "2026-12-22"
+      },
       {
        "title": "【お知らせ】12月グリーンフィー案内［12/14〜12/31］",
        "date": "2026-12-14"

@@ -103,7 +103,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -132,7 +132,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치4 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치4) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0440",
@@ -249,7 +250,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0247/",
   "note": "• 2026 시즌 영업은 12월 7일(월)에 끝나요. 그 전까지만 라운드할 수 있어요\n• 18홀 비회원 요금은 주중·주말 모두 110,000~140,000원이고 시즌·시간대별로 달라져요\n• 카트비와 캐디피는 따로예요",
   "sources": [
@@ -274,7 +275,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%95%98%EC%9D%B4%EC%9B%90",
    "note": "공시가가 아니라 공개 예약 채널에 올라온 실제 최저가예요.\n• 2026.12.08부터 겨울 휴장이라 지금은 예약할 수 없고, 평일 값은 휴장 전에 관측된 시세예요\n• 주말 최저가가 정가(140,000원)의 두 배가 넘어 4인 18홀 정상 라운드로 보기 어려워 비워 두었어요",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   }
  },
  "cancel": {
@@ -291,68 +292,7 @@
    "※ 예약취소는 경기일 기준 주말(4일전),주중(3일전) 17시까지 취소해야 합니다.",
    "정기예약 접수일자-예약접수일(매주 화요일) (https://www.high1.com/golf/contents.do?key=760)"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 4,
-     "time": "17:00"
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말 이용 4일 전·주중 이용 3일 전 17:00까지 취소 가능해요 주말",
-    "주말 이용 4일 전·주중 이용 3일 전 17:00까지 취소 가능해요 주말"
-   ],
-   "penalty_text": [
-    "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%",
-    "이후 2일 전 10%·1일 전 20%·당일·노쇼 30%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [],
-   "monthly": [
-    {
-     "day": 1,
-     "weekday": null,
-     "time": "10:00",
-     "scope": "both"
-    }
-   ],
-   "weekly": {
-    "weekday": "화",
-    "time": null
-   },
-   "method": null,
-   "recurring": true,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "매주 화요일 정기예약 접수(약 3개월 전 일정) — 같은 페이지에 '매월 1일 10:00 오픈' 안내도 병존"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -641,7 +581,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-22"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",

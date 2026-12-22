@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치2 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0167",
@@ -398,7 +399,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0010/"
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -417,7 +418,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%88%98%EC%9B%90",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -432,65 +433,7 @@
   "open_cycle": "• 평일은 3주 전 해당 요일 9시부터 인터넷으로 예약해요\n• 주말·공휴일 중 토요일과 1·3·5주 일요일은 2주 전 화요일 추첨 접수이고, 2·4주 일요일은 3주 전 월요일 9시부터 실시간이에요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 7
-    },
-    "weekend": {
-     "days_before": 7
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일은 라운드 7일 전까지 취소할 수 있어요. 그 뒤에 취소하면 수수료가 붙어요."
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 2,
-     "weekday": "화",
-     "time": null,
-     "member": null,
-     "text": "2주 전 화요일"
-    },
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "3주 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "lottery",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "low",
-   "text": "• 평일은 3주 전 해당 요일 9시부터 인터넷으로 예약해요\n• 주말·공휴일 중 토요일과 1·3·5주 일요일은 2주 전 화요일 추첨 접수이고, 2·4주 일요일은 3주 전 월요일 9시부터 실시간이에요"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -712,7 +655,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-22T05:30:00+09:00",
+  "collected_at": "2026-12-23",
   "recent_notice_text": "신코스 공사를 2026.06.15~2027.03.31 진행해요\n• 전체홀 벙커를 개보수하고 4·9·16·17·18번홀 그린을 2개에서 1개로 바꿔요\n• 공사 구간은 페어웨이가 좁아지고 중장비가 다녀요\n• 2인 라운드는 할 수 없어요(2인 내장 시 영구정지)",
   "course_notes": null,
   "alert": null,

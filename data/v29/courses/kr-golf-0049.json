@@ -38,7 +38,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -64,7 +64,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0049",
@@ -189,7 +190,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0157/",
   "note": null,
   "sources": [
@@ -201,14 +202,14 @@
   ],
   "checked_at": "2026-12-06",
   "market": {
-   "weekday_min": 140000,
-   "weekend_min": 270000,
+   "weekday_min": 130000,
+   "weekend_min": 170000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k231?d=2026-12-22",
-   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-22"
+   "url": "https://inwon.kr/c/k231?d=2026-12-23",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 주말 값은 2026.12.26~2026.12.27 오전 티타임이 170,000원으로 새로 올라와 지난 값(270,000원)보다 100,000원 내려갔어요. 같은 날짜의 인원 날짜표에도 170,000원으로 나와요. 시간대에 따라 달라질 수 있어요.",
+   "checked_at": "2026-12-23"
   }
  },
  "cancel": {
@@ -223,67 +224,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/dongrae-benest-gc"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "non_member",
-   "confidence": "high",
-   "basis_text": [
-    "정상 취소: 5일 전 17시까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekday",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "14:00",
-     "member": "회원",
-     "text": "3주 전"
-    },
-    {
-     "scope": "weekend",
-     "unit": "week",
-     "before": 3,
-     "weekday": "화",
-     "time": "14:00",
-     "member": null,
-     "text": "3주 전 화요일"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 5,
-     "weekday": null,
-     "time": "17:00",
-     "member": null,
-     "text": "5일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 회원 평일: 3주 전 해당 요일 14시(화요일은 16시)\n• 휴일: 해당 주를 포함한 3주 전 화요일 14시\n• 비회원: 회원 오픈일 +3일 9시 30분이고, 잔여 시간에 한해 열려요(열리지 않을 수 있어요)…"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -541,7 +482,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-22"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",
@@ -613,7 +554,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. The weekend price fell by KRW 100,000 from the previous KRW 270,000 because morning tee times on 2026.12.26–2026.12.27 were newly listed at KRW 170,000. The Inwon date table shows the same amount for those dates. Prices can vary by time of day."
     }
    },
    "cancel": {
@@ -765,7 +706,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。 週末料金は2026.12.26〜2026.12.27の午前のティータイムが170,000ウォンで新たに掲載され、以前の270,000ウォンから100,000ウォン下がりました。 同じ日付のインワンの日付表にも170,000ウォンと表示されています。時間帯によって変わることがあります。"
     }
    },
    "cancel": {

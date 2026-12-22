@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -30,7 +30,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치4 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치4) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0502",
@@ -124,7 +125,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": null,
   "note": null,
   "sources": [
@@ -147,7 +148,7 @@
    "source": "확인된 부킹 시세 없음",
    "url": "https://teepickgolf.com/course/%EC%A0%84%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B3%A8%ED%94%84%EC%9E%A5",
    "note": "공개 예약처에 4인 18홀 티타임이 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   },
   "official_detail": {
    "green_detail": "인터넷 예약 전용(회원가입 필수), 이용료는 입장 시 팀 일괄/개별 납부",
@@ -172,49 +173,6 @@
   "cancel": {
    "value": "1일 전 취소 1개월, 예약자 불참 2개월, 당일 취소 4개월, 무단 불참 6개월, 명의도용 1년 예약정지",
    "evidence": []
-  },
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": null,
-     "suspend_months": 1,
-     "suspend_days": null,
-     "text": "1일 전 취소 1개월"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "1일 전 취소 1개월"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": "10:00",
-     "member": null,
-     "text": "3주 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당 주 2~3주 전(14~21일 전): 평일은 월요일 10:00부터 2주치(10일), 주말은 월요일 11:00부터 2주치(4일) 물량 예약"
   }
  },
  "ops": {
@@ -413,7 +371,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-22",
+  "collected_at": "2026-12-23",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": "동절기(12월~2027년 2월) 운영시간 안내 게시\n• 그린 백핀 깃발 색상 변경\n• 페어웨이 배토 작업 일정, 인라인마라톤 개최에 따른 운영 조정",
   "course_notes": null,

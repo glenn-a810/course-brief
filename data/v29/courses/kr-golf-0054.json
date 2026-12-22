@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -47,7 +47,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치1 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0054",
@@ -173,9 +174,9 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "http://www.asiadcc.co.kr/images/main/fee_261116.jpg",
-  "note": "12월 그린피는 월요일 1부 170,000원·2부 180,000원, 화요일 1부 180,000원·2부 200,000원, 수~금요일 1부·2부 200,000원, 토·일·공휴일 1부 220,000원·2부 240,000원이에요. 정상 그린피는 주중 200,000원, 주말 240,000원이에요.",
+  "note": "12월 그린피는 월요일 1부 170,000원·2부 180,000원, 화요일 1부 180,000원·2부 200,000원, 수~금요일 1부·2부 200,000원, 토·일·공휴일 1부 220,000원·2부 240,000원이에요.\n2027년 1월 1일~31일에는 월요일·화요일 1부가 첫 팀~7:59 120,000원·8:00~마지막 팀 130,000원이고 2부가 첫 팀~12:59 170,000원·13:00~마지막 팀 140,000원이에요. 수~금요일은 1부 130,000원~140,000원, 2부 170,000원~150,000원이고, 토·일·공휴일은 1부 170,000원~200,000원, 2부 200,000원~170,000원이에요.\n정상 그린피는 주중 200,000원, 주말·공휴일 240,000원이에요. 카트비 100,000원과 캐디피 150,000원은 따로 받고, 예약 문의는 051-720-6018~9(9시~16시)로 하면 돼요.",
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
@@ -197,7 +198,7 @@
    "source": "티픽골프장",
    "url": null,
    "note": "회원제 골프장이라 공개 예약 채널에 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   },
   "official_green": {
    "value": 170000,
@@ -205,6 +206,164 @@
    "label": "12월 월요일 1부",
    "url": "http://www.asiadcc.co.kr/images/main/fee_261116.jpg",
    "source": "공식 12월 그린피 공지"
+  },
+  "official_table": {
+   "rows": [
+    {
+     "section": "2027년 1월 · 월요일·화요일",
+     "label": "1부 첫 팀~7:59",
+     "value": "120,000원",
+     "amounts": [
+      120000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 월요일·화요일",
+     "label": "1부 8:00~마지막 팀",
+     "value": "130,000원",
+     "amounts": [
+      130000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 월요일·화요일",
+     "label": "2부 첫 팀~12:59",
+     "value": "170,000원",
+     "amounts": [
+      170000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 월요일·화요일",
+     "label": "2부 13:00~마지막 팀",
+     "value": "140,000원",
+     "amounts": [
+      140000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 월요일·화요일",
+     "label": "정상요금",
+     "value": "200,000원",
+     "amounts": [
+      200000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 수요일~금요일",
+     "label": "1부 첫 팀~7:59",
+     "value": "130,000원",
+     "amounts": [
+      130000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 수요일~금요일",
+     "label": "1부 8:00~마지막 팀",
+     "value": "140,000원",
+     "amounts": [
+      140000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 수요일~금요일",
+     "label": "2부 첫 팀~12:59",
+     "value": "170,000원",
+     "amounts": [
+      170000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 수요일~금요일",
+     "label": "2부 13:00~마지막 팀",
+     "value": "150,000원",
+     "amounts": [
+      150000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 수요일~금요일",
+     "label": "정상요금",
+     "value": "200,000원",
+     "amounts": [
+      200000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 토요일·일요일·공휴일",
+     "label": "1부 첫 팀~7:59",
+     "value": "170,000원",
+     "amounts": [
+      170000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 토요일·일요일·공휴일",
+     "label": "1부 8:00~마지막 팀",
+     "value": "200,000원",
+     "amounts": [
+      200000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 토요일·일요일·공휴일",
+     "label": "2부 첫 팀~12:59",
+     "value": "200,000원",
+     "amounts": [
+      200000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 토요일·일요일·공휴일",
+     "label": "2부 13:00~마지막 팀",
+     "value": "170,000원",
+     "amounts": [
+      170000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "2027년 1월 · 토요일·일요일·공휴일",
+     "label": "정상요금",
+     "value": "240,000원",
+     "amounts": [
+      240000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "별도 요금",
+     "label": "카트비(1팀)",
+     "value": "100,000원",
+     "amounts": [
+      100000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
+     "section": "별도 요금",
+     "label": "캐디피(1팀)",
+     "value": "150,000원",
+     "amounts": [
+      150000
+     ],
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    }
+   ],
+   "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
   }
  },
  "cancel": {
@@ -214,54 +373,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/new-asiad-cc"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekend": {
-     "days_before": 6,
-     "time": "16:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "평일·공휴일은 6일 전 16:00까지"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 14,
-     "weekday": null,
-     "time": "10:00",
-     "member": "정회원",
-     "text": "14일 전"
-    },
-    {
-     "scope": "weekday",
-     "unit": "day",
-     "before": 13,
-     "weekday": null,
-     "time": "10:00",
-     "member": "정회원",
-     "text": "13일 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": true,
-   "scope": "member",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "• 정회원: 평일·공휴일은 14일 전 오전 10시부터, 주말(토·일)은 전 주 화요일 오후 2시부터\n• 지정회원: 평일은 13일 전 오전 10시부터예요(공휴일·주말 부킹권은 없어요)"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -480,6 +592,11 @@
    "url": "https://www.asiadcc.co.kr/html/community/community_01_list.asp",
    "items": [
     {
+     "title": "2027년 1월 그린피 정보",
+     "date": "2026-12-22",
+     "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?b_idx=712"
+    },
+    {
      "title": "백송홀딩스컵 2026 김효주 INVITATIONAL with 부산일보 주차 및 셔틀버스안내",
      "date": "2026-11-30",
      "url": "https://www.asiadcc.co.kr/html/community/community_01_view.asp?idx=711"
@@ -539,7 +656,7 @@
     ]
    }
   },
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 백송홀딩스컵 2026 김효주 INVITATIONAL with 부산일보 주차 및 셔틀버스 안내가 게시됐어요\n• 2026년 12월 그린피 정보와 비회원 추천 쿠폰 이벤트도 있어요",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월 그린피 정보가 새로 올라왔어요\n• 1월에는 월·화 1부 120,000~130,000원, 수~금 1부 130,000~140,000원, 토·일·공휴일 1부 170,000~200,000원이에요\n• 백송홀딩스컵 2026 김효주 INVITATIONAL with 부산일보 주차 및 셔틀버스 안내가 게시됐어요\n• 2026년 12월 그린피 정보와 비회원 추천 쿠폰 이벤트도 있어요",
   "course_notes": "2002년 8월에 개장했어요. 완만한 구릉지 자연 지형을 따라 숲·호수·연못·계곡으로 구성했고, 국제 행사 규격으로 설계했어요",
   "review": {
    "score_5": 5.0,
@@ -580,7 +697,7 @@
    "https://www.asiadcc.co.kr/html/company/company_03_01.asp",
    "https://wondergolf.co.kr/courses/new-asiad-cc"
   ],
-  "collected_at": "2026-12-22"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",
@@ -654,9 +771,98 @@
      "source": "Teepick Golf",
      "note": "This is a members-only course, so no tee times are listed on public booking channels and we could not confirm a market price."
     },
-    "note": "December green fees are KRW 170,000 for the first round and KRW 180,000 for the second on Mondays, KRW 180,000 and KRW 200,000 on Tuesdays, KRW 200,000 for both rounds Wednesday to Friday, and KRW 220,000 for the first round and KRW 240,000 for the second at weekends and on public holidays. The standard rates are KRW 200,000 on weekdays and KRW 240,000 at weekends.",
+    "note": "December green fees are KRW 170,000 for the first round and KRW 180,000 for the second on Mondays, KRW 180,000 and KRW 200,000 on Tuesdays, KRW 200,000 for both rounds Wednesday to Friday, and KRW 220,000 for the first round and KRW 240,000 for the second at weekends and on public holidays.\nFrom 1 to 31 January 2027, Monday and Tuesday are KRW 120,000 until 07:59 and KRW 130,000 from 08:00 for the first round, and KRW 170,000 until 12:59 and KRW 140,000 from 13:00 for the second round. Wednesday to Friday are KRW 130,000–140,000 for the first round and KRW 170,000–150,000 for the second. Saturdays, Sundays and public holidays are KRW 170,000–200,000 for the first round and KRW 200,000–170,000 for the second.\nThe standard rates are KRW 200,000 on weekdays and KRW 240,000 at weekends and on public holidays. The cart fee (KRW 100,000) and the caddie fee (KRW 150,000) are charged separately, and booking inquiries are taken at 051-720-6018~9 from 09:00 to 16:00.",
     "official_green": {
      "label": "December Monday first round"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "January 2027 · Monday–Tuesday",
+       "label": "First round until 07:59",
+       "value": "KRW 120,000"
+      },
+      {
+       "section": "January 2027 · Monday–Tuesday",
+       "label": "First round 08:00 to last",
+       "value": "KRW 130,000"
+      },
+      {
+       "section": "January 2027 · Monday–Tuesday",
+       "label": "Second round until 12:59",
+       "value": "KRW 170,000"
+      },
+      {
+       "section": "January 2027 · Monday–Tuesday",
+       "label": "Second round 13:00 to last",
+       "value": "KRW 140,000"
+      },
+      {
+       "section": "January 2027 · Monday–Tuesday",
+       "label": "Standard rate",
+       "value": "KRW 200,000"
+      },
+      {
+       "section": "January 2027 · Wednesday–Friday",
+       "label": "First round until 07:59",
+       "value": "KRW 130,000"
+      },
+      {
+       "section": "January 2027 · Wednesday–Friday",
+       "label": "First round 08:00 to last",
+       "value": "KRW 140,000"
+      },
+      {
+       "section": "January 2027 · Wednesday–Friday",
+       "label": "Second round until 12:59",
+       "value": "KRW 170,000"
+      },
+      {
+       "section": "January 2027 · Wednesday–Friday",
+       "label": "Second round 13:00 to last",
+       "value": "KRW 150,000"
+      },
+      {
+       "section": "January 2027 · Wednesday–Friday",
+       "label": "Standard rate",
+       "value": "KRW 200,000"
+      },
+      {
+       "section": "January 2027 · Saturday, Sunday and public holidays",
+       "label": "First round until 07:59",
+       "value": "KRW 170,000"
+      },
+      {
+       "section": "January 2027 · Saturday, Sunday and public holidays",
+       "label": "First round 08:00 to last",
+       "value": "KRW 200,000"
+      },
+      {
+       "section": "January 2027 · Saturday, Sunday and public holidays",
+       "label": "Second round until 12:59",
+       "value": "KRW 200,000"
+      },
+      {
+       "section": "January 2027 · Saturday, Sunday and public holidays",
+       "label": "Second round 13:00 to last",
+       "value": "KRW 170,000"
+      },
+      {
+       "section": "January 2027 · Saturday, Sunday and public holidays",
+       "label": "Standard rate",
+       "value": "KRW 240,000"
+      },
+      {
+       "section": "Separate charges",
+       "label": "Cart fee (per team)",
+       "value": "KRW 100,000"
+      },
+      {
+       "section": "Separate charges",
+       "label": "Caddie fee (per team)",
+       "value": "KRW 150,000"
+      }
+     ]
     }
    },
    "cancel": {
@@ -739,10 +945,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• Parking and shuttle bus guidance for the Baeksong Holdings Cup 2026 Kim Hyo-joo Invitational with Busan Ilbo was posted\n• December 2026 green fee information and a non-member recommendation coupon event are also up",
+    "recent_notice_text": "Recent notices include:\n• January 2027 green fee information has been newly posted\n• In January the first round is KRW 120,000–130,000 Monday and Tuesday, KRW 130,000–140,000 Wednesday to Friday, and KRW 170,000–200,000 on Saturdays, Sundays and public holidays\n• Parking and shuttle bus guidance for the Baeksong Holdings Cup 2026 Kim Hyo-joo Invitational with Busan Ilbo was posted\n• December 2026 green fee information and a non-member referral coupon event are also up",
     "course_notes": "Opened in August 2002. Laid out along gentle rolling terrain with forests, lakes, ponds and valleys, and designed to international event standards.",
     "notices": {
      "items": [
+      {
+       "title": "January 2027 green fee information",
+       "date": "2026-12-22"
+      },
       {
        "title": "Baeksong Holdings Cup 2026 Kim Hyo-joo Invitational with Busan Ilbo — parking and shuttle bus guidance",
        "date": "2026-11-30"
@@ -844,9 +1054,98 @@
      "source": "ティーピックゴルフ",
      "note": "会員制ゴルフ場のため公開予約チャネルにティーが出ておらず、相場を確認できませんでした。"
     },
-    "note": "12月のグリーンフィーは月曜が1部170,000ウォン・2部180,000ウォン、火曜が1部180,000ウォン・2部200,000ウォン、水〜金曜が1部・2部とも200,000ウォン、土日・祝日が1部220,000ウォン・2部240,000ウォンです。通常料金は平日200,000ウォン、週末240,000ウォンです。",
+    "note": "12月のグリーンフィーは月曜が1部170,000ウォン・2部180,000ウォン、火曜が1部180,000ウォン・2部200,000ウォン、水〜金曜が1部・2部とも200,000ウォン、土日・祝日が1部220,000ウォン・2部240,000ウォンです。\n2027年1月1日〜31日は、月曜・火曜の1部が最初の組〜7:59で120,000ウォン・8:00〜最後の組で130,000ウォン、2部が最初の組〜12:59で170,000ウォン・13:00〜最後の組で140,000ウォンです。 水〜金曜は1部130,000〜140,000ウォン、2部170,000〜150,000ウォン、土・日・祝日は1部170,000〜200,000ウォン、2部200,000〜170,000ウォンです。\n通常料金は平日200,000ウォン、週末・祝日240,000ウォンです。 カート代100,000ウォンとキャディフィー150,000ウォンは別途で、予約の問い合わせは051-720-6018〜9（9時〜16時）です。",
     "official_green": {
      "label": "12月月曜1部"
+    },
+    "official_table": {
+     "rows": [
+      {
+       "section": "2027年1月・月曜・火曜",
+       "label": "1部 最初の組〜7:59",
+       "value": "120,000ウォン"
+      },
+      {
+       "section": "2027年1月・月曜・火曜",
+       "label": "1部 8:00〜最後の組",
+       "value": "130,000ウォン"
+      },
+      {
+       "section": "2027年1月・月曜・火曜",
+       "label": "2部 最初の組〜12:59",
+       "value": "170,000ウォン"
+      },
+      {
+       "section": "2027年1月・月曜・火曜",
+       "label": "2部 13:00〜最後の組",
+       "value": "140,000ウォン"
+      },
+      {
+       "section": "2027年1月・月曜・火曜",
+       "label": "通常料金",
+       "value": "200,000ウォン"
+      },
+      {
+       "section": "2027年1月・水曜〜金曜",
+       "label": "1部 最初の組〜7:59",
+       "value": "130,000ウォン"
+      },
+      {
+       "section": "2027年1月・水曜〜金曜",
+       "label": "1部 8:00〜最後の組",
+       "value": "140,000ウォン"
+      },
+      {
+       "section": "2027年1月・水曜〜金曜",
+       "label": "2部 最初の組〜12:59",
+       "value": "170,000ウォン"
+      },
+      {
+       "section": "2027年1月・水曜〜金曜",
+       "label": "2部 13:00〜最後の組",
+       "value": "150,000ウォン"
+      },
+      {
+       "section": "2027年1月・水曜〜金曜",
+       "label": "通常料金",
+       "value": "200,000ウォン"
+      },
+      {
+       "section": "2027年1月・土曜・日曜・祝日",
+       "label": "1部 最初の組〜7:59",
+       "value": "170,000ウォン"
+      },
+      {
+       "section": "2027年1月・土曜・日曜・祝日",
+       "label": "1部 8:00〜最後の組",
+       "value": "200,000ウォン"
+      },
+      {
+       "section": "2027年1月・土曜・日曜・祝日",
+       "label": "2部 最初の組〜12:59",
+       "value": "200,000ウォン"
+      },
+      {
+       "section": "2027年1月・土曜・日曜・祝日",
+       "label": "2部 13:00〜最後の組",
+       "value": "170,000ウォン"
+      },
+      {
+       "section": "2027年1月・土曜・日曜・祝日",
+       "label": "通常料金",
+       "value": "240,000ウォン"
+      },
+      {
+       "section": "別途料金",
+       "label": "カート代（1チーム）",
+       "value": "100,000ウォン"
+      },
+      {
+       "section": "別途料金",
+       "label": "キャディフィー（1チーム）",
+       "value": "150,000ウォン"
+      }
+     ]
     }
    },
    "cancel": {
@@ -929,10 +1228,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせは次のとおりです。\n• ペクソンホールディングスカップ2026 キム・ヒョジュ インビテーショナル（釜山日報）の駐車場・シャトルバス案内が掲載されました\n• 2026年12月のグリーンフィー情報と非会員推薦クーポンイベントもあります",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 2027年1月のグリーンフィー情報が新しく掲載されました\n• 1月の1部は月・火が120,000〜130,000ウォン、水〜金が130,000〜140,000ウォン、土・日・祝日が170,000〜200,000ウォンです\n• ペクソンホールディングスカップ2026 キム・ヒョジュ インビテーショナル（釜山日報）の駐車場・シャトルバス案内が掲載されました\n• 2026年12月のグリーンフィー情報と非会員推薦クーポンイベントもあります",
     "course_notes": "2002年8月に開場しました。なだらかな丘陵地の自然地形に沿って森・湖・池・谷で構成し、国際大会規格で設計しました",
     "notices": {
      "items": [
+      {
+       "title": "2027年1月グリーンフィー情報",
+       "date": "2026-12-22"
+      },
       {
        "title": "ペクソンホールディングスカップ2026 キム・ヒョジュ インビテーショナル（釜山日報）駐車場・シャトルバス案内",
        "date": "2026-11-30"

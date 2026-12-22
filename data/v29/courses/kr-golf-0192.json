@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치2 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0192",
@@ -330,7 +331,7 @@
    "url": "https://www.kakao.golf/golf/122",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "https://www.midasgolf.co.kr/Reservation/ReservPrice",
   "note": "기준요금 18홀 1인 요금이고 월별·시간대별로 달라질 수 있어요. 캐디피 150,000원, 카트료 100,000원은 따로예요.",
   "sources": [
@@ -348,8 +349,8 @@
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EB%A7%88%EC%9D%B4%EB%8B%A4%EC%8A%A4%EB%A0%88%EC%9D%B4%ED%81%AC%EC%9D%B4%EC%B2%9C",
-   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-22"
+   "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 2026.12.26~2026.12.27 주말 최저 80,000원은 양도·조인 매물에서 나온 값이라 정상 4인 라운드 기준에서 제외했어요. 공식 주말 요금 180,000원(2026.12.21~2026.12.27)과 카카오골프 2026.12.26 180,000원을 교차 확인해 190,000원을 유지해요.",
+   "checked_at": "2026-12-23"
   },
   "official_green_evidence": [
    "기준요금(2025-03-01 적용): 그린피 1인 18홀 주중 230,000·주말 및 공휴일 290,000, 캐디피 150,000, 카트료 100,000"
@@ -365,48 +366,7 @@
   "open_cycle": null,
   "notes": null,
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 3
-    },
-    "weekend": {
-     "days_before": 4
-    }
-   },
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 20%"
-    },
-    {
-     "day": "weekday",
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "그 뒤에는 주말 3~2일 전과 평일 2일 전 10%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "medium",
-   "basis_text": [
-    "주말·공휴일 4일 전과 평일 3일 전까지는 위약금 없이 취소할 수 있어요.",
-    "주말·공휴일 4일 전과 평일 3일 전까지는 위약금 없이 취소할 수 있어요."
-   ],
-   "penalty_text": [
-    "그 뒤에는 주말 3~2일 전과 평일 2일 전 10%",
-    "1일 전 20%"
-   ]
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -706,7 +666,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-22T05:30:00+09:00",
+  "collected_at": "2026-12-23",
   "recent_notice_text": "1월 요금 안내를 새로 올렸어요(요금표는 공지 본문에 있어요)\n• 12월 요금과 스타트하우스·대식당 겨울 시즌·단부제 메뉴 안내도 함께 볼 수 있어요",
   "course_notes": null,
   "alert": null,
@@ -927,7 +887,7 @@
    "fee": {
     "market": {
      "source": "TeePick (recent actual bookings)",
-     "note": "The lowest price among recent actual bookings rather than a published rate. It may include transferred or discounted tee times."
+     "note": "The lowest price among recent actual bookings rather than a published rate. The weekend low of 80,000 won on 2026.12.26–2026.12.27 came from resale and join listings, so it was excluded from the regular four-player round basis. After cross-checking the official weekend rate of 180,000 won (2026.12.21–2026.12.27) and Kakao Golf's 180,000 won on 2026.12.26, the 190,000 won figure is retained."
     },
     "weekday_text": "KRW 230,000",
     "weekend_text": "KRW 290,000",
@@ -1109,7 +1069,7 @@
    "fee": {
     "market": {
      "source": "ティーピック（最近の実取引）",
-     "note": "公表料金ではなく、最近の実際の予約のうち最も低い金額です。譲渡・割引のチータイムが含まれることがあります。"
+     "note": "公表された料金ではなく、最近実際に予約された価格のうち最も安い金額です。2026.12.26～2026.12.27の週末最安値80,000ウォンは譲渡・ジョインの物件から出た価格のため、通常の4人ラウンド基準からは除外しました。公式週末料金180,000ウォン（2026.12.21～2026.12.27）とカカオゴルフの2026.12.26 180,000ウォンを照合し、190,000ウォンを維持します。"
     },
     "weekday_text": "230,000ウォン",
     "weekend_text": "290,000ウォン",

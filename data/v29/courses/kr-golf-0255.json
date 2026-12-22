@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -74,7 +74,8 @@
   "daily_patch_2026_12_16": "일일 패치(12-16) 배치2 병합",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0255",
@@ -196,7 +197,7 @@
    "text": "18홀 150,000원/팀, 9홀 75,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "http://www.ochangedincc.com",
   "note": "계절·시간대·잔여 예약에 따라 실제 결제 금액이 달라질 수 있어요.",
   "sources": [
@@ -225,7 +226,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%97%90%EB%94%98%EB%B2%84%EB%9F%ACcc",
    "note": "9홀 코스라 9홀과 9홀×2(18홀) 티타임이 함께 올라와요. 공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이고, 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   }
  },
  "cancel": {
@@ -233,50 +234,7 @@
   "open_cycle": "해당 월 1일 오전 10시에 3주 후 해당일 티타임을 오픈해요. 예를 들어 1월 1일에 1월 22일분이 열리고, 31일까지 있는 달은 30·31일분을 함께 오픈해요.",
   "notes": "18홀은 최소 3인이어야 하고, 2인으로 하면 3인 그린피를 내요. 9홀은 2인도 가능해요.",
   "evidence": [],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 4,
-     "to_days": 4,
-     "pct": null,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "4일 전 17시까지 취소하면 위약금이 없어요."
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "4일 전 17시까지 취소하면 위약금이 없어요."
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "week",
-     "before": 3,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "3주 후"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "해당 월 1일 오전 10시에 3주 후 해당일 티타임을 오픈해요. 예를 들어 1월 1일에 1월 22일분이 열리고, 31일까지 있는 달은 30·31일분을 함께 오픈해요."
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -459,8 +417,18 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
+   "url": "http://www.ochangedincc.com/Board/List?cfgid=notice",
    "items": [
+    {
+     "title": "Winter Promotion",
+     "date": "2026-12-22",
+     "url": "http://www.ochangedincc.com/Board/Detail?bd_main_seq=3095"
+    },
+    {
+     "title": "시스템 교체 작업에 따른 홈페이지 이용 제한 안내",
+     "date": "2026-12-22",
+     "url": "http://www.ochangedincc.com/Board/Detail?bd_main_seq=3094"
+    },
     {
      "title": "12월 그린피 안내",
      "date": "2026-11-30",
@@ -469,7 +437,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "12월 그린피를 공지했어요",
+  "recent_notice_text": "윈터 프로모션을 새로 공지했어요\n• 2026.12.21~2027.02.12 전화 예약으로 2인 내장 시 그린피와 카트비를 2인 요금으로, 3인 내장 시 그린피는 3인 요금과 카트비는 4인 요금으로 적용해요\n• 4인 내장 시 그린피 3인 요금과 카트비 4인 요금에 1인 그린피를 면제해요(노캐디 조건 충족 시)\n• 캐디·노캐디 모두 가능하고 노캐디 서비스는 1인 5,000원(현금)이에요. 기예약 건 할인과 중복 할인은 되지 않아요",
   "course_notes": "청주 오창읍에 있는 9홀이에요(18홀은 두 바퀴). 노캐디 1인승 카트로 페어웨이를 달릴 수 있는 게 특징이에요. 1홀 이상 비우는 지연이 나면 퇴장 규정이 적용돼요.",
   "review": {
    "score_5": 4.1,
@@ -508,7 +476,7 @@
    "https://greenfeeguide.co.kr/course/gc-0275/",
    "https://wondergolf.co.kr/courses/kr-kakao-12411550"
   ],
-  "collected_at": "2026-12-22T05:30:00+09:00"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",
@@ -570,11 +538,17 @@
     "notices": {
      "items": [
       {
+       "title": "Winter Promotion"
+      },
+      {
+       "title": "Website use restriction notice for system replacement"
+      },
+      {
        "title": "December green fee notice"
       }
      ]
     },
-    "recent_notice_text": "The December green fee is posted."
+    "recent_notice_text": "A Winter Promotion has been posted\n• From 2026.12.21 to 2027.02.12, phone bookings with two players pay the two-player green fee and cart fee; with three players the green fee is the three-player rate and the cart fee the four-player rate\n• With four players you pay the three-player green fee and the four-player cart fee, and one player's green fee is waived when the no-caddie conditions are met\n• Caddie or no-caddie play is available, and the no-caddie service costs 5,000 won per person in cash. Discounts do not apply to existing bookings and cannot be combined"
    },
    "rental": {
     "nearby_delivery": {
@@ -691,11 +665,17 @@
     "notices": {
      "items": [
       {
+       "title": "ウィンタープロモーション"
+      },
+      {
+       "title": "システム入替に伴うホームページ利用制限のご案内"
+      },
+      {
        "title": "12月グリーンフィー案内"
       }
      ]
     },
-    "recent_notice_text": "12月のグリーンフィーを掲載しました。"
+    "recent_notice_text": "ウィンタープロモーションを新たに案内しました\n• 2026.12.21〜2027.02.12、電話予約で2名ラウンドの場合はグリーンフィーとカート代を2名料金で、3名ラウンドの場合はグリーンフィーを3名料金、カート代を4名料金で適用します\n• 4名ラウンドの場合はグリーンフィー3名料金とカート代4名料金で、ノーキャディ条件を満たすと1名分のグリーンフィーを免除します\n• キャディ・ノーキャディとも可能で、ノーキャディサービスは1人5,000ウォン（現金）です。既存予約の割引や重複割引はできません"
    },
    "rental": {
     "nearby_delivery": {

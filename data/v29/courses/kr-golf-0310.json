@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -133,7 +133,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치3 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0310",
@@ -347,7 +348,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0330/",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": null,
   "note": "• 12월 25일은 공휴일 요금을 적용해요\n• 18홀을 예약하면 전·후반 요금이 다를 수 있어요\n• 10회 이상 내장하면 1만원 할인권을 주는 이벤트를 2027년 1월 31일까지 해요",
   "sources": [
@@ -533,14 +534,14 @@
    "url": "https://www.urigolfclub.co.kr/Guide/Fee"
   },
   "market": {
-   "weekday_min": 30000,
-   "weekend_min": 30000,
+   "weekday_min": 75000,
+   "weekend_min": 90000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k553",
-   "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요.",
-   "checked_at": "2026-12-22"
+   "url": "https://inwon.kr/c/k553?d=2026-12-23",
+   "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요. 9홀 한 번만 도는 단품 티타임은 30,000원부터 올라와 있어요.",
+   "checked_at": "2026-12-23"
   },
   "holes": 18
  },
@@ -569,60 +570,7 @@
     "checked_at": "2026-11-27",
     "source_type": "public_info"
    }
-  ],
-  "parsed_cancel": {
-   "free": {},
-   "penalty": [
-    {
-     "day": null,
-     "from_days": 1,
-     "to_days": 1,
-     "pct": 20.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "1일 전 20%"
-    },
-    {
-     "day": null,
-     "from_days": 2,
-     "to_days": 2,
-     "pct": 10.0,
-     "suspend_months": null,
-     "suspend_days": null,
-     "text": "2일 전 취소 10%"
-    }
-   ],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "low",
-   "basis_text": [],
-   "penalty_text": [
-    "2일 전 취소 10%",
-    "1일 전 20%"
-   ]
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "both",
-     "unit": "month",
-     "before": 1,
-     "weekday": null,
-     "time": "09:00",
-     "member": null,
-     "text": "1달 전"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": "phone",
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "medium",
-   "text": "9홀·18홀 1달 전 09:00 오픈(2인 예약은 전화 2주 전 09:00)"
-  }
+  ]
  },
  "ops": {
   "nocaddie": {
@@ -867,6 +815,11 @@
    "url": "https://www.urigolfclub.co.kr/Board/List?cfgid=notice",
    "items": [
     {
+     "title": "신년맞이 어묵탕 무료 제공",
+     "date": "2026-12-22",
+     "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3762"
+    },
+    {
      "title": "1월 그린피 안내",
      "date": "2026-12-21",
      "url": "https://www.urigolfclub.co.kr/Board/Detail?cfgid=notice&page=1&limit=10&bd_main_seq=3760"
@@ -957,7 +910,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-22",
+  "collected_at": "2026-12-23",
   "recent_notice_text": "12월 그린피와 이벤트 소식을 알렸어요\n• 9홀은 30,000~60,000원이고 18홀은 75,000원부터예요. 카트비·캐디피는 따로예요",
   "course_notes": "경북 경주시에 있는 대중제 9홀 골프장이에요. 최근접 IC는 왕신IC이고 거리는 약 30.8km예요.",
   "alert": null,
@@ -1098,7 +1051,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player tee times for 9 holes × 2 (18 holes), playing the nine-hole course twice. It differs from the price for a single nine-hole round."
+     "note": "The lowest per-person green fee among 4-player tee times for 9 holes × 2 (18 holes), playing the nine-hole course twice. It differs from the price for a single nine-hole round. Single nine-hole tee times are listed from KRW 30,000."
     },
     "weekday_text": "KRW 75,000 (18 holes, per person, weekdays)",
     "weekend_text": "KRW 100,000 (18 holes, per person, weekends and holidays)",
@@ -1194,6 +1147,9 @@
    "briefing": {
     "notices": {
      "items": [
+      {
+       "title": "Free fish cake soup for New Year"
+      },
       {
        "title": "January 2027 green fees"
       },
@@ -1362,7 +1318,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "9ホールを2回まわって18ホールを回る9ホール×2（18ホール）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。"
+     "note": "9ホールを2回まわって18ホールを回る9ホール×2（18ホール）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。 9ホール1回のみのティータイムは30,000ウォンから掲載されています。"
     },
     "weekday_text": "75,000ウォン（18ホール・1人・平日）",
     "weekend_text": "100,000ウォン（18ホール・1人・週末・祝日）",
@@ -1458,6 +1414,9 @@
    "briefing": {
     "notices": {
      "items": [
+      {
+       "title": "新年の練り物スープ無料提供"
+      },
       {
        "title": "1月グリーンフィー案内"
       },

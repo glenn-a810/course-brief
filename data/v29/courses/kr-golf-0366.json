@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -49,7 +49,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치3 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0366",
@@ -167,7 +168,7 @@
    "text": "팀당 18홀 150,000원 · 27홀 230,000원",
    "none": false
   },
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source_url": "https://www.tanicc.co.kr/",
   "note": "• 27홀 이벤트가는 12월 1~20일 8시대 160,000~220,000원·10시대 170,000~230,000원이고, 12월 21~31일 10시대 150,000~210,000원이에요\n• 카트비는 팀당 18홀 100,000원·27홀 150,000원, 캐디피는 팀당 18홀 150,000원·27홀 230,000원이에요(카트비 팀당 요금은 카트 1대당 이용요금이에요)\n• 2인과 5인은 라운드할 수 없고 3인·4인만 가능해요\n• 12월 25일(성탄절)은 공휴일(토요일) 요금을 적용해요\n• 홀 종료 시에는 정상 그린피가 적용되고 중복 할인은 안 돼요\n• 2027년 1월 27홀 이벤트가는 10시대 기준 월~금 120,000원, 토·공휴일·일 180,000원이에요\n• 2027년 1월 1일(신정)은 공휴일(토요일) 요금을 적용해요",
   "sources": [
@@ -191,7 +192,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%ED%83%80%EB%8B%88cc",
    "note": "공개 예약처 값이 공식 12월 그린피(주중 120,000원)의 두 배가 넘어 시세에서 뺐어요. 12월 공식 그린피는 1인 18홀 기준 주중 120,000원, 주말·공휴일 160,000원이에요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   }
  },
  "cancel": {
@@ -201,67 +202,7 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/kr-kakao-9941492"
   ],
-  "weather_evidence": [],
-  "parsed_cancel": {
-   "free": {
-    "weekday": {
-     "days_before": 5,
-     "time": "17:00"
-    },
-    "weekend": {
-     "days_before": 5,
-     "time": "17:00"
-    }
-   },
-   "penalty": [],
-   "basis": "unknown",
-   "scope": "unknown",
-   "confidence": "high",
-   "basis_text": [
-    "예약일 기준 5일 전 17:00까지 정상 취소"
-   ],
-   "penalty_text": []
-  },
-  "parsed_open": {
-   "rules": [
-    {
-     "scope": "weekend",
-     "unit": "day",
-     "before": 21,
-     "weekday": null,
-     "time": null,
-     "member": null,
-     "text": "21일 전"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 19,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "19일 전 월요일"
-    },
-    {
-     "scope": "both",
-     "unit": "day",
-     "before": 20,
-     "weekday": "월",
-     "time": "09:00",
-     "member": null,
-     "text": "20일 전 월요일"
-    }
-   ],
-   "monthly": [],
-   "weekly": null,
-   "method": null,
-   "recurring": false,
-   "member_only": false,
-   "scope": "unknown",
-   "ambiguous": false,
-   "confidence": "high",
-   "text": "• 주중·주중 공휴일: 경기일 21일 전(해당일 3주 전 오전 9시)\n• 토요일: 경기일 19일 전 월요일 오전 9시\n• 일요일: 경기일 20일 전 월요일 오전 9시\n• 실시간 확정"
-  }
+  "weather_evidence": []
  },
  "ops": {
   "nocaddie": {
@@ -557,7 +498,7 @@
    "http://tanicc.co.kr/?bct=04&mct=01",
    "https://wondergolf.co.kr/courses/kr-kakao-9941492"
   ],
-  "collected_at": "2026-12-22"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",

@@ -35,7 +35,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-22T05:45:00+09:00",
+  "normalized_at": "2026-12-23T05:56:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -65,7 +65,8 @@
   "daily_patch_2026_12_17": "일일 패치 배치4 — 관측최저가·12월 요금·공지 갱신",
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치4) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0463",
@@ -166,11 +167,11 @@
   "extra_courses": null
  },
  "fee": {
-  "weekday": 80000,
-  "weekend": 120000,
-  "weekday_text": "12월 단부제: 화~목 80,000원, 금 90,000원 (12/1~6은 90,000·100,000원)",
-  "weekend_text": "12월 토·일·공휴일 120,000원 (12/1~6은 130,000원)",
-  "basis": "1인·18홀 비회원, 2026년 12월 이용요금 공지(티오프 시간대별 차등). 월요일은 요금표에 자리가 없어 운영 여부를 확인해야 해요",
+  "weekday": 50000,
+  "weekend": 80000,
+  "weekday_text": "1월 단부제: 월~금 50,000원",
+  "weekend_text": "1월 토요일·공휴일 80,000원, 일요일 60,000원",
+  "basis": "1인·18홀 비회원, 2027년 1월 이용요금 공지(1부 단부제)\n• 1월 그린피는 월~금 50,000원, 토요일·공휴일 80,000원, 일요일 60,000원이에요\n• 시설 이용료 10,000원이 그린피에 포함돼 있어요\n• 내장 전 인터넷 회원가입이 필수이고, 사전에 가입하지 않으면 10,000원이 추가돼요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -181,8 +182,8 @@
    "text": "1·2부 하우스 캐디 150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-22",
-  "source_url": "https://www.beaconhills.co.kr/community/notice/392",
+  "as_of": "2026-12-23",
+  "source_url": "https://www.beaconhills.co.kr/community/notice/401",
   "note": null,
   "sources": [
    {
@@ -191,16 +192,16 @@
     "checked_at": "2026-11-26(11월 그린피 공지)"
    }
   ],
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-23",
   "market": {
    "weekday_min": 39000,
-   "weekend_min": 49000,
+   "weekend_min": 54000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
    "url": "https://inwon.kr/c/k174",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-22"
+   "checked_at": "2026-12-23"
   }
  },
  "cancel": {
@@ -224,8 +225,14 @@
    "checked_at": "2026-11-27"
   },
   "two_player": {
-   "value": null,
-   "evidence": []
+   "value": "가능해요(2인 이상 플레이, 추가금 없음 — 전화·홈페이지 예약 건만 가능하고 대행사 예약은 안 돼요)",
+   "evidence": [
+    "2027년 1월 이용요금 안내 공지"
+   ],
+   "source_url": "https://www.beaconhills.co.kr/community/notice/401",
+   "source_type": "official_site",
+   "confidence": "high",
+   "checked_at": "2026-12-23"
   },
   "three_player": {
    "value": "가능해요(3인 내장 시 4인 요금)",
@@ -393,6 +400,11 @@
    "url": "https://www.beaconhills.co.kr/",
    "items": [
     {
+     "title": "동계 휴장 안내",
+     "date": "2026-12-22",
+     "url": "https://www.beaconhills.co.kr/community/notice/406"
+    },
+    {
      "date": "2026-12-17",
      "title": "2027년 1월 이용요금 안내",
      "url": "https://www.beaconhills.co.kr/"
@@ -405,7 +417,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "2027년 1월 이용요금 공지가 올라왔어요\n• 12월 요금은 화~목 80,000원, 금 90,000원, 토·일·공휴일 120,000원이에요\n• 카트비는 팀당 100,000원, 캐디피는 팀당 150,000원이에요",
+  "recent_notice_text": "2027년 1월 이용요금 공지가 올라왔어요\n• 1월 그린피는 1부 단부제로 월~금 50,000원, 토요일·공휴일 80,000원, 일요일 60,000원이에요(1인·18홀 비회원 기준, 시설 이용료 10,000원 포함)\n• 카트비는 팀당 100,000원, 캐디피는 1·2부 하우스 캐디 팀당 150,000원이고 골프채 대여는 풀세트 50,000원이에요\n• 2인 이상 플레이할 수 있고 추가금은 없어요(전화·홈페이지 예약 건만 가능, 대행사 불가)\n• 내장 전 인터넷 회원가입이 필수이고, 사전에 가입하지 않으면 10,000원이 추가돼요",
   "course_notes": "홍천읍 인접 18홀. 3부(야간) 캐디피가 별도로 높은 구조",
   "review": {
    "score_5": 4.1,
@@ -416,7 +428,22 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "winter_closure",
+   "level": "closure",
+   "summary": "2026년 12월 28일부터 2027년 1월 8일까지 휴장해요",
+   "detail": "코스 품질 유지와 시설 점검을 위해 2026년 12월 28일(월)부터 2027년 1월 8일(금)까지 동계휴장하고, 2027년 1월 9일(토)부터 개장해요.",
+   "period": {
+    "from": "2026-12-28",
+    "to": "2027-01-08",
+    "reopen": "2027-01-09"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-23",
+   "source_url": "https://www.beaconhills.co.kr/community/notice/406",
+   "raw": "휴장기간 2026년 12월 28일(월) ~ 2027년 1월 8일(금)\n개장일 2027년 1월 9일(토)부터",
+   "currently_closed": false
+  },
   "unconfirmed": [
    "잔디(티)",
    "잔디(페어웨이)",
@@ -462,7 +489,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-22"
+  "collected_at": "2026-12-23"
  },
  "collection": {
   "official_site": "ok",
@@ -480,7 +507,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.14,
+  "ops": 0.21,
   "facility": 0.1,
   "briefing": 1.0,
   "rental": 0.25
@@ -522,9 +549,9 @@
     }
    },
    "fee": {
-    "weekday_text": "December single-tee-time block: KRW 80,000 Tue–Thu and KRW 90,000 on Fridays (KRW 90,000 / 100,000 from Dec 1–6)",
-    "weekend_text": "December Saturdays, Sundays and public holidays: KRW 120,000 (KRW 130,000 from Dec 1–6)",
-    "basis": "One person, 18 holes, non-member, per the December 2026 fee notice (rates differ by tee-off time). Monday has no entry in the fee table, so operation that day needs checking",
+    "weekday_text": "January single session: KRW 50,000 Monday to Friday",
+    "weekend_text": "January Saturdays and public holidays KRW 80,000, Sundays KRW 60,000",
+    "basis": "Per person, 18 holes, non-member, per the January 2027 usage fee notice (single session all day)\n• January green fees are KRW 50,000 Monday to Friday, KRW 80,000 on Saturdays and public holidays, and KRW 60,000 on Sundays\n• A facility fee of KRW 10,000 is included in the green fee\n• Online membership sign-up is required before play, and KRW 10,000 is added if you have not signed up in advance",
     "cart": {
      "text": "KRW 100,000 per cart"
     },
@@ -542,6 +569,9 @@
     },
     "three_player": {
      "value": "Available (3 players are charged the 4-player rate)"
+    },
+    "two_player": {
+     "value": "Available (two or more players, no extra charge — phone and website bookings only; agency bookings not accepted)"
     }
    },
    "rental": {
@@ -575,7 +605,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A notice with January 2027 usage fees was posted\n• December green fees are 80,000 won Tuesday to Thursday, 90,000 won on Friday and 120,000 won on Saturdays, Sundays and public holidays\n• Cart fee is 100,000 won per team and caddie fee is 150,000 won per team",
+    "recent_notice_text": "The January 2027 usage fee notice is posted\n• January green fees run on a single session all day: KRW 50,000 Monday to Friday, KRW 80,000 on Saturdays and public holidays, and KRW 60,000 on Sundays (per person, 18 holes, non-member, facility fee of KRW 10,000 included)\n• Cart fee is KRW 100,000 per team, caddie fee is KRW 150,000 per team for a house caddie in sessions 1 and 2, and full-set club rental is KRW 50,000\n• Two or more players can play with no extra charge (phone and website bookings only; agency bookings not accepted)\n• Online membership sign-up is required before play, and KRW 10,000 is added if you have not signed up in advance",
     "course_notes": "18 holes adjacent to Hongcheon-eup. Session 3 (night) caddy fee is separately high",
     "unconfirmed": [
      "Turf (tee)",
@@ -610,14 +640,22 @@
     "notices": {
      "items": [
       {
-       "date": "2026-12-17",
-       "title": "January 2027 usage fees"
+       "title": "Winter closure notice",
+       "date": "2026-12-22"
       },
       {
-       "date": "2026-11-20",
-       "title": "December fee notice"
+       "title": "January 2027 usage fees",
+       "date": "2026-12-17"
+      },
+      {
+       "title": "December fee notice",
+       "date": "2026-11-20"
       }
      ]
+    },
+    "alert": {
+     "summary": "Winter closure Dec 28, 2026 – Jan 8, 2027; reopening Jan 9, 2027",
+     "detail": "The club closes for the winter from Monday, December 28, 2026 to Friday, January 8, 2027 to keep up course quality and inspect facilities, and reopens on Saturday, January 9, 2027."
     }
    },
    "facilities": {
@@ -662,9 +700,9 @@
     }
    },
    "fee": {
-    "weekday_text": "12月は1部制：火〜木80,000ウォン、金90,000ウォン（12/1〜6は90,000・100,000ウォン）",
-    "weekend_text": "12月の土・日・祝日は120,000ウォン（12/1〜6は130,000ウォン）",
-    "basis": "1人・18ホール非会員、2026年12月利用料金の案内による（ティーオフ時間帯で差）。月曜日は料金表に欄がなく、営業の有無を確認する必要があります",
+    "weekday_text": "1月は1部制：月〜金50,000ウォン",
+    "weekend_text": "1月の土曜・祝日は80,000ウォン、日曜は60,000ウォン",
+    "basis": "1人・18ホール非会員、2027年1月利用料金の案内による（終日1部制）\n• 1月のグリーンフィーは月〜金50,000ウォン、土曜・祝日80,000ウォン、日曜60,000ウォンです\n• 施設利用料10,000ウォンがグリーンフィーに含まれています\n• ラウンド前にインターネット会員登録が必要で、事前未登録の場合は10,000ウォンが追加されます",
     "cart": {
      "text": "1台100,000ウォン"
     },
@@ -682,6 +720,9 @@
     },
     "three_player": {
      "value": "可能です（3名の場合は4名分の料金）"
+    },
+    "two_player": {
+     "value": "可能（2人以上、追加料金なし — 電話・ホームページ予約のみ、代理店予約不可）"
     }
    },
    "rental": {
@@ -715,7 +756,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2027年1月の利用料金のお知らせが掲載されました\n• 12月のグリーンフィーは火〜木80,000ウォン、金90,000ウォン、土日・祝日120,000ウォンです\n• カート代は1組100,000ウォン、キャディー代は1組150,000ウォンです",
+    "recent_notice_text": "2027年1月の利用料金案内が掲載されました\n• 1月のグリーンフィーは1部制で、月〜金50,000ウォン、土曜・祝日80,000ウォン、日曜60,000ウォンです（1人・18ホール非会員、施設利用料10,000ウォン込）\n• カート代は1チーム100,000ウォン、キャディーフィーは1・2部ハウスキャディ1チーム150,000ウォン、フルセットのクラブレンタルは50,000ウォンです\n• 2人以上でプレーでき、追加料金はありません（電話・ホームページ予約のみ、代理店予約不可）\n• ラウンド前にインターネット会員登録が必要で、事前未登録の場合は10,000ウォンが追加されます",
     "course_notes": "洪川邑隣接18ホール。 3部（夜間）キャディ料金が別途高い構造",
     "unconfirmed": [
      "芝（ティー）",
@@ -750,14 +791,22 @@
     "notices": {
      "items": [
       {
-       "date": "2026-12-17",
-       "title": "2027年1月利用料金のご案内"
+       "title": "冬季休場案内",
+       "date": "2026-12-22"
       },
       {
-       "date": "2026-11-20",
-       "title": "12月利用料金のご案内"
+       "title": "2027年1月利用料金のご案内",
+       "date": "2026-12-17"
+      },
+      {
+       "title": "12月利用料金のご案内",
+       "date": "2026-11-20"
       }
      ]
+    },
+    "alert": {
+     "summary": "2026年12月28日〜2027年1月8日 冬季休場、2027年1月9日開場",
+     "detail": "コース品質の維持と施設点検のため、2026年12月28日（月）から2027年1月8日（金）まで冬季休場し、2027年1月9日（土）から開場します。"
     }
    },
    "facilities": {
