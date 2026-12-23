@@ -67,7 +67,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -96,7 +96,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0448",
@@ -201,7 +202,7 @@
    "none": true,
    "text": "없음(전 홀 노캐디)"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://papahun.com/springvalecc-greenfee/",
   "note": null,
   "sources": [
@@ -224,9 +225,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k432",
-   "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요. 주중 값은 2027.01.04~2027.01.05 9홀×2 티타임이 70,000원으로 지난 값(75,000원)보다 5,000원 내려갔어요. 2026.12.28~2026.12.31에는 75,000원이에요. 주말 값은 2026.12.26~2026.12.27 9홀×2 티타임이 60,000원으로 지난 값(85,000원)보다 25,000원 내려갔어요. 2027.01.02~2027.01.03에는 90,000원이에요.",
-   "checked_at": "2026-12-23"
+   "url": "https://inwon.kr/c/k432?d=2026-12-24",
+   "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요. 주중 값은 2027.01.04~2027.01.06 9홀×2 티타임이 70,000원이고, 2026.12.28~2026.12.31에는 75,000원이에요. 2026.12.24에는 4인 필수·선결제 특가 38,000원 티가 있지만 특가 상품이라 최저가에서 뺐어요. 주말 값은 2026.12.26~2026.12.27 9홀×2 티타임이 60,000원이고, 2027.01.02~2027.01.03에는 90,000원이에요.",
+   "checked_at": "2026-12-24"
   },
   "holes": 9
  },
@@ -235,7 +236,25 @@
   "open_cycle": null,
   "notes": "정기 휴장일 없음, 티오프 30분 전 도착. 2026-11 실거래 9홀 40,000~65,000원",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 8
+    },
+    "weekend": {
+     "days_before": 8
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "8일 전까지 무료 취소"
+   ],
+   "penalty_text": []
+  }
  },
  "ops": {
   "nocaddie": {
@@ -482,7 +501,7 @@
    "https://greenfeeguide.co.kr/guides/winter-golf-guide/",
    "https://todaygolfgo.com/regions/gangwon/"
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",
@@ -542,7 +561,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player tee times for 9 holes × 2 (18 holes), playing the nine-hole course twice. It differs from the price for a single nine-hole round. The weekday rate dropped to KRW 70,000 on 2027.01.04–2027.01.05, KRW 5,000 below the previous KRW 75,000; it is KRW 75,000 on 2026.12.28–2026.12.31. The weekend rate dropped to KRW 60,000 on 2026.12.26–2026.12.27, KRW 25,000 below the previous KRW 85,000, and is KRW 90,000 on 2027.01.02–2027.01.03."
+     "note": "The lowest per-person green fee among 4-player tee times for 9 holes × 2 (18 holes), playing the nine-hole course twice. It differs from the price for a single nine-hole round. Weekday 9 holes × 2 tee times on 2027.01.04–2027.01.06 are KRW 70,000, and KRW 75,000 on 2026.12.28–2026.12.31. On 2026.12.24 a four-player-only prepaid special at KRW 38,000 is listed, but it is left out of the lowest price because it is a special offer. Weekend 9 holes × 2 tee times on 2026.12.26–2026.12.27 are KRW 60,000, and KRW 90,000 on 2027.01.02–2027.01.03."
     }
    },
    "cancel": {
@@ -689,7 +708,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "9ホールを2回まわって18ホールを回る9ホール×2（18ホール）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。平日料金は2027.01.04〜2027.01.05に70,000ウォンへ下がり、以前の75,000ウォンより5,000ウォン安くなりました。2026.12.28〜2026.12.31は75,000ウォンです。週末料金は2026.12.26〜2026.12.27に60,000ウォンへ下がり、以前の85,000ウォンより25,000ウォン安くなりました。2027.01.02〜2027.01.03は90,000ウォンです。"
+     "note": "9ホールを2回まわって18ホールを回る9ホール×2（18ホール）の4人ティータイムのうち、最も安い1人グリーンフィーです。9ホール1回の料金とは異なります。平日の9ホール×2ティータイムは2027.01.04〜2027.01.06が70,000ウォン、2026.12.28〜2026.12.31は75,000ウォンです。2026.12.24には4人限定・事前決済の特価38,000ウォンのティーがありますが、特価商品のため最低料金からは除外しています。週末の9ホール×2ティータイムは2026.12.26〜2026.12.27が60,000ウォン、2027.01.02〜2027.01.03は90,000ウォンです。"
     }
    },
    "cancel": {

@@ -88,7 +88,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -120,7 +120,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0294",
@@ -255,7 +256,7 @@
    "none": false,
    "note": "야간 캐디피 스마일 캐디 100,000원(2022년 8월 2일 변경 공지)"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "http://www.sollago.co.kr/",
   "note": "공식 요금표 기준으로 199,000/259,000원이에요. 공식 홈페이지는 회원 로그인 후 요금표를 열람하는 구조라 홈페이지에서는 확인하지 못했어요.",
   "sources": [
@@ -273,14 +274,14 @@
   ],
   "checked_at": "2026-12-04",
   "market": {
-   "weekday_min": 55000,
-   "weekend_min": 45000,
+   "weekday_min": 50000,
+   "weekend_min": 50000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k201?d=2026-12-23",
+   "url": "https://inwon.kr/c/k201?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   }
  },
  "cancel": {
@@ -288,7 +289,48 @@
   "open_cycle": "주중·주말·공휴일 모두 4주 전 같은 요일 07:00에 예약을 열어요",
   "notes": "정기 휴장일은 없어요. 18홀 4시간·9홀 2시간이고, 티오프 7분 간격은 확인하지 못했어요(공식 오픈 주기가 게시돼 있지 않아 홈페이지 실시간예약으로 확인해요)",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지",
+    "평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "07:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "주중·주말·공휴일 모두 4주 전 같은 요일 07:00에 예약을 열어요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -598,7 +640,7 @@
    "https://greenfeeguide.co.kr/course/gc-0318/",
    "https://todaygolfgo.com/golf-courses/master/golf-course-moct-20241231-0497/"
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

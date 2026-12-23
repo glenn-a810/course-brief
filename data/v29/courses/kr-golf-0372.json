@@ -22,7 +22,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -52,7 +52,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0372",
@@ -177,7 +178,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0395/",
   "note": null,
   "sources": [
@@ -189,14 +190,14 @@
   ],
   "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 130000,
-   "weekend_min": 180000,
+   "weekday_min": 120000,
+   "weekend_min": 170000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k303?d=2026-12-23",
+   "url": "https://inwon.kr/c/k303?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   }
  },
  "cancel": {
@@ -212,7 +213,79 @@
    "https://wondergolf.co.kr/courses/kr-kakao-8004090",
    "취소 가능 기간 | 이용일 7일 전 16시까지 (2026. 7. 1 이용일부터 시행) … 평일 기준 7~5일 전 250,000원, 5~3일 전 300,000원, 3~1일 전 400,000원, 당일 취소·노쇼 500,000원"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 7,
+     "time": "16:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "16:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": "weekday",
+     "from_days": 7,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 위약금 평일 : 7~5일 전 250"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "이용일 7일 전 16시까지 취소할 수 있어요"
+   ],
+   "penalty_text": [
+    "이후 위약금 평일 : 7~5일 전 250"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "10:00",
+     "member": null,
+     "text": "3주 전"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "화",
+     "time": "14:00",
+     "member": null,
+     "text": "2주 전 화요일"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": null,
+     "member": "회원",
+     "text": "2주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "• 회원: 주중·주중 공휴일 해당 요일 3주 전 10시· 주말 2주 전 화요일 14시에 접수해요\n• 비회원: 잔여타임에 한해 주중 2주 전부터, 주말은 잔여타임을 예약할 수 있어요\n• 실시간 인터넷 예약이에요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -480,7 +553,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

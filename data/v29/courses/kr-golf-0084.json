@@ -111,7 +111,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -139,7 +139,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0084",
@@ -252,7 +253,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "http://www.sejongcc.com/",
   "note": "2026년 12월 1일~2027년 1월 31일 동계 이용요금이에요. 12월 1일~13일은 주중 월·화 150,000원, 수·목 160,000원, 금요일 120,000~170,000원이고 토·공휴일 170,000~190,000원, 일요일 160,000~180,000원이에요. 12월 14일~20일은 주중 월~수 140,000원·목·금 150,000원, 토·공휴일 170,000원, 일요일 160,000원이고, 12월 21일~1월 31일은 주중 월~수 110,000원·목·금 120,000원, 토·공휴일 150,000원, 일요일 140,000원이에요. 월~목은 단부제로 09:30~12:00에만 티오프하고, 골프카트 이용료는 팀당 100,000원이에요.",
   "sources": [
@@ -271,7 +272,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%84%B8%EC%A2%85%ED%95%84%EB%93%9Ccc",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요. 최근 등록된 최저가는 19만원이에요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   }
  },
  "cancel": {
@@ -290,7 +291,58 @@
     "checked_at": "2026-11-27",
     "source_type": "third_party"
    }
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 3,
+     "time": "17:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "위약 없이 3일 전 17:00까지 취소할 수 있어요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전 월요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 3,
+     "weekday": "화",
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "주중 경기일은 해당 주 기준 3주 전 월요일 09:00, 주말은 3주 전 화요일 09:00부터 실시간 선착순으로 열어요(경기일 당일 05:00까지)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -553,7 +605,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

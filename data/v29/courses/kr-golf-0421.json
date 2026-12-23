@@ -113,7 +113,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -145,7 +145,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0421",
@@ -247,11 +248,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 90000,
-  "weekend": 150000,
-  "weekday_text": "90,000원",
-  "weekend_text": "150,000원",
-  "basis": "1인·18홀 비회원(2026.11.05 공식 요금표). 강원도민 10,000원·삼척시민 15,000원 할인",
+  "weekday": 50000,
+  "weekend": 80000,
+  "weekday_text": "1월 단부제: 주중 50,000원",
+  "weekend_text": "1월 단부제: 주말 80,000원",
+  "basis": "1인·18홀, 2027년 1월 이용요금 공지(단부제 09:20~12:08)\n• 1월 그린피는 주중 50,000원, 주말 80,000원이에요\n• 카트료는 대당 90,000원, 캐디피는 팀당 150,000원이에요\n• 1월에는 지역할인이 적용되지 않아요\n• 3팀(10명) 이상 내장 시 1인, 5팀(16명) 이상 내장 시 2인 그린피가 면제돼요\n• 2027년 1월 1일(금) 신정 당일은 휴장해요\n• 2인 내장 시 카트료는 50% 할인(45,000원/팀)돼요",
   "tax_included": null,
   "cart": {
    "value": 90000,
@@ -262,8 +263,8 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-23",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0224/",
+  "as_of": "2026-12-24",
+  "source_url": "https://www.blackcc.co.kr/board/notice-view/10557",
   "note": null,
   "sources": [
    {
@@ -278,16 +279,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-24",
   "market": {
-   "weekday_min": 90000,
-   "weekend_min": 120000,
+   "weekday_min": 50000,
+   "weekend_min": 80000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k168",
-   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "url": "https://inwon.kr/c/k168?d=2026-12-24",
+   "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요. 2027년 1월 이용요금 안내대로 2027.01.04~2027.01.06 평일 티타임이 50,000원, 2027.01.02~2027.01.03 주말 티타임이 80,000원이에요(2026.12.28~2026.12.31은 90,000원이에요).",
+   "checked_at": "2026-12-24"
   }
  },
  "cancel": {
@@ -297,7 +298,26 @@
   "evidence": [
    "정기예약일: 이용예정일 전월 1일 오전 09시부터 (1일이 주말 및 공휴일인 경우 익일 평일에 접수) (https://www.blackcc.co.kr/reservation/reservation-guide)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지",
+    "평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  }
  },
  "ops": {
   "nocaddie": {
@@ -496,11 +516,27 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.blackcc.co.kr/board/notice",
+   "items": [
+    {
+     "title": "12.21~12.24 휴장 공지",
+     "date": "2026-12-23",
+     "url": "https://www.blackcc.co.kr/board/notice-view/10571"
+    },
+    {
+     "title": "2027년 1월 이용요금 안내",
+     "date": "2026-11-30",
+     "url": "https://www.blackcc.co.kr/board/notice-view/10557"
+    },
+    {
+     "title": "12월 이용요금 안내",
+     "date": "2026-10-30",
+     "url": "https://www.blackcc.co.kr/board/notice-view/10520"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "2027년 1월 이용요금 안내가 새로 올라왔어요\n• 1월 그린피는 주중 50,000원, 주말 80,000원이에요(1인·18홀, 단부제 09:20~12:08)\n• 카트료는 대당 90,000원, 캐디피는 팀당 150,000원이에요\n• 1월에는 지역할인이 적용되지 않고, 3팀(10명) 이상 내장하면 1인, 5팀(16명) 이상 내장하면 2인 그린피가 면제돼요\n• 2027년 1월 1일(금) 신정 당일은 휴장해요\n• 2인만 내장하면 카트료가 50% 할인돼요(45,000원/팀)\n• 적설로 인한 임시 휴장 안내도 올라와 있어요",
   "course_notes": "가을 단풍 성수기(9~11월) 예약 경쟁이 높음. 산악형 퍼블릭 중 가성비가 높은 편. 1박2일 패키지 운영해요",
   "review": {
    "score_5": 4.2,
@@ -511,7 +547,21 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "alert": null,
+  "alert": {
+   "type": "closure",
+   "level": "caution",
+   "summary": "2026년 12월 24일까지 적설로 임시 휴장해요",
+   "detail": "코스에 눈이 쌓여 2026년 12월 21일(월)부터 2026년 12월 24일(목)까지 임시 휴장해요.\n• 2026년 12월 25일(금)부터 정상 운영해요",
+   "period": {
+    "from": "2026-12-21",
+    "to": "2026-12-24",
+    "reopen": "2026-12-25"
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-24",
+   "source_url": "https://www.blackcc.co.kr/board/notice-view/10571",
+   "currently_closed": true
+  },
   "unconfirmed": [
    "예약 오픈 주기",
    "3인 플레이",
@@ -548,7 +598,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",
@@ -568,7 +618,7 @@
   "fee": 1.0,
   "ops": 0.36,
   "facility": 0.3,
-  "briefing": 0.5,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -612,9 +662,9 @@
     }
    },
    "fee": {
-    "weekday_text": "90,000 won",
-    "weekend_text": "150,000 won",
-    "basis": "1 person, 18 holes, non-member (2026.11.05 official rate table). Gangwon residents 10,000 won discount, Samcheok citizens 15,000 won discount",
+    "weekday_text": "January single session: KRW 50,000 on weekdays",
+    "weekend_text": "January single session: KRW 80,000 on weekends",
+    "basis": "Per person, 18 holes, per the January 2027 usage fee notice (single session, 09:20–12:08)\n• January green fees are KRW 50,000 on weekdays and KRW 80,000 on weekends\n• Cart fee is KRW 90,000 per cart and caddie fee is KRW 150,000 per team\n• Local resident discounts do not apply in January\n• Groups of 3 teams (10 players) or more get one green fee waived, and 5 teams (16 players) or more get two waived\n• The course is closed on New Year's Day, Friday, January 1, 2027\n• When two players share a cart, the cart fee is 50% off (KRW 45,000 per team)",
     "cart": {
      "text": "90,000 won/team"
     },
@@ -623,7 +673,7 @@
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
-     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day."
+     "note": "The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. Prices can vary by time of day. As announced in the January 2027 fee notice, weekday tee times from 2027.01.04 to 2027.01.06 are KRW 50,000 and weekend tee times on 2027.01.02–2027.01.03 are KRW 80,000 (KRW 90,000 on 2026.12.28–2026.12.31)."
     }
    },
    "cancel": {
@@ -713,7 +763,28 @@
      "Left-handed clubs",
      "Golf shoe rental",
      "Taxes"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "Closure notice for December 21–24",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "January 2027 usage fees",
+       "date": "2026-11-30"
+      },
+      {
+       "title": "December usage fees",
+       "date": "2026-10-30"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "Temporarily closed due to snow until December 24, 2026",
+     "detail": "Snow on the course has caused a temporary closure from Monday, December 21, 2026 to Thursday, December 24, 2026.\n• Normal operation resumes on Friday, December 25, 2026."
+    },
+    "recent_notice_text": "The January 2027 usage fee notice is newly posted\n• January green fees are KRW 50,000 on weekdays and KRW 80,000 on weekends (per person, 18 holes, single session, 09:20–12:08)\n• Cart fee is KRW 90,000 per cart and caddie fee is KRW 150,000 per team\n• Local resident discounts do not apply in January, and groups of 3 teams (10 players) or more get one green fee waived while 5 teams (16 players) or more get two waived\n• The course is closed on New Year's Day, Friday, January 1, 2027\n• When only two players share a cart, the cart fee is 50% off (KRW 45,000 per team)\n• A temporary closure notice due to snow is also posted"
    }
   },
   "jp": {
@@ -756,9 +827,9 @@
     }
    },
    "fee": {
-    "weekday_text": "90,000ウォン",
-    "weekend_text": "150,000ウォン",
-    "basis": "1人・18ホール非会員（2026.11.05公式料金表）。江原道民10,000ウォン・三che市民15,000ウォン割引",
+    "weekday_text": "1月単部制：平日50,000ウォン",
+    "weekend_text": "1月単部制：週末80,000ウォン",
+    "basis": "1人・18ホール、2027年1月の利用料金案内による（単部制 09:20〜12:08）\n• 1月のグリーンフィーは平日50,000ウォン、週末80,000ウォンです\n• カート料金は1台90,000ウォン、キャディーフィーは1チーム150,000ウォンです\n• 1月は地域割引が適用されません\n• 3チーム（10名）以上の内蔵で1名、5チーム（16名）以上の内蔵で2名のグリーンフィーが免除されます\n• 2027年1月1日（金）元日は休場します\n• 2名でカートに同乗する場合、カート料金は50%割引（45,000ウォン/チーム）です",
     "cart": {
      "text": "90,000ウォン/チーム"
     },
@@ -767,7 +838,7 @@
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
-     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。"
+     "note": "公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。時間帯によって変わることがあります。2027年1月の利用料金案内のとおり、2027.01.04〜2027.01.06の平日ティータイムは50,000ウォン、2027.01.02〜2027.01.03の週末ティータイムは80,000ウォンです（2026.12.28〜2026.12.31は90,000ウォン）。"
     }
    },
    "cancel": {
@@ -857,7 +928,28 @@
      "左利き用クラブ",
      "ゴルフシューズレンタル",
      "税・公課"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "12.21〜12.24 休場のお知らせ",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "2027年1月の利用料金案内",
+       "date": "2026-11-30"
+      },
+      {
+       "title": "12月の利用料金案内",
+       "date": "2026-10-30"
+      }
+     ]
+    },
+    "alert": {
+     "summary": "2026年12月24日まで積雪により臨時休場します",
+     "detail": "コースに雪が積もったため、2026年12月21日（月）から2026年12月24日（木）まで臨時休場します。\n• 2026年12月25日（金）から通常営業します。"
+    },
+    "recent_notice_text": "2027年1月の利用料金案内が新しく掲載されました\n• 1月のグリーンフィーは平日50,000ウォン、週末80,000ウォンです（1人・18ホール、単部制 09:20〜12:08）\n• カート料金は1台90,000ウォン、キャディーフィーは1チーム150,000ウォンです\n• 1月は地域割引が適用されず、3チーム（10名）以上の内蔵で1名、5チーム（16名）以上の内蔵で2名のグリーンフィーが免除されます\n• 2027年1月1日（金）元日は休場します\n• 2名のみの内蔵だとカート料金が50%割引（45,000ウォン/チーム）になります\n• 積雪による臨時休場のお知らせも掲載されています"
    }
   }
  }

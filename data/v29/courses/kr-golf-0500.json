@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0500",
@@ -595,7 +596,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0438/",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -616,9 +617,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k332",
+   "url": "https://inwon.kr/c/k332?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요. 2026.12.26~2026.12.27 주말 티타임이 60,000원으로 내려가 지난 값(90,000원)보다 30,000원 내려갔어요. 같은 날짜의 인원 날짜표에도 60,000원으로 나오고, 2027.01.02~2027.01.03에는 90,000원으로 돌아가요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green_evidence": [],
   "official_rental": null,
@@ -659,7 +660,51 @@
    "예약시각 확인 : 인터넷은 실시간으로 확인가능, 기타는 접수시간대를 참고하여(1,2,3순위시각) 예약직원이 입력 후 예약시각을 문자메세지로 통지 예약취소 주말이나 공휴일은 이용예정일로부터 4일전까지, 평일은 이용예정일로부터 3일전까지 예약 취소 가능합니다.",
    "기존 cancel_policy 값이 인접 안내 항목과 뒤섞여 있어(오류) 그린피가이드 원문 인용으로 정정 — 평일 3일 전 · 주말 4일 전까지 (이용약관 기준 — 예약 안내에 더 이른 기한이 따로 있을 수 있으니 함께 확인하세요) (출처: https://greenfeeguide.co.kr/course/gc-0438/, 2026-11 확인)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "평일 3일 전·주말 4일 전까지",
+    "평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "4주 후"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "화",
+    "time": "10:00"
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "평일팀 예약: 매주 화요일 10:00부터 4주 후 평일(5일간) 예약"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -927,7 +972,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "2027년 연단체 모집 안내가 새로 올라왔어요\n• 9인 이상(팀당 4인 필수)이면 신청할 수 있고, 이용일은 1월~12월이에요\n• 1부 6시대~7시 이전 주중 그린피는 월요일 90,000원·화~금요일 100,000원이고, 2부 13시 30분대는 월요일 120,000원·화~금요일 130,000원이에요(카트비 별도)\n• 주중 3+1 이벤트는 2026.12.21~2027.01.22, 제5차 홀인원 챌린지 대회는 2026.12.28에 열려요",
   "course_notes": null,
   "alert": null,

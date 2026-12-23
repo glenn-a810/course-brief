@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -39,7 +39,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0125",
@@ -159,7 +160,7 @@
    "evidence": "캐디피는 경기 종료 후 캐디에게 직접 주시면 됩니다.",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": "그린피는 월별 공지 요금으로 운영해서 날짜와 이벤트에 따라 달라져요. 카트비는 팀당 100,000원, 캐디피는 팀당 150,000원이에요.",
   "sources": [
@@ -173,13 +174,13 @@
   "checked_at": "2026-12-09",
   "market": {
    "weekday_min": 60000,
-   "weekend_min": 100000,
+   "weekend_min": 70000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k92?d=2026-12-23",
+   "url": "https://inwon.kr/c/k92?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green_evidence": [
    "접수 및 요금정산 프런트에 비치된 접수부에 내장하시는 고객명을 적어주시고 모든 이용요금(그린피, 카트피, 식음료, 프로샵)은 후불로 정산입니다.",
@@ -204,7 +205,57 @@
    "예약 오픈 주기: 3개월 전(90일)부터 예약 전일 18시까지 예약 (https://www.golfclubq.com/guide/reserGuide.asp)",
    "예약 오픈 주기: 정회원은 3개월(90일) 전부터, 인터넷·모바일 예약은 이용예정일 4주 전 00:00부터(주중·주말 동일) 전일 18시까지 (https://greenfeeguide.co.kr/guides/golf-course-booking-guide/)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "정상 취소 기간은 주중 3일 전·주말 4일 전이에요 주말",
+    "정상 취소 기간은 주중 3일 전·주말 4일 전이에요 주말"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "month",
+     "before": 3,
+     "weekday": null,
+     "time": null,
+     "member": "정회원",
+     "text": "3개월 전"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "00:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "• 정회원: 3개월(90일) 전부터\n• 인터넷·모바일 예약: 이용예정일 4주 전 00:00부터(주중·주말 동일)이고, 전일 18시까지예요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -584,7 +635,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 동계기간 예약실 운영 변경안내가 새로 올라왔어요\n• 2026년 12월 21일(월)부터 2027년 2월 4일(목)까지 예약실을 10시~17시에 운영해요",
   "course_notes": null,
   "alert": null,

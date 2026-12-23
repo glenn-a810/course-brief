@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0004",
@@ -296,7 +297,7 @@
    "source": "공식 요금표",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://www.lehonnetecc.com/guide/fee.asp",
   "note": "18홀 1인 정상 그린피예요. 주중은 145,000원, 주말·공휴일은 185,000원이고 카트비는 일반 100,000원·리무진 200,000원, 캐디피는 150,000원을 따로 받아요.",
   "sources": [
@@ -313,9 +314,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k683?d=2026-12-23",
+   "url": "https://inwon.kr/c/k683?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green": {
    "value": 145000,
@@ -416,7 +417,82 @@
    "르오네뜨CC ℃ 로그인 회원가입 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 고객센터 공지사항 조인게시판 로그인 회원가입 top CLUB INFORMATION 클럽소개 클럽소개 코스공략 코스소개 코스공략 시설안내 즐길거리 오시는 길 OUT COURSE IN COURSE OUT 1 Hole Par 4 ·",
    "르오네뜨CC ℃ 로그인 회원가입 클럽소개 코스소개 코스공략 시설안내 즐길거리 오시는 길 객실소개 SUITE VILLA 예약 및 위약안내 이용안내 예약 안내 요금 안내 이용 안내 이용 준수사항 예약하기 라운드 예약 패키지 예약 예약 확인 및 취소 마이페이지 내장 현황 위약 현황 회원 정보 고객센터 공지사항 조인게시판 로그인 회원가입 top 시간이 머무는 듯한 고요함, 공간이 완성하는 품격."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 7,
+     "time": "17:00"
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이후 위약금은 이래요: 2일 전 10%"
+    },
+    {
+     "day": "weekday",
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "이후에는 예약정지예요: 주중 4일 전 1개월~1년"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 주중 5일 전·주말 7일 전 17시까지",
+    "위약 없이 취소할 수 있어요: 주중 5일 전·주말 7일 전 17시까지"
+   ],
+   "penalty_text": [
+    "이후에는 예약정지예요: 주중 4일 전 1개월~1년",
+    "이후 위약금은 이래요: 2일 전 10%",
+    "1일 전 20%"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 4,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "fcfs",
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "예약일 기준 4주 전 오전 09:00부터 매일 일자별로 열어요(선착순이고, 1인 1일 1팀까지예요)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -648,7 +724,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

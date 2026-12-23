@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0218",
@@ -156,7 +157,7 @@
    "source": "공식 요금표"
   },
   "caddie": null,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://www.adoniscc.co.kr/public/notice/11819",
   "note": "9홀 1인 요금이고 18홀은 전·후반 요금을 따로 더해요.\n• 12월 1~11일 주중 45,000~60,000원, 12월 14일부터는 40,000~55,000원이에요\n• 12월 5~23일 1+1 이벤트로 주중 9홀 4만 원, 토요일 6만 원, 일요일 5만5천 원이에요",
   "sources": [
@@ -227,9 +228,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(예약 채널 최저가)",
-   "url": "https://inwon.kr/c/k46?d=2026-12-23",
+   "url": "https://inwon.kr/c/k46?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "holes": 9
  },
@@ -249,7 +250,59 @@
   "weather_evidence": [
    "카트요금 - 아도니스 컨트리클럽 회원제 퍼블릭 호텔 퍼블릭 전화 031) 530-9140 로그인 회원가입 SITEMAP ADONIS RESORT FAMILY SITE  아도니스 호텔 A-ONE CC 드비치 GC 아도니스 퍼블릭 퍼블릭 소개 찾아오시는 길 코스소개 코스공략도 스코어카드 퍼블릭 예약 퍼블릭 예약 카트요금 예약안내 예약확인/취소 무인내장 안내 1:1문의 이용요금/이벤트 이용요금/이벤트 조인게시판 분실물안내 기상정보 실시간 영상(기상정보) 마이페이지 카트요금 진행상 1인 1카트가 의무 사용입니다.",
    "예약안내 - 아도니스 컨트리클럽 회원제 퍼블릭 호텔 퍼블릭 전화 031) 530-9140 로그인 회원가입 SITEMAP ADONIS RESORT FAMILY SITE  아도니스 호텔 A-ONE CC 드비치 GC 아도니스 퍼블릭 퍼블릭 소개 찾아오시는 길 코스소개 코스공략도 스코어카드 퍼블릭 예약 퍼블릭 예약 카트요금 예약안내 예약확인/취소 무인내장 안내 1:1문의 이용요금/이벤트 이용요금/이벤트 조인게시판 분실물안내 기상정보 실시간 영상(기상정보) 마이페이지 예약안내 예약방법 취소 및 위약처리 규정 퍼블릭 준수사항 퇴장규정 환불규"
-  ]
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3,
+     "time": "24:00"
+    },
+    "weekend": {
+     "days_before": 3,
+     "time": "24:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소는 3일 전까지 할 수 있어요.",
+    "인원 변경은 1일 전까지 가능해요"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "00:00",
+     "member": null,
+     "text": "3주 전"
+    },
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 2,
+     "weekday": null,
+     "time": "00:00",
+     "member": null,
+     "text": "2주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "라운드일 3주 전 같은 요일 0시부터 예약할 수 있어요. 2인·9홀 예약은 2주 전 같은 요일 0시부터예요."
+  }
  },
  "ops": {
   "nocaddie": {
@@ -572,7 +625,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "12월 스팟 이벤트를 안내해요\n• 2027년 연단체 모집도 접수해요",
   "course_notes": null,
   "alert": {

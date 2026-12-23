@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -40,7 +40,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0224",
@@ -144,7 +145,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0039/"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -163,7 +164,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B8%B0%ED%9D%A5",
    "note": "공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이에요. 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -173,7 +174,36 @@
   "open_cycle": "• 주말·공휴일과 회원의 날은 8주 전 월요일 오전 9시에 오픈해요\n• 평일은 매월 1일과 16일 오전 9시에 다음 달 보름치씩 오픈하고, 5일·20일에 2차 재예약을 받아요",
   "notes": null,
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 8,
+     "weekday": "월",
+     "time": "09:00",
+     "member": "회원",
+     "text": "8주 전 월요일"
+    }
+   ],
+   "monthly": [
+    {
+     "day": 1,
+     "weekday": null,
+     "time": null,
+     "scope": "weekday"
+    }
+   ],
+   "weekly": null,
+   "method": null,
+   "recurring": true,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 주말·공휴일과 회원의 날은 8주 전 월요일 오전 9시에 오픈해요\n• 평일은 매월 1일과 16일 오전 9시에 다음 달 보름치씩 오픈하고, 5일·20일에 2차 재예약을 받아요"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -440,6 +470,11 @@
    "url": "https://www.ghcc.kr/mobile/board/board.asp",
    "items": [
     {
+     "title": "휴장일 안내",
+     "date": "2026-12-23",
+     "url": "https://www.ghcc.kr/mobile/board/board_view.asp?seqid=1182&pageno=1&pagesize=10&keyword="
+    },
+    {
      "title": "2027년 1월 비회원 그린피 할인 요금 안내",
      "date": "2026-12-19",
      "url": "https://www.ghcc.kr/mobile/board/board_view.asp?seqid=1181&pageno=1&pagesize=10&keyword="
@@ -491,10 +526,23 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
-  "recent_notice_text": "12월 비회원 그린피 할인 일정을 안내했어요\n• 12월 25일 13만 원, 26~27일 11만 원, 28~31일 10만 원이에요\n• 2027년 1월 할인 요금 안내도 올라왔어요",
+  "collected_at": "2026-12-24",
+  "recent_notice_text": "휴장일 안내를 새로 게시했어요\n• 12월 비회원 그린피 할인 일정을 안내했어요\n• 12월 25일 13만 원, 26~27일 11만 원, 28~31일 10만 원이에요\n• 2027년 1월 할인 요금 안내도 올라왔어요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "closure",
+   "level": "caution",
+   "confirmed": true,
+   "summary": "2027년 1월 11일(월) 하루 휴장해요",
+   "detail": "2027년 1월 11일(월)은 골프장을 쉬어요.\n• 다음 날인 1월 12일(화)부터 정상 운영해요",
+   "period": {
+    "from": "2027-01-11",
+    "to": "2027-01-11",
+    "reopen": "2027-01-12"
+   },
+   "checked_at": "2026-12-24",
+   "source_url": "https://www.ghcc.kr/mobile/board/board_view.asp?seqid=1182&pageno=1&pagesize=10&keyword="
+  },
   "unconfirmed": [
    "취소·위약 규정 미확인: 공식 홈페이지에 위약 규정 게시를 확인하지 못함"
   ],
@@ -563,9 +611,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "December non-member green fee discounts are posted\n• 12/25 is 130,000 won, 12/26–27 is 110,000 won and 12/28–31 is 100,000 won per person\n• A January 2027 discount notice is also posted",
+    "recent_notice_text": "A closure day notice has been posted\n• December non-member green fee discounts are posted\n• 12/25 is 130,000 won, 12/26–27 is 110,000 won and 12/28–31 is 100,000 won per person\n• A January 2027 discount notice is also posted",
     "notices": {
      "items": [
+      {
+       "title": "Closure day notice"
+      },
       {
        "title": "January 2027 non-member green fee discount notice"
       },
@@ -591,6 +642,10 @@
        "title": "Winter play times"
       }
      ]
+    },
+    "alert": {
+     "summary": "Closed for one day on Monday 11 January 2027",
+     "detail": "The course is closed on Monday 11 January 2027.\n• It returns to normal operation from Tuesday 12 January."
     }
    },
    "rental": {
@@ -691,9 +746,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12月の非会員グリーンフィー割引日程を案内しています\n• 12月25日は13万ウォン、26〜27日は11万ウォン、28〜31日は10万ウォンです\n• 2027年1月の割引料金案内も掲載しました",
+    "recent_notice_text": "休業日のお知らせを新たに掲載しました\n• 12月のビジターグリーンフィー割引日程を案内しています\n• 12月25日は13万ウォン、26～27日は11万ウォン、28～31日は10万ウォンです\n• 2027年1月の割引料金案内も掲載されています",
     "notices": {
      "items": [
+      {
+       "title": "休業日のお知らせ"
+      },
       {
        "title": "2027年1月 非会員グリーンフィー割引料金のご案内"
       },
@@ -719,6 +777,10 @@
        "title": "冬期 競技時間案内"
       }
      ]
+    },
+    "alert": {
+     "summary": "2027年1月11日（月）は終日休業します",
+     "detail": "2027年1月11日（月）はゴルフ場を休業します。\n• 翌日の1月12日（火）から通常営業します。"
     }
    },
    "rental": {

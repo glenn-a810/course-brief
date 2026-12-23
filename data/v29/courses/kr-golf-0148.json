@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0148",
@@ -278,7 +279,7 @@
    "source": "공식 홈페이지 요금표",
    "url": "https://www.blueheron.co.kr/swp/information/use/rates"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://www.blueheron.co.kr/swp/information/use/rates",
   "note": null,
   "sources": [
@@ -301,9 +302,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k128?d=2026-12-23",
+   "url": "https://inwon.kr/c/k128?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -322,7 +323,27 @@
    "블루헤런 주요 메뉴 바로가기 컨텐트 바로가기 블루헤런 메뉴 Hitejinro Championship Job Opening 코스 예약 로그인 닫기 블루헤런 로그인 회원가입 아이디/비밀번호 찾기 About 인사말 정도경영선언문 클럽개요 부대시설 오시는길 Course 코스개요 코스안내 reservation 예약방법 실시간예약 주말추첨신청 예약확인 및 변경/취소 Info 공지사항 이용안내 포토갤러리 자료실 Magazine 하이트진로 챔피언십 하이트진로 소속프로 Recruit 채용절차 채용공고 닫기 코스소개 전략성이 풍부한 블루헤런의 코스를",
    "* 예약일 포함 5일전 16시 까지, 이후 취소시 위약적용 (주중, 주말 구분없이 모두 적용)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "16:00"
+    },
+    "weekend": {
+     "days_before": 5,
+     "time": "16:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "high",
+   "basis_text": [
+    "예약일을 포함해 5일 전 16시까지 취소해야 위약금이 없어요. 그 뒤에는 주중·주말 모두 위약이 붙어요."
+   ],
+   "penalty_text": []
+  }
  },
  "ops": {
   "nocaddie": {
@@ -610,7 +631,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "국민관광상품권 제휴 종료와 사용 안내를 게시했어요\n• 12월 티오프 시간표와 여주시 골프장 상생바우처 안내도 함께 볼 수 있어요",
   "course_notes": null,
   "alert": null,

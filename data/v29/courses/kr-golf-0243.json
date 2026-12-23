@@ -34,7 +34,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -61,7 +61,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0243",
@@ -179,7 +180,7 @@
    "none": true,
    "text": "없음(노캐디)"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://www.ecolian.or.kr/",
   "note": null,
   "sources": [
@@ -204,7 +205,7 @@
    "source": "공개 예약 시세 없음",
    "url": null,
    "note": "공개 예약 채널에 시세가 없어요. 공식 요금표로 안내해 드려요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "holes": 9
  },
@@ -218,7 +219,29 @@
   "open_cycle": "이용예정일 1개월 전 정해진 시각에 오픈해요. 오픈 시각은 골프장마다 다르니 확인해 주세요. 취소된 티는 실시간으로 풀려요.",
   "notes": "3~4인으로 플레이해야 하고, 입장할 때 예약자가 함께해야 해요.",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "month",
+     "before": 1,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "1개월 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "이용예정일 1개월 전 정해진 시각에 오픈해요. 오픈 시각은 골프장마다 다르니 확인해 주세요. 취소된 티는 실시간으로 풀려요."
+  }
  },
  "ops": {
   "nocaddie": {
@@ -454,7 +477,7 @@
     "checked_at": "2026-11-29"
    }
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

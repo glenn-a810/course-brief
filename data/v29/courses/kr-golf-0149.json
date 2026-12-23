@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -35,7 +35,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0149",
@@ -224,20 +225,20 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [],
   "checked_at": "2026-12-05",
   "market": {
    "weekday_min": 39000,
-   "weekend_min": 49000,
+   "weekend_min": 39000,
    "part1": null,
    "part2": null,
    "source": "인원(예약 채널 최저가)",
-   "url": "https://inwon.kr/c/k448?d=2026-12-23",
+   "url": "https://inwon.kr/c/k448?d=2026-12-24",
    "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "holes": null
  },
@@ -253,7 +254,28 @@
   "evidence": [
    "빅토리아(P9) | 주중 취소·변경 시한 06일 전 17:00 | 주말 06일 전 17:00 | 주중 위약 해당일 3인 그린피 및 카트비 | 주말 위약 해당일 3인 그린피 및 카트비"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 6,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "퍼블릭 9홀은 평일·주말 모두 6일 전 17시까지 취소하면 위약금이 없어요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "퍼블릭 9홀은 평일·주말 모두 6일 전 17시까지 취소하면 위약금이 없어요."
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -495,7 +517,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "2027년 1~3월 예약 오픈일을 공지했어요\n• 12월·11월 하반기 그린피와 2027년 연단체 모집 안내도 함께 게시했어요",
   "course_notes": null,
   "alert": null,

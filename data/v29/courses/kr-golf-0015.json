@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -34,7 +34,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0015",
@@ -154,7 +155,7 @@
    "source": "그린피가이드",
    "url": "https://greenfeeguide.co.kr/course/gc-0461/"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -173,7 +174,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%A3%BD%ED%96%A5%EC%BB%A8%ED%8A%B8%EB%A6%AC%ED%81%B4%EB%9F%BD",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green": {
    "value": 10000,
@@ -406,6 +407,50 @@
   "weather_evidence": [
    "※ 악천후로 인한 환불시 정상요금에서 환불됩니다.",
    "※ 2023년 6월 01일부터 적용 악천후 판단 기준 구분 기준 비고 비 시간당 5mm 이상, 그린에 물이 고여 플레이 불가시 시간당 5mm 이상씩 4시간 이상 예보시(예약시간 기준) 눈 시간당 1cm이상, 그린 및 페어웨이 적설로 플레이 불가시 시간당 1cm 이상씩 4시간 이상 예보시(예약시간 기준) 안개 가시거리 100m이내 낙뢰 최초발생 후 10분 이내 3회이상 바람 풍속 17㎧이상, 그린에서 볼이 흔들릴 경우 기타 상기 사항 외 클럽에서 악천후로 판단하여 경기를 중단할 경우 프론트 접수 및 요금정산 • 요금정산은 그린피, 카"
+  ],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 3
+    },
+    "weekend": {
+     "days_before": 4
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지",
+    "위약 없이 취소할 수 있어요: 평일 3일 전·주말 4일 전까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": "online",
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "예약일 3주 전 오전 09:00부터 인터넷·전화로 예약해요"
+  },
+  "weather_summary": [
+   "악천후로 인한 환불시 정상요금에서 환불돼요."
   ]
  },
  "ops": {
@@ -807,7 +852,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": null,
   "course_notes": null,
   "alert": null,

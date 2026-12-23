@@ -44,7 +44,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -75,7 +75,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0355",
@@ -212,7 +213,7 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://greenfeeguide.co.kr/course/gc-0386/",
   "note": null,
   "sources": [
@@ -224,14 +225,14 @@
   ],
   "checked_at": "2026-11-30",
   "market": {
-   "weekday_min": 180000,
-   "weekend_min": 250000,
+   "weekday_min": 150000,
+   "weekend_min": 170000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k290?d=2026-12-23",
+   "url": "https://inwon.kr/c/k290?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   }
  },
  "cancel": {
@@ -246,7 +247,76 @@
   "evidence": [
    "https://wondergolf.co.kr/courses/kr-kakao-8060635"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "12:00"
+    },
+    "weekend": {
+     "days_before": 5,
+     "time": "12:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "member",
+   "confidence": "medium",
+   "basis_text": [
+    "회원 예약취소는 예약일 5일 전 12시까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "월",
+     "time": "10:00",
+     "member": "정회원",
+     "text": "2주 전 월요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 2,
+     "weekday": "수",
+     "time": "10:00",
+     "member": null,
+     "text": "2주 전 수요일"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 2,
+     "weekday": "화",
+     "time": "10:00",
+     "member": "회원",
+     "text": "2주 전 화요일"
+    },
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 1,
+     "weekday": null,
+     "time": "17:00",
+     "member": null,
+     "text": "1일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": true,
+   "scope": "member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "• 정회원: 평일/공휴일 해당일 2주 전 월요일 10:00 · 주말 2주 전 수요일 10:00\n• 기타회원(평일): 2주 전 화요일 10:00\n• 예약은 해당일 1일 전 17:00까지"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -487,7 +557,7 @@
    "https://www.rankue.co.kr/golf/course/김해정산컨트리클럽",
    "https://wondergolf.co.kr/courses/kr-kakao-8060635"
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치2) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치2) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치2) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0146",
@@ -385,7 +386,7 @@
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -402,9 +403,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k121?d=2026-12-23",
+   "url": "https://inwon.kr/c/k121?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -421,7 +422,50 @@
   "evidence": [
    "예약 오픈 주기: 이용일 3주 전 월요일 13:00 예약 신청 (https://greenfeeguide.co.kr/guides/golf-course-booking-guide/)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "이용일 7일 전까지 예약을 취소할 수 있어요. 그 뒤로 취소가 쌓이면 위약이 적용돼요."
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "이용일 7일 전까지 예약을 취소할 수 있어요. 그 뒤로 취소가 쌓이면 위약이 적용돼요."
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "월",
+     "time": "13:00",
+     "member": null,
+     "text": "3주 전 월요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "이용일 3주 전 월요일 13시에 예약을 신청해요."
+  }
  },
  "ops": {
   "nocaddie": {
@@ -655,6 +699,11 @@
    "url": "https://www.namyeoju.co.kr/Board/List.aspx?cfgid=notice",
    "items": [
     {
+     "title": "27.1.16~1.17 그린피",
+     "date": "2026-12-23",
+     "url": "https://www.namyeoju.co.kr/Board/View.aspx?cfgid=notice&page=1&post=506"
+    },
+    {
      "title": "송구영신 할인 이벤트",
      "date": "2026-11-26",
      "url": "https://www.namyeoju.co.kr/Board/List.aspx?cfgid=notice"
@@ -671,8 +720,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
-  "recent_notice_text": "송구영신 할인 이벤트를 2026.12.14~2027.01.14 진행해요\n• 주 단위로 그린피를 공지해요(최신은 12/07~12/13)",
+  "collected_at": "2026-12-24",
+  "recent_notice_text": "2027.01.16~01.17 그린피를 공지했어요\n• 토요일 90,000원, 일요일 80,000원이고 4인 플레이만 예약할 수 있어요\n• 카트비와 캐디피는 따로예요\n• 송구영신 할인 이벤트를 2026.12.14~2027.01.14 진행해요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -799,9 +848,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A year-end and New Year discount event runs from 2026.12.14 to 2027.01.14\n• Green fees are announced weekly (the latest covers 12/07–12/13)",
+    "recent_notice_text": "Green fees for 16–17 January 2027 are posted\n• Saturday is 90,000 won and Sunday is 80,000 won, and only four-player bookings are accepted\n• Cart and caddie fees are separate\n• A year-end and New Year discount event runs from 2026.12.14 to 2027.01.14",
     "notices": {
      "items": [
+      {
+       "title": "Green fees for 16–17 Jan 2027"
+      },
       {
        "title": "Year-end and New Year discount event"
       }
@@ -952,9 +1004,12 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "送旧迎新割引イベントを2026.12.14〜2027.01.14に実施します。\n• 週単位でグリーンフィーを案内します（最新は12/07〜12/13）",
+    "recent_notice_text": "2027年1月16日～17日のグリーンフィーを案内しました\n• 土曜90,000ウォン、日曜80,000ウォンで、4名プレーのみ予約できます\n• カート代とキャディフィーは別途です\n• 年末年始割引イベントを2026.12.14～2027.01.14に実施しています",
     "notices": {
      "items": [
+      {
+       "title": "2027年1月16日～17日のグリーンフィー"
+      },
       {
        "title": "送旧迎新割引イベント"
       }

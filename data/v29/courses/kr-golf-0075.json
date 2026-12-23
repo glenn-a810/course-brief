@@ -92,7 +92,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -121,7 +121,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0075",
@@ -243,7 +244,7 @@
    "text": "• 18홀 150,000원/팀(1·2부), 3부 160,000원/팀, 9홀 80,000원\n• 홀별 정산: 1~3홀 35,000원 ~ 16~18홀 150,000원(3부 40,000~160,000원)",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "http://www.hanmircc.com/",
   "note": "9홀 코스로 그린피는 일자·시간·기후별로 차등이 있어요(예약 페이지에서 확인). 카트·캐디피는 2025.08.01 적용 요금표 기준이고 홀별 정산표를 운영해요.",
   "sources": [
@@ -262,7 +263,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%ED%95%9C%EB%AF%B8%EB%A5%B4%EB%8C%80%EB%8D%95",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   }
  },
  "cancel": {
@@ -272,7 +273,47 @@
   "evidence": [
    "https://www.hanmircc.com/Reservation/ReservInfo"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 6
+    },
+    "weekend": {
+     "days_before": 6
+    }
+   },
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 취소: 20%와 1년 예약·내장 금지예요"
+    },
+    {
+     "day": null,
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "5일 전부터 위약 규정이 적용돼요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "취소할 수 있어요: 6일 전까지"
+   ],
+   "penalty_text": [
+    "5일 전부터 위약 규정이 적용돼요",
+    "1일 전 취소: 20%와 1년 예약·내장 금지예요"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -591,7 +632,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

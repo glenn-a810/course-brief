@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0002",
@@ -463,7 +464,7 @@
    "url": "https://www.beachegolf.com/html/guide02.asp",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -498,9 +499,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k431?d=2026-12-23",
+   "url": "https://inwon.kr/c/k431?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_detail": {
    "green_detail": "주중(월~목) 1부 135,000 / 2부 145,000, 금요일 1부 135,000 / 2부 165,000, 주말·공휴일 1부·2부 185,000, 9홀(추가) 주중 62,500~67,500·금 62,500~77,500·주말 87,500",
@@ -588,7 +589,59 @@
    "예약안내 이용요금 준수사항 패널티규정 이용안내 이용요금 구분 그린피 카트료 18홀 주중(월~목) 1부 135,000 대당 : 100,000 2부 145,000 금요일 1부 135,000 2부 165,000 주말/공휴일 1부 185,000 2부 185,000 9홀(추가) 주중(월~목) 1부 62,500 대당 : 50,000 2부 67,500 금요일 1부 62,500 2부 77,500 주말/공휴일 1부 87,500 2부 87,500 시설이용료 : 10,000원 (공정거래위원회[제10033호]약관에 의거 시설이용료는 골프장 내장등록시 부",
    "취소 규정 안내 페이지에는 골프 예약 기준으로 1일 전 취소 시 4개월 예약정지와 팀당 이용요금 20%가 안내돼 있습니다."
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": null,
+     "suspend_months": 4,
+     "suspend_days": null,
+     "text": "1일 전에 취소하면 4개월 예약정지이고"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "1일 전에 취소하면 4개월 예약정지이고"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 4,
+     "weekday": "월",
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전 월요일"
+    },
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "금",
+     "time": "09:00",
+     "member": null,
+     "text": "4주 전 금요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "주중은 4주 전 월요일 09:00, 주말은 4주 전 금요일 09:00에 열어요(회원권 안내 기준)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -859,7 +912,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "browser_verified_at": "2026-11-26",
   "recent_notice_text": null,
   "course_notes": "12월 예약 오픈 일정 팝업에서 1월 라운드분을 오전 9시에 동시 오픈한다고 안내해요. 주중(월~금)과 주말(토~일) 라운드 오픈 구간을 달력으로 보여 줘요.",

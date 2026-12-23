@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0044",
@@ -262,7 +263,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0466/",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://www.elichecc.co.kr/hwasun/mobile/notice_view.asp?b_idx=188&GotoPage=1&strSearchWord=&strSearchString=",
   "note": "정상 그린피는 주중 155,000원, 주말·공휴일 175,000원이에요. 12월 1일~31일에는 18홀 1인 기준 1부 75,000원부터, 2부 85,000원부터 시작하고 시간대와 팀 수(1~2팀·3~5팀)에 따라 달라져요. 토요일은 105,000원부터, 일요일은 110,000원부터이고, 카트비는 팀당 100,000원을 따로 받아요.",
   "sources": [
@@ -284,9 +285,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k347?d=2026-12-23",
+   "url": "https://inwon.kr/c/k347?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_green": {
    "value": 50000,
@@ -354,7 +355,29 @@
   "weather_evidence": [
    "입장요금안내 ※카트비 별도 구 분 정상요금 주중 1부 155,000 2부 155,000 주말/공휴일 175,000 ※1팀 4인기준 1인그린피 카트 대여료 ※ 카트대여료 : 대당 10만원(8/9~시행)(4인티업 기준) ※ 5인플레이는 예약실로 사전문의 9홀 추가 요금 ※ 카트비 별도 구 분 정상요금 주중 91,000 주말/공휴일 101,000 ※ 1팀 4인기준 1인그린피 ※ 카트비:팀당 50,000원(8/9~시행)(4인티업 기준) ※갤러리 입장불가 ※기상악화로 인한 구분정산시 정상그린피에서 적용됩니다.",
    "필드매니저 요금 구 분 1캐디 18홀 150,000 9홀 80,000 ※ 기상악화로 인한 플레이 중단시 구분정산합니다."
-  ]
+  ],
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "day",
+     "before": 57,
+     "weekday": null,
+     "time": null,
+     "member": "비회원",
+     "text": "57일 전"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "non_member",
+   "ambiguous": false,
+   "confidence": "medium",
+   "text": "비회원은 57일 전부터예요(회원은 60일 전)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -600,7 +623,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요\n• 2027년 연단체 신규 모집 소식이 있어요",
   "course_notes": null,
   "alert": null,

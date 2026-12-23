@@ -89,7 +89,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -120,7 +120,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0279",
@@ -232,7 +233,7 @@
    "none": false,
    "note": "야간 캐디피 하우스캐디 1·2부·3부(야간) 모두 150,000원"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": "https://www.boryeongbase.co.kr/Board/View.aspx?cfgid=notice&postidx=3243",
   "note": "• 대영베이스 계열(모카CC·대영힐스·알프스대영)이에요\n• 보령베이스 콘도가 함께 있어요\n• 2027년 1월 1일부터 31일까지 1부 그린피예요\n• 1월에는 2·3인 플레이 추가요금을 면제해요(카트비·캐디피는 4인 기준)",
   "sources": [
@@ -341,9 +342,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k465?d=2026-12-23",
+   "url": "https://inwon.kr/c/k465?d=2026-12-24",
    "note": "9홀 코스를 두 번 도는 9홀×2(18홀) 4인 티타임 가운데 가장 싼 1인 그린피예요. 9홀 한 번 요금과는 달라요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "january_2027": {
    "weekday": 60000,
@@ -360,7 +361,38 @@
   "open_cycle": null,
   "notes": "• 캐디 1팀(4명)에 1캐디예요\n• 5인 플레이는 전화로 문의해 주세요\n• 3인 플레이 주중 1만원·주말 1만5천원 추가는 확인하지 못했어요(공식 예약 오픈 주기가 게시돼 있지 않아 홈페이지·예약처 실시간 예약으로 확인해요)",
   "evidence": [],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요"
+    }
+   ],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요",
+    "예약일을 제외하고 4일 전 17:00까지 인터넷·전화로 취소하면 위약이 없어요. 3일 전부터는 위약 규정을 적용해요"
+   ]
+  }
  },
  "ops": {
   "nocaddie": {
@@ -629,7 +661,7 @@
    "https://www.boryeongbase.co.kr/Board/List.aspx?cfgid=notice",
    "https://www.boryeongbase.co.kr/Golf/UseInfo.aspx"
   ],
-  "collected_at": "2026-12-23"
+  "collected_at": "2026-12-24"
  },
  "collection": {
   "official_site": "ok",

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -28,7 +28,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0088",
@@ -136,7 +137,7 @@
    "url": "https://www.leenleecc.co.kr/guide/fee",
    "none": false
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -154,7 +155,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EB%A6%AC%EC%95%A4%EB%A6%AC",
    "note": "지금 확인한 공개 예약 채널에는 올라온 티가 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_browser": {
    "green": {
@@ -192,7 +193,133 @@
    "리앤리 | 주중 취소·변경 시한 07일 전 17:00 | 주말 07일 전 17:00 | 주중 위약 6일전 취소: 1개월 예약정지 5일전 취소: 2개월 예약정지 4일전 취소: 3개월 예약정지 3일전 취소: 4개월 예약정지 2일전 취소: 팀 이용 요금의 10% 1일전 취소: 팀 이용 요금의 20% 당일 미내장 : 팀 | 주말 위약 6일전 취소: 1개월 예약정지 5일전 취소: 2개월 예약정지 4일전 취소: 3개월 예약정지 3일전 취소: 팀 이용 요금의 10% 2일전 취소: 팀 이용 요금의 10% 1일전 취소: 팀 이용 요금의 20% 당일 미내장",
    "예약 신청 3주 전 화요일 오전 9시~오후 5시 / 예약 확정 수요일 오전 10시 이후 확인 가능 … 확정 시 유선 연락을 별도로 주는 경우가 많습니다 (https://contents.premium.naver.com/cleek/economiclaboratory/contents/260518092026152yb)"
   ],
-  "weather_evidence": []
+  "weather_evidence": [],
+  "parsed_cancel": {
+   "free": {},
+   "penalty": [
+    {
+     "day": null,
+     "from_days": 1,
+     "to_days": 1,
+     "pct": 20.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "1일 전 20%"
+    },
+    {
+     "day": null,
+     "from_days": 2,
+     "to_days": 2,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "2일 전 팀 이용요금 10%"
+    },
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": null,
+     "suspend_months": 4,
+     "suspend_days": null,
+     "text": "평일: 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월 예약정지"
+    },
+    {
+     "day": null,
+     "from_days": 3,
+     "to_days": 3,
+     "pct": 10.0,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "3일 전 10%"
+    },
+    {
+     "day": null,
+     "from_days": 4,
+     "to_days": 4,
+     "pct": null,
+     "suspend_months": 3,
+     "suspend_days": null,
+     "text": "평일: 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월 예약정지"
+    },
+    {
+     "day": "weekday",
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "평일: 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월 예약정지"
+    },
+    {
+     "day": "weekend",
+     "from_days": 5,
+     "to_days": 5,
+     "pct": null,
+     "suspend_months": 2,
+     "suspend_days": null,
+     "text": "주말: 6일 전 1개월·5일 전 2개월·4일 전 3개월 예약정지"
+    },
+    {
+     "day": "weekday",
+     "from_days": 6,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "평일: 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월 예약정지"
+    },
+    {
+     "day": "weekend",
+     "from_days": 6,
+     "to_days": 6,
+     "pct": null,
+     "suspend_months": 1,
+     "suspend_days": null,
+     "text": "주말: 6일 전 1개월·5일 전 2개월·4일 전 3개월 예약정지"
+    },
+    {
+     "day": null,
+     "from_days": 7,
+     "to_days": 7,
+     "pct": null,
+     "suspend_months": null,
+     "suspend_days": null,
+     "text": "평일·주말 모두 7일 전 17:00까지 취소하면 위약이 없어요"
+    }
+   ],
+   "basis": "team",
+   "scope": "unknown",
+   "confidence": "low",
+   "basis_text": [],
+   "penalty_text": [
+    "평일·주말 모두 7일 전 17:00까지 취소하면 위약이 없어요",
+    "평일: 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월 예약정지",
+    "평일: 6일 전 1개월·5일 전 2개월·4일 전 3개월·3일 전 4개월 예약정지"
+   ]
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "both",
+     "unit": "week",
+     "before": 3,
+     "weekday": "화",
+     "time": "09:00",
+     "member": null,
+     "text": "3주 전 화요일"
+    }
+   ],
+   "monthly": [],
+   "weekly": null,
+   "method": null,
+   "recurring": false,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": false,
+   "confidence": "high",
+   "text": "예약 신청은 3주 전 화요일 09:00~17:00이고, 확정은 수요일 10:00 이후에 확인할 수 있어요(확정되면 유선으로 연락드려요)"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -463,7 +590,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "2인 플레이 이벤트를 진행해요",
   "course_notes": null,
   "alert": null,

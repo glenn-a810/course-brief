@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-23T05:56:00+09:00",
+  "normalized_at": "2026-12-24T06:05:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -100,7 +100,8 @@
   "daily_patch_2026_12_18": "일일 패치 2026-12-18(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치3) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치3) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치3) — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0304",
@@ -541,7 +542,7 @@
    "none": false,
    "note": "야간 캐디피 18홀 주간·야간 모두 140,000원/팀"
   },
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source_url": null,
   "note": null,
   "sources": [
@@ -557,14 +558,14 @@
   ],
   "checked_at": "2026-12-04",
   "market": {
-   "weekday_min": 85000,
+   "weekday_min": 95000,
    "weekend_min": 125000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k274?d=2026-12-23",
+   "url": "https://inwon.kr/c/k274?d=2026-12-24",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-23"
+   "checked_at": "2026-12-24"
   },
   "official_browser": {
    "green": {
@@ -791,7 +792,61 @@
   "weather_evidence": [
    "구분 주중 주말 VIP회원 일반회원 가족회원 주중회원 비회원 VIP회원 일반회원 가족회원 비회원 요금 28,000 45,000 90,000 90,000 185,000 28,000 50,000 105,000 210,000 비고 제세금은 개별소비세 교육세, 농특세 부가세 포함 상세히 보기 비회원제(9홀) 요금 구분 그린피 부가세 합계 주중 9홀 84,091 8,409 92,500 주말 9홀 95,455 9,545 105,000 카트피 구분 요금 18홀 90,000원/팀 9홀 45,000원/팀 캐디피 구분 주간 야간 18홀 140,000"
   ],
-  "browser_official": null
+  "browser_official": null,
+  "parsed_cancel": {
+   "free": {
+    "weekday": {
+     "days_before": 5,
+     "time": "17:00"
+    },
+    "weekend": {
+     "days_before": 5,
+     "time": "17:00"
+    }
+   },
+   "penalty": [],
+   "basis": "unknown",
+   "scope": "unknown",
+   "confidence": "medium",
+   "basis_text": [
+    "골프 예약 취소: 이용일을 제외한 5일 전 17시까지"
+   ],
+   "penalty_text": []
+  },
+  "parsed_open": {
+   "rules": [
+    {
+     "scope": "weekend",
+     "unit": "week",
+     "before": 4,
+     "weekday": "화",
+     "time": "10:00",
+     "member": null,
+     "text": "4주 전 화요일"
+    },
+    {
+     "scope": "weekday",
+     "unit": "week",
+     "before": 3,
+     "weekday": null,
+     "time": null,
+     "member": null,
+     "text": "3주 후"
+    }
+   ],
+   "monthly": [],
+   "weekly": {
+    "weekday": "화",
+    "time": null
+   },
+   "method": null,
+   "recurring": true,
+   "member_only": false,
+   "scope": "unknown",
+   "ambiguous": true,
+   "confidence": "low",
+   "text": "골프회원 기준 주말·공휴일은 이용일 4주 전 화요일 10시부터, 주중은 매주 화요일에 3주 후(월~일)분 예약"
+  }
  },
  "ops": {
   "nocaddie": {
@@ -1068,7 +1123,7 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-23",
+  "collected_at": "2026-12-24",
   "recent_notice_text": "12월 정회원 프로모션 진행",
   "course_notes": "경북 경주시에 있는 회원제 18홀 골프장이에요. 최근접 IC는 왕신IC이고 거리는 약 30.3km예요.",
   "alert": null,
