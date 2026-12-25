@@ -100,7 +100,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-25T06:03:00+09:00",
+  "normalized_at": "2026-12-26T05:52:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -268,7 +268,7 @@
    "text": "150,000원/팀(4인 기준)",
    "none": false
   },
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "source_url": "https://www.centeriumcc.com/",
   "note": "• 옛 이름: 금강센테리움CC · 27홀\n• 예약: 희망일 5주 전 해당 요일 09:00 오픈(전화·PC·모바일)\n• 취소: 평일 5일 전·주말 7일 전 17:00까지\n• 3인 내장 시 카트료 30,000원 추가\n• 예약자 미내장 시 내장자 회원 여부와 관계없이 1인 20,000원이 추가돼요",
   "sources": [
@@ -350,9 +350,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k188?d=2026-12-25",
+   "url": "https://inwon.kr/c/k188?d=2026-12-26",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-25"
+   "checked_at": "2026-12-26"
   }
  },
  "cancel": {
@@ -621,6 +621,11 @@
    "url": null,
    "items": [
     {
+     "title": "센테리움CC 동계휴장 안내",
+     "date": "2026-12-25",
+     "url": "https://www.centeriumcc.com/news/notice_view.asp?page=1&ubbs_num=839&gbn=NN6"
+    },
+    {
      "title": "2월 정월대보름",
      "date": "2026-12-17",
      "url": "https://www.centeriumcc.com/news/event_view.asp?page=1&ubbs_num=1834&ubbs_gbn=NN7"
@@ -653,7 +658,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "1~2월 그린피와 패키지 안내를 올렸어요 — 12월 그린피도 함께 확인해 주세요",
+  "recent_notice_text": "센테리움CC 동계휴장 안내를 올렸어요\n• 1~2월 그린피 안내와 1~2월 패키지 안내도 함께 올라와 있어요",
   "course_notes": "충주 노은면에 있는 27홀이에요. 옛 이름은 금강센테리움CC예요. 11월 말로 갈수록 요금이 내려가서 월중 요금 변화가 커요.",
   "review": {
    "score_5": 4.0,
@@ -665,14 +670,18 @@
   },
   "fee_change": null,
   "alert": {
-   "type": "winter_unverified",
-   "level": "caution",
-   "summary": "이번 시즌 동계휴장 공지는 아직 없어요 — 12~2월은 예약 전에 다시 확인해 주세요",
-   "detail": "지난 시즌에는 2025년 12월 17일 동계휴장 안내가 있었어요. 이번 시즌 휴장 공지는 아직 없고, 최근 공지는 1~2월 그린피와 이벤트 안내예요.",
-   "period": null,
-   "confirmed": false,
-   "checked_at": "2026-12-19",
-   "source_url": "https://www.centeriumcc.com/news/notice_list.asp",
+   "type": "winter_closure",
+   "level": "closure",
+   "summary": "동계휴장이에요 (2026.12.26~2027.01.31, 별도 공지 전까지)",
+   "detail": "2026년 12월 26일(토)부터 2027년 1월까지 동계휴장해요\n• 별도 공지가 있을 때까지 휴장이 이어져요\n• 휴장 기간에도 예약실과 프론트는 정상 운영해요",
+   "period": {
+    "from": "2026-12-26",
+    "to": "2027-01-31",
+    "reopen": null
+   },
+   "confirmed": true,
+   "checked_at": "2026-12-26",
+   "source_url": "https://www.centeriumcc.com/news/notice_view.asp?page=1&ubbs_num=839&gbn=NN6",
    "source_file": "2-golf_16_courses_fees_notices.json"
   },
   "unconfirmed": [
@@ -711,7 +720,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-25"
+  "collected_at": "2026-12-26"
  },
  "collection": {
   "official_site": "ok",
@@ -780,12 +789,15 @@
    },
    "briefing": {
     "alert": {
-     "summary": "No winter closure notice for this season yet — check again before booking December–February",
-     "detail": "Last season the winter closure notice came on 17 December 2025. No closure notice for this season yet; the latest notices cover January–February green fees and events."
+     "summary": "Winter closure (26 Dec 2026 – 31 Jan 2027, until further notice)",
+     "detail": "The course is closed for the winter from Saturday 26 December 2026 through January 2027.\n• The closure continues until a separate notice says otherwise.\n• The reservation team and front desk stay open during the closure."
     },
     "course_notes": "A 27-hole course in Noeun-myeon, Chungju. Its former name was Keumkang Centerium CC. Rates fall towards the end of November, so they move a lot within the month.",
     "notices": {
      "items": [
+      {
+       "title": "Centerium CC winter closure notice"
+      },
       {
        "title": "February Jeongwol Daeboreum"
       },
@@ -806,7 +818,7 @@
       }
      ]
     },
-    "recent_notice_text": "January–February green fees and packages are posted — the December green fees are still up too"
+    "recent_notice_text": "Centerium CC has posted its winter closure notice\n• The January–February green fee and package notices are still up too"
    },
    "rental": {
     "available": "Rental available",
@@ -931,12 +943,15 @@
    },
    "briefing": {
     "alert": {
-     "summary": "今シーズンの冬季休場のお知らせはまだありません — 12〜2月は予約前に再度ご確認ください",
-     "detail": "前シーズンは2025年12月17日に冬季休場の案内がありました。今シーズンの休場案内はまだなく、最近のお知らせは1〜2月のグリーンフィーとイベント案内です。"
+     "summary": "冬季休業（2026年12月26日～2027年1月31日、別途お知らせがあるまで）",
+     "detail": "2026年12月26日（土）から2027年1月まで冬季休業します。\n• 別途お知らせがあるまで休業が続きます。\n• 休業期間中も予約室とフロントは通常どおり運営します。"
     },
     "course_notes": "忠州の老隠面にある27ホールです。旧名称はクムガンセンリウムCCです。11月末に近づくほど料金が下がり、月内の変動が大きいです。",
     "notices": {
      "items": [
+      {
+       "title": "センリウムCC 冬季休業のお知らせ"
+      },
       {
        "title": "2月チョンウォルデボルム"
       },
@@ -957,7 +972,7 @@
       }
      ]
     },
-    "recent_notice_text": "1〜2月のグリーンフィーとパッケージの案内を掲載しました — 12月のグリーンフィーもご確認ください"
+    "recent_notice_text": "センリウムCCが冬季休業のお知らせを掲載しました\n• 1〜2月のグリーンフィー案内とパッケージ案内もあわせてご確認ください"
    },
    "rental": {
     "available": "レンタルできます",
