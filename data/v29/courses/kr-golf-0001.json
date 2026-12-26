@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-26T05:52:00+09:00",
+  "normalized_at": "2026-12-27T05:54:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -39,7 +39,8 @@
   "daily_patch_2026_12_19": "일일 패치 2026-12-19(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치1) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치1) — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_27": "일일 패치 2026-12-27 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0001",
@@ -154,7 +155,7 @@
    "source": "공식 요금안내",
    "none": false
   },
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "source_url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=201",
   "note": "12월 1일~27일 그린피예요. 12/1~13은 주중 1부 110,000~140,000원·2부 120,000~160,000원, 토요일 160,000~220,000원, 일요일 150,000~200,000원이에요. 12/14~20은 주중 120,000원·토요일 160,000원·일요일 150,000원이고, 12/21~27은 주중 110,000원, 성탄절과 토·일요일 140,000원이에요. 카트비 100,000원과 캐디피 160,000원(스마트 60,000원, 외국어 190,000원)은 따로 받아요.",
   "sources": [
@@ -176,9 +177,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k394?d=2026-12-26",
+   "url": "https://inwon.kr/c/k394?d=2026-12-27",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-26"
+   "checked_at": "2026-12-27"
   },
   "official_green": {
    "value": 110000,
@@ -583,7 +584,12 @@
    "url": "https://inseoul27.co.kr/board/board.php?bo_table=notice",
    "items": [
     {
-     "title": "12/25(성탄절) 예약실 휴무 안내",
+     "title": "12/27(일) 휴장 안내",
+     "date": "2026-12-26",
+     "url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=241"
+    },
+    {
+     "title": "12/27(일) 휴장안내",
      "date": "2026-12-22",
      "url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=240"
     },
@@ -627,6 +633,13 @@
       "date": "2026-11-27",
       "url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=238"
      }
+    ],
+    "휴장": [
+     {
+      "title": "12/27(일) 휴장 안내",
+      "date": "2026-12-26",
+      "url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=241"
+     }
     ]
    }
   },
@@ -639,10 +652,24 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-26",
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 25일(성탄절)은 예약실이 쉬고, 그날 예약과 취소는 온라인으로만 할 수 있어요\n• 2026년 12월 14일부터 오전 9홀 라운드를 운영해요(1부 08:40 이전, 2~4인 가능)\n• 9홀 카트비는 팀당 50,000원, 캐디피는 팀당 90,000원이 별도로 붙어요\n• 동계기간에는 2~3인 플레이가 가능해요",
+  "collected_at": "2026-12-27",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 휴장 안내가 새로 올라왔어요. 휴장일에는 프론트 전화 연결이 되지 않고, 예약·취소는 온라인으로만 할 수 있으며 문의는 다음 날부터 프론트나 예약실에서 받아요\n• 2026년 12월 14일부터 오전 9홀 라운드를 운영해요(1부 08:40 이전, 2~4인 가능)\n• 9홀 카트비는 팀당 50,000원, 캐디피는 팀당 90,000원이 별도로 붙어요\n• 동계기간에는 2~3인 플레이가 가능해요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "closure",
+   "level": "caution",
+   "confirmed": true,
+   "summary": "12월 27일(일)은 휴장이에요",
+   "detail": "12월 27일(일)은 휴장이라 프론트 전화 연결이 되지 않아요.\n• 예약·취소는 온라인으로만 할 수 있어요\n• 문의는 12월 28일(월)부터 프론트나 예약실로 하면 돼요",
+   "period": {
+    "from": "2026-12-27",
+    "to": "2026-12-27",
+    "reopen": "2026-12-28"
+   },
+   "checked_at": "2026-12-27",
+   "source_url": "https://inseoul27.co.kr/board/board.php?bo_table=notice&idx=241",
+   "source_file": "공식 공지사항(12/27 휴장 안내, 2026.12.26)"
+  },
   "unconfirmed": [
    "야간(3부) 운영 여부 미확인",
    "잔디 종류 미확인"
@@ -796,11 +823,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• The reservation office is closed on 25 December (Christmas Day), and bookings and cancellations on that day can only be made online\n• From 14 December 2026 the club operates a morning nine-hole round (first session before 08:40, for 2–4 players)\n• The nine-hole cart fee is KRW 50,000 per team and the caddie fee is KRW 90,000 per team, charged separately\n• 2- and 3-player play is available in winter",
+    "recent_notice_text": "Recent notices include:\n• A closure notice has been posted. On the closure day the front desk phone will not be answered, bookings and cancellations can only be made online, and inquiries are taken from the next day at the front desk or reservation office\n• From 14 December 2026 the club operates a morning nine-hole round (first session before 08:40, for 2–4 players)\n• The nine-hole cart fee is KRW 50,000 per team and the caddie fee is KRW 90,000 per team, charged separately\n• 2- and 3-player play is available in winter",
     "notices": {
      "items": [
       {
-       "title": "Reservation office closed on 25 December (Christmas Day)",
+       "title": "Closed on Sunday 27 December",
+       "date": "2026-12-26"
+      },
+      {
+       "title": "Closed on Sunday 27 December",
        "date": "2026-12-22"
       },
       {
@@ -840,7 +871,11 @@
     "unconfirmed": [
      "Night (third-round) operation not confirmed",
      "Grass type not confirmed"
-    ]
+    ],
+    "alert": {
+     "summary": "Closed on Sunday 27 December",
+     "detail": "The club is closed on Sunday 27 December, so the front desk phone will not be answered.\n• Bookings and cancellations can only be made online\n• For inquiries, call the front desk or reservation office from Monday 28 December"
+    }
    },
    "rental": {
     "nearby_delivery": {
@@ -994,11 +1029,15 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月25日（クリスマス）は予約室が休業し、当日の予約・キャンセルはオンラインのみとなります\n• 2026年12月14日から午前9ホールのラウンドを運営します（1部08:40以前、2〜4名可）\n• 9ホールのカート代は1チーム50,000ウォン、キャディフィーは1チーム90,000ウォンが別途です\n• 冬季は2〜3名プレーが可能です",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 休業のお知らせが新しく掲載されました。休業日はフロント電話がつながらず、予約・キャンセルはオンラインのみ可能で、お問い合わせは翌日からフロントまたは予約室で受け付けます\n• 2026年12月14日から午前9ホールのラウンドを運営しています（1部08:40以前、2〜4人）\n• 9ホールのカート代は1チーム50,000ウォン、キャディフィーは1チーム90,000ウォンが別途です\n• 冬季は2〜3人プレーが可能です",
     "notices": {
      "items": [
       {
-       "title": "12/25（クリスマス）予約室休業のお知らせ",
+       "title": "12月27日（日）休業のお知らせ",
+       "date": "2026-12-26"
+      },
+      {
+       "title": "12月27日（日）休業のお知らせ",
        "date": "2026-12-22"
       },
       {
@@ -1038,7 +1077,11 @@
     "unconfirmed": [
      "ナイター（3部）運営の有無未確認",
      "芝の種類未確認"
-    ]
+    ],
+    "alert": {
+     "summary": "12月27日（日）は休業です",
+     "detail": "12月27日（日）は休業のため、フロント電話がつながりません。\n• 予約・キャンセルはオンラインのみ可能です\n• お問い合わせは12月28日（月）からフロントまたは予約室にご連絡ください"
+    }
    },
    "rental": {
     "nearby_delivery": {
