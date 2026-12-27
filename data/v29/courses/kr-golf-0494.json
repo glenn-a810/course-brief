@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-27T05:54:00+09:00",
+  "normalized_at": "2026-12-28T05:57:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_20": "일일 패치 2026-12-20(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_23": "일일 패치 2026-12-23(배치4) — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_27": "일일 패치 2026-12-27 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_27": "일일 패치 2026-12-27 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0494",
@@ -149,7 +150,7 @@
    "url": "http://www.okcc.co.kr/html/guide/guide_01.asp",
    "none": false
   },
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "source_url": null,
   "note": null,
   "sources": [
@@ -167,7 +168,7 @@
    "source": "확인된 부킹 시세 없음",
    "url": "https://teepickgolf.com/course/OKCC",
    "note": "공개 예약처에 4인 18홀 티타임이 없어 시세를 확인하지 못했어요.",
-   "checked_at": "2026-12-27"
+   "checked_at": "2026-12-28"
   },
   "official_detail": {
    "green_detail": "18홀 1인당 카트비 포함. 4인 내장 주중 100,000 / 주말·공휴일 130,000(노캐디), 캐디동반은 각각 80,000·110,000에 캐디피 150,000 별도. 3인 내장 주중 117,000 / 주말 147,000. 9홀 주중 55,000·63,500 / 주말 70,000·78,500. 매월 요금은 공지사항 게시",
@@ -510,6 +511,11 @@
    "url": "http://www.okcc.co.kr/html/company/company_03_list.asp",
    "items": [
     {
+     "title": "2027년 1월 1일 임시휴장 안내",
+     "date": "2026-12-27",
+     "url": "http://www.okcc.co.kr/html/company/company_03_view.asp?b_idx=294"
+    },
+    {
      "title": "동계 특별할인 이벤트(12월1일부터))",
      "date": "2026-11-23",
      "url": "http://www.okcc.co.kr/html/company/company_03_list.asp"
@@ -640,10 +646,24 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-27",
-  "recent_notice_text": "12월 1일부터 겨울 특별할인 이벤트를 해요. 18홀 4인 기준 그린피가 평일 50,000원, 주말·공휴일 80,000원이고 카트비는 팀당 80,000원이에요. 캐디를 동반하면 평일 30,000원, 주말·공휴일 60,000원에 캐디피 130,000원이 따로 붙어요.",
+  "collected_at": "2026-12-28",
+  "recent_notice_text": "2027년 1월 1일 임시휴장 안내가 새로 올라왔어요\n• 겨울 특별할인 이벤트도 진행 중이에요 — 18홀 4인 기준 그린피가 평일 50,000원, 주말·공휴일 80,000원이고 카트비는 팀당 80,000원이에요",
   "course_notes": null,
-  "alert": null,
+  "alert": {
+   "type": "closure",
+   "level": "caution",
+   "confirmed": true,
+   "summary": "2027년 1월 1일(금) 신정 당일은 하루 휴장해요",
+   "detail": "2027년 1월 1일(금) 신정 당일은 휴장해요.\n• 2027년 1월 2일(토)부터 정상 운영해요",
+   "period": {
+    "from": "2027-01-01",
+    "to": "2027-01-01",
+    "reopen": "2027-01-02"
+   },
+   "checked_at": "2026-12-28",
+   "source_url": "http://www.okcc.co.kr/html/company/company_03_view.asp?b_idx=294",
+   "currently_closed": false
+  },
   "unconfirmed": [
    "진행 시간",
    "휴장일"
@@ -785,9 +805,13 @@
      "Round time",
      "Closing days"
     ],
-    "recent_notice_text": "A winter special discount runs from December 1. For an 18-hole four-player round the green fee is KRW 50,000 on weekdays and KRW 80,000 on weekends and holidays, with a cart fee of KRW 80,000 per team. With a caddie it is KRW 30,000 on weekdays and KRW 60,000 on weekends and holidays, plus a KRW 130,000 caddie fee.",
+    "recent_notice_text": "A notice on the temporary closure for 2027.01.01 has been posted\n• A winter special discount event is also running — the 18-hole, four-player green fee is KRW 50,000 on weekdays and KRW 80,000 on weekends and holidays, with a cart fee of KRW 80,000 per team",
     "notices": {
      "items": [
+      {
+       "title": "Temporary closure on 1 January 2027",
+       "date": "2026-12-27"
+      },
       {
        "title": "Winter special discount event (from 1 December)",
        "date": "2026-11-23"
@@ -829,6 +853,10 @@
        "date": "2026-08-31"
       }
      ]
+    },
+    "alert": {
+     "summary": "Closed for one day on New Year's Day, Friday 1 January 2027",
+     "detail": "The course is closed on New Year's Day, Friday 1 January 2027.\n• It returns to normal operation from Saturday 2 January."
     }
    },
    "fee": {
@@ -943,9 +971,13 @@
      "プレー時間",
      "休場日"
     ],
-    "recent_notice_text": "12月1日から冬季特別割引イベントを行います。18ホール4人プレーのグリーンフィーは平日50,000ウォン、土日祝80,000ウォンで、カート代は1チーム80,000ウォンです。キャディ付きの場合は平日30,000ウォン、土日祝60,000ウォンにキャディフィー130,000ウォンが別途かかります。",
+    "recent_notice_text": "2027年1月1日の臨時休場のお知らせが新しく掲載されました\n• 冬季特別割引イベントも実施中です — 18ホール4人プレーのグリーンフィーは平日50,000ウォン、土日祝80,000ウォン、カート代は1チーム80,000ウォンです",
     "notices": {
      "items": [
+      {
+       "title": "2027年1月1日 臨時休場のお知らせ",
+       "date": "2026-12-27"
+      },
       {
        "title": "冬季特別割引イベント（12月1日から）",
        "date": "2026-11-23"
@@ -987,6 +1019,10 @@
        "date": "2026-08-31"
       }
      ]
+    },
+    "alert": {
+     "summary": "2027年1月1日（金）元日は終日休場します",
+     "detail": "2027年1月1日（金）元日は休場します。\n• 2027年1月2日（土）から通常営業します。"
     }
    },
    "fee": {
