@@ -12,6 +12,7 @@
  */
 import type { ClusterInfo, SidoInfo } from "./cluster";
 import type { NearbyDelivery } from "./rental";
+import type { CartUnit } from "../pricing";
 
 /** 비영업 상태를 포함한 운영 상태. 목록·상세 배지와 필터가 이 값을 쓴다. */
 export type CourseStatus = "operating" | "suspended" | "closed" | "under_construction" | "planned" | "cancelled";
@@ -73,8 +74,10 @@ export interface CourseIndexItem {
   par?: number;
   /** 전장 m(18홀 기준 정규화) */
   length?: number;
-  /** 카트 사용료(원, 팀 기준) */
+  /** 카트 사용료(원) — 청구 단위는 cart_unit 을 따른다 */
   cart?: number;
+  /** 카트비 청구 단위: per_person(1인당) | per_team(팀당) | included(그린피 포함) | unknown(미확인) */
+  cart_unit?: CartUnit;
   /** 캐디피(원, 팀 기준) */
   caddie?: number;
   /** 카드 배지 코드 — n=노캐디 2=2인 y=야간 s=사우나 l=숙박 h=셔틀 p=연습장 f=식당 */
@@ -363,6 +366,7 @@ export interface FeeItem {
   label?: string;
   none?: boolean;
   note?: string | null;
+  /** 카트비 청구 단위(per_person|per_team|included|unknown) — 카트 항목에서만 쓴다 */
   unit?: string;
   raw?: string;
   source?: string;

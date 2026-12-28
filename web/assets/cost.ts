@@ -4,7 +4,9 @@
  * 상세 페이지 `01 요금 · 예약` 의 요금 카드 바로 아래에 붙는다.
  * 데이터 규칙을 그대로 상속한다:
  *  - 없는 값은 '미확인'이며 0원이 아니다. 계산에서 빼고, 뺐다는 사실을 화면에 적는다.
- *  - 카트·캐디는 팀(4인 1팀) 기준 1회 청구로 계산하고, 그 가정을 카드에 밝힌다.
+ *  - 카트비는 청구 단위(1인당·팀당·그린피 포함·미확인)를 구분해 계산한다. 1인당이면 인원수를 곱하고,
+ *    팀당이면 1회, 그린피에 포함이면 0원, 미확인은 합계에서 빼고 그 사실을 카드에 밝힌다.
+ *  - 캐디피는 팀(4인 1팀) 기준 1회 청구로 계산하고, 그 가정을 카드에 밝힌다.
  *  - 2·3·5인은 '4인 요금이 적용되는 곳'이 많아 계산값과 함께 원문을 병기한다.
  *  - 그린피는 **공식 요금표**와 **부킹 채널 관측 최저가**를 섞지 않는다. 기준을 골라
  *    그 기준 안에서만 계산하고, 한쪽에만 있는 요일은 다른 기준을 권하는 한 줄로 안내한다.
@@ -15,6 +17,7 @@ import { cleanNote, shareOrCopy, won } from "./text.js";
 import { esc } from "./util.js";
 import { icon } from "./icons.js";
 import { t } from "./i18n.js";
+import { cartCost, normalizeCartUnit, type CartUnit } from "../../shared/pricing.js";
 
 export type PlayerCount = 2 | 3 | 4 | 5;
 export type PlayerState = "yes" | "conditional" | "no" | "unknown";
@@ -55,6 +58,8 @@ export interface CostModel {
    */
   feeHoles: number | null;
   cart: number | null;
+  /** 카트비 청구 단위 — 1인당(per_person) / 팀당(per_team) / 그린피 포함(included) / 미확인(unknown) */
+  cartUnit: CartUnit;
   cartNote: string;
   caddie: number | null;
   caddieNote: string;
@@ -192,6 +197,7 @@ function compute(model: CostModel, st: CostState): CostResult {
   const green = unitGreen != null ? unitGreen * st.players : null;
   // 9홀 카트는 18홀 카트와 다른 요금이라, 따로 확인된 값이 없으면 미확인으로 둔다
   const cartPrice = nineSelected(model, st) ? model.nine.cart : model.cart;
+  const cartUnit = normalizeCartUnit(model.cartUnit);
   const caddiePrice = model.caddieNone ? 0 : model.caddie;
 
   const excludedLabels: string[] = [];
@@ -204,13 +210,26 @@ function compute(model: CostModel, st: CostState): CostResult {
     },
   ];
 
-  if (!st.cart) {
+  if (cartUnit === "included") {
+    // 그린피에 카트비가 포함 — 따로 더하지 않는다
+    lines.push({ label: t("cost.optCart"), detail: t("cost.includedInGreen"), amount: 0, excluded: false });
+  } else if (!st.cart) {
     lines.push({ label: t("cost.optCart"), detail: t("cost.notIncluded"), amount: 0, excluded: false });
-  } else if (cartPrice == null) {
+  } else if (cartPrice == null || cartUnit === "unknown") {
     excludedLabels.push(nineSelected(model, st) ? t("cost.cart9") : t("cost.optCart"));
-    lines.push({ label: t("cost.optCart"), detail: t("common.unknown"), amount: null, excluded: true });
+    lines.push({
+      label: t("cost.optCart"),
+      detail: cartUnit === "unknown" && cartPrice != null ? t("cost.unitUnknown") : t("common.unknown"),
+      amount: null,
+      excluded: true,
+    });
   } else {
-    lines.push({ label: t("cost.optCart"), detail: t("cost.teamOnce"), amount: cartPrice, excluded: false });
+    const amount = cartCost(cartPrice, cartUnit, st.players);
+    const detail = cartUnit === "per_person"
+      ? t("cost.perPersonTimes", { n: st.players, price: won(cartPrice) })
+      : t("cost.teamOnce");
+    lines.push({ label: t("cost.optCart"), detail, amount, excluded: amount == null });
+    if (amount == null) excludedLabels.push(t("cost.optCart"));
   }
 
   if (model.caddieNone) {
@@ -247,7 +266,7 @@ function initialState(model: CostModel): CostState {
     day,
     // 요금이 매겨진 홀수로 시작한다 — 9홀 구장의 9홀 요금을 18홀로 계산하지 않는다
     holes: model.feeHoles ?? 18,
-    cart: model.cart != null,
+    cart: model.cart != null || model.cartUnit === "included",
     caddie: model.caddie != null && !model.caddieNone,
   };
 }
@@ -452,8 +471,14 @@ function optionsHTML(model: CostModel, st: CostState): string {
       <span class="opt-value">${esc(value)}</span>
     </button>`;
   const rows: string[] = [];
-  if (cartPrice != null) {
-    rows.push(opt("cart", t("cost.optCart"), t("cost.perTeamValue", { n: won(cartPrice) }), st.cart, false));
+  const unit = normalizeCartUnit(model.cartUnit);
+  if (unit === "included") {
+    rows.push(opt("cart", t("cost.optCart"), t("cost.includedInGreen"), true, true));
+  } else if (cartPrice != null) {
+    const value = unit === "per_person"
+      ? t("cost.perPersonValue", { n: won(cartPrice) })
+      : unit === "unknown" ? t("cost.unitUnknown") : t("cost.perTeamValue", { n: won(cartPrice) });
+    rows.push(opt("cart", t("cost.optCart"), value, st.cart, false));
   }
   if (model.caddieNone) {
     rows.push(opt("caddie", t("cost.optCaddie"), t("fee.noCaddie"), false, true));
@@ -493,8 +518,12 @@ function notesHTML(model: CostModel, st: CostState, r: CostResult): string {
   if (nineSelected(model, st) && model.nine.cart == null) {
     notes.push(t("cost.note9"));
   }
-  if (model.cart == null && !nineSelected(model, st)) {
+  if (model.cart == null && model.cartUnit !== "included" && !nineSelected(model, st)) {
     notes.push(t("cost.noteNoCart"));
+  }
+  const cartNow = nineSelected(model, st) ? model.nine.cart : model.cart;
+  if (model.cartUnit === "unknown" && cartNow != null) {
+    notes.push(t("cost.noteCartUnitUnknown"));
   }
   if (model.caddie == null && !model.caddieNone) {
     notes.push(t("cost.noteNoCaddie"));
@@ -658,6 +687,8 @@ export function costModelFrom(parts: {
   feeHoles?: number | null;
   checkedAt?: Partial<Record<FeeBasisKey, string>>;
   cart: number | null;
+  /** 카트비 청구 단위 — 없으면 미확인 */
+  cartUnit?: CartUnit;
   cartNote: string;
   caddie: number | null;
   caddieNote: string;
@@ -683,6 +714,7 @@ export function costModelFrom(parts: {
     defaultBasis: hasFees(fees.official) || !hasFees(fees.market) ? "official" : "market",
     feeHoles: parts.feeHoles === undefined ? 18 : parts.feeHoles,
     cart: parts.cart,
+    cartUnit: normalizeCartUnit(parts.cartUnit),
     cartNote: cleanNote(parts.cartNote),
     caddie: parts.caddie,
     caddieNote: cleanNote(parts.caddieNote),

@@ -38,6 +38,8 @@ SANITIZE_PATTERNS = [
     (re.compile(r"/workspace/"), ""),
 ]
 
+CART_UNITS = ("per_person", "per_team", "included", "unknown")
+
 STATUS_LABEL = {
     "operating": "영업중",
     "suspended": "영업중단",
@@ -202,9 +204,14 @@ def summary_fields(course: dict) -> dict:
     if length:
         out["length"] = int(length)
 
-    cart = _num((fee.get("cart") or {}).get("value"))
+    cart_obj = fee.get("cart") or {}
+    cart = _num(cart_obj.get("value"))
     if cart:
         out["cart"] = int(cart)
+    # 카트비 청구 단위 — 계산기·목록 총액·비교 화면이 같은 규칙으로 합산한다
+    # (per_person: 1인당 / per_team: 팀당 / included: 그린피에 포함 / unknown: 미확인)
+    unit = cart_obj.get("unit") if isinstance(cart_obj, dict) else None
+    out["cart_unit"] = unit if unit in CART_UNITS else "unknown"
     caddie = _num((fee.get("caddie") or {}).get("value"))
     if caddie:
         out["caddie"] = int(caddie)
@@ -578,7 +585,8 @@ def build(src: str, out_root: str) -> dict:
                 "detail": "true면 data/v29/courses/{id}.json 에 상세 12키 데이터 존재",
                 "status_label / status_note": "비영업 구장에만 존재(영업중단·폐업·건설중·미착공 사유)",
                 "par / length": "파 · 전장(m, 18홀 기준 정규화)",
-                "cart / caddie": "카트·캐디피(원, 팀 기준) — 상세 요금 값이 있을 때만",
+                "cart / caddie": "카트·캐디피(원) — 상세 요금 값이 있을 때만. 카트는 cart_unit 의 단위를 따른다",
+                "cart_unit": "카트비 청구 단위: per_person(1인당) | per_team(팀당) | included(그린피에 포함) | unknown(미확인)",
                 "tags": "카드 배지 코드. n=노캐디 2=2인 y=야간 s=사우나 l=숙박 h=셔틀 p=연습장 f=식당",
                 "rating / reviews": "라운더 평가(5점 만점, 구글맵 평점) · 집계 건수",
                 "notice": "최근 운영 공지 날짜(YYYY-MM-DD). 상품·게시판 머리글 항목은 제외",
@@ -642,6 +650,18 @@ def check(out_root: str) -> int:
                    if k not in obj]
         if missing:
             errors.append(f"{cid}: 12키 누락 {missing}")
+        cart_obj = (obj.get("fee") or {}).get("cart")
+        if isinstance(cart_obj, dict):
+            unit = cart_obj.get("unit")
+            if unit not in CART_UNITS:
+                errors.append(f"{cid}: fee.cart.unit 없음/잘못됨({unit!r})")
+            rec = next((c for c in courses if c["id"] == cid), None)
+            if rec is not None and rec.get("cart_unit") != unit:
+                errors.append(f"{cid}: index cart_unit({rec.get('cart_unit')}) != fee.cart.unit({unit})")
+        else:
+            rec = next((c for c in courses if c["id"] == cid), None)
+            if rec is not None and rec.get("cart_unit") != "unknown":
+                errors.append(f"{cid}: 카트 없는 구장의 index cart_unit({rec.get('cart_unit')}) != unknown")
     files = [f for f in os.listdir(os.path.join(v29, "courses")) if f.endswith(".json")]
     if len(files) != len(courses):
         errors.append(f"courses 파일 수 {len(files)} != index {len(courses)}")

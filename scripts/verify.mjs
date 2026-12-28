@@ -576,6 +576,179 @@ if (corrOk) {
 ok(corrOk && corrRows >= 55, `market_price_history 정정 목록(corrections.json) ${corrRows}건 로드`);
 ok(corrigenda.length === 0, `정정(제외)한 오귀속 기록이 이력에 다시 없음${corrigenda.length ? " — " + corrigenda.slice(0, 5).join(", ") : ""}`);
 
+// 13) 카트비 청구 단위 — 계산기·목록 총액 정렬·비교표·준비 카드가 같은 함수를 쓴다
+//   공용 함수(shared/pricing.ts)를 esbuild 로 즉석 번들해 실제 코드를 그대로 시험한다.
+const { build: esbuildBuild } = await import("esbuild");
+const pricingBundle = await esbuildBuild({
+  entryPoints: [path.join(root, "shared/pricing.ts")],
+  bundle: true,
+  format: "esm",
+  platform: "node",
+  write: false,
+  logLevel: "silent",
+});
+const pricing = await import(`data:text/javascript;base64,${Buffer.from(pricingBundle.outputFiles[0].text).toString("base64")}`);
+const { cartCost, teamTotal, normalizeCartUnit } = pricing;
+ok(cartCost(20000, "per_person", 4) === 80000, "카트비 1인당 20,000원 × 4인 = 80,000원");
+ok(cartCost(20000, "per_team", 4) === 20000, "카트비 팀당 20,000원 = 20,000원(1회)");
+ok(cartCost(20000, "included", 4) === 0, "카트비 그린피 포함 = 0원");
+ok(cartCost(20000, "unknown", 4) === null, "카트비 단위 미확인 = 합계 제외(null)");
+ok(normalizeCartUnit(undefined) === "unknown" && normalizeCartUnit("per_team") === "per_team", "카트 단위 정규화(없으면 미확인)");
+ok(teamTotal({ greenPerPerson: 100000, players: 4, cart: 60000, cartUnit: "per_team" }).total === 460000, "팀당 카트비 4인 총액 = 그린피×4 + 60,000");
+ok(teamTotal({ greenPerPerson: 100000, players: 4, cart: 60000, cartUnit: "included" }).total === 400000, "그린피 포함 카트비는 두 번 더하지 않음");
+const unkRes = teamTotal({ greenPerPerson: 100000, players: 4, cart: 60000, cartUnit: "unknown" });
+ok(unkRes.total === 400000 && unkRes.cartUnitUnknown === true, "단위 미확인 카트비는 합계에서 빼고 플래그를 남김");
+
+const cartDetailById = new Map();
+for (const f of files) {
+  const obj = JSON.parse(await readFile(path.join(dir, f), "utf8"));
+  cartDetailById.set(obj.course_id, obj);
+}
+const totalOf = (cid, day) => {
+  const o = cartDetailById.get(cid);
+  if (!o) return null;
+  const fee = o.fee || {};
+  return teamTotal({
+    greenPerPerson: fee[day],
+    players: 4,
+    cart: typeof fee.cart?.value === "number" ? fee.cart.value : null,
+    cartUnit: fee.cart?.unit,
+    caddie: typeof fee.caddie?.value === "number" ? fee.caddie.value : null,
+    caddieNone: fee.caddie?.none === true,
+  });
+};
+const d101 = cartDetailById.get("kr-golf-0101");
+ok(d101?.fee?.cart?.unit === "per_person", "kr-golf-0101 카트비 단위 = per_person(공식 요금표 1인당 20,000원)");
+const t101 = totalOf("kr-golf-0101", "weekday");
+ok(t101?.total === 870000, `kr-golf-0101 18홀·4인·카트·캐디 주중 = ${t101?.total?.toLocaleString("ko-KR")}원 (870,000원 기대)`);
+ok(totalOf("kr-golf-0101", "weekend")?.total === 950000, "kr-golf-0101 주말 4인 총액 = 950,000원 (180,000×4 + 20,000×4 + 150,000)");
+ok(cartDetailById.get("kr-golf-0011")?.fee?.cart?.unit === "per_person", "kr-golf-0011 나주힐스 카트비 단위 = per_person(1인당 15,000원)");
+ok(totalOf("kr-golf-0011", "weekday")?.total === 280000, `kr-golf-0011 주중 = ${totalOf("kr-golf-0011", "weekday")?.total?.toLocaleString("ko-KR")}원 (55,000×4 + 15,000×4 = 280,000원)`);
+ok(totalOf("kr-golf-0011", "weekend")?.total === 400000, "kr-golf-0011 주말·공휴일 = 400,000원 (85,000×4 + 15,000×4)");
+ok(cartDetailById.get("kr-golf-0243")?.fee?.cart?.unit === "per_person", "kr-golf-0243 에콜리안제천 카트비 단위 = per_person(5,000원/인)");
+ok(totalOf("kr-golf-0243", "weekday")?.total === 180000, `kr-golf-0243 주중 9홀 = ${totalOf("kr-golf-0243", "weekday")?.total?.toLocaleString("ko-KR")}원 (40,000×4 + 5,000×4 = 180,000원)`);
+ok(totalOf("kr-golf-0243", "weekend")?.total === 220000, "kr-golf-0243 주말 9홀 = 220,000원 (50,000×4 + 5,000×4)");
+const teamC = cartDetailById.get("kr-golf-0007");
+const teamRes = teamC ? teamTotal({ greenPerPerson: teamC.fee.weekday, players: 4, cart: teamC.fee.cart.value, cartUnit: teamC.fee.cart.unit }) : null;
+ok(teamC?.fee?.cart?.unit === "per_team" && teamRes?.cartAmount === teamC?.fee?.cart?.value, "팀당 카트비 구장(kr-golf-0007)은 카트 1회만 더함");
+const inclC = cartDetailById.get("kr-golf-0016");
+ok(inclC?.fee?.cart?.unit === "included" && totalOf("kr-golf-0016", "weekday")?.total === inclC.fee.weekday * 4, "그린피 포함 구장(kr-golf-0016)은 카트비를 더하지 않음");
+const unkC = cartDetailById.get("kr-golf-0365");
+ok(unkC?.fee?.cart?.unit === "unknown" && totalOf("kr-golf-0365", "weekday")?.cartUnitUnknown === true, "미확인 구장(kr-golf-0365)은 단위 미확인으로 합계에서 제외");
+
+// 540곳 전수 — 상세 fee.cart.unit 값이 유효하고 index cart_unit 과 일치하는가
+const CART_UNIT_SET = new Set(["per_person", "per_team", "included", "unknown"]);
+const unitCounts = { per_person: 0, per_team: 0, included: 0, unknown: 0 };
+let badCartUnit = 0;
+let cartUnitMismatch = 0;
+for (const f of files) {
+  const obj = cartDetailById.get(f.replace(/\.json$/, ""));
+  if (!obj) { badCartUnit++; continue; }
+  const c = obj.fee?.cart;
+  const unit = c?.unit;
+  if (c && !CART_UNIT_SET.has(unit)) badCartUnit++;
+  if (unit && CART_UNIT_SET.has(unit)) unitCounts[unit]++;
+  const rec = indexById.get(obj.course_id);
+  const want = unit && CART_UNIT_SET.has(unit) ? unit : "unknown";
+  if (!rec || rec.cart_unit !== want) cartUnitMismatch++;
+}
+ok(badCartUnit === 0, `540곳 fee.cart.unit 값 유효(오류 ${badCartUnit}건)`);
+ok(cartUnitMismatch === 0, `index cart_unit = 상세 fee.cart.unit(없으면 unknown) (불일치 ${cartUnitMismatch}건)`);
+ok(courses.every((c) => CART_UNIT_SET.has(c.cart_unit)), "index 모든 구장에 cart_unit 존재");
+ok(unitCounts.per_person === 13 && unitCounts.per_team === 450 && unitCounts.included === 6, `카트비 단위 분류 per_person ${unitCounts.per_person} · per_team ${unitCounts.per_team} · included ${unitCounts.included} (상세 기준)`);
+
+// 화면 4곳이 같은 함수를 쓰는가 — 계산기·목록 총액 정렬·비교표·준비 카드
+const costSrc = await readFile(path.join(root, "web/assets/cost.ts"), "utf8");
+const appSrc = await readFile(path.join(root, "web/assets/app.ts"), "utf8");
+const prepSrc = await readFile(path.join(root, "web/assets/prep.ts"), "utf8");
+ok(/shared\/pricing\.js/.test(costSrc) && /cartCost\(/.test(costSrc), "계산기(cost.ts)가 공용 카트 단위 함수(cartCost)를 사용");
+ok((appSrc.match(/teamTotal\(/g) || []).length >= 2, "목록 총액 정렬(totalFour)·비교표(compareColumn)가 공용 teamTotal 을 사용");
+ok(/shared\/pricing\.js/.test(prepSrc) && /teamTotal\(/.test(prepSrc), "준비 카드(prep.ts)가 공용 teamTotal 을 사용");
+ok(bundle.includes("per_person") && bundle.includes("included") && bundle.includes("cart_unit"), "app.js 번들에 카트비 단위 규칙(cart_unit) 포함");
+
+// 14) 다국어 요금 단위 누락 검사 — KO에 단위가 있는데 EN/JP에 빠졌는가(540곳 전수)
+{
+  const AMT = /[0-9][0-9,]*\s*(?:원|만)/;
+  const KO_PERSON = /1인당|인당|1인\s*기준|1인\s*요금|1인\s*정상가|1인\s*금액|인별|\(1인\)|1인분/;
+  const KO_TEAM = /팀당|1팀\s*기준|팀\s*기준|팀\s*단위|대당|1대당|\/팀|\/대/;
+  const EN_PERSON = /per[ -]?(?:person|player)|a person|each player|one player|per head|\/\s?person|\/player|per non-member|per guest|extra each|\beach\b/i;
+  const EN_TEAM = /per[ -]?team|a team|1 team|team of|per[ -]?(?:cart|vehicle|unit)|\/\s?(?:team|cart|vehicle|unit)|per 4|four-player|4-player|\bteam\b|\beach\b/i;
+  const JA_PERSON = /1人あたり|1名あたり|1人当たり|1名当たり|1人につき|1名につき|1人料金|1名料金|1人分|1名分|1人基準|1名基準|お一人|あたり|1人[0-9]|1名[0-9]|1名で|1人で|1人・|1名・/;
+  const JA_TEAM = /1組|組あたり|／組|\/組|チーム|1台|台あたり|／台|\/台|組）|組\)|（組|\(組/;
+  const lookup = (base, path) => {
+    let cur = base;
+    for (const key of path) {
+      if (Array.isArray(cur) && typeof key === "number") cur = cur[key];
+      else if (cur && typeof cur === "object" && key in cur) cur = cur[key];
+      else return undefined;
+    }
+    return cur;
+  };
+  const leaves = (node, path = []) => {
+    const out = [];
+    for (const [k, v] of Object.entries(node || {})) {
+      const p = [...path, Array.isArray(node) ? Number(k) : k];
+      if (v && typeof v === "object") out.push(...leaves(v, p));
+      else if (typeof v === "string") out.push([p, v]);
+    }
+    return out;
+  };
+  const missingUnit = [];
+  for (const [cid, obj] of cartDetailById) {
+    const en = obj.i18n?.en || {};
+    const jp = obj.i18n?.jp || {};
+    for (const [path, enVal] of leaves(en)) {
+      const koVal = lookup(obj, path);
+      const jpVal = lookup(jp, path);
+      if (typeof koVal !== "string" || typeof jpVal !== "string" || !enVal.trim()) continue;
+      for (const seg of koVal.split(/\n|•/)) {
+        if (!AMT.test(seg)) continue;
+        if (KO_PERSON.test(seg) && (!EN_PERSON.test(enVal) || !JA_PERSON.test(jpVal))) {
+          missingUnit.push(`${cid} ${path.join(".")} (1인당)`);
+          break;
+        }
+        if (KO_TEAM.test(seg) && (!EN_TEAM.test(enVal) || !JA_TEAM.test(jpVal))) {
+          missingUnit.push(`${cid} ${path.join(".")} (팀당)`);
+          break;
+        }
+      }
+    }
+  }
+  ok(missingUnit.length === 0, `KO/EN/JP 요금 단위 대응 누락 없음(540곳 전수)${missingUnit.length ? " — " + missingUnit.slice(0, 5).join(", ") : ""}`);
+
+  // "4인 기준"만 적고 1인당임을 밝히지 않은 그린피 안내(이슈 1과 같은 유형) — 540곳 전수
+  const AMBIG = /4인\s*기준|3~4인|4인\s*[,)]|\(4인\)|4인\s*내장/;
+  const UNIT_WORD = /1인당|1인\s*기준|1인\s*요금|1인\s*적용|1인·|per\s?(?:player|person)|1人あたり|1名あたり|1人当たり|1名当たり|팀당|\/팀|대당/;
+  const TEAM_CTX = /팀|카트|캐디|패키지|객실|숙박|할인|내장.*필수|필수.*내장/;
+  const ambiguous = [];
+  for (const [cid, obj] of cartDetailById) {
+    for (const key of ["fee", "briefing"]) {
+      for (const [path, val] of leaves(obj[key])) {
+        if (path[path.length - 1] === "evidence" || path.includes("cart") || path.includes("caddie")) continue;
+        for (const seg of val.split(/\n|•/)) {
+          if (!AMT.test(seg) || !AMBIG.test(seg) || UNIT_WORD.test(seg) || TEAM_CTX.test(seg)) continue;
+          ambiguous.push(`${cid} ${key}.${path.join(".")}`);
+        }
+      }
+    }
+  }
+  ok(ambiguous.length === 0, `"N인 기준"만 적고 1인당을 밝히지 않은 그린피 안내 없음${ambiguous.length ? " — " + ambiguous.slice(0, 5).join(", ") : ""}`);
+
+  // 이슈 1 회귀 — kr-golf-0011 1월 안내(공지 3730: 4인 내장시 카트비 포함 60,000원·1인 요금)
+  const d11 = cartDetailById.get("kr-golf-0011");
+  const noticeKo = d11?.briefing?.recent_notice_text || "";
+  const noticeEn = d11?.i18n?.en?.briefing?.recent_notice_text || "";
+  const noticeJa = d11?.i18n?.jp?.briefing?.recent_notice_text || "";
+  ok(noticeKo.includes("1인당") && noticeKo.includes("60,000원") && noticeKo.includes("80,000원"), "kr-golf-0011 1월 공지 안내 KO에 1인당·금액 명시");
+  ok(/per-player rate/i.test(noticeEn) && noticeEn.includes("KRW 60,000") && noticeEn.includes("KRW 80,000"), "kr-golf-0011 1월 공지 안내 EN에 per-player rate 명시");
+  ok(noticeJa.includes("1人あたり") && noticeJa.includes("60,000ウォン") && noticeJa.includes("80,000ウォン"), "kr-golf-0011 1월 공지 안내 JP(ja)에 1人あたり 명시");
+  const noteKo = d11?.fee?.note || "";
+  const noteEn = d11?.i18n?.en?.fee?.note || "";
+  const noteJa = d11?.i18n?.jp?.fee?.note || "";
+  ok(noteKo.includes("1인당") && /per-player rate/i.test(noteEn) && noteJa.includes("1人あたり"), "kr-golf-0011 요금 설명 KO/EN/JP에 1인당 단위 명시");
+  ok(!/a four-player round is/i.test(noticeEn) && !/4人基準で平日60,000/.test(noticeJa), "kr-golf-0011 4인 전체 금액으로 읽히는 옛 문구 없음");
+}
+
 // 11) 결과
 console.log(notes.map((n) => `  ✓ ${n}`).join("\n"));
 if (errors.length) {

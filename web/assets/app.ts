@@ -40,6 +40,8 @@ import { openModal, silentFocus } from "./dialog.js";
 import { initTheme } from "./theme.js";
 import { coverageBar, gauge, icon, iconDuo, iconTile, ratingBar } from "./icons.js";
 import type { IconName, IconTone } from "./icons.js";
+import { normalizeCartUnit, teamTotal } from "../../shared/pricing.js";
+import type { CartUnit } from "../../shared/pricing.js";
 import { costModelFrom, mountCostCard } from "./cost.js";
 import type { CostModel, PlayerCount, PlayerInfo } from "./cost.js";
 import {
@@ -673,11 +675,17 @@ function cheapestFee(members: CourseIndexItem[]): { value: number; kind: FeeKind
   return best;
 }
 
-/** 4인 18홀 총액 — 그린피 4인분 + 카트·캐디(팀 1회). 그린피가 없으면 null */
+/** 4인 총액 — 그린피 4인분 + 카트(확인된 청구 단위) + 캐디(팀 1회). 그린피가 없으면 null */
 function totalFour(m: CourseIndexItem): number | null {
   const green = m.green_fee?.weekend ?? m.green_fee?.weekday;
   if (green == null) return null;
-  return green * 4 + (m.cart ?? 0) + (m.caddie ?? 0);
+  return teamTotal({
+    greenPerPerson: green,
+    players: 4,
+    cart: m.cart ?? null,
+    cartUnit: normalizeCartUnit(m.cart_unit),
+    caddie: m.caddie ?? null,
+  }).total;
 }
 
 function passesFilters(c: CourseIndexItem, skipStatus = false, skipTags = false): boolean {
@@ -1035,6 +1043,8 @@ interface FeeView {
   marketWeekday: number | null;
   marketWeekend: number | null;
   cart: number | null;
+  /** 카트비 청구 단위 — 1인당·팀당·그린피 포함·미확인 */
+  cartUnit: CartUnit;
   caddie: number | null;
   caddieNone: boolean;
   /**
@@ -1103,12 +1113,15 @@ function feeView(fee: CourseFee | null | undefined, fallback: CourseIndexItem): 
     weekend.value = fallback.green_fee.weekend;
     weekend.source = "official";
   }
+  const cartRaw = fee?.cart?.value;
+  const cartValue = typeof cartRaw === "number" ? cartRaw : (typeof fallback.cart === "number" ? fallback.cart : null);
   return {
     weekday,
     weekend,
     marketWeekday: weekdayMarket,
     marketWeekend: weekendMarket,
-    cart: fee?.cart?.value ?? fallback.cart ?? null,
+    cart: cartValue,
+    cartUnit: normalizeCartUnit(fee?.cart?.unit ?? fallback.cart_unit),
     caddie: fee?.caddie?.value ?? fallback.caddie ?? null,
     caddieNone: fee?.caddie?.none === true,
     // 상세 fee 에 홀수 필드가 없으면 인덱스 요약값으로 보완한다(둘 다 없으면 18홀)
@@ -1129,6 +1142,22 @@ function sourceTag(source: FeeSlot["source"]): string {
   if (source === "official") return `<span class="src-tag src-official">${esc(t("common.official"))}</span>`;
   if (source === "market") return `<span class="src-tag src-market">${esc(t("common.market"))}</span>`;
   return "";
+}
+
+/** 카트비 청구 단위 표시 — 1인 기준·팀 기준·그린피 포함·단위 미확인 */
+function cartUnitTag(unit: CartUnit): string {
+  if (unit === "per_person") return t("common.perPerson");
+  if (unit === "per_team") return t("common.perTeam");
+  if (unit === "included") return t("common.includedGreen");
+  return t("common.unitUnknown");
+}
+
+/** 카트비 카드의 기본 설명 — 단위에 맞는 문장 */
+function cartUnitNote(unit: CartUnit): string {
+  if (unit === "per_person") return t("fee.cartNotePerson");
+  if (unit === "included") return t("fee.cartNoteIncluded");
+  if (unit === "unknown") return t("fee.cartNoteUnknown");
+  return t("fee.cartNote");
 }
 
 /**
@@ -1176,6 +1205,7 @@ function buildCostModel(c: CourseIndexItem, d: CourseDetail, fees: FeeView): Cos
     },
     feeHoles: fees.holes,
     cart: fees.cart,
+    cartUnit: fees.cartUnit,
     cartNote: d.fee?.cart?.note ?? "",
     caddie: fees.caddie,
     caddieNote: d.fee?.caddie?.note ?? "",
@@ -1263,9 +1293,10 @@ async function renderDetail(id: string): Promise<void> {
     : fees.weekend.value != null && fees.weekday.value == null ? t("fee.askCourseNote")
       : hasMarketOnly ? t("fee.officialMissingNote") : "";
   const feeExtras: string[] = [];
-  if (fees.cart != null) feeExtras.push(`${t("fee.cart")} ${won(fees.cart)}`);
+  if (fees.cartUnit === "included") feeExtras.push(`${t("fee.cart")} ${t("common.includedGreen")}`);
+  else if (fees.cart != null) feeExtras.push(`${t("fee.cart")} ${won(fees.cart)} (${cartUnitTag(fees.cartUnit)})`);
   if (fees.caddieNone) feeExtras.push(t("fee.noCaddie"));
-  else if (fees.caddie != null) feeExtras.push(`${t("fee.caddie")} ${won(fees.caddie)}`);
+  else if (fees.caddie != null) feeExtras.push(`${t("fee.caddie")} ${won(fees.caddie)} (${t("common.perTeam")})`);
   const hasAnyFee = feeCheapest != null || feeExtras.length > 0;
   // 총비용 계산기·예약 채널·라운드 플래너는 상세 데이터가 있을 때만 만든다.
   // 계산할 그린피(공식 또는 관측)가 하나도 없으면 계산기를 띄우지 않는다 — 전부 '미확인'인 빈 계산기가 된다.
@@ -1373,7 +1404,7 @@ async function renderDetail(id: string): Promise<void> {
             </div>
             ${feeAskText ? `<p class="fee-hero-note">${esc(feeAskText)}</p>` : ""}`
               : `<p class="fee-hero-none">${esc(hasMarketOnly ? t("fee.officialMissing") : t("detail.feePreparing"))}</p>`}
-            ${feeExtras.length ? `<p class="fee-hero-note">${esc(feeExtras.join(" · "))} <span class="muted">(${esc(t("common.perTeam"))})</span></p>` : ""}
+            ${feeExtras.length ? `<p class="fee-hero-note">${esc(feeExtras.join(" · "))}</p>` : ""}
             <p class="fee-hero-asof">${esc(t("common.updated"))} ${esc(courseUpdatedAt(detail) || "—")}</p>`
           : `<p class="fee-hero-none">${esc(hasMarketOnly ? t("fee.officialMissing") : t("detail.feePreparingCall"))}</p>`}
       </aside>
@@ -1878,10 +1909,12 @@ function sections(d: CourseDetail, c: CourseIndexItem, others: Array<{ name: str
       <div class="fee-card-note">${esc(note)}</div>
     </div>`;
   };
-  const cartCard = fees.cart == null ? "" : `<div class="fee-card">
-      <div class="fee-card-top"><span class="fee-card-label">${esc(t("fee.cart"))}</span><span class="src-tag src-neutral">${esc(t("common.perTeam"))}</span></div>
-      <div class="fee-card-value">${won(fees.cart)}</div>
-      <div class="fee-card-note">${esc(visibleText(fee.cart?.note) || t("fee.cartNote"))}</div>
+  const cartUnit = fees.cartUnit;
+  const cartKnown = fees.cart != null || cartUnit === "included";
+  const cartCard = !cartKnown ? "" : `<div class="fee-card">
+      <div class="fee-card-top"><span class="fee-card-label">${esc(t("fee.cart"))}</span><span class="src-tag src-neutral">${esc(cartUnitTag(cartUnit))}</span></div>
+      <div class="fee-card-value">${cartUnit === "included" ? esc(t("common.includedGreen")) : won(fees.cart)}</div>
+      <div class="fee-card-note">${esc(visibleText(fee.cart?.note) || cartUnitNote(cartUnit))}</div>
     </div>`;
   const caddieCard = fees.caddie == null && !fees.caddieNone ? "" : `<div class="fee-card">
       <div class="fee-card-top"><span class="fee-card-label">${esc(t("fee.caddie"))}</span><span class="src-tag src-neutral">${esc(t("common.perTeam"))}</span></div>
@@ -2475,11 +2508,20 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
     : ` (${fees.holes == null ? t("cost.holesUnknown") : t("compare.holesBasis", { n: fees.holes })})`;
   let total4 = "";
   if (green != null) {
-    const sum = green * 4 + (fees.cart ?? 0) + (fees.caddie ?? 0);
+    // 계산기·목록 총액 정렬과 같은 함수(teamTotal)로 합산한다 — 카트비 단위(1인당·팀당·포함)
+    const tt = teamTotal({
+      greenPerPerson: green,
+      players: 4,
+      cart: fees.cart,
+      cartUnit: fees.cartUnit,
+      caddie: fees.caddie,
+      caddieNone: fees.caddieNone,
+    });
     const missing: string[] = [];
-    if (fees.cart == null) missing.push(t("compare.row.cart"));
-    if (fees.caddie == null && !fees.caddieNone) missing.push(t("compare.row.caddie"));
-    total4 = `${won(sum)}${missing.length ? ` (${t("compare.excluded", { labels: missing.join("·") })})` : ""}`;
+    if (tt.cartMissing) missing.push(t("compare.row.cart"));
+    if (tt.cartUnitUnknown) missing.push(`${t("compare.row.cart")} ${t("common.unitUnknown")}`);
+    if (tt.caddieMissing) missing.push(t("compare.row.caddie"));
+    total4 = `${won(tt.total ?? 0)}${missing.length ? ` (${t("compare.excluded", { labels: missing.join("·") })})` : ""}`;
   }
   const cancelPolicy = d?.cancel?.cancel_policy;
   const cancelText = visibleText(typeof cancelPolicy === "string" ? cancelPolicy : cancelPolicy ? textOf(cancelPolicy) : "");
@@ -2498,7 +2540,11 @@ function compareColumn(c: CourseIndexItem, d: CourseDetail | null): CompareColum
         ? `${won(bestWeekday.value)}${bestWeekday.source === "market" ? ` (${t("common.market")})` : ""}${holesTag}`
         : "",
       total4,
-      cart: fees.cart != null ? `${won(fees.cart)} / ${t("common.perTeam")}` : "",
+      cart: fees.cartUnit === "included"
+        ? t("common.includedGreen")
+        : fees.cart != null
+          ? `${won(fees.cart)} / ${cartUnitTag(fees.cartUnit)}`
+          : "",
       caddie: fees.caddieNone ? t("fee.noCaddie") : fees.caddie != null ? `${won(fees.caddie)} / ${t("common.perTeam")}` : "",
       players2: val(ops.two_player?.value),
       players3: val(ops.three_player?.value),
@@ -2959,6 +3005,7 @@ async function renderPrepPage(id: string, dateParam: string | null): Promise<voi
     weekendFee: fees.weekend.value,
     feeHoles: fees.holes,
     cart: fees.cart,
+    cartUnit: fees.cartUnit,
     caddie: fees.caddie,
     caddieNone: fees.caddieNone,
     asOf: fmtDate(detail?.fee?.as_of ?? detail?.fee?.checked_at),

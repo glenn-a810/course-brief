@@ -106,7 +106,8 @@ data/v29/
 | 필드 | 타입 | 설명 |
 | --- | --- | --- |
 | `par` / `length` | number? | 파 · 전장(m, 18홀 기준) |
-| `cart` / `caddie` | number? | 카트·캐디피(원, **팀 기준**) — 상세 요금 값이 있을 때만 |
+| `cart` / `caddie` | number? | 카트·캐디피(원) — 상세 요금 값이 있을 때만. 카트는 `cart_unit` 단위를 따른다(캐디피는 팀 기준) |
+| `cart_unit` | string | 카트비 청구 단위 — `per_person`(1인당) · `per_team`(팀당) · `included`(그린피에 포함) · `unknown`(미확인) |
 | `tags` | string? | 카드 배지 코드 `n`노캐디 `2`2인 `y`야간 `s`사우나 `l`숙박 `h`셔틀 `p`연습장 `f`식당 |
 | `rating` / `reviews` | number? | 라운더 평가(10점) · 집계 건수 |
 | `notice` | string? | 최근 운영 공지 날짜(`YYYY-MM-DD`). 상품·게시판 머리글은 제외 |

@@ -28,6 +28,8 @@ import { copyText, courseUrl } from "./text.js";
 import { closeDatePicker, mountDateField } from "./datepicker.js";
 import { closeTimePicker, mountTimeField } from "./timepicker.js";
 import { money, t } from "./i18n.js";
+import { cartCost, normalizeCartUnit, teamTotal } from "../../shared/pricing.js";
+import type { CartUnit } from "../../shared/pricing.js";
 
 export interface PrepFact {
   label: string;
@@ -51,6 +53,8 @@ export interface PrepModel {
   /** 요금이 매겨진 라운드 홀수 — 없으면 18홀(표준 라운드), null 이면 홀수 기준 미확인 */
   feeHoles: number | null;
   cart: number | null;
+  /** 카트비 청구 단위 — 1인당·팀당·그린피 포함·미확인 */
+  cartUnit: CartUnit;
   caddie: number | null;
   caddieNone: boolean;
   asOf: string;
@@ -83,15 +87,37 @@ function costHTML(model: PrepModel, day: "weekday" | "weekend"): string {
   const noteText = model.feeHoles == null
     ? t("prep.costNoteUnknown")
     : t("prep.costNote", { holes: model.feeHoles });
-  if (green == null && model.cart == null && model.caddie == null) return `<p class="prep-empty">${esc(t("prep.costEmpty"))}</p>`;
+  const unit = normalizeCartUnit(model.cartUnit);
+  if (green == null && model.cart == null && model.caddie == null && unit !== "included") return `<p class="prep-empty">${esc(t("prep.costEmpty"))}</p>`;
   const greenTotal = green != null ? green * 4 : null;
-  const caddie = model.caddieNone ? 0 : model.caddie;
-  const total = greenTotal == null ? null : greenTotal + (model.cart ?? 0) + (caddie ?? 0);
-  const missing = [model.cart == null ? t("prep.costCart") : "", caddie == null && !model.caddieNone ? t("prep.costCaddie") : ""].filter(Boolean);
+  // 계산기·목록 총액 정렬·비교표와 같은 함수로 합산한다 — 카트비 단위 반영
+  const tt = teamTotal({
+    greenPerPerson: green,
+    players: 4,
+    cart: model.cart,
+    cartUnit: unit,
+    caddie: model.caddie,
+    caddieNone: model.caddieNone,
+  });
+  const total = tt.total;
+  const cartLabel = unit === "per_person" ? t("prep.costCartPerson")
+    : unit === "included" ? t("prep.costCartIncluded")
+      : t("prep.costCart");
+  const cartValue = unit === "included" ? t("common.includedGreen")
+    : model.cart != null
+      ? (unit === "per_person"
+        ? `${money(model.cart)} × 4 = ${money(cartCost(model.cart, unit, 4) ?? 0)}`
+        : unit === "unknown" ? `${money(model.cart)} (${t("common.unitUnknown")})` : money(model.cart))
+      : t("fee.askCourse");
+  const missing = [
+    tt.cartMissing ? t("prep.costCart") : "",
+    tt.cartUnitUnknown ? `${t("prep.costCart")} ${t("common.unitUnknown")}` : "",
+    tt.caddieMissing && !model.caddieNone ? t("prep.costCaddie") : "",
+  ].filter(Boolean);
   const row = (label: string, value: string, cls = ""): string => `<div class="prep-cost-row${cls}"><span>${esc(label)}</span><b>${esc(value)}</b></div>`;
   return `<div class="prep-cost">
     ${row(t("prep.costGreen4"), greenTotal != null ? money(greenTotal) : t("fee.askCourse"))}
-    ${row(t("prep.costCart"), model.cart != null ? money(model.cart) : t("fee.askCourse"))}
+    ${row(cartLabel, cartValue)}
     ${row(t("prep.costCaddie"), model.caddieNone ? t("fee.noCaddie") : model.caddie != null ? money(model.caddie) : t("fee.askCourse"))}
     ${row(t("prep.costTotal"), total != null ? money(total) : t("prep.costTotalNeed"), " is-total")}
     ${total != null ? row(t("prep.costPer"), money(Math.round(total / 4)), " is-sub") : ""}
