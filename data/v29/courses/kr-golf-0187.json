@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-29T05:55:00+09:00",
+  "normalized_at": "2026-12-30T06:14:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -41,7 +41,8 @@
   "daily_patch_2026_12_24": "일일 패치 2026-12-24 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_27": "일일 패치 2026-12-27 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0187",
@@ -150,7 +151,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0035/"
   },
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "source_url": null,
   "note": null,
   "sources": [
@@ -166,14 +167,14 @@
   ],
   "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 70000,
+   "weekday_min": 130000,
    "weekend_min": 100000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k66?d=2026-12-29",
+   "url": "https://inwon.kr/c/k66?d=2026-12-30",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-29"
+   "checked_at": "2026-12-30"
   },
   "official_browser": {
    "green": {
@@ -436,6 +437,11 @@
    "url": "http://www.haesoliacc.co.kr/",
    "items": [
     {
+     "title": "2027년 예약 오픈일정 안내",
+     "date": "2026-12-28",
+     "url": "https://www.haesoliacc.co.kr/board/view.asp?type=1&idx=142"
+    },
+    {
      "title": "2027년 1~2월 일반 그린피",
      "date": "2026-11-26",
      "url": "http://www.haesoliacc.co.kr/"
@@ -462,8 +468,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-29",
-  "recent_notice_text": "12/1~12/13은 2부제, 12/14~2027.02.28은 단부제로 운영해요\n• 2027년 1~2월과 12월 일반 그린피, 2027년 연단체 모집 안내를 게시했어요",
+  "collected_at": "2026-12-30",
+  "recent_notice_text": "2027년 예약 오픈일정 안내를 게시했어요\n• 2027년 예약은 15일 단위로 나눠 그보다 한 달 전 같은 날 09:00에 열려요\n• 3월 1~15일분은 2월 1일, 3월 16~31일분은 2월 15일, 4월 1~15일분은 3월 1일, 4월 16~30일분은 3월 15일 09:00에 열려요\n• 같은 방식으로 12월 16~31일분은 11월 15일 09:00에 열려요",
   "course_notes": null,
   "alert": null,
   "unconfirmed": [
@@ -541,17 +547,24 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Two flights from 12/1 to 12/13 and a single flight from 12/14 to 2027.02.28\n• Posted: general green fees for December and January–February 2027, and 2027 annual group recruitment",
+    "recent_notice_text": "A notice on the 2027 reservation opening schedule has been posted\n• 2027 reservations open at 09:00 on the same day one month earlier, in 15-day blocks\n• March 1–15 opens on February 1, March 16–31 on February 15, April 1–15 on March 1 and April 16–30 on March 15 at 09:00\n• On the same pattern, December 16–31 opens at 09:00 on November 15",
     "notices": {
      "items": [
       {
-       "title": "General green fees, January–February 2027"
+       "title": "2027 reservation opening schedule",
+       "date": "2026-12-28"
       },
       {
-       "title": "December 2026 general green fees"
+       "title": "General green fees, January–February 2027",
+       "date": "2026-11-26"
       },
       {
-       "title": "2027 annual group recruitment notice"
+       "title": "December 2026 general green fees",
+       "date": "2026-11-04"
+      },
+      {
+       "title": "2027 annual group recruitment notice",
+       "date": "2026-10-26"
       }
      ]
     }
@@ -648,17 +661,24 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "12/1〜12/13は2部制、12/14〜2027.02.28は単部制で運営します。\n• 2027年1〜2月と12月の一般グリーンフィー、2027年の年間団体募集案内を掲載しました",
+    "recent_notice_text": "2027年の予約オープン日程のご案内を掲載しました\n• 2027年の予約は15日単位で分かれ、その1か月前の同じ日9:00にオープンします\n• 3月1〜15日分は2月1日、3月16〜31日分は2月15日、4月1〜15日分は3月1日、4月16〜30日分は3月15日の9:00にオープンします\n• 同じしくみで、12月16〜31日分は11月15日9:00にオープンします",
     "notices": {
      "items": [
       {
-       "title": "2027年1〜2月 一般グリーンフィー"
+       "title": "2027年予約オープン日程のご案内",
+       "date": "2026-12-28"
       },
       {
-       "title": "2026年12月 一般グリーンフィー"
+       "title": "2027年1〜2月 一般グリーンフィー",
+       "date": "2026-11-26"
       },
       {
-       "title": "2027年 年間団体募集案内"
+       "title": "2026年12月 一般グリーンフィー",
+       "date": "2026-11-04"
+      },
+      {
+       "title": "2027年 年間団体募集案内",
+       "date": "2026-10-26"
       }
      ]
     }
