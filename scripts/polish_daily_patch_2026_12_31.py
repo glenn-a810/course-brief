@@ -24,6 +24,25 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = os.path.join(ROOT, "data", "source", "golf_courses_all_v29.json")
+MH_DIR = os.path.join(ROOT, "data", "v29", "market_price_history")
+
+NOTE_0251 = {
+    "ko": ("공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. "
+           "주중 값은 2027.01.04~2027.01.08 티타임이 1인당 60,000원이고 2027.01.11~2027.01.13 티타임은 65,000원이에요. "
+           "주말 값은 2027.01.02·2027.01.03 티타임이 60,000원이고 2027.01.09·2027.01.10 티타임은 80,000원이에요. "
+           "시간대에 따라 달라질 수 있어요."),
+    "en": ("The lowest per-person green fee among 4-player, 18-hole tee times listed on public booking channels. "
+           "Weekday tee times from 2027.01.04 to 2027.01.08 are KRW 60,000 per player, and those from 2027.01.11 to 2027.01.13 are KRW 65,000. "
+           "Weekend tee times on 2027.01.02–2027.01.03 are KRW 60,000, and those on 2027.01.09–2027.01.10 are KRW 80,000. "
+           "Prices can vary by time of day."),
+    "jp": ("公開予約サイトに掲載されている4人・18ホールのティータイムのうち、最も安い1人グリーンフィーです。"
+           "平日は2027.01.04〜2027.01.08のティータイムが1人あたり60,000ウォン、2027.01.11〜2027.01.13のティータイムが65,000ウォンです。"
+           "週末は2027.01.02・2027.01.03のティータイムが60,000ウォン、2027.01.09・2027.01.10のティータイムが80,000ウォンです。"
+           "時間帯によって変わることがあります。"),
+}
+CORR_0251_DATES = ["2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16",
+                   "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23",
+                   "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"]
 
 RECENT_0263 = {
     "ko": ("동계이벤트 3을 공지했어요\n"
@@ -129,10 +148,66 @@ def apply(doc: dict, apply_changes: bool) -> list[str]:
             ib["recent_notice_text"] = RECENT_0412[lang]
             log.append(f"0412 recent_notice_text({lang}) — 5인 플레이 시간대 추가")
 
+    # 5) 0251 그랜드cc — inwon k58(인천그랜드CC) 오귀속 → 청주그랜드 k471 정정
+    c = courses["kr-golf-0251"]
+    m = c["fee"]["market"]
+    if m.get("url") != "https://inwon.kr/c/k471?d=2026-12-31":
+        m["url"] = "https://inwon.kr/c/k471?d=2026-12-31"
+        log.append("0251 fee.market.url k58 → k471 (인천그랜드CC 오귀속 정정)")
+    if m.get("weekday_min") != 60000:
+        log.append(f"0251 weekday_min {m.get('weekday_min')} → 60000 (k471 2027.01.04 60,000)")
+        m["weekday_min"] = 60000
+    if m.get("weekend_min") != 60000:
+        log.append(f"0251 weekend_min {m.get('weekend_min')} → 60000 (k471 2027.01.02 60,000)")
+        m["weekend_min"] = 60000
+    if m.get("note") != NOTE_0251["ko"]:
+        m["note"] = NOTE_0251["ko"]
+        log.append("0251 fee.market.note(ko) 재작성")
+    for lang in ("en", "jp"):
+        mi = c["i18n"][lang]["fee"]["market"]
+        if mi.get("note") != NOTE_0251[lang]:
+            mi["note"] = NOTE_0251[lang]
+            log.append(f"0251 fee.market.note({lang}) 재작성")
+
     if apply_changes:
         with open(SOURCE, "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
             f.write("\n")
+        # 0251 시세 이력에서 k58 오귀속 기간(12-10~12-30) 기록 제거 + corrections 등록
+        mh_path = os.path.join(MH_DIR, "2026-12.json")
+        with open(mh_path, encoding="utf-8") as f:
+            mh = json.load(f)
+        removed = 0
+        for day in CORR_0251_DATES:
+            if day in mh["days"] and "kr-golf-0251" in mh["days"][day]:
+                del mh["days"][day]["kr-golf-0251"]
+                removed += 1
+        by_day = {d: len(mh["days"][d]) for d in sorted(mh["days"])}
+        mh["dataset"]["counts"] = {
+            "days": len(by_day),
+            "courses": len({cid for d in mh["days"] for cid in mh["days"][d]}),
+            "records": sum(by_day.values()),
+            "by_day": by_day,
+        }
+        with open(mh_path, "w", encoding="utf-8") as f:
+            json.dump(mh, f, ensure_ascii=False, separators=(",", ":"))
+        log.append(f"market_price_history 2026-12 0251 오귀속 {removed}일 제거")
+        cp = os.path.join(MH_DIR, "corrections.json")
+        with open(cp, encoding="utf-8") as f:
+            corr = json.load(f)
+        if not any(r.get("course_id") == "kr-golf-0251" for r in corr["removed"]):
+            corr["removed"].append({
+                "course_id": "kr-golf-0251",
+                "name": "그랜드cc",
+                "dates": CORR_0251_DATES,
+                "reason": "inwon.kr k58(인천그랜드CC) 오귀속 — 충북 청주 그랜드cc(옛 청주CC, 27홀 회원제) 페이지는 k471(청주그랜드)",
+                "fixed_on": "2026-12-31",
+            })
+            corr["dataset"]["updated_at"] = "2026-12-31T08:20:00+09:00"
+            with open(cp, "w", encoding="utf-8") as f:
+                json.dump(corr, f, ensure_ascii=False, indent=1)
+                f.write("\n")
+            log.append("corrections.json 0251 오귀속 기간 등록")
     return log
 
 
