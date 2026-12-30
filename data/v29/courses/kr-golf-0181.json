@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-30T06:14:00+09:00",
+  "normalized_at": "2026-12-31T06:21:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -42,7 +42,8 @@
   "daily_patch_2026_12_27": "일일 패치 2026-12-27 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신"
+  "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0181",
@@ -466,7 +467,7 @@
    "url": "https://www.jisanresort.co.kr/w/golf/member/price.asp",
    "note": "1팀당 150,000원(4백 1캐디), 우천 시 80,000원"
   },
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "source_url": null,
   "note": "주중/주말 그린피는 시간대·시즌별 최저~최고 범위(최저값을 대표값으로 기재)",
   "sources": [
@@ -544,7 +545,7 @@
    "source": "공개 예약 시세 없음(회원제)",
    "url": null,
    "note": "회원제 골프장이라 공개 예약 시세가 없어요. 공식 요금표로 안내해 드려요.",
-   "checked_at": "2026-12-30"
+   "checked_at": "2026-12-31"
   }
  },
  "cancel": {
@@ -888,6 +889,11 @@
    "url": "https://www.jisanresort.co.kr/w/event/notice.asp",
    "items": [
     {
+     "title": "[회원제]2027년 예약스케줄",
+     "date": "2026-12-30",
+     "url": "https://www.jisanresort.co.kr/w/event/board_view.asp?board_sw=notice&seq=485"
+    },
+    {
      "title": "월요영업 및 예약스케줄 안내",
      "date": "2026-12-18",
      "url": "https://www.jisanresort.co.kr/w/event/board_view.asp?board_sw=notice&seq=315"
@@ -937,8 +943,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-30",
-  "recent_notice_text": "골프장 동계 운영 안내와 월요영업·예약스케줄을 공지했어요",
+  "collected_at": "2026-12-31",
+  "recent_notice_text": "[회원제]2027년 예약스케줄을 게시했어요\n• 2027년 1월 11일 예약 오픈분은 2027년 2월 8일~21일 라운드이고 1부제로 운영해요\n• 2027년 1월 18일은 예약을 열지 않아요\n• 2027년 1월 25일 예약 오픈분은 2027년 2월 22일~3월 7일 라운드로 기존 5·6주차 오픈과 같아요\n• 이후에도 월요일마다 격주로 예약을 열어요(오픈일은 홈페이지 공지사항 참고)\n• 동계 기간에는 한파·강설로 휴장이 임박할 수 있어요",
   "course_notes": null,
   "alert": {
    "type": "winter_closure",
@@ -1115,26 +1121,36 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "The winter operation notice and the Monday opening and booking schedule are posted",
+    "recent_notice_text": "A [Members] 2027 reservation schedule has been posted\n• Reservations opening on 11 January 2027 are for rounds from 8 to 21 February 2027 and run as a first-band-only operation\n• No reservations open on 18 January 2027\n• Reservations opening on 25 January 2027 are for rounds from 22 February to 7 March 2027, the same as the existing fifth and sixth week openings\n• After that, reservations open every other Monday (see the notice board for opening dates)\n• During winter, closure may be imminent due to cold waves or heavy snow",
     "notices": {
      "items": [
       {
-       "title": "Monday opening and booking schedule"
+       "title": "[Members] 2027 reservation schedule",
+       "date": "2026-12-30"
       },
       {
-       "title": "26/27 season personal lockers on sale"
+       "title": "Monday opening and booking schedule",
+       "date": "2026-12-18"
       },
       {
-       "title": "Winter operating schedule notice"
+       "title": "26/27 season personal lockers on sale",
+       "date": "2026-11-10"
       },
       {
-       "title": "26/27 early-bird lift tickets now open"
+       "title": "Winter operating schedule notice",
+       "date": "2026-10-29"
       },
       {
-       "title": "Unmanned snack house: how to use it"
+       "title": "26/27 early-bird lift tickets now open",
+       "date": "2026-10-29"
       },
       {
-       "title": "2026 Jisan Golf Academy notice"
+       "title": "Unmanned snack house: how to use it",
+       "date": "2026-10-12"
+      },
+      {
+       "title": "2026 Jisan Golf Academy notice",
+       "date": "2025-12-03"
       }
      ]
     },
@@ -1361,26 +1377,36 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "ゴルフ場の冬季運営案内と月曜営業・予約スケジュールのお知らせを掲載しました",
+    "recent_notice_text": "[会員制]2027年予約スケジュールを掲載しました\n• 2027年1月11日にオープンする予約は2027年2月8日～21日のラウンドで、1部制で運営します\n• 2027年1月18日は予約をオープンしません\n• 2027年1月25日にオープンする予約は2027年2月22日～3月7日のラウンドで、既存の第5・第6週オープンと同じです\n• 以降も月曜日に隔週で予約をオープンします（オープン日はホームページの公告参照）\n• 冬季は寒波・大雪により休場が迫る場合があります",
     "notices": {
      "items": [
       {
-       "title": "月曜営業および予約スケジュール案内"
+       "title": "[会員制]2027年予約スケジュール",
+       "date": "2026-12-30"
       },
       {
-       "title": "26/27シーズン 個人ロッカー販売案内"
+       "title": "月曜営業および予約スケジュール案内",
+       "date": "2026-12-18"
       },
       {
-       "title": "ゴルフ場冬季運営のご案内"
+       "title": "26/27シーズン 個人ロッカー販売案内",
+       "date": "2026-11-10"
       },
       {
-       "title": "26/27 アーリーバード リフト券オープン案内"
+       "title": "ゴルフ場冬季運営のご案内",
+       "date": "2026-10-29"
       },
       {
-       "title": "日陰小屋の無人運営と利用方法の案内"
+       "title": "26/27 アーリーバード リフト券オープン案内",
+       "date": "2026-10-29"
       },
       {
-       "title": "2026年 チサンゴルフアカデミー運営案内"
+       "title": "日陰小屋の無人運営と利用方法の案内",
+       "date": "2026-10-12"
+      },
+      {
+       "title": "2026年 チサンゴルフアカデミー運営案内",
+       "date": "2025-12-03"
       }
      ]
     },

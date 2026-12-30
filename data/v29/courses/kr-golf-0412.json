@@ -78,7 +78,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-30T06:14:00+09:00",
+  "normalized_at": "2026-12-31T06:21:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -116,7 +116,8 @@
   "daily_patch_2026_12_27": "일일 패치 2026-12-27 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
-  "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신"
+  "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0412",
@@ -218,7 +219,7 @@
    "text": "150,000원/팀(공식 요금표 미게시, 예약처 기준)",
    "none": false
   },
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "source_url": "http://jejucrowncc.com/sub/sub04_01.html",
   "note": null,
   "sources": [
@@ -242,9 +243,9 @@
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k386?d=2026-12-30",
+   "url": "https://inwon.kr/c/k386?d=2026-12-31",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-30"
+   "checked_at": "2026-12-31"
   }
  },
  "cancel": {
@@ -279,23 +280,32 @@
    "evidence": []
   },
   "two_player": {
-   "value": "가능해요(1인당 주중 20,000원·주말 30,000원 추가)",
+   "value": "가능해요(1인당 주중 20,000원·주말 30,000원 추가). 2027년 1월~2월에는 1부(첫 티오프~08:30 이전)와 2부(12:30 이후)에 한해 추가요금 없이 2인 플레이할 수 있어요",
    "evidence": [
-    "2인 라운딩 시, 1인당 주중 2만원 / 주말 3만원 추가요금 발생됩니다."
+    "2인 라운딩 시, 1인당 주중 2만원 / 주말 3만원 추가요금 발생됩니다.",
+    "2027년 1월~2월 새해 2인 플레이 프로모션 안내 — 2인 플레이 허용(추가요금 면제), 적용 시간 1부 첫 티오프~08:30 이전·2부 12:30 이후, 그 외 시간대는 기존 2인 추가요금(주중 2만원/주말 3만원) 발생"
    ],
    "source_url": "https://www.kakao.golf/golf/386",
    "source_type": "booking_channel",
    "confidence": "high",
-   "value_from": "daily_2026_11_30",
-   "checked_at": "2026-11-30"
+   "value_from": "daily_2026_12_31",
+   "checked_at": "2026-12-31"
   },
   "three_player": {
    "value": null,
    "evidence": []
   },
   "five_player": {
-   "value": null,
-   "evidence": []
+   "value": "2027년 1월~2월에는 5인 플레이도 할 수 있어요(유선 예약만 가능, 2카트·2캐디 진행). 1부(첫 티오프~08:30 이전)와 2부(12:30 이후) 시간대에 할 수 있어요",
+   "evidence": [
+    "27년 1~2월 특별 프로모션 — 5인 플레이 허용(유선예약 필수), 5인 플레이 시 2카트·2캐디 진행, 진행이 늦으면 시간을 나눠 진행",
+    "27년 1~2월 특별 프로모션 — 2인·5인 이용 가능 시간: 1부 첫 티오프~08:30 이전, 2부 12:30 이후"
+   ],
+   "source_url": "https://www.kakao.golf/golf/386",
+   "source_type": "booking_channel",
+   "confidence": "high",
+   "value_from": "daily_2026_12_31",
+   "checked_at": "2026-12-31"
   },
   "marshal_caddie": {
    "value": null,
@@ -524,7 +534,7 @@
    "items": [],
    "tags": {}
   },
-  "recent_notice_text": "2025-26 시즌 연중무휴 운영해요",
+  "recent_notice_text": "2027년 1월~2월 새해 2인·5인 플레이 프로모션이 있어요\n• 2인 플레이 추가요금(1인당 주중 20,000원·주말 30,000원)이 1부(첫 티오프~08:30 이전)와 2부(12:30 이후)에는 면제돼요\n• 5인 플레이도 1부(첫 티오프~08:30 이전)와 2부(12:30 이후)에 할 수 있어요(유선 예약만 가능, 2카트·2캐디 진행)",
   "course_notes": "김학영 설계. 해발 60m 저지대 분지로 바람 영향이 적고, 제주에서 가장 낮아 눈이 와도 수 시간 안에 녹아 겨울 개장률이 가장 높음. 2026.10.31~12-31 게시 요금은 주중 125,000원·주말 145,000원.",
   "review": {
    "score_5": 4.2,
@@ -568,7 +578,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-30"
+  "collected_at": "2026-12-31"
  },
  "collection": {
   "official_site": "ok",
@@ -586,7 +596,7 @@
   "basic": 0.89,
   "course": 0.4,
   "fee": 1.0,
-  "ops": 0.21,
+  "ops": 0.29,
   "facility": 0.6,
   "briefing": 0.75,
   "rental": 0.25
@@ -650,7 +660,10 @@
      "value": "Available"
     },
     "two_player": {
-     "value": "Available (KRW 20,000 extra per person on weekdays, KRW 30,000 on weekends)"
+     "value": "Available (KRW 20,000 extra per person on weekdays, KRW 30,000 on weekends). From January to February 2027, two-player rounds are available without the extra fee during the first session (up to 08:30) and the second session (from 12:30)"
+    },
+    "five_player": {
+     "value": "Five-player rounds are also available from January to February 2027 (phone booking only; two carts and two caddies), during the first session (up to 08:30) and the second session (from 12:30)"
     }
    },
    "facilities": {
@@ -728,7 +741,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Open 24/7 for the 2025-26 season",
+    "recent_notice_text": "There is a New Year two-player and five-player promotion for January–February 2027\n• The two-player surcharge (KRW 20,000 per person on weekdays, KRW 30,000 on weekends) is waived during the first session (up to 08:30) and the second session (from 12:30)\n• Five-player rounds are also available during the first session (up to 08:30) and the second session (from 12:30) (phone booking only; two carts and two caddies)",
     "course_notes": "Designed by Hakyoung Kim. It is a low-lying basin 60m above sea level, so it is less affected by wind. It is the lowest in Jeju, so even if it snows, it melts within a few hours, so it has the highest winter opening rate. The posted rate from 2026.10.31 to 12-31 is 125,000 won on weekdays and 145,000 won on weekends.",
     "unconfirmed": [
      "Booking opening cycle",
@@ -810,7 +823,10 @@
      "value": "運営しています"
     },
     "two_player": {
-     "value": "可能（1人あたり平日20,000ウォン・週末30,000ウォンの追加料金）"
+     "value": "可能（1人あたり平日20,000ウォン・週末30,000ウォンの追加料金）。2027年1月〜2月は1部（最初のティーオフ〜08:30以前）と2部（12:30以降）に限り、追加料金なしで2人プレーができます"
+    },
+    "five_player": {
+     "value": "2027年1月〜2月は5人プレーも可能です（電話予約のみ、カート2台・キャディ2名で進行）。1部（最初のティーオフ〜08:30以前）と2部（12:30以降）の時間帯に可能です"
     }
    },
    "facilities": {
@@ -888,7 +904,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2025-26シーズン年中無休運営",
+    "recent_notice_text": "2027年1月〜2月の新春2人・5人プレープロモーションがあります\n• 2人プレーの追加料金（1人あたり平日20,000ウォン・週末30,000ウォン）は1部（最初のティーオフ〜08:30以前）と2部（12:30以降）は無料です\n• 5人プレーも1部（最初のティーオフ〜08:30以前）と2部（12:30以降）に可能です（電話予約のみ、カート2台・キャディ2名で進行）",
     "course_notes": "キム・ハクヨン設計。海抜60mの低地盆地で風の影響が少なく、済州で最も低く、雪が降っても数時間で溶け、冬の開場率が最も高い。 2026.10.31～12-31 投稿料金は平日125,000ウォン・週末145,000ウォン。",
     "unconfirmed": [
      "予約受付開始サイクル",
