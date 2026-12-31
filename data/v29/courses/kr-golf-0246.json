@@ -56,7 +56,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-31T06:21:00+09:00",
+  "normalized_at": "2027-01-01T06:25:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -93,7 +93,8 @@
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
-  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2027_01_01": "일일 패치 2027-01-01 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0246",
@@ -211,11 +212,11 @@
   "length_m": 5798
  },
  "fee": {
-  "weekday": 110000,
-  "weekend": 150000,
-  "weekday_text": "130,000~145,000원 (12월 1~13일) / 110,000원 (12월 14~31일 단부제)",
-  "weekend_text": "170,000~190,000원 (12월 1~13일) / 150,000원 (12월 14~31일 단부제)",
-  "basis": "1인·18홀 기준(2026년 12월·2027년 1월 그린피 공지). 카트비 100,000원·캐디피 150,000원은 따로예요.",
+  "weekday": 126000,
+  "weekend": 156000,
+  "weekday_text": "1인당 126,000원 (2027년 1월 단부제)",
+  "weekend_text": "토요일 1인당 166,000원 / 일요일 1인당 156,000원 (2027년 1월 단부제)",
+  "basis": "1인·18홀 기준(2027년 1월 그린피 공지). 카트비 100,000원·캐디피 150,000원은 따로예요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -227,9 +228,9 @@
    "text": "150,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-31",
-  "source_url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubInfoTableSeq=809&golfclubSeq=4",
-  "note": "• 12월 1~13일은 2부제로 주중 130,000~145,000원, 토요일 180,000~190,000원, 일요일 170,000~180,000원이에요\n• 12월 14~31일은 단부제로 주중 110,000원, 토요일 160,000원, 일요일 150,000원을 받아요\n• 2027년 1월도 단부제로 주중 126,000원, 토요일 166,000원, 일요일 156,000원이고 1월 1~31일 전체 기준으로 공지돼 있어요\n• 금요일은 주중 요금에 1만 원이 더 붙고, 12월 25일과 1월 1일은 토요일 요금을 적용해요\n• 5인 플레이는 카트비 125,000원, 캐디피 200,000원이고, 이번 겨울 동계휴장 공지는 없어요",
+  "as_of": "2027-01-01",
+  "source_url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubInfoTableSeq=817&golfclubSeq=4",
+  "note": "• 2027년 1월 1~31일은 단부제로 주중 126,000원, 토요일 166,000원, 일요일 156,000원이에요\n• 금요일은 주중 요금에 1만 원이 더 붙고, 1월 1일은 토요일 요금을 적용해요\n• 5인 플레이는 카트비 125,000원, 캐디피 200,000원이고, 이번 겨울 동계휴장 공지는 없어요",
   "sources": [
    {
     "source": "수신 조사(공식·공개 예약정보)",
@@ -249,16 +250,16 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "checked_at": "2026-12-05",
+  "checked_at": "2027-01-01",
   "market": {
    "weekday_min": 40000,
    "weekend_min": 44000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k668?d=2026-12-31",
+   "url": "https://inwon.kr/c/k668?d=2027-01-01",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2026-12-31"
+   "checked_at": "2027-01-01"
   }
  },
  "cancel": {
@@ -523,7 +524,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2026-12-31"
+  "collected_at": "2027-01-01"
  },
  "collection": {
   "official_site": "ok",
@@ -572,10 +573,10 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 130,000–145,000 (1–13 Dec) / KRW 110,000 (14–31 Dec, single flight)",
-    "weekend_text": "KRW 170,000–190,000 (1–13 Dec) / KRW 150,000 (14–31 Dec, single flight)",
-    "note": "• 1–13 December runs two flights: KRW 130,000–145,000 on weekdays, KRW 180,000–190,000 on Saturdays and KRW 170,000–180,000 on Sundays\n• 14–31 December runs a single flight at KRW 110,000 on weekdays, KRW 160,000 on Saturdays and KRW 150,000 on Sundays\n• January 2027 also runs a single flight: KRW 126,000 on weekdays, KRW 166,000 on Saturdays and KRW 156,000 on Sundays, posted for the whole of 1–31 January\n• Fridays add 10,000 won to the weekday rate, and 25 December and 1 January follow Saturday rates\n• Five-player rounds pay a 125,000 won cart fee and a 200,000 won caddie fee, and no winter closure notice has been posted this season",
-    "basis": "Per person, 18 holes, based on the official December 2026 and January 2027 green fee notices. Cart fee of KRW 100,000 and caddie fee of KRW 150,000 are separate.",
+    "weekday_text": "KRW 126,000 per player (January 2027, single tee time)",
+    "weekend_text": "KRW 166,000 per player (Saturday) / KRW 156,000 per player (Sunday) (January 2027, single tee time)",
+    "note": "• From 1 to 31 January 2027 the course runs a single tee time: KRW 126,000 on weekdays, KRW 166,000 on Saturday and KRW 156,000 on Sunday\n• On Fridays KRW 10,000 is added to the weekday rate, and the Saturday rate applies on 1 January\n• Five-player rounds pay a cart fee of KRW 125,000 and a caddie fee of KRW 200,000, and no winter closure notice has been posted this winter",
+    "basis": "Per player, 18 holes (January 2027 green fee notice). Cart fee KRW 100,000 and caddie fee KRW 150,000 are separate.",
     "cart": {
      "text": "100,000 won per team (18 holes)"
     },
@@ -687,10 +688,10 @@
     }
    },
    "fee": {
-    "weekday_text": "130,000〜145,000ウォン（12月1〜13日）／110,000ウォン（12月14〜31日 単部制）",
-    "weekend_text": "170,000〜190,000ウォン（12月1〜13日）／150,000ウォン（12月14〜31日 単部制）",
-    "note": "• 12月1〜13日は2部制で平日130,000〜145,000ウォン、土曜180,000〜190,000ウォン、日曜170,000〜180,000ウォンです\n• 12月14〜31日は単部制で平日110,000ウォン、土曜160,000ウォン、日曜150,000ウォンです\n• 2027年1月も単部制で平日126,000ウォン、土曜166,000ウォン、日曜156,000ウォンで、1月1〜31日の全日程で案内されています\n• 金曜日は平日料金に1万ウォンが加算され、12月25日と1月1日は土曜料金を適用します\n• 5人プレーはカート代125,000ウォン、キャディフィー200,000ウォンで、今冬の冬季休場のお知らせはありません",
-    "basis": "1人・18ホール基準（2026年12月・2027年1月の公式グリーンフィー案内）。カート代100,000ウォン・キャディフィー150,000ウォンは別途です。",
+    "weekday_text": "1人あたり126,000ウォン（2027年1月 単部制）",
+    "weekend_text": "土曜1人あたり166,000ウォン / 日曜1人あたり156,000ウォン（2027年1月 単部制）",
+    "note": "• 2027年1月1日～31日は単部制で、平日126,000ウォン、土曜166,000ウォン、日曜156,000ウォンです\n• 金曜は平日料金に1万ウォンが加算され、1月1日は土曜料金が適用されます\n• 5名プレーはカート代125,000ウォン、キャディフィー200,000ウォンで、今冬の冬季休場の案内はありません",
+    "basis": "1人・18ホール基準（2027年1月のグリーンフィー案内）。カート代100,000ウォン・キャディフィー150,000ウォンは別途です。",
     "cart": {
      "text": "100,000ウォン／チーム（18ホール基準）"
     },

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-31T06:21:00+09:00",
+  "normalized_at": "2027-01-01T06:25:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -37,7 +37,8 @@
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
-  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2027_01_01": "일일 패치 2027-01-01 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0041",
@@ -169,7 +170,7 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0472/",
    "none": false
   },
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "source_url": null,
   "note": "오시아노는 9홀 코스라서 그린피는 9홀을 두 번 도는 18홀 1인 기준이에요. 주중 188,000원, 주말·공휴일 247,000원이고 캐디피는 팀당 150,000원을 따로 받아요. 12월 한 달은 오시아노 코스가 휴장이라 같은 단지의 파인·비치 18홀로 운영해요.",
   "sources": [
@@ -196,9 +197,9 @@
    "part1": null,
    "part2": null,
    "source": "공개 예약 시세 없음(9홀·동계 휴장)",
-   "url": "https://inwon.kr/c/k352?d=2026-12-31",
-   "note": "오시아노는 파인비치골프링크스 안의 9홀 코스예요. 12월은 오시아노 코스가 동계 휴장이라 같은 단지의 파인·비치 18홀로 운영하고, 공개 예약처에도 파인·비치 18홀 티타임만 올라와요. 그래서 오시아노 9홀 시세는 비워 두었어요.",
-   "checked_at": "2026-12-31"
+   "url": "https://inwon.kr/c/k352?d=2027-01-01",
+   "note": "오시아노는 파인비치골프링크스 안의 9홀 코스예요. 공개 예약처에는 같은 단지의 파인·비치 18홀 티타임만 올라와요. 그래서 오시아노 9홀 시세는 비워 두었어요.",
+   "checked_at": "2027-01-01"
   }
  },
  "cancel": {
@@ -499,25 +500,10 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-31",
+  "collected_at": "2027-01-01",
   "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 그린피 안내가 올라왔어요",
   "course_notes": null,
-  "alert": {
-   "type": "winter_closure",
-   "level": "closure",
-   "confirmed": true,
-   "summary": "12월 한 달은 오시아노 코스가 휴장이에요",
-   "detail": "12월 1일부터 31일까지 오시아노 코스는 운영하지 않아요. 같은 단지의 파인·비치 18홀은 정상 운영해요.",
-   "period": {
-    "from": "2026-12-01",
-    "to": "2026-12-31",
-    "reopen": null
-   },
-   "checked_at": "2026-12-05",
-   "source_url": "https://www.pinebeachcc.co.kr/board/view.asp?type=1&idx=662",
-   "source_file": "공식 12월 그린피 안내",
-   "raw": "12월 오시아노 코스 휴장입니다."
-  },
+  "alert": null,
   "unconfirmed": [
    "복장",
    "진행 시간",
@@ -592,7 +578,7 @@
     "basis": "Official price list (18 holes, nine holes played twice)",
     "market": {
      "source": "No public market price (9 holes, closed in winter)",
-     "note": "Oceano is the 9-hole course inside Pine Beach Golf Links. In December the Oceano course is closed for winter and the complex runs its Pine and Beach 18 holes, so public booking channels list only Pine/Beach 18-hole tee times. No market price is shown for the 9-hole Oceano course."
+     "note": "Oceano is the 9-hole course inside Pine Beach Golf Links. Public booking channels list only the complex's Pine and Beach 18-hole tee times, so no market price is shown for the 9-hole Oceano course."
     },
     "note": "Osiano is a nine-hole course, so the green fee per player is for 18 holes played as two loops of nine: KRW 188,000 on weekdays and KRW 247,000 at weekends and on public holidays. The caddie fee is KRW 150,000 per team, charged separately. In December the Osiano course is closed and only the 18-hole Pine–Beach course at the same complex operates.",
     "weekday_text": "KRW 188,000 (18 holes)",
@@ -645,10 +631,6 @@
      "Pace of play",
      "Restaurant"
     ],
-    "alert": {
-     "summary": "The Osiano course is closed through December",
-     "detail": "The Osiano course does not operate from 1 to 31 December. The 18-hole Pine–Beach course at the same complex operates as usual."
-    },
     "notices": {
      "items": [
       {
@@ -716,7 +698,7 @@
     "basis": "公式料金表（18ホール・9ホール2回基準）",
     "market": {
      "source": "公開予約の相場なし（9ホール・冬季休場）",
-     "note": "オシアノはパインビーチゴルフリンクス内の9ホールコースです。12月はオシアノコースが冬季休場のため同じ施設のパイン・ビーチ18ホールで営業し、公開予約サイトにもパイン・ビーチ18ホールのティータイムしか掲載されません。そのため9ホールのオシアノの相場は空欄にしています。"
+     "note": "オシアノはパインビーチゴルフリンクス内の9ホールコースです。公開予約サイトには同じ施設のパイン・ビーチ18ホールのティータイムしか掲載されないため、9ホールのオシアノの相場は空欄にしています。"
     },
     "note": "オシアノは9ホールコースのため、グリーンフィーは9ホールを2回回る18ホール1名基準です。平日188,000ウォン、週末・祝日247,000ウォンで、キャディ代は1組150,000ウォンを別途で受けます。12月はオシアノコースが休場のため、同じ団地のパイン・ビーチ18ホールで営業します。",
     "weekday_text": "188,000ウォン（18ホール）",
@@ -769,10 +751,6 @@
      "進行時間",
      "食堂"
     ],
-    "alert": {
-     "summary": "12月はオシアノコースが休場です",
-     "detail": "12月1日から31日までオシアノコースは営業しません。同じ団地のパイン・ビーチ18ホールは通常どおり営業します。"
-    },
     "notices": {
      "items": [
       {

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-31T06:21:00+09:00",
+  "normalized_at": "2027-01-01T06:25:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -40,7 +40,8 @@
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
-  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2027_01_01": "일일 패치 2027-01-01 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0130",
@@ -161,7 +162,7 @@
    "text": "80,000원/팀 (동코스 9홀)",
    "none": false
   },
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "source_url": null,
   "note": null,
   "sources": [
@@ -213,7 +214,7 @@
    "source": "티픽골프장",
    "url": "https://teepickgolf.com/course/%EC%95%88%EC%84%B1%EB%B2%A0%EB%84%A4%EC%8A%A4%ED%8A%B8",
    "note": "공개 채널에 올라온 9홀 티타임 가운데 가장 싼 1인 그린피예요. 회원제 36홀과 9홀 대중제가 한 채널에 함께 올라와 값이 섞여 보일 수 있어요.",
-   "checked_at": "2026-12-31"
+   "checked_at": "2027-01-01"
   },
   "holes": 9
  },
@@ -584,24 +585,10 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-31",
+  "collected_at": "2027-01-01",
   "recent_notice_text": null,
   "course_notes": null,
-  "alert": {
-   "type": "winter_closure",
-   "level": "closure",
-   "confirmed": true,
-   "summary": "12월 21일부터 12월 31일까지 동계휴장하고 2027년 1월 1일 다시 열어요",
-   "detail": "2026년 12월 21일(월)부터 12월 31일(목)까지 동계휴장하고 2027년 1월 1일(금)에 다시 열어요. 재개장 예약은 2026년 12월 11일(금) 14시에 열려요. 기상 여건에 따라 일정이 바뀔 수 있어요.",
-   "period": {
-    "from": "2026-12-21",
-    "to": "2026-12-31",
-    "reopen": "2027-01-01"
-   },
-   "checked_at": "2026-12-09",
-   "source_url": "https://www.benestgolf.com/reve/pc/board/notice-detail/1195.do?companyCd=G00",
-   "source_file": "공식 공지사항(골프장별 동계 운영 및 예약 오픈 일정 안내)"
-  },
+  "alert": null,
   "unconfirmed": [
    "취소·위약 규정 미확인",
    "예약 오픈 주기 미확인",
@@ -766,11 +753,7 @@
      "Night (third-round) operation not confirmed",
      "Grass type not confirmed",
      "Collection limit (2026-11-27): the official website body could not be retrieved over HTTP (connection error)"
-    ],
-    "alert": {
-     "summary": "The course closes for winter from 21 to 31 December and reopens on 1 January 2027",
-     "detail": "The course closes for winter from Monday 21 December to Thursday 31 December 2026 and reopens on Friday 1 January 2027. Booking for the reopening opens at 14:00 on Friday 11 December 2026. The schedule may change with the weather."
-    }
+    ]
    },
    "fee": {
     "market": {
@@ -917,11 +900,7 @@
      "ナイター（3部）運営の有無未確認",
      "芝の種類未確認",
      "収集限界（2026-11-27）：公式サイト本文をHTTP収集で取得できませんでした（接続エラー）"
-    ],
-    "alert": {
-     "summary": "12月21日から12月31日まで冬季休場し、2027年1月1日に再開します",
-     "detail": "2026年12月21日（月）から12月31日（木）まで冬季休場し、2027年1月1日（金）に再開します。再開分の予約は2026年12月11日（金）14時に始まります。天候により日程が変わる場合があります。"
-    }
+    ]
    },
    "fee": {
     "market": {

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-31T06:21:00+09:00",
+  "normalized_at": "2027-01-01T06:25:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -46,7 +46,8 @@
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
-  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2027_01_01": "일일 패치 2027-01-01 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0224",
@@ -151,7 +152,7 @@
    "source": "그린피가이드(공식 요금표)",
    "url": "https://greenfeeguide.com/course/gc-0039/"
   },
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "source_url": null,
   "note": null,
   "sources": [
@@ -163,14 +164,14 @@
   ],
   "checked_at": "2026-12-05",
   "market": {
-   "weekday_min": 110000,
-   "weekend_min": 110000,
+   "weekday_min": 90000,
+   "weekend_min": 100000,
    "part1": null,
    "part2": null,
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EA%B8%B0%ED%9D%A5",
    "note": "공개 채널에 올라온 4인 18홀 양도·할인 티 가운데 가장 싼 1인 그린피예요. 양도·할인 티 기준, 조인 매물 미포함이에요. 정상 예약가와 다를 수 있어요.",
-   "checked_at": "2026-12-31"
+   "checked_at": "2027-01-01"
   },
   "official_green_evidence": [],
   "official_rental": null
@@ -476,6 +477,11 @@
    "url": "https://www.ghcc.kr/mobile/board/board.asp",
    "items": [
     {
+     "title": "1/06(수) ~ 08(금) 그린피 할인 요금 안내",
+     "date": "2026-12-31",
+     "url": "https://www.ghcc.kr/mobile/board/board_view.asp?seqid=1184&pageno=1&pagesize=10&keyword="
+    },
+    {
      "title": "1/1(금) ~ 3(일) 비회원 그린피 할인 요금 안내",
      "date": "2026-12-25",
      "url": "https://www.ghcc.kr/mobile/board/board_view.asp?seqid=1183&pageno=1&pagesize=10&keyword="
@@ -537,8 +543,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-31",
-  "recent_notice_text": "1/1(금) ~ 3(일) 비회원 그린피 할인 요금 안내를 게시했어요\n• 2027년 1월 1일(금)·2일(토) 9:52~12:15 티오프는 10만 원이에요\n• 2027년 1월 3일(일) 9:52~12:15 티오프는 11만 원이에요\n• 12월 비회원 그린피 할인 일정도 안내했어요 — 12월 25일 13만 원, 26~27일 11만 원, 28~31일 10만 원이에요",
+  "collected_at": "2027-01-01",
+  "recent_notice_text": "1/06(수) ~ 08(금) 그린피 할인 요금 안내를 게시했어요\n• 2027년 1월 6일(수)·7일(목) 09:52~12:15 티오프는 1인당 80,000원이에요\n• 2027년 1월 8일(금) 09:52~12:15 티오프는 1인당 90,000원이에요",
   "course_notes": null,
   "alert": {
    "type": "closure",
@@ -622,9 +628,13 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A non-member green fee discount notice for 1/1 (Fri) – 1/3 (Sun) has been posted\n• Tee times from 9:52 to 12:15 on 2027.01.01 (Fri) and 2027.01.02 (Sat) are 100,000 won\n• Tee times from 9:52 to 12:15 on 2027.01.03 (Sun) are 110,000 won\n• December non-member green fee discounts are posted — 12/25 is 130,000 won, 12/26–27 is 110,000 won and 12/28–31 is 100,000 won",
+    "recent_notice_text": "A green fee discount notice for 1/06 (Wed) – 1/08 (Fri) is posted\n• Tee times from 09:52 to 12:15 on 2027.01.06 (Wed) and 2027.01.07 (Thu) are 80,000 won per player\n• Tee times from 09:52 to 12:15 on 2027.01.08 (Fri) are 90,000 won per player",
     "notices": {
      "items": [
+      {
+       "title": "Green fee discount for 1/06 (Wed) – 1/08 (Fri)",
+       "date": "2026-12-31"
+      },
       {
        "title": "Non-member green fee discount for 1/1 (Fri) – 1/3 (Sun)",
        "date": "2026-12-25"
@@ -770,9 +780,13 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "1/1（金）～3（日）非会員グリーンフィー割引料金のご案内を掲載しました\n• 2027年1月1日（金）・2日（土）9:52〜12:15のティータイムは10万ウォンです\n• 2027年1月3日（日）9:52〜12:15のティータイムは11万ウォンです\n• 12月の非会員グリーンフィー割引日程も案内しています — 12月25日は13万ウォン、26〜27日は11万ウォン、28〜31日は10万ウォンです",
+    "recent_notice_text": "1/06（水）～08（金）のグリーンフィー割引料金のご案内を掲載しました\n• 2027.01.06（水）・2027.01.07（木）の09:52～12:15のティーオフは1人あたり80,000ウォンです\n• 2027.01.08（金）の09:52～12:15のティーオフは1人あたり90,000ウォンです",
     "notices": {
      "items": [
+      {
+       "title": "1/06（水）～08（金）グリーンフィー割引料金のご案内",
+       "date": "2026-12-31"
+      },
       {
        "title": "1/1（金）～3（日）非会員グリーンフィー割引料金のご案内",
        "date": "2026-12-25"

@@ -8,7 +8,7 @@
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "schema_previous": "stage2b/1.0",
   "restructured_from_7key": true,
-  "normalized_at": "2026-12-31T06:21:00+09:00",
+  "normalized_at": "2027-01-01T06:25:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -38,7 +38,8 @@
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
-  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2027_01_01": "일일 패치 2027-01-01 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0519",
@@ -130,13 +131,13 @@
   "weekend": 220000,
   "weekday_text": null,
   "weekend_text": null,
-  "basis": "1인·18홀 비회원 공식 공지 정상가(2027년 혹한기)",
+  "basis": "1인·18홀 비회원 공식 공지 정상가(2027년 동계기간)",
   "tax_included": null,
   "cart": null,
   "caddie": null,
-  "as_of": "2026-12-31",
-  "source_url": "https://www.welfare.mil.kr/board/board.do?m_code=867&be_id=182b03&ct=3&forwardName=board.view&bm_serial=9999999423",
-  "note": "2027.01.04~2027.02.14 혹한기 기간에는 비회원 이용요금이 정상가의 50%로 할인돼요\n• 평일 1인당 80,000원(정상가 160,000원)\n• 주말 1인당 110,000원(정상가 220,000원)\n• 할인 기간이 끝나면 정상가(평일 1인당 160,000원·주말 1인당 220,000원)가 적용돼요",
+  "as_of": "2027-01-01",
+  "source_url": "https://www.welfare.mil.kr/board/board.do?m_code=867&be_id=182b03&ct=3&forwardName=board.view&bm_serial=9999999422",
+  "note": "2027.01.04~2027.02.14 동계기간에는 단부제로 운영하고 비회원 이용요금이 정상가의 50%로 할인돼요\n• 평일 1인당 80,000원(정상가 160,000원)·주말 1인당 110,000원(정상가 220,000원), 카트비 포함\n• 준회원은 1인당 70,000원으로 30% 인하돼요\n• 기간이 끝나면 정상가(평일 1인당 160,000원·주말 1인당 220,000원)가 적용돼요",
   "sources": [
    {
     "source": "블로그(공개 정리글)",
@@ -149,9 +150,15 @@
     "url": "https://www.welfare.mil.kr/board/board.do?m_code=867&be_id=182b03&ct=3&forwardName=board.view&bm_serial=9999999423",
     "checked_at": "2026-12-31",
     "note": "2027년 동여주체력단련장 혹한기 비회원 이용요금 추가 할인 안내 — 정상가 대비 50% 할인(평일 80,000원·주말 110,000원, 2027.01.04~2027.02.14)"
+   },
+   {
+    "source": "공식 공지(국군복지포털)",
+    "url": "https://www.welfare.mil.kr/board/board.do?m_code=867&be_id=182b03&ct=3&forwardName=board.view&bm_serial=9999999422",
+    "checked_at": "2027-01-01",
+    "note": "'27년 동계기간 단부제 및 이용요금 조정 안내 — 단부제 2027.01.04~2027.02.14, 일반회원 평일 80,000원·주말 110,000원(50% 인하, 카트비 포함), 준회원 70,000원(30% 인하)"
    }
   ],
-  "checked_at": "2026-12-31",
+  "checked_at": "2027-01-01",
   "market": {
    "weekday_min": null,
    "weekend_min": null,
@@ -160,7 +167,7 @@
    "source": "확인된 부킹 시세 없음",
    "url": "https://teepickgolf.com/course/%EB%8F%99%EC%97%AC%EC%A3%BC",
    "note": "군부대 체력단련장이라 공개 예약이 없어 부킹 시세를 확인할 수 없어요. 그린피는 공식 요금표를 봐 주세요.",
-   "checked_at": "2026-12-31"
+   "checked_at": "2027-01-01"
   }
  },
  "cancel": {
@@ -365,6 +372,11 @@
    "url": "https://www.welfare.mil.kr/health/content/content.do?m_code=253",
    "items": [
     {
+     "title": "`27년 동여주체력단련장 동계 비회원 추가 할인 안내",
+     "date": "2026-12-31",
+     "url": "https://www.welfare.mil.kr/board/board.do?m_code=867&be_id=182b03&ct=3&forwardName=board.view&bm_serial=9999999422"
+    },
+    {
      "title": "2027년 동여주체력단련장 혹한기 비회원 이용요금 추가 할인 안내",
      "date": "2026-12-30",
      "url": "https://www.welfare.mil.kr/board/board.do?m_code=867&be_id=182b03&ct=3&forwardName=board.view&bm_serial=9999999423"
@@ -393,11 +405,6 @@
      "title": "체력단련장 동절기 공휴일 예비역 배정 제한 안내",
      "date": "2026-10-25",
      "url": "https://www.welfare.mil.kr/health/content/content.do?m_code=253"
-    },
-    {
-     "title": "2027년도 체력단련장 예비역 단체팀 모집 안내",
-     "date": "2026-10-14",
-     "url": "https://www.welfare.mil.kr/health/content/content.do?m_code=253"
     }
    ],
    "tags": {}
@@ -411,8 +418,8 @@
    "collected_at": "2026-11-29"
   },
   "fee_change": null,
-  "collected_at": "2026-12-31",
-  "recent_notice_text": "2027년 혹한기 비회원 이용요금 추가 할인 안내가 새로 올라왔어요\n• 적용 기간은 2027.01.04~2027.02.14예요\n• 비회원 그린피가 정상가의 50%로 할인돼요 — 평일 1인당 80,000원(정상가 160,000원), 주말 1인당 110,000원(정상가 220,000원)",
+  "collected_at": "2027-01-01",
+  "recent_notice_text": "2027년 동계기간 단부제 및 이용요금 조정 안내가 새로 올라왔어요\n• 단부제 운영 기간은 2027.01.04~2027.02.14예요\n• 일반회원은 평일 1인당 80,000원, 주말 1인당 110,000원으로 정상가의 50% 할인돼요(카트비 포함)\n• 준회원은 1인당 70,000원으로 30% 할인돼요\n• 기간이 끝나면 정상가(평일 1인당 160,000원·주말 1인당 220,000원)가 적용돼요",
   "course_notes": "군 체력단련장 18홀. 문의 031-887-8444.",
   "alert": null,
   "unconfirmed": [
@@ -474,8 +481,8 @@
     "membership_type": "Membership course"
    },
    "fee": {
-    "basis": "1 person, 18 holes, non-member official regular rate (2027 cold-weather season)",
-    "note": "From 2027.01.04 to 2027.02.14 (cold-weather season), non-member rates are 50% off the regular rate\n• Weekday KRW 80,000 per player (regular KRW 160,000)\n• Weekend KRW 110,000 per player (regular KRW 220,000)\n• After the discount period, the regular rates (KRW 160,000 per player on weekdays, KRW 220,000 per player on weekends) apply",
+    "basis": "1 person, 18 holes, non-member official regular rate (2027 winter season)",
+    "note": "From 2027.01.04 to 2027.02.14 (winter season), the course operates single tee times and non-member rates are 50% off the regular rate\n• Weekday KRW 80,000 per player (regular KRW 160,000), weekend KRW 110,000 per player (regular KRW 220,000), cart fee included\n• Associate members pay KRW 70,000 per player, 30% off\n• After the period, the regular rates (KRW 160,000 per player on weekdays, KRW 220,000 per player on weekends) apply",
     "market": {
      "source": "No booking price found",
      "note": "This is a military fitness-centre course with no public booking, so a booking price cannot be confirmed. Please see the official rate card for green fees."
@@ -524,7 +531,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "A notice on an extra discount for non-member rates during the 2027 cold-weather season has been posted\n• It applies from 2027.01.04 to 2027.02.14\n• Non-member green fees are 50% off the regular rate — KRW 80,000 per player on weekdays (regular KRW 160,000) and KRW 110,000 per player on weekends (regular KRW 220,000)",
+    "recent_notice_text": "A notice on the winter-season single tee times and adjusted rates for 2027 has been posted\n• The single-tee-time period runs from 2027.01.04 to 2027.02.14\n• General members pay KRW 80,000 per player on weekdays and KRW 110,000 per player on weekends, 50% off the regular rate (cart fee included)\n• Associate members pay KRW 70,000 per player, 30% off\n• After the period, the regular rates (KRW 160,000 per player on weekdays, KRW 220,000 per player on weekends) apply",
     "course_notes": "18 holes at the military fitness center. For inquiries, call 031-887-8444.",
     "unconfirmed": [
      "Green fee (weekdays/weekends) Not confirmed: This is a military fitness center, so there is no fee or reservation information open to the public.",
@@ -532,6 +539,10 @@
     ],
     "notices": {
      "items": [
+      {
+       "title": "2027 Dongyeoju training centre: extra winter discount for non-member rates",
+       "date": "2026-12-31"
+      },
       {
        "title": "2027 Dongyeoju training centre: extra discount on non-member rates during the cold-weather season",
        "date": "2026-12-30"
@@ -555,10 +566,6 @@
       {
        "title": "Training facility: limits on reservist allocations over the winter holidays",
        "date": "2026-10-25"
-      },
-      {
-       "title": "2027 reservist group team recruitment for the training facility",
-       "date": "2026-10-14"
       }
      ]
     }
@@ -589,8 +596,8 @@
     "membership_type": "会員制"
    },
    "fee": {
-    "basis": "1人・18ホール非会員 公式通常料金（2027年厳寒期）",
-    "note": "2027.01.04〜2027.02.14の厳寒期は、非会員利用料金が通常料金の50%割引になります\n• 平日 1人あたり80,000ウォン（通常160,000ウォン）\n• 週末 1人あたり110,000ウォン（通常220,000ウォン）\n• 割引期間が終わると通常料金（平日1人あたり160,000ウォン・週末1人あたり220,000ウォン）が適用されます",
+    "basis": "1人・18ホール非会員 公式通常料金（2027年冬季期間）",
+    "note": "2027.01.04〜2027.02.14の冬季期間は単一ティータイム制で営業し、非会員利用料金が通常料金の50%割引になります\n• 平日1人あたり80,000ウォン（通常160,000ウォン）・週末1人あたり110,000ウォン（通常220,000ウォン）、カート代込み\n• 準会員は1人あたり70,000ウォンで30%割引です\n• 期間が終わると通常料金（平日1人あたり160,000ウォン・週末1人あたり220,000ウォン）が適用されます",
     "market": {
      "source": "予約相場なし",
      "note": "軍部隊の体力鍛錬場のため公開予約がなく、予約相場を確認できません。グリーンフィーは公式料金表をご覧ください。"
@@ -639,7 +646,7 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "2027年の厳寒期における非会員利用料金の追加割引案内が新しく掲載されました\n• 適用期間は2027.01.04〜2027.02.14です\n• 非会員グリーンフィーが通常料金の50%割引になります — 平日1人あたり80,000ウォン（通常160,000ウォン）、週末1人あたり110,000ウォン（通常220,000ウォン）",
+    "recent_notice_text": "2027年の冬季期間における単一ティータイム制と利用料金改定のお知らせが新しく掲載されました\n• 単一ティータイム制の期間は2027.01.04〜2027.02.14です\n• 一般会員は平日1人あたり80,000ウォン、週末1人あたり110,000ウォンで通常料金の50%割引です（カート代込み）\n• 準会員は1人あたり70,000ウォンで30%割引です\n• 期間が終わると通常料金（平日1人あたり160,000ウォン・週末1人あたり220,000ウォン）が適用されます",
     "course_notes": "軍体力鍛錬場18ホール。お問い合わせ031-887-8444",
     "unconfirmed": [
      "グリーンフィー（平日/週末）未確認：軍体力鍛錬場で一般公開料金・予約情報なし",
@@ -647,6 +654,10 @@
     ],
     "notices": {
      "items": [
+      {
+       "title": "2027年 東驪州体力鍛錬場 冬季の非会員追加割引のお知らせ",
+       "date": "2026-12-31"
+      },
       {
        "title": "2027年 東驪州体力鍛錬場 厳寒期の非会員利用料金 追加割引のお知らせ",
        "date": "2026-12-30"
@@ -670,10 +681,6 @@
       {
        "title": "体力鍛錬場 冬季祝日の予備役割当制限のお知らせ",
        "date": "2026-10-25"
-      },
-      {
-       "title": "2027年 体力鍛錬場 予備役団体チーム募集のご案内",
-       "date": "2026-10-14"
       }
      ]
     }

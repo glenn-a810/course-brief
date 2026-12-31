@@ -45,7 +45,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2026-12-31T06:21:00+09:00",
+  "normalized_at": "2027-01-01T06:25:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -81,7 +81,8 @@
   "daily_patch_2026_12_28": "일일 패치 2026-12-28 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_29": "일일 패치 2026-12-29 — 관측최저가·요금·공지 갱신",
   "daily_patch_2026_12_30": "일일 패치 2026-12-30 — 관측최저가·공지 갱신",
-  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신"
+  "daily_patch_2026_12_31": "일일 패치 2026-12-31 — 관측최저가·요금·공지 갱신",
+  "daily_patch_2027_01_01": "일일 패치 2027-01-01 — 관측최저가·요금·공지 갱신"
  },
  "master": {
   "course_id": "kr-golf-0255",
@@ -188,11 +189,11 @@
   "length_m": 2970
  },
  "fee": {
-  "weekday": 40000,
-  "weekend": 40000,
-  "weekday_text": "40,000~70,000원 (12월 주중 1·2부)\n• 월~목: 1부 40,000~60,000원 · 2부 40,000~70,000원\n• 금요일: 1부 40,000~70,000원 · 2부 40,000~80,000원\n• 2026.12.22~12.31은 1부제로 월~목 40,000~60,000원 · 금요일 50,000~70,000원이에요",
-  "weekend_text": "40,000~95,000원 (12월 토·공휴일 1·2부)\n• 토·공휴일: 1부 40,000~95,000원 · 2부 50,000~95,000원\n• 일요일: 1부 40,000~80,000원 · 2부 60,000~80,000원\n• 2026.12.22~12.31은 1부제로 60,000~80,000원이에요",
-  "basis": "공식 12월 그린피 안내 기준이에요. 18홀 그린피이고 카트비·캐디피는 따로예요. 2026.12.25에는 공휴일 요금이 적용돼요.",
+  "weekday": 35000,
+  "weekend": 37000,
+  "weekday_text": "1인당 35,000~50,000원 (2027년 1월 단부제)\n• 월~목 1부 1인당 35,000~45,000원 · 금요일 1부 1인당 35,000~50,000원",
+  "weekend_text": "1인당 37,000~55,000원 (2027년 1월 단부제)\n• 토·공휴일 1부 1인당 42,000~55,000원 · 일요일 1부 1인당 37,000~50,000원",
+  "basis": "공식 1월 그린피 안내 기준이에요. 1부 09:33~12:00 단부제 18홀 그린피이고 카트비·캐디피는 따로예요. 2027.01.01은 공휴일 요금이 적용돼요.",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -204,8 +205,8 @@
    "text": "18홀 150,000원/팀, 9홀 75,000원/팀",
    "none": false
   },
-  "as_of": "2026-12-31",
-  "source_url": "http://www.ochangedincc.com",
+  "as_of": "2027-01-01",
+  "source_url": "http://www.ochangedincc.com/Board/Detail?bd_main_seq=3101",
   "note": "계절·시간대·잔여 예약에 따라 실제 결제 금액이 달라질 수 있어요.",
   "sources": [
    {
@@ -224,7 +225,7 @@
     "checked_at": "2026-12-18"
    }
   ],
-  "checked_at": "2026-12-18",
+  "checked_at": "2027-01-01",
   "market": {
    "weekday_min": 30000,
    "weekend_min": 30000,
@@ -233,7 +234,7 @@
    "source": "티픽골프장(실거래 관측)",
    "url": "https://teepickgolf.com/course/%EC%97%90%EB%94%98%EB%B2%84%EB%9F%ACcc",
    "note": "9홀 코스라 9홀과 9홀×2(18홀) 티타임이 함께 올라와요. 공시된 요금이 아니라 최근 실제 예약된 값 가운데 가장 낮은 금액이고, 양도·할인 티가 섞여 있을 수 있어요.",
-   "checked_at": "2026-12-31"
+   "checked_at": "2027-01-01"
   }
  },
  "cancel": {
@@ -470,6 +471,11 @@
    "url": "http://www.ochangedincc.com/Board/List?cfgid=notice",
    "items": [
     {
+     "title": "1월 그린피 안내",
+     "date": "2026-12-31",
+     "url": "http://www.ochangedincc.com/Board/Detail?bd_main_seq=3101"
+    },
+    {
      "title": "Winter Promotion",
      "date": "2026-12-22",
      "url": "http://www.ochangedincc.com/Board/Detail?bd_main_seq=3095"
@@ -487,7 +493,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "윈터 프로모션을 새로 공지했어요\n• 2026.12.21~2027.02.12 전화 예약으로 2인 내장 시 그린피와 카트비를 2인 요금으로, 3인 내장 시 그린피는 3인 요금과 카트비는 4인 요금으로 적용해요\n• 4인 내장 시 그린피 3인 요금과 카트비 4인 요금에 1인 그린피를 면제해요(노캐디 조건 충족 시)\n• 캐디·노캐디 모두 가능하고 노캐디 서비스는 1인 5,000원(현금)이에요. 기예약 건 할인과 중복 할인은 되지 않아요",
+  "recent_notice_text": "1월 그린피 안내를 게시했어요\n• 2027년 1월 1일~31일 1부 09:33~12:00 단부제로 운영해요\n• 월~목요일 1인당 35,000~45,000원, 금요일 1인당 35,000~50,000원이에요\n• 토요일·공휴일 1인당 42,000~55,000원, 일요일 1인당 37,000~50,000원이에요\n• 2027년 1월 1일은 공휴일 요금을 적용해요\n• 카트비·캐디피는 별도이고, 예치금 회원과 월·화요일 1·2부 여성·시니어(만 65세 이상)·청주시민은 1인당 5,000원을 더 할인해요(주말·공휴일 제외, 18홀 기준, 타 이벤트 중복 불가, 현장 신분증 확인)",
   "course_notes": "청주 오창읍에 있는 9홀이에요(18홀은 두 바퀴). 노캐디 1인승 카트로 페어웨이를 달릴 수 있는 게 특징이에요. 1홀 이상 비우는 지연이 나면 퇴장 규정이 적용돼요.",
   "review": {
    "score_5": 4.1,
@@ -526,7 +532,7 @@
    "https://greenfeeguide.co.kr/course/gc-0275/",
    "https://wondergolf.co.kr/courses/kr-kakao-12411550"
   ],
-  "collected_at": "2026-12-31"
+  "collected_at": "2027-01-01"
  },
  "collection": {
   "official_site": "ok",
@@ -568,10 +574,10 @@
     "night_light": "Night tee times available (confirmed 2026)"
    },
    "fee": {
-    "weekday_text": "KRW 40,000–70,000 (weekdays, 1st/2nd tee time in December)\n• Mon–Wed: 1st KRW 40,000–60,000, 2nd KRW 40,000–70,000\n• Friday: 1st KRW 40,000–70,000, 2nd KRW 40,000–80,000\n• From 22 to 31 December a single tee time runs at KRW 40,000–60,000 on Mon–Wed and KRW 50,000–70,000 on Friday",
-    "weekend_text": "KRW 40,000–95,000 (Saturdays, Sundays and holidays, 1st/2nd tee time in December)\n• Saturday and holidays: 1st KRW 40,000–95,000, 2nd KRW 50,000–95,000\n• Sunday: 1st KRW 40,000–80,000, 2nd KRW 60,000–80,000\n• From 22 to 31 December a single tee time runs at KRW 60,000–80,000",
+    "weekday_text": "KRW 35,000–50,000 per player (January 2027, single tee time)\n• Mon–Thu 1st tee time KRW 35,000–45,000 per player, Friday 1st tee time KRW 35,000–50,000 per player",
+    "weekend_text": "KRW 37,000–55,000 per player (January 2027, single tee time)\n• Saturday and holidays 1st tee time KRW 42,000–55,000 per player, Sunday 1st tee time KRW 37,000–50,000 per player",
     "note": "The amount actually charged may differ by season, tee time and remaining availability.",
-    "basis": "Based on the official December green fee notice, 18 holes; cart and caddy fees are separate. Christmas Day, 25 December 2026, is charged at the holiday rate.",
+    "basis": "Based on the official January green fee notice; 18-hole green fee with a single tee time (1st tee time 09:33–12:00); cart and caddy fees are separate. Holiday rates apply on 1 January 2027.",
     "cart": {
      "text": "18 holes 100,000 won per team, 9 holes 50,000 won per team"
     },
@@ -588,6 +594,10 @@
     "notices": {
      "items": [
       {
+       "title": "January green fee notice",
+       "date": "2026-12-31"
+      },
+      {
        "title": "Winter Promotion",
        "date": "2026-12-22"
       },
@@ -601,7 +611,7 @@
       }
      ]
     },
-    "recent_notice_text": "A Winter Promotion has been posted\n• From 2026.12.21 to 2027.02.12, phone bookings with two players pay the two-player green fee and cart fee; with three players the green fee is the three-player rate and the cart fee the four-player rate\n• With four players you pay the three-player green fee and the four-player cart fee, and one player's green fee is waived when the no-caddie conditions are met\n• Caddie or no-caddie play is available, and the no-caddie service costs 5,000 won per person in cash. Discounts do not apply to existing bookings and cannot be combined"
+    "recent_notice_text": "January green fee notice is posted\n• From 1 to 31 January 2027 the course runs a single tee time, 09:33–12:00\n• Monday to Thursday 35,000–45,000 won per player; Friday 35,000–50,000 won per player\n• Saturday and holidays 42,000–55,000 won per player; Sunday 37,000–50,000 won per player\n• Holiday rates apply on 1 January 2027\n• Cart and caddie fees are separate; deposit members, and women, seniors (65 or older) and Cheongju residents at the 1st and 2nd tee times on Monday and Tuesday, get an extra 5,000 won off per player (not on weekends or holidays, 18-hole rounds only, no other discounts combined, ID checked on site)"
    },
    "rental": {
     "nearby_delivery": {
@@ -698,10 +708,10 @@
     "night_light": "夜間営業あり（2026年確認）"
    },
    "fee": {
-    "weekday_text": "40,000～70,000ウォン（12月平日・1部2部）\n• 月～水：1部40,000～60,000ウォン・2部40,000～70,000ウォン\n• 金曜：1部40,000～70,000ウォン・2部40,000～80,000ウォン\n• 2026.12.22～12.31はワンティー制で月～水40,000～60,000ウォン・金曜50,000～70,000ウォンです",
-    "weekend_text": "40,000～95,000ウォン（12月土曜・祝日・日曜・1部2部）\n• 土曜・祝日：1部40,000～95,000ウォン・2部50,000～95,000ウォン\n• 日曜：1部40,000～80,000ウォン・2部60,000～80,000ウォン\n• 2026.12.22～12.31はワンティー制で60,000～80,000ウォンです",
+    "weekday_text": "1人あたり35,000～50,000ウォン（2027年1月 単部制）\n• 月～木曜1部 1人あたり35,000～45,000ウォン・金曜1部 1人あたり35,000～50,000ウォン",
+    "weekend_text": "1人あたり37,000～55,000ウォン（2027年1月 単部制）\n• 土曜・祝日1部 1人あたり42,000～55,000ウォン・日曜1部 1人あたり37,000～50,000ウォン",
     "note": "季節・時間帯・残予約により実際の支払額は異なる場合があります。",
-    "basis": "公式の12月グリーンフィー案内に基づく18ホールの料金で、カート・キャディ費は別です。2026.12.25は祝日料金が適用されます。",
+    "basis": "公式の1月グリーンフィー案内に基づきます。1部09:33～12:00の単部制・18ホールのグリーンフィーで、カート代・キャディフィーは別途です。2027.01.01は祝日料金が適用されます。",
     "cart": {
      "text": "18ホール100,000ウォン／チーム、9ホール50,000ウォン／チーム"
     },
@@ -718,6 +728,10 @@
     "notices": {
      "items": [
       {
+       "title": "1月のグリーンフィー案内",
+       "date": "2026-12-31"
+      },
+      {
        "title": "ウィンタープロモーション",
        "date": "2026-12-22"
       },
@@ -731,7 +745,7 @@
       }
      ]
     },
-    "recent_notice_text": "ウィンタープロモーションを新たに案内しました\n• 2026.12.21〜2027.02.12、電話予約で2名ラウンドの場合はグリーンフィーとカート代を2名料金で、3名ラウンドの場合はグリーンフィーを3名料金、カート代を4名料金で適用します\n• 4名ラウンドの場合はグリーンフィー3名料金とカート代4名料金で、ノーキャディ条件を満たすと1名分のグリーンフィーを免除します\n• キャディ・ノーキャディとも可能で、ノーキャディサービスは1人5,000ウォン（現金）です。既存予約の割引や重複割引はできません"
+    "recent_notice_text": "1月のグリーンフィー案内を掲載しました\n• 2027年1月1日～31日は1部09:33～12:00の単部制で運営します\n• 月～木曜は1人あたり35,000～45,000ウォン、金曜は1人あたり35,000～50,000ウォンです\n• 土曜・祝日は1人あたり42,000～55,000ウォン、日曜は1人あたり37,000～50,000ウォンです\n• 2027年1月1日は祝日料金が適用されます\n• カート代・キャディフィーは別途で、預託金会員と月・火曜の1・2部の女性・シニア（65歳以上）・清州市民は1人あたり5,000ウォンを追加割引します（週末・祝日除外、18ホール基準、他のイベントとの併用不可、現地での身分証確認）"
    },
    "rental": {
     "nearby_delivery": {
