@@ -121,6 +121,13 @@ NOTE_0041 = {
     "jp": "オシアノはパインビーチゴルフリンクス内の9ホールコースです。公開予約サイトには同じ施設のパイン・ビーチ18ホールのティータイムしか掲載されないため、9ホールのオシアノの相場は空欄にしています。",
 }
 
+# ---- 0412 크라운CC briefing.course_notes 의 12월 프로모션 문장 제거 ----
+CN_0412 = {
+    "ko": "김학영 설계. 해발 60m 저지대 분지로 바람 영향이 적고, 제주에서 가장 낮아 눈이 와도 수 시간 안에 녹아 겨울 개장률이 가장 높음.",
+    "en": "Designed by Hakyoung Kim. It is a low-lying basin 60m above sea level, so it is less affected by wind. It is the lowest in Jeju, so even if it snows, it melts within a few hours, so it has the highest winter opening rate.",
+    "jp": "キム・ハクヨン設計。海抜60mの低地盆地で風の影響が少なく、済州で最も低く、雪が降っても数時間で溶け、冬の開場率が最も高い。",
+}
+
 BAD_DATES = [f"2026-12-{d:02d}" for d in range(10, 32)]  # 12-10 ~ 12-31 (k142 / k87 기반)
 
 
@@ -265,6 +272,16 @@ def apply(doc: dict, apply_changes: bool) -> list[str]:
         if mi.get("note") != NOTE_0041[lang]:
             mi["note"] = NOTE_0041[lang]
             log.append(f"0041 fee.market.note({lang}) 정리")
+
+    # 10) 0412 course_notes — 12월 프로모션 문장 제거
+    c = courses["kr-golf-0412"]
+    if c["briefing"].get("course_notes") != CN_0412["ko"]:
+        c["briefing"]["course_notes"] = CN_0412["ko"]
+        log.append("0412 briefing.course_notes(ko) — 12월 프로모션 문장 제거")
+    for lang in ("en", "jp"):
+        if c["i18n"][lang]["briefing"].get("course_notes") != CN_0412[lang]:
+            c["i18n"][lang]["briefing"]["course_notes"] = CN_0412[lang]
+            log.append(f"0412 briefing.course_notes({lang}) — 12월 프로모션 문장 제거")
 
     if apply_changes:
         with open(SOURCE, "w", encoding="utf-8") as f:
