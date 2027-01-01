@@ -37,7 +37,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2027-01-01T06:25:00+09:00",
+  "normalized_at": "2027-01-02T06:22:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -186,11 +186,11 @@
   "par": 72
  },
  "fee": {
-  "weekday": 156000,
-  "weekend": 179000,
-  "weekday_text": "106,000~156,000원 (비회원 18홀, 월~금)",
-  "weekend_text": "106,000~179,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원, 시간대·시즌별 최저~최고(공식 요금표)",
+  "weekday": 76000,
+  "weekend": 76000,
+  "weekday_text": "1인당 76,000~121,000원 (2027년 1월 비회원 18홀, 월~금)\n• 1부 월 86,000~96,000원 · 화~목 89,000~99,000원 · 금 89,000~99,000원\n• 2부 월 106,000~116,000원 · 화~목 109,000~119,000원 · 금 116,000~121,000원\n• 3부는 금요일만 운영하고 76,000~86,000원이에요",
+  "weekend_text": "1인당 76,000~141,000원 (2027년 1월 토·일·공휴일 비회원 18홀)\n• 1부 116,000~126,000원 · 2부 토·공휴일 141,000원, 일 136,000~141,000원\n• 3부 76,000~86,000원이에요",
+  "basis": "• 1인·18홀 비회원 기준이에요(골프존카운티 더골프 2027년 1월 그린피 안내, 2026.12.06)\n• 카트비 팀당 100,000원, 캐디피 1·2·3부 팀당 150,000원은 별도예요\n• 3부 스마일캐디는 팀당 100,000~120,000원이고 홈페이지·모바일 예약자는 5,000원 할인 쿠폰을 받아요\n• 5인 플레이는 1·2부 일요일 선착순 4팀 한정이고 동성·전화 예약만 돼요(캐디피 팀당 200,000원)\n• 3부는 금·토·일만 운영하고 2027.01.01(금) 신정은 공휴일 요금을 적용해요",
   "tax_included": null,
   "cart": {
    "value": 100000,
@@ -208,26 +208,31 @@
    "url": "https://greenfeeguide.co.kr/course/gc-0189/",
    "none": false
   },
-  "as_of": "2027-01-01",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0189/",
+  "as_of": "2027-01-02",
+  "source_url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubSeq=61&golfclubInfoTableSeq=829",
   "note": null,
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0189/",
     "checked_at": "2026-11-01"
+   },
+   {
+    "source": "공식 1월 그린피 안내(이미지 확인)",
+    "url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubSeq=61&golfclubInfoTableSeq=829",
+    "checked_at": "2027-01-02"
    }
   ],
-  "checked_at": "2026-12-09",
+  "checked_at": "2027-01-02",
   "market": {
    "weekday_min": 66000,
    "weekend_min": 66000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k411?d=2027-01-01",
+   "url": "https://inwon.kr/c/k411?d=2027-01-02",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2027-01-01"
+   "checked_at": "2027-01-02"
   }
  },
  "cancel": {
@@ -468,11 +473,17 @@
  },
  "briefing": {
   "notices": {
-   "url": null,
-   "items": [],
+   "url": "https://www.golfzoncounty.com/golfclub/monthGreenfee?golfclubSeq=61",
+   "items": [
+    {
+     "title": "더골프_27년 1월 그린피 안내",
+     "date": "2026-12-06",
+     "url": "https://www.golfzoncounty.com/golfclub/monthGreenfeeInfo?golfclubSeq=61&golfclubInfoTableSeq=829"
+    }
+   ],
    "tags": {}
   },
-  "recent_notice_text": null,
+  "recent_notice_text": "골프존카운티 더골프가 2027년 1월 그린피를 공지했어요\n• 1부 7시 이전 월 86,000원·화~금 89,000원·토·일·공휴일 116,000원이에요\n• 2부 12시 이전 월 116,000원·화~금 119,000~121,000원·토·일·공휴일 141,000원이에요\n• 카트비 팀당 100,000원, 캐디피 팀당 150,000원은 별도예요\n• 3부는 금·토·일만 운영하고 1/1(금) 신정은 공휴일 요금을 적용해요",
   "course_notes": "오션·록키 두 코스로 구성된 18홀이고 동해안에 인접해 있어요. 7,270야드로 긴 편이에요",
   "review": {
    "score_5": 4.2,
@@ -521,7 +532,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2027-01-01"
+  "collected_at": "2027-01-02"
  },
  "collection": {
   "official_site": "ok",
@@ -541,7 +552,7 @@
   "fee": 1.0,
   "ops": 0.36,
   "facility": 0.2,
-  "briefing": 0.5,
+  "briefing": 1.0,
   "rental": 0.25
  },
  "i18n": {
@@ -583,9 +594,9 @@
     }
    },
    "fee": {
-    "weekday_text": "KRW 106,000–156,000 (non-member 18 holes, Mon–Fri)",
-    "weekend_text": "KRW 106,000–179,000 (Sat, Sun and public holidays)",
-    "basis": "Per player, 18 holes, non-member; lowest to highest by time slot and season (official price list)",
+    "weekday_text": "KRW 76,000–121,000 per player (January 2027, non-member 18 holes, Mon–Fri)\n• 1st round: Mon KRW 86,000–96,000 · Tue–Thu KRW 89,000–99,000 · Fri KRW 89,000–99,000\n• 2nd round: Mon KRW 106,000–116,000 · Tue–Thu KRW 109,000–119,000 · Fri KRW 116,000–121,000\n• The 3rd round runs only on Fridays, KRW 76,000–86,000",
+    "weekend_text": "KRW 76,000–141,000 per player (January 2027, Sat/Sun/holidays, non-member 18 holes)\n• 1st round KRW 116,000–126,000 · 2nd round Sat/holidays KRW 141,000, Sun KRW 136,000–141,000\n• 3rd round KRW 76,000–86,000",
+    "basis": "• Per player, 18 holes, non-member (Golfzon County The Golf January 2027 green fee notice, 6 December 2026)\n• Cart fee KRW 100,000 per team and caddie fee KRW 150,000 per team for the 1st to 3rd rounds are separate\n• The 3rd-round smile caddie is KRW 100,000–120,000 per team, and website or mobile bookings get a KRW 5,000 discount coupon\n• Five-player play is limited to the first four teams on Sundays in the 1st and 2nd rounds, same-gender players and phone booking only (caddie fee KRW 200,000 per team)\n• The 3rd round runs Friday to Sunday only, and holiday rates apply on Friday 1 January 2027",
     "cart": {
      "text": "Per team (one cart for four players)"
     },
@@ -649,7 +660,16 @@
      "Left-handed clubs",
      "Golf shoe rental",
      "Taxes and public charges"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "The Golf - January 2027 green fee notice",
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    "recent_notice_text": "Golfzon County The Golf posted its January 2027 green fees\n• 1st round before 7 o'clock: Mon KRW 86,000 · Tue–Fri KRW 89,000 · Sat/Sun/holidays KRW 116,000\n• 2nd round before 12 o'clock: Mon KRW 116,000 · Tue–Fri KRW 119,000–121,000 · Sat/Sun/holidays KRW 141,000\n• Cart fee KRW 100,000 per team and caddie fee KRW 150,000 per team are separate\n• The 3rd round runs Friday to Sunday only, and holiday rates apply on Friday 1 January"
    },
    "rental": {
     "nearby_delivery": {
@@ -719,9 +739,9 @@
     }
    },
    "fee": {
-    "weekday_text": "106,000〜156,000ウォン（非会員18ホール、月〜金）",
-    "weekend_text": "106,000〜179,000ウォン（土・日・祝日）",
-    "basis": "1名・18ホール非会員、時間帯・シーズン別の最低〜最高（公式料金表）",
+    "weekday_text": "1人あたり76,000〜121,000ウォン（2027年1月 非会員18ホール、月〜金）\n• 1部 月86,000〜96,000ウォン・火〜木89,000〜99,000ウォン・金89,000〜99,000ウォン\n• 2部 月106,000〜116,000ウォン・火〜木109,000〜119,000ウォン・金116,000〜121,000ウォン\n• 3部は金曜のみ営業し76,000〜86,000ウォンです",
+    "weekend_text": "1人あたり76,000〜141,000ウォン（2027年1月 土日祝 非会員18ホール）\n• 1部 116,000〜126,000ウォン・2部 土祝141,000ウォン、日136,000〜141,000ウォン\n• 3部 76,000〜86,000ウォンです",
+    "basis": "• 1人・18ホール・非会員基準です（ゴルフゾンカウンティ ザ・ゴルフ 2027年1月グリーンフィー案内、2026.12.06）\n• カート代1チーム100,000ウォン、キャディフィー1・2・3部1チーム150,000ウォンは別途です\n• 3部スマイルキャディは1チーム100,000〜120,000ウォンで、ホームページ・モバイル予約者は5,000ウォン割引クーポンがもらえます\n• 5名プレーは1・2部の日曜のみ先着4チーム限定で、同性・電話予約のみ可能です（キャディフィー1チーム200,000ウォン）\n• 3部は金・土・日のみ営業し、2027年1月1日（金）元日は祝日料金が適用されます",
     "cart": {
      "text": "チーム当たり（4名1台）"
     },
@@ -785,7 +805,16 @@
      "左利き用クラブ",
      "ゴルフシューズレンタル",
      "諸税公課"
-    ]
+    ],
+    "notices": {
+     "items": [
+      {
+       "title": "ザ・ゴルフ_2027年1月グリーンフィー案内",
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    "recent_notice_text": "ゴルフゾンカウンティ ザ・ゴルフが2027年1月のグリーンフィーをお知らせしました\n• 1部7時以前 月86,000ウォン・火〜金89,000ウォン・土日祝116,000ウォンです\n• 2部12時以前 月116,000ウォン・火〜金119,000〜121,000ウォン・土日祝141,000ウォンです\n• カート代1チーム100,000ウォン、キャディフィー1チーム150,000ウォンは別途です\n• 3部は金・土・日のみ営業し、1月1日（金）元日は祝日料金が適用されます"
    },
    "rental": {
     "nearby_delivery": {

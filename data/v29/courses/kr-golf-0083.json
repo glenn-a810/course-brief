@@ -23,7 +23,7 @@
   "schema_previous": "stage2b/1.0",
   "structure": "course_id / meta / master / course / fee / cancel / ops / facilities / rental / briefing / collection / coverage",
   "restructured_from_7key": false,
-  "normalized_at": "2027-01-01T06:25:00+09:00",
+  "normalized_at": "2027-01-02T06:22:00+09:00",
   "coverage_metric": "stage2c/1.0 채움률: basic(9항목) course(5) fee(4) ops(정규 14필드) facility(정규 10필드) briefing(4) rental(4)의 비어있지 않은 비율",
   "has_detail": true,
   "v28_patch": "교차검증 critical 3·warning 27·info 10 반영",
@@ -148,45 +148,50 @@
   "par": 72
  },
  "fee": {
-  "weekday": 172000,
-  "weekend": 220000,
-  "weekday_text": "100,000~172,000원 (비회원 18홀, 월~금)",
-  "weekend_text": "100,000~220,000원 (토·일·공휴일)",
-  "basis": "1인·18홀 비회원, 시간대·시즌별 최저~최고(공식 요금표)",
+  "weekday": 90000,
+  "weekend": 130000,
+  "weekday_text": "1인당 90,000~150,000원 (2027년 1월 비회원 18홀, 월~금)\n• 1부 월 90,000~120,000원 · 화~금 100,000~130,000원\n• 2부 월 110,000~140,000원 · 화~금 120,000~150,000원\n• 정상가는 평일 172,000원이에요",
+  "weekend_text": "1인당 130,000~200,000원 (2027년 1월 토·일·공휴일 비회원 18홀)\n• 1부 130,000~160,000원 · 2부 150,000~200,000원\n• 정상가는 220,000원이에요",
+  "basis": "• 1인·18홀 비회원 기준이에요(2027년 1월 비사원 입장료 안내, 2026.12.31)\n• 1부 07:00 이전은 월 90,000원·화~금 100,000원·토·일·공휴일 130,000원이고 08:01 이후는 월 120,000원·화~금 130,000원·토·일·공휴일 160,000원이에요\n• 2부 12:00 이전은 월 140,000원·화~금 150,000원·토·일·공휴일 200,000원이고 13:01 이후는 월 110,000원·화~금 120,000원·토·일·공휴일 150,000원이에요\n• 정상가는 평일 172,000원, 주말·공휴일 220,000원이에요\n• 카트비 팀당 100,000원, 캐디피 1·2부 팀당 140,000원·3부 팀당 150,000원은 별도예요",
   "tax_included": null,
   "cart": {
-   "value": 90000,
-   "text": "90,000원/팀(4인 1대)",
+   "value": 100000,
+   "text": "100,000원/팀",
    "unit": "per_team"
   },
   "caddie": {
    "value": 140000,
    "raw": "140,000원",
-   "text": "팀당(4인 기준)",
-   "source": "공개 요금 정보",
-   "url": "https://greenfeeguide.co.kr/course/gc-0190/",
+   "text": "1·2부 팀당 140,000원 · 3부 팀당 150,000원",
+   "source": "공식 비사원 입장료 안내",
+   "url": "https://www.ulsancc.co.kr/board/view_content.asp?idx=19289&bod_name=gongji",
    "none": false
   },
-  "as_of": "2027-01-01",
-  "source_url": "https://greenfeeguide.co.kr/course/gc-0190/",
+  "as_of": "2027-01-02",
+  "source_url": "https://www.ulsancc.co.kr/board/view_content.asp?idx=19289&bod_name=gongji",
   "note": null,
   "sources": [
    {
     "source": "수신 조사(공개 요금정보 3자)",
     "url": "https://greenfeeguide.co.kr/course/gc-0190/",
     "checked_at": "2026-11-03"
+   },
+   {
+    "source": "공식 1월 비사원 입장료 안내(이미지 확인)",
+    "url": "https://www.ulsancc.co.kr/board/view_content.asp?idx=19289&bod_name=gongji",
+    "checked_at": "2027-01-02"
    }
   ],
-  "checked_at": "2026-12-06",
+  "checked_at": "2027-01-02",
   "market": {
    "weekday_min": 70000,
    "weekend_min": 100000,
    "part1": null,
    "part2": null,
    "source": "인원(카카오골프·티스캐너 티타임)",
-   "url": "https://inwon.kr/c/k301?d=2027-01-01",
+   "url": "https://inwon.kr/c/k301?d=2027-01-02",
    "note": "공개 예약처에 올라온 4인 18홀 티타임 가운데 가장 싼 1인 그린피예요. 시간대에 따라 달라질 수 있어요.",
-   "checked_at": "2027-01-01"
+   "checked_at": "2027-01-02"
   }
  },
  "cancel": {
@@ -435,6 +440,11 @@
    "url": "https://www.ulsancc.co.kr/board/view.asp?bod_name=gongji",
    "items": [
     {
+     "title": "2027년 1월 비사원 입장료 안내",
+     "date": "2026-12-31",
+     "url": "https://www.ulsancc.co.kr/board/view_content.asp?idx=19289&bod_name=gongji"
+    },
+    {
      "title": "2027년 12월 비사원 입장료 안내",
      "date": "2026-11-23",
      "url": "https://www.ulsancc.co.kr/board/view_content.asp?idx=19281&bod_name=gongji"
@@ -457,7 +467,7 @@
    ],
    "tags": {}
   },
-  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 12월 비회원 입장료: 1부 주중 11만~17.2만원·토·일·공휴일 16만~22만원, 2부 주중 13만~17.2만원·주말 18만~22만원\n• 카트비 팀당 10만원, 캐디피 1·2부 팀당 14만원(3부 15만원) 별도\n• 평일 조조 비회원 입장객 조식 무료",
+  "recent_notice_text": "최근 공지로 이런 내용이 올라와 있어요.\n• 2027년 1월 비회원 입장료: 1부 월 90,000~120,000원·화~금 100,000~130,000원·토·일·공휴일 130,000~160,000원\n• 2부 월 110,000~140,000원·화~금 120,000~150,000원·토·일·공휴일 150,000~200,000원\n• 정상가는 평일 172,000원, 주말·공휴일 220,000원이에요\n• 카트비 팀당 100,000원, 캐디피 1·2부 팀당 140,000원(3부 150,000원) 별도\n• 평일 조조 비회원 입장객 조식 무료",
   "course_notes": "1988년 6월에 개장했어요. 동코스는 넓은 페어웨이, 남코스는 좁은 페어웨이와 도그레그, 서코스는 물·벙커 중심이에요",
   "review": {
    "score_5": 4.2,
@@ -517,7 +527,7 @@
     "checked_at": "2026-11-27"
    }
   ],
-  "collected_at": "2027-01-01"
+  "collected_at": "2027-01-02"
  },
  "collection": {
   "official_site": "ok",
@@ -568,14 +578,14 @@
     "night_light": "Third-round night play (2026)"
    },
    "fee": {
-    "weekday_text": "KRW 100,000–172,000 (non-member 18 holes, Mon–Fri)",
-    "weekend_text": "KRW 100,000–220,000 (Sat, Sun and public holidays)",
-    "basis": "Per player, 18 holes, non-member; lowest to highest by time slot and season (official price list)",
+    "weekday_text": "KRW 90,000–150,000 per player (January 2027, non-member 18 holes, Mon–Fri)\n• 1st round Mon KRW 90,000–120,000 · Tue–Fri KRW 100,000–130,000\n• 2nd round Mon KRW 110,000–140,000 · Tue–Fri KRW 120,000–150,000\n• Regular weekday rate KRW 172,000",
+    "weekend_text": "KRW 130,000–200,000 per player (January 2027, Sat/Sun/holidays, non-member 18 holes)\n• 1st round KRW 130,000–160,000 · 2nd round KRW 150,000–200,000\n• Regular weekend rate KRW 220,000",
+    "basis": "• Per player, 18 holes, non-member (January 2027 non-member admission rates notice, 31 December 2026)\n• 1st round before 07:00: Mon KRW 90,000 · Tue–Fri KRW 100,000 · Sat/Sun/holidays KRW 130,000; after 08:01: Mon KRW 120,000 · Tue–Fri KRW 130,000 · Sat/Sun/holidays KRW 160,000\n• 2nd round before 12:00: Mon KRW 140,000 · Tue–Fri KRW 150,000 · Sat/Sun/holidays KRW 200,000; after 13:01: Mon KRW 110,000 · Tue–Fri KRW 120,000 · Sat/Sun/holidays KRW 150,000\n• Regular rates are KRW 172,000 on weekdays and KRW 220,000 on weekends and holidays\n• Cart fee KRW 100,000 per team and caddie fee KRW 140,000 per team for the 1st/2nd rounds (KRW 150,000 for the 3rd round) are separate",
     "cart": {
-     "text": "KRW 90,000 per team (one cart for four players)"
+     "text": "KRW 100,000 per team"
     },
     "caddie": {
-     "text": "Per team (four players)"
+     "text": "KRW 140,000 per team for the 1st/2nd rounds, KRW 150,000 for the 3rd round"
     },
     "market": {
      "source": "Inwon (Kakao Golf · TeeScanner tee times)",
@@ -594,10 +604,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "Recent notices include:\n• December non-member admission fees: 1st round weekdays KRW 110,000–172,000, Sat/Sun/holidays KRW 160,000–220,000; 2nd round weekdays KRW 130,000–172,000, weekends KRW 180,000–220,000\n• Cart fee KRW 100,000 per team and caddie fee KRW 140,000 per team for the 1st/2nd rounds (3rd round KRW 150,000), separate\n• Free breakfast for early-morning non-member guests on weekdays",
+    "recent_notice_text": "Recent notices include:\n• January 2027 non-member admission fees: 1st round Mon KRW 90,000–120,000, Tue–Fri KRW 100,000–130,000, Sat/Sun/holidays KRW 130,000–160,000\n• 2nd round Mon KRW 110,000–140,000, Tue–Fri KRW 120,000–150,000, Sat/Sun/holidays KRW 150,000–200,000\n• Regular rates are KRW 172,000 on weekdays and KRW 220,000 on weekends and holidays\n• Cart fee KRW 100,000 per team and caddie fee KRW 140,000 per team for the 1st/2nd rounds (3rd round KRW 150,000), separate\n• Free breakfast for early-morning non-member guests on weekdays",
     "course_notes": "Opened in June 1988. The East course has wide fairways, the South narrow fairways and doglegs, and the West is centred on water and bunkers.",
     "notices": {
      "items": [
+      {
+       "title": "January 2027 non-member admission rates",
+       "date": "2026-12-31"
+      },
       {
        "title": "December 2027 non-employee admission rates",
        "date": "2026-11-23"
@@ -708,14 +722,14 @@
     "night_light": "3部ナイターラウンド運営（2026）"
    },
    "fee": {
-    "weekday_text": "100,000〜172,000ウォン（非会員18ホール、月〜金）",
-    "weekend_text": "100,000〜220,000ウォン（土・日・祝日）",
-    "basis": "1名・18ホール非会員、時間帯・シーズン別の最低〜最高（公式料金表）",
+    "weekday_text": "1人あたり90,000〜150,000ウォン（2027年1月 非会員18ホール、月〜金）\n• 1部 月90,000〜120,000ウォン・火〜金100,000〜130,000ウォン\n• 2部 月110,000〜140,000ウォン・火〜金120,000〜150,000ウォン\n• 通常料金は平日172,000ウォンです",
+    "weekend_text": "1人あたり130,000〜200,000ウォン（2027年1月 土日祝 非会員18ホール）\n• 1部 130,000〜160,000ウォン・2部 150,000〜200,000ウォン\n• 通常料金は220,000ウォンです",
+    "basis": "• 1人・18ホール・非会員基準です（2027年1月 非社員入場料案内、2026.12.31）\n• 1部 07:00以前は月90,000ウォン・火〜金100,000ウォン・土日祝130,000ウォン、08:01以降は月120,000ウォン・火〜金130,000ウォン・土日祝160,000ウォンです\n• 2部 12:00以前は月140,000ウォン・火〜金150,000ウォン・土日祝200,000ウォン、13:01以降は月110,000ウォン・火〜金120,000ウォン・土日祝150,000ウォンです\n• 通常料金は平日172,000ウォン、週末・祝日220,000ウォンです\n• カート代1チーム100,000ウォン、キャディフィー1・2部1チーム140,000ウォン・3部1チーム150,000ウォンは別途です",
     "cart": {
-     "text": "90,000ウォン/チーム（4名1台）"
+     "text": "100,000ウォン/チーム"
     },
     "caddie": {
-     "text": "チーム当たり（4名基準）"
+     "text": "1・2部 1チーム140,000ウォン・3部 1チーム150,000ウォン"
     },
     "market": {
      "source": "インワン（カカオゴルフ・ティースキャナーのティータイム）",
@@ -734,10 +748,14 @@
     }
    },
    "briefing": {
-    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 12月非会員入場料：1部平日11万〜17.2万ウォン・土日祝日16万〜22万ウォン、2部平日13万〜17.2万ウォン・週末18万〜22万ウォン\n• カート代1チーム10万ウォン、キャディフィー1・2部1チーム14万ウォン（3部15万ウォン）別途\n• 平日早朝の非会員入場客に朝食無料",
+    "recent_notice_text": "最近のお知らせにこんな内容が掲載されています。\n• 2027年1月 非会員入場料：1部 月90,000〜120,000ウォン・火〜金100,000〜130,000ウォン・土日祝130,000〜160,000ウォン\n• 2部 月110,000〜140,000ウォン・火〜金120,000〜150,000ウォン・土日祝150,000〜200,000ウォン\n• 通常料金は平日172,000ウォン、週末・祝日220,000ウォンです\n• カート代1チーム100,000ウォン、キャディフィー1・2部1チーム140,000ウォン（3部150,000ウォン）別途\n• 平日早朝の非会員入場客に朝食無料",
     "course_notes": "1988年6月に開場しました。東コースは広いフェアウェイ、南コースは狭いフェアウェイとドッグレッグ、西コースは水・バンカー中心です",
     "notices": {
      "items": [
+      {
+       "title": "2027年1月 非社員入場料案内",
+       "date": "2026-12-31"
+      },
       {
        "title": "2027年12月 非社員入場料案内",
        "date": "2026-11-23"
